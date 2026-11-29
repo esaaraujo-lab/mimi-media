@@ -19,7 +19,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 48 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2083/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Le Male Le Parfum, Glacier Le Noir, Memoir Woman
+**Sugestão mais próxima / similares:** Le Male Le Parfum, Glacier Le Noir, Inspiro Men
 *Fontes: fragrantica*
 
 ## Azure Velvet
@@ -31,8 +31,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 233 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4335/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Layton, Rugir, North Stag Expressions II Deux
-**Perfil oposto:** Jade, Hyrax
+**Sugestão mais próxima / similares:** Layton Eau de Parfum, Détour Noir, Rugir
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## Biscotti Caramel Pop
@@ -44,8 +44,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 52 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0577/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Minya Caramel Dulce, Molten Caramel, Tempt Me Not
-**Perfil oposto:** Cotton Candy Musk, Absolute Chill
+**Sugestão mais próxima / similares:** Minya Caramel Dulce, Caramel Pop, Molten Caramel
+**Perfil oposto:** Beau Acute, Club de Nuit Milestone
 *Fontes: fragrantica*
 
 ## Biscotti Date Toffee
@@ -57,8 +57,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 52 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Date Caramel, The Only One EDP, Ristretto Intense Café :
-**Perfil oposto:** Cotton Candy Musk, Daring Blue For Life
+**Sugestão mais próxima / similares:** Date Caramel, Sticky Dates, Naughty Dates
+**Perfil oposto:** Craze Bleu, Tres Nuit Lyric
 *Fontes: fragrantica*
 
 ## Biscotti Melon Misk
@@ -70,7 +70,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 46 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.5217/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Melon Kiss, Cerise, Dirham Cloud
+**Sugestão mais próxima / similares:** Melon Kiss, Summer Melody, Valentino Donna Born In Roma Coral Fantasy
 *Fontes: fragrantica*
 
 ## Caffe Latte
@@ -83,7 +83,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Avaliação da comunidade:** 4.165/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Amore Caffè, Tiramisu Coco, COFFEE BLEND
-**Perfil oposto:** Lelas Chilly Chill, Turath Malaki
+**Perfil oposto:** Fakhar Black, Beau Acute
 *Fontes: fragrantica*
 
 ## Cashmere Sunshine Musk
@@ -95,7 +95,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 118 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0678/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Fatal Embrace, Roses Vanille, Mignon Black
+**Sugestão mais próxima / similares:** Fatal Embrace, Roses Vanille, Olympéa
 *Fontes: fragrantica*
 
 ## Cashmere Warm Oud
@@ -107,7 +107,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Portrayal Man, Oud Pure Oud Barakat
+**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Bronze Wood & Leather, No Limit$
 *Fontes: fragrantica*
 
 ## Cloud Candy
@@ -117,7 +117,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 461 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3991/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** MARSHMALLOW BLUSH, SHAMS AL EMARAT PINK BLUSH, Elysia Marshmallow
+**Sugestão mais próxima / similares:** Yum Boujee Marshmallow | 81, MARSHMALLOW BLUSH, SHAMS AL EMARAT PINK BLUSH
 *Fontes: fragrantica*
 
 ## Code Viola Nectar
@@ -129,7 +129,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Lé Prestige Bold, Abia, Uno Sensuale
+**Sugestão mais próxima / similares:** Armani Code Elixir, Lé Prestige Bold, Exclusive Gold
 *Fontes: fragrantica*
 
 ## Cream Velvet
@@ -141,8 +141,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 1223 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3622/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Bianco Latte, VANILLA VOYAGE, Tiramisu Caramel
-**Perfil oposto:** Nicocello, Patchouli
+**Sugestão mais próxima / similares:** Bianco Latte, Eclaire, VANILLA VOYAGE
+**Perfil oposto:** Checkmate Queen, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Création De Rêve
@@ -154,7 +154,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 54 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9444/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Al Bashiq, Inferno, Abraaj Revere
+**Sugestão mais próxima / similares:** V for Men Amber Fougere With Smoky Vetiver, Hala, Vetiver Incenso
 *Fontes: fragrantica*
 
 ## D'Love
@@ -166,7 +166,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2727/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Paris, Jannet El Baqui Original, L'Interdit
+**Sugestão mais próxima / similares:** Boum Savon, Musk Parfum, Melly Rose
 *Fontes: fragrantica*
 
 ## Desert Rose
@@ -178,7 +178,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Angel Nova, Very Good Girl, 212 VIP Rose
+**Sugestão mais próxima / similares:** Angel Nova, Very Good Girl, Flowerbomb Ruby Orchid
 *Fontes: fragrantica*
 
 ## Empire Crown
@@ -190,8 +190,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 41 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.439/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Turathi Blue, Sceptre Bronzite, Khumar Tyger
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Sugestão mais próxima / similares:** Tygar, Turathi Blue, Sceptre Bronzite
+**Perfil oposto:** Khamrah Qahwa, Mayar
 *Fontes: fragrantica*
 
 ## Empire Regent
@@ -203,7 +203,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Halfeti, Halfeti Leather, Terroni
+**Sugestão mais próxima / similares:** Halfeti, Mohra, Halfeti Leather
 *Fontes: fragrantica*
 
 ## Empire Victor
@@ -215,7 +215,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 891 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4366/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Sawaar Vanille Blanc, Delicious Bouquet, Vanilla Kiss
+**Sugestão mais próxima / similares:** Bare Vanilla, GIGGLEPUFF, Hufflepuff™ Parfum
 *Fontes: fragrantica*
 
 ## Fursan Brown
@@ -227,8 +227,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 63 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 4.0794/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Azzure Oud, Passionfroudh, Amber Leather
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Oud Maracujá, Azzure Oud, Passionfroudh
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Fursan White
@@ -240,8 +240,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 984 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0559/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Souvenir Blooming Bliss, Hypnotic Poison, Shafaq
-**Perfil oposto:** Zahrat Alkhulood, Honour Woman
+**Sugestão mais próxima / similares:** Vanilla Powder, Queen Of Arabia, Immortal Vanilla
+**Perfil oposto:** Honour Woman, J'adore Parfum d'eau
 *Fontes: fragrantica*
 
 ## Gaith
@@ -253,7 +253,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 39 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5385/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Sauvage Elixir, Khafaya Blue, Salvo Elixir
+**Sugestão mais próxima / similares:** Sauvage Elixir, Asad, Khafaya Blue
 *Fontes: fragrantica*
 
 ## Hareem Al Sultan
@@ -265,7 +265,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 111 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1081/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Hareem Al Sultan Gold, Joop Homme, NUDO TUTTI FRUTTI
+**Sugestão mais próxima / similares:** Hareem Al Sultan Gold, Goat Man, Joop Homme
 *Fontes: fragrantica*
 
 ## Hareem Al Sultan Blue
@@ -277,7 +277,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Erba Pura, Aurum, Cinder
+**Sugestão mais próxima / similares:** Erba Pura, Savon, 214 Jasmim & Patchouli
 *Fontes: fragrantica*
 
 ## Hareem Al Sultan Gold
@@ -301,8 +301,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 138 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1014/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Amorous Intense, Pinnace Noir, Mais
-**Perfil oposto:** Ameer Al Arab, Fresh
+**Sugestão mais próxima / similares:** Amarige, Gucci Bloom, Amorous Intense
+**Perfil oposto:** Checkmate Queen, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Icon
@@ -314,7 +314,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 67 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0746/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Nocturno Elixir, Oud Save The King, Empire Regent
+**Sugestão mais próxima / similares:** Bleu de Chanel L'Exclusif, Seasons Drift, Nocturno Elixir
 *Fontes: fragrantica, scento*
 
 ## Ihthiraam
@@ -326,7 +326,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 4 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud for Greatness, Marj, Liyali Al Hilmiya
+**Sugestão mais próxima / similares:** Oud Maracujá, Oud for Greatness, Helen
 *Fontes: fragrantica*
 
 ## Infini
@@ -338,7 +338,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 29 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2759/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Aventus, Infini Absolute, Supremacy Silver
+**Sugestão mais próxima / similares:** Aventus, Infini Absolute, Al Dur Al Maknoon Silver
 *Fontes: fragrantica*
 
 ## Infini Absolute
@@ -350,7 +350,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 29 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5862/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Aventus, Club de Nuit Intense Man, Infini
+**Sugestão mais próxima / similares:** Aventus, Club de Nuit Intense Man, Absolu Aventus 2023
 *Fontes: fragrantica*
 
 ## Intoxicate Mystique
@@ -362,7 +362,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 179 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5307/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Paradigme, Mystery, Decosta Essence Sport
+**Sugestão mais próxima / similares:** Paradigme, Paradigme Le Parfum, Ra'ed Intensely
 *Fontes: fragrantica*
 
 ## Island
@@ -375,7 +375,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Avaliação da comunidade:** 4.3292/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Le Beau Le Parfum, Le Beau, Hawas Malibu
-**Perfil oposto:** Venti Sublime, Saaq Al Oud
+**Perfil oposto:** Craze Bleu, Optus VII
 *Fontes: fragrantica*
 
 ## Island Dream
@@ -390,7 +390,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 2256 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1485/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Mazaaj Rhythm, Lueur d'Espoir Memories of Summer, Sceptre Bronzite
+**Sugestão mais próxima / similares:** Symphony, Mazaaj Rhythm, Game of Spades Emerald
 *Fontes: fragrantica*
 
 ## Island Sun
@@ -402,7 +402,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Virgin Island Water, Aquatica, The Pride of Armaf Rose Oud
+**Sugestão mais próxima / similares:** Moonlight in Heaven, Virgin Island Water, Anelo
 *Fontes: fragrantica*
 
 ## Island Vanilla Dunes
@@ -426,8 +426,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 29 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6897/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** KHAIR PISTACHIO, Kiaana Angel, Venom of Love
-**Perfil oposto:** Yashita, Aqua
+**Sugestão mais próxima / similares:** KHAIR PISTACHIO, Yum Pistachio Gelato | 33, Affection
+**Perfil oposto:** Narissa For Her, Artemisia
 *Fontes: fragrantica*
 
 ## Karus Amber Gold
@@ -451,7 +451,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 183 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3388/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Marwa, Mazaaj Infused, Essence de Blanc
+**Sugestão mais próxima / similares:** Marwa, Amber Oud Aqua Dubai, Mazaaj Infused
 *Fontes: fragrantica*
 
 ## Karus Gold Absolu
@@ -463,7 +463,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 278 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4532/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Belgravia, Bal d'Afrique, Echelon Soleil
+**Sugestão mais próxima / similares:** Bal d'Afrique Absolu, Belgravia, Too Damn Good
 *Fontes: fragrantica*
 
 ## Karus Secret Musk
@@ -475,8 +475,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 307 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3974/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Arabians Tonka, Noir d'Arabie, Cosmic Tonka
-**Perfil oposto:** Cotton Candy Musk, Macaque
+**Sugestão mais próxima / similares:** Arabians Tonka, Momento, Noir d'Arabie
+**Perfil oposto:** Derby Club House Blanche, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Kayaan Gold
@@ -488,8 +488,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 19 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.7895/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Jean Lowe Nouveau, Chapter 5, Maghateer
-**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
+**Sugestão mais próxima / similares:** Imperial Valley, Reef 33, Jazz Club
+**Perfil oposto:** Checkmate Queen, Club de Nuit Precieux IV
 *Fontes: fragrantica*
 
 ## Khadlaj 25 Loyalty
@@ -501,8 +501,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 21 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5238/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Hypnotic, SABAH AL WARD SUGAR, Cherry Musk
-**Perfil oposto:** Lelas Chilly Chill, Wow Oud 53
+**Sugestão mais próxima / similares:** Flamenco, BCBG Max Azria, JACKPOT!
+**Perfil oposto:** Fakhar Black, Dublin Leather
 *Fontes: fragrantica*
 
 ## Khadlaj 25 Trust
@@ -514,8 +514,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 38 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7895/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** KHAIR PISTACHIO, Luscious, Johayna Green
-**Perfil oposto:** Absolute Chill, Sceptre Bronzite
+**Sugestão mais próxima / similares:** KHAIR PISTACHIO, Yum Pistachio Gelato | 33, Affection
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## La Fede Aura Crisp Flower
@@ -527,7 +527,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 133 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9699/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Girl of Now Rose Petal, Leen, Alien Hypersense
+**Sugestão mais próxima / similares:** I Want Choo, Girl of Now Rose Petal, Coach Dreams Sunset
 *Fontes: fragrantica*
 
 ## La Fede Aura Kiss of Rose
@@ -539,7 +539,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 117 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2564/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Elysia Apple Rouge, La Fede Crystallia Primaso, Fanoos Siraj
+**Sugestão mais próxima / similares:** Eden Juicy Apple | 01 Eau De Parfum, Bade'e Al Oud Sublime, Elysia Apple Rouge
 *Fontes: fragrantica*
 
 ## La Fede Aura Manga Splash
@@ -551,8 +551,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 79 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9114/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Mango Skin, Mango Punch, DAI'M
-**Perfil oposto:** Aqua, Narissa For Her
+**Sugestão mais próxima / similares:** Mango Skin, Mango Punch, Mango Mood Fragrance Mist
+**Perfil oposto:** Narissa For Her, Aqua
 *Fontes: fragrantica*
 
 ## La Fede Aura Pista Dessert
@@ -564,7 +564,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 47 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9787/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** KHAIR PISTACHIO, Kiaana Angel, Khumar Pistache
+**Sugestão mais próxima / similares:** Affection, KHAIR PISTACHIO, Pecan Butter Cookie
 *Fontes: fragrantica*
 
 ## La Fede Brown Choco
@@ -576,8 +576,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 170 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6706/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** ODYSSEY DUBAI CHOCOLAT, Kunafa Chocolate, Tiramisu S’mores
-**Perfil oposto:** Absolute Chill, Sceptre Bronzite
+**Sugestão mais próxima / similares:** ODYSSEY DUBAI CHOCOLAT, Chocolate Ganache, Le Gourmand
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## La Fede Crystallia Imperio
@@ -589,7 +589,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 68 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5294/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Voca Pink, Elysia Apple Rouge, Pear Potion
+**Sugestão mais próxima / similares:** Tease Sugar Fleur, Body Fantasies Sugar Apple Fantasy, Bade'e Al Oud Sublime
 *Fontes: fragrantica*
 
 ## La Fede Crystallia Primaso
@@ -601,7 +601,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 25 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** La Fede Aura Kiss of Rose, Village of New York, Alive Now
+**Sugestão mais próxima / similares:** Eden Juicy Apple | 01 Eau De Parfum, Bade'e Al Oud Sublime, La Fede Aura Kiss of Rose
 *Fontes: fragrantica*
 
 ## La Fede Intoxicate
@@ -613,8 +613,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 80 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4625/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Royal Blend, Sharaf Divine, Anniversario
-**Perfil oposto:** Of Course, Shiyaaka Sky
+**Sugestão mais próxima / similares:** Angels' Share, Royal Blend, Pistachio Infusion
+**Perfil oposto:** Odyssey Aqua, Salvo Intense
 *Fontes: fragrantica*
 
 ## La Fede Intoxicate Blue Elixir
@@ -626,7 +626,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 34 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2059/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Le Male Elixir, RAYHAAN ELIXIR, Modhesh Aura
+**Sugestão mais próxima / similares:** Le Male Elixir, The Kingdom For Men, RAYHAAN ELIXIR
 *Fontes: fragrantica*
 
 ## La Fede Lavish Blush
@@ -638,7 +638,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para a noite
-**Sugestão mais próxima / similares:** Idôle, Ideal, Zodiac
+**Sugestão mais próxima / similares:** Idôle, Elysée Blanc, Ideal
 *Fontes: fragrantica*
 
 ## La Fede Lavish Luna
@@ -650,7 +650,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Gossip Homme, Tool Box Silver, Private Key To My Life
+**Sugestão mais próxima / similares:** Vanilla 02 Collection Cold Caramel, Blue Island, The Monarch
 *Fontes: fragrantica*
 
 ## La Fede Lavish Rouge
@@ -662,7 +662,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Harmony, Odyssey Pink Pop, Acqua di Nabeel
+**Sugestão mais próxima / similares:** Harmony, Juba Perfume Oil, Silver Man
 *Fontes: fragrantica*
 
 ## La Fede Opera Noir L'Or
@@ -675,7 +675,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Avaliação da comunidade:** 4.303/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Jean Lowe Matière, Karus Amber Gold, Goudh
-**Perfil oposto:** HADI, Fresh
+**Perfil oposto:** Desirable Addiction, La Voie
 *Fontes: fragrantica*
 
 ## La Fede Opera Rose L'Or
@@ -687,7 +687,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 26 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1923/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Roses Vanille, Emporio Armani Because It's You, Narissa Rose Musc For Her
+**Sugestão mais próxima / similares:** Mohra Silky Rose, Roses Vanille, Emporio Armani Because It's You
 *Fontes: fragrantica*
 
 ## La Fede Opulence Russo
@@ -699,7 +699,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Sel Marin, Prime Esmerald, Adorer
+**Sugestão mais próxima / similares:** Niche Emarati Hayaam, High Flight, Atlas
 *Fontes: fragrantica*
 
 ## La Fede Soir de Exclusif Curtis
@@ -711,8 +711,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Coconut Leche, Ifrah, URBAN MAN PARADISE
-**Perfil oposto:** Khashab Al Oud, Patchouli
+**Sugestão mais próxima / similares:** Cocco, Qaed Al Fursan Unlimited, Wonderful Intense
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## La Fede Soir de Exclusif Rosa
@@ -723,7 +723,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Acordes:** âmbar (100), almiscarado (50), animalico (48), aromático (35), amadeirado (33), coníferas (25), balsâmico (25), atalcado (16)
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Mukhallat Shams, Amber Musk :, Mizyaan
+**Sugestão mais próxima / similares:** I'm horny, Rosé de Orientica, Beer
 *Fontes: fragrantica*
 
 ## La Fede Symbol of Love
@@ -735,7 +735,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Devotion, Delicious Bouquet, Devotion Intense, .
+**Sugestão mais próxima / similares:** Victoria, Devotion, Delicious Bouquet
 *Fontes: fragrantica*
 
 ## La Fede White Forest Strawberry
@@ -747,8 +747,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 82 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0244/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** KHAIR PISTACHIO, Luscious, Parisian in Love
-**Perfil oposto:** Blueberry Punch, Libre
+**Sugestão mais próxima / similares:** KHAIR PISTACHIO, Yum Pistachio Gelato | 33, Burberry Her Elixir de Parfum
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Lé Prestige Bold
@@ -760,7 +760,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 47 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2766/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Club de Nuit Untold, Code Viola Nectar
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Baccarat Rouge 540 Extrait de Parfum, Club de Nuit Untold
 *Fontes: fragrantica*
 
 ## Lé Prestige Empress
@@ -772,8 +772,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 64 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2813/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Turathi Blue, Zan, FAHED
-**Perfil oposto:** Qasr Al Oud, Veteran Oud
+**Sugestão mais próxima / similares:** Vibrato, Tygar, Florabotanica
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Lé Prestige King
@@ -785,7 +785,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8462/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Ombré Leather, Gentleman Réserve Privée, Afro Leather
+**Sugestão mais próxima / similares:** Ombré Leather, Gentleman Eau de Parfum Boisée, Gentleman Réserve Privée
 *Fontes: fragrantica*
 
 ## Lé Prestige Royal
@@ -797,7 +797,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 117 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2308/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Ibisco Nirvana, Johra, Amora Essence
+**Sugestão mais próxima / similares:** Hibiscus Mahajád, Ibisco Nirvana, Johra
 *Fontes: fragrantica*
 
 ## Maison Flor Oud
@@ -809,7 +809,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 87 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.3103/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Lumière Elle, Rare Passion, Albert Einstein Infinity
+**Sugestão mais próxima / similares:** Lumière Elle, Ma Belle, Angelo
 *Fontes: fragrantica*
 
 ## Mansion
@@ -821,8 +821,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 43 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4651/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Royal Blend Sequoia, Valhalla, Vintage Tobacco
-**Perfil oposto:** Venti Sublime, Basil & Neroli
+**Sugestão mais próxima / similares:** Angels' Share Paradis, Fire On Ice, Royal Blend Sequoia
+**Perfil oposto:** Craze Bleu, Pacific Blue
 *Fontes: fragrantica*
 
 ## Maya
@@ -834,7 +834,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Delina Exclusif, Min Yashbahak, Lamar
+**Sugestão mais próxima / similares:** Delina Exclusif, Suddenly Madame Glamour, Fleur Majesty Rose Royale | 31
 *Fontes: fragrantica*
 
 ## Mocha Latte
@@ -846,8 +846,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 90 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1111/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Caramel Macchiato, Tiramisu Coco, ODYSSEY DUBAI CHOCOLAT
-**Perfil oposto:** Cotton Candy Musk, Absolute Chill
+**Sugestão mais próxima / similares:** Khamrah Qahwa, Caramel Macchiato, Odyssee IV
+**Perfil oposto:** Beau Acute, Club de Nuit Milestone
 *Fontes: fragrantica*
 
 ## Muse
@@ -859,8 +859,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 45 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Eshal Vanilla, Delphinus, Falling in Love
-**Perfil oposto:** Nicocello, Patchouli
+**Sugestão mais próxima / similares:** Zouzou, Ana Abiyedh Poudrée, Black Tie
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Musk Al Sabah
@@ -872,7 +872,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Mousuf, Anhaar Dune, Sugar Me Crème Brulée
+**Sugestão mais próxima / similares:** Strategy, Mousuf, Flying South
 *Fontes: fragrantica*
 
 ## Musk Ice
@@ -897,7 +897,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Avaliação da comunidade:** 3.6538/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Guidance, Decadent Dream, Guidance 46
-**Perfil oposto:** Wood Sage & Sea Salt, Mouda
+**Perfil oposto:** Niche Royal Vert, Enigma
 *Fontes: fragrantica*
 
 ## Musk Pour Narcis
@@ -909,8 +909,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 33 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4545/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Musk Pure Musk Blend, Camel, Another 13
-**Perfil oposto:** Anamaria Prodan, Miraj Exclusif
+**Sugestão mais próxima / similares:** Musk Pure Musk Blend, Camel, Musk
+**Perfil oposto:** Fakhar Rose, Yara Tous
 *Fontes: fragrantica*
 
 ## Musk Pure Musk Blend
@@ -922,8 +922,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 154 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3117/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Musk Pour Narcis, Amber Musc, Junoon Satin
-**Perfil oposto:** Ameer Al Arab, Fresh
+**Sugestão mais próxima / similares:** Musk Pour Narcis, Carby Musk, Musk Passion
+**Perfil oposto:** Optus VII, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Mystical Indian Oud Pure
@@ -934,7 +934,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Avaliação da comunidade:** 4.4706/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Wild Indonesian Oud Pure, Mukhallat Shams, Dahn Al Oudh Qadeem
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Nafais Magrib
@@ -946,8 +946,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 93 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3441/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Blue Talisman, Tropical Breeze, Mango Jugoso
-**Perfil oposto:** Kayaan Classic, Khashab Al Oud
+**Sugestão mais próxima / similares:** Nº4 Neon, Escada Magnetism, Blue Talisman
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## Nafais Sharq
@@ -959,8 +959,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 429 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0723/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Venus de Milo, Nebula I, Hawas Reina
-**Perfil oposto:** Patchouli, Lelas Chilly Chill
+**Sugestão mais próxima / similares:** Baciami, Gharam, Venus de Milo
+**Perfil oposto:** Italiano Nero, Afro Leather
 *Fontes: fragrantica*
 
 ## Nuha
@@ -972,7 +972,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 256 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1016/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** QISSA PINK, Zukhruf Pink, Nyla
+**Sugestão mais próxima / similares:** Yara, QISSA PINK, Zukhruf Pink
 *Fontes: fragrantica*
 
 ## Nuha Bon Bon
@@ -984,7 +984,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 105 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9048/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Miami Shake, Luna Bella Amara, Pearfect Match
+**Sugestão mais próxima / similares:** Miami Shake, Luna Bella Amara, Minnie Mouse The Fragrance
 *Fontes: fragrantica*
 
 ## Nuha Cherry Blush
@@ -996,8 +996,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 127 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9921/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Cherry Bouquet, Zukhruf Cherry, Ophidian Black Cherry
-**Perfil oposto:** Star Magnolia, Artistic Perfumery GIS-02
+**Sugestão mais próxima / similares:** Cherry Bouquet, Lovefest Burning Cherry | 48 Eau de Parfum, Zukhruf Cherry
+**Perfil oposto:** Honour Woman, Star Magnolia
 *Fontes: fragrantica*
 
 ## Nuha Vanilla Pearl
@@ -1009,8 +1009,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 193 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0933/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Raspberry Ripple, Swar Venin, La Nuit Pendora
-**Perfil oposto:** D'light, Artistic Perfumery GIS-02
+**Sugestão mais próxima / similares:** Raspberry Ripple, Flowerbomb Ruby Orchid, Sheer Beauty
+**Perfil oposto:** D'light, Velvet Vanilla
 *Fontes: fragrantica*
 
 ## Onyx Gold
@@ -1034,7 +1034,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 195 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.159/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Castley, Marwa, Outlands
+**Sugestão mais próxima / similares:** Castley, Marwa, Desperado Frontier
 *Fontes: fragrantica*
 
 ## Opulence Bleu
@@ -1046,7 +1046,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Blue de Chance, Dan Dana, The Lions Club - Valer
+**Sugestão mais próxima / similares:** Woody Intense, Witch, Ori Oud
 *Fontes: fragrantica*
 
 ## Oud Noir
@@ -1058,8 +1058,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 115 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2435/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Jean Lowe Ombre, Club de Nuit Intense, Jean Lowe Noir
-**Perfil oposto:** Venti Sublime, Basil & Neroli
+**Sugestão mais próxima / similares:** Jean Lowe Ombre, Al Qiam Gold, Club de Nuit Intense
+**Perfil oposto:** Craze Bleu, Niche Royal Vert
 *Fontes: fragrantica*
 
 ## Oud Pour Blueberry
@@ -1071,7 +1071,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Aurum, Ahl, Vanity Femme Essence Woman
+**Sugestão mais próxima / similares:** Desert Nectar, Solo Soprani Love, Scarlet Sands
 *Fontes: fragrantica*
 
 ## Oud Pure Oud Barakat
@@ -1083,7 +1083,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Cashmere Warm Oud, Oud Amber Rouge, Odyssey Aoud Body Mist
+**Sugestão mais próxima / similares:** Will of Man Absolute, Cashmere Warm Oud, Oud Symphony
 *Fontes: fragrantica*
 
 ## Oud Pure Oud Galazaid
@@ -1095,8 +1095,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Mukhallat Da’aim, Al Hanouf, Malik Al Atoor
-**Perfil oposto:** ODYSSEY BA HA MAS, Khumar Pistache
+**Sugestão mais próxima / similares:** Ottoman Empire IV, Astrodome, Red Evening
+**Perfil oposto:** White Diamond, Bright Peach
 *Fontes: fragrantica*
 
 ## Oud Pure Oud Jumeirah
@@ -1108,8 +1108,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Purple Wood, Noir d'Arabie, Purpose 50 Royal Drop
-**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Private Portrait, Purpose 50 Royal Drop, Quintessence (2015)
+**Perfil oposto:** Club de Nuit Milestone, Ego Exotic
 *Fontes: fragrantica*
 
 ## Panache Angel Dust
@@ -1121,7 +1121,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 593 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3272/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Libre Vanille Couture, RAFEEF, AZM
+**Sugestão mais próxima / similares:** Libre Vanille Couture, Libre Intense, Tharwah Gold
 *Fontes: fragrantica*
 
 ## Peach Velvet
@@ -1133,7 +1133,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 158 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.1329/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Khair Peach Delulu, Zukhruf Peach Please, Scentasy Noir de Pêche
+**Sugestão mais próxima / similares:** Khair Peach Delulu, Peach's Revenge, Zukhruf Peach Please
 *Fontes: fragrantica*
 
 ## Pink Musk
@@ -1145,7 +1145,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 51 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2549/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Angel Nova, Endless California, Harmony
+**Sugestão mais próxima / similares:** Angel Nova, Sassy Cranberry, Baby Doll
 *Fontes: fragrantica*
 
 ## Pure Musk
@@ -1157,7 +1157,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Athalia, Musc Noir Perfume Enhancer, Irisss
+**Sugestão mais próxima / similares:** Feme Side Exclusif, Teint de Neige, Junoon
 *Fontes: fragrantica*
 
 ## Purple Musk
@@ -1169,8 +1169,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 72 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Zukhruf Pink, Anniversario, Nuha
-**Perfil oposto:** Adventurous, Morning Chess
+**Sugestão mais próxima / similares:** Purr, Glazed Donut, Sunny Side Up
+**Perfil oposto:** Adventurous, Spiced Green Tea
 *Fontes: fragrantica*
 
 ## Qarar
@@ -1182,7 +1182,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 2 votos):** fixação muito fraca
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Hawas Fire, Imperial, KHAIR
+**Sugestão mais próxima / similares:** Imperial Valley, Reef 33, Hawas Fire
 *Fontes: fragrantica*
 
 ## Ria
@@ -1194,7 +1194,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 204 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0392/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Burberry Her, Rouge Orchard, SABAH AL WARD SUGAR
+**Sugestão mais próxima / similares:** Rouge Trafalgar, Burberry Her, Rouge Orchard
 *Fontes: fragrantica*
 
 ## Rose & Romance
@@ -1206,8 +1206,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 33 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2121/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Pink Shimmer Secret, Natsumi Pour Femme, all of me intense
-**Perfil oposto:** Shalki Yellow, Dareen
+**Sugestão mais próxima / similares:** Gucci Bloom, Fracas, Mysterious Girl
+**Perfil oposto:** Angel, Angel Muse
 *Fontes: fragrantica*
 
 ## Rose Couture
@@ -1219,7 +1219,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 192 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1042/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Delina Exclusif, Club de Nuit White Imperiale, Safa
+**Sugestão mais próxima / similares:** Delina Exclusif, Club de Nuit White Imperiale, Fleur Majesty Rose Royale | 31
 *Fontes: fragrantica*
 
 ## Sara
@@ -1231,7 +1231,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 43 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.093/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** KHAIR FUSION, Elysia Lychee Fizz, Malaki Secret
+**Sugestão mais próxima / similares:** KHAIR FUSION, Eden Sparkling Lychee | 39 Eau de Parfum, Elysia Lychee Fizz
 *Fontes: fragrantica*
 
 ## Sawaar Vanille Blanc
@@ -1243,8 +1243,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 593 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4115/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Vanilla Skin, Empire Victor, Heart
-**Perfil oposto:** Fresh, Pacific Blue
+**Sugestão mais próxima / similares:** Vanilla Skin, Vanilla Skin Fragrance Mist, Bare Sueded Vanilla
+**Perfil oposto:** Miss Armaf Chic, Pacific Blue
 *Fontes: fragrantica*
 
 ## Sensuous Night
@@ -1256,8 +1256,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 108 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.7407/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para a noite
-**Sugestão mais próxima / similares:** Mutheer Elixir, Uno Sensuale, Yumun
-**Perfil oposto:** CLEOPATRA, Artistic Perfumery GJ-02
+**Sugestão mais próxima / similares:** Signorina Ribelle, Bombshell Passion, DKNY Be Delicious
+**Perfil oposto:** Antique Aged Aoud, Abeer Al Sharq
 *Fontes: fragrantica*
 
 ## Shiyaaka Blue
@@ -1269,7 +1269,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 361 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1524/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Bleu de Chanel, Shiyaaka Snow, Cool Ace
+**Sugestão mais próxima / similares:** Al Nashama Caprice, Bleu de Chanel, Shiyaaka Snow
 *Fontes: fragrantica*
 
 ## Shiyaaka For Men
@@ -1281,8 +1281,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 1574 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2389/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Reflection Man, Guilty Elixir de Parfum Pour Femme, Reflection 45 Man
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Reflection Man, Guilty Elixir de Parfum Pour Femme, Revolution
+**Perfil oposto:** Qaed Al Fursan, 9PM
 *Fontes: fragrantica*
 
 ## Shiyaaka Gold
@@ -1295,7 +1295,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Avaliação da comunidade:** 4.0185/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Shiyaaka Snow, Chants Tenderina, Chance Eau Tendre
-**Perfil oposto:** Ragheeb, Luzane
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Shiyaaka Rose Gold
@@ -1307,7 +1307,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 84 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7381/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Burberry Her, Shiyaaka Snow, Now Women
+**Sugestão mais próxima / similares:** Burberry Her, Burberry Her Elixir de Parfum, Shiyaaka Snow
 *Fontes: fragrantica*
 
 ## Shiyaaka Shadow
@@ -1319,7 +1319,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 844 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3519/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Odyssey Aqua Edition, Invictus Platinum, Sauvage Eau de Parfum
+**Sugestão mais próxima / similares:** Bad Boy Cobalt Parfum Electrique, Bad Boy Cobalt Elixir, Odyssey Aqua Edition
 *Fontes: fragrantica*
 
 ## Shiyaaka Sky
@@ -1331,7 +1331,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 296 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2872/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Absolute Ice, Original Vetiver, Posh Sirius
+**Sugestão mais próxima / similares:** Herbes Troublantes, Absolute Ice, Nio
 *Fontes: fragrantica*
 
 ## Shiyaaka Snow
@@ -1343,7 +1343,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 1240 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9419/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Chrome, AL DAIEM, Larimar
+**Sugestão mais próxima / similares:** Game of Spades Double Bonus, Météore, Chrome
 *Fontes: fragrantica*
 
 ## Shiyaaka White
@@ -1354,8 +1354,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Acordes:** âmbar (100), floral branco (57), almiscarado (55), atalcado (35), animalico (21), especiado quente (19), doce (18), defumado (18)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Now Women, Acqua di Nabeel Absolute, AMBER WAVE EAU DE PARFUM
-**Perfil oposto:** Macaque, Fresh
+**Sugestão mais próxima / similares:** Burberry Her Elixir de Parfum, Now Women, Passion
+**Perfil oposto:** Derby Club House Blanche, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Stellar Musk
@@ -1367,7 +1367,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 42 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0952/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Turathi Blue, Empire Crown, Island Dreams
+**Sugestão mais próxima / similares:** Tygar, Turathi Blue, Théorème Homme
 *Fontes: fragrantica*
 
 ## Stellar Oud
@@ -1379,7 +1379,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 41 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9756/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Megamare, Megara, A Chaos In The Ocean
+**Sugestão mais próxima / similares:** Megamare, Atlas, Megara
 *Fontes: fragrantica*
 
 ## Sueño
@@ -1391,8 +1391,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Musk Silk Supreme, Niche Royal Vert, Rouge 5
-**Perfil oposto:** Anamaria Prodan, Wahaj
+**Sugestão mais próxima / similares:** Alien Pulp, Jazmín de Noche, Flower
+**Perfil oposto:** Fakhar Rose, Yara Tous
 *Fontes: fragrantica*
 
 ## The Proposal Date Night
@@ -1404,7 +1404,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1875/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Good Girl, Ajmal Ehsas Bloom, Nafaeis Al Shaghaf Pour Femme
+**Sugestão mais próxima / similares:** Good Girl, Rolling in Love, My Story
 *Fontes: fragrantica*
 
 ## Titan
@@ -1416,8 +1416,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 190 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4632/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Parfum, Emporio Armani Stronger With You Absolutely, Emporio Armani Stronger With You Intensely
-**Perfil oposto:** Jacques Yves Imaginari, Orient
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Parfum, Seasons Rise, Emporio Armani Stronger With You Absolutely
+**Perfil oposto:** Bucephalus X, Excellus Men
 *Fontes: fragrantica*
 
 ## Uno Sensuale
@@ -1429,8 +1429,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.125/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Imperial, Mutheer Elixir, Palatine
-**Perfil oposto:** Anamaria Prodan, CLEOPATRA
+**Sugestão mais próxima / similares:** Love for Sale, Saison Fabuleuse, Jennifer Aniston (previously Lolavie)
+**Perfil oposto:** Sugar Me Dulce de Leche, Antique Aged Aoud
 *Fontes: fragrantica*
 
 ## Valor Chivalry
@@ -1454,7 +1454,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Verde, Hamdan The Hero, Bracken Man
+**Sugestão mais próxima / similares:** Cannabis, Verde, Havana Reserva
 *Fontes: fragrantica*
 
 ## Vanilla Dunes
@@ -1469,7 +1469,7 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Creme of Clouds, Mmmm..., V
+**Sugestão mais próxima / similares:** Vanilla Powder, Creme of Clouds, Amore & Psiche
 *Fontes: fragrantica*
 
 ## Vanille Blanc
@@ -1484,8 +1484,8 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 19 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1579/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Mystical Indian Oud Pure, Dhanal Oudh Jurrah, Amir Two
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Sugestão mais próxima / similares:** Mystical Indian Oud Pure, 'Ilm, Dehnal Oudh Seufi
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Zayaan Gold
@@ -1509,5 +1509,5 @@ Khadlaj é marca árabe tradicional fundada em 1997. Linha Islands e Musk Ice po
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Le Male Elixir Absolu, Patchouli 01, Zayaan Gold
+**Sugestão mais próxima / similares:** Le Male Elixir Absolu, Patchouli 01, Absolute Power
 *Fontes: fragrantica*

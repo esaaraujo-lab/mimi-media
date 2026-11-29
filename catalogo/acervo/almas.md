@@ -17,6 +17,6 @@
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Karina Rose, Mezyuna, Rehab
-**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Scent of Dubai, Karina Rose, Legacy Oud Round 7 EDP
+**Perfil oposto:** Club de Nuit Milestone, Derby Club House Blanche
 *Fontes: fragrantica*

@@ -19,7 +19,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 134 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2463/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Masa Sparkle, Reaction, Cerise
+**Sugestão mais próxima / similares:** Sorbetto Rosso, Swede Tooth, Wavechild
 *Fontes: fragrantica*
 
 ## Bubble Yum
@@ -31,7 +31,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7647/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** HANEEN, Sugar Mallow, Amorous Intense
+**Sugestão mais próxima / similares:** Candy Bite, Pink Panther Fragrance, Vanilla Candy Rock Sugar | 42
 *Fontes: fragrantica*
 
 ## Caffe Aroma Chai
@@ -42,7 +42,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Acordes:** especiado quente (100), verde (50), canela (41), aromático (34), fresco (31), floral (24), ozónico (16), baunilha (14)
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Emblem, Karus Blu Spice, Hayaati
+**Sugestão mais próxima / similares:** Teas Me, Emblem, Sycamore Chai
 *Fontes: fragrantica*
 
 ## Cashmere Vanille
@@ -54,8 +54,8 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Just Choco, Qissa Delicious, Tiramisu S’mores
-**Perfil oposto:** Lelas Chilly Chill, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Cocoa Cashmere, Vanilla Cashmere, Just Choco
+**Perfil oposto:** Fakhar Black, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Echelon Soleil
@@ -67,7 +67,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 69 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6812/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Belgravia, Karus Gold Absolu, Jubilant Vitality
+**Sugestão mais próxima / similares:** Bal d'Afrique Absolu, Belgravia, Karus Gold Absolu
 *Fontes: fragrantica*
 
 ## Entangle
@@ -79,7 +79,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 44 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2727/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Halley, The Pride of Armaf Rose Oud, 212 VIP
+**Sugestão mais próxima / similares:** Power Of You, Marbella, Maracujá Passiflora
 *Fontes: fragrantica*
 
 ## Ginger Babe
@@ -91,7 +91,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 60 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9333/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** ODYSSEY BLACK FOREST, Kismet Angel, Hawas Pink for Her
+**Sugestão mais próxima / similares:** Ginger Biscuit Cologne (2023), What Would Love Do, Ginger Biscuit Limited Edition
 *Fontes: fragrantica*
 
 ## Golden Layal
@@ -101,7 +101,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Notas de fundo:** Madeira de Guaiaco, Baunilha
 **Acordes:** doce (100), especiado quente (82), baunilha (73), cítrico (68), amadeirado (50), floral branco (45), canela (45), lactónico (36)
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Althaïr, PERSEVIRON, Althaïr Exclusif
+**Sugestão mais próxima / similares:** Althaïr, PERSEVIRON, Hot Black Molten Brun
 *Fontes: fragrantica*
 
 ## Jawhari
@@ -113,7 +113,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8571/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Jawhari Daniel Rene, Angel, Limitless Shopping Via della Spiga
+**Sugestão mais próxima / similares:** Jawhari Daniel Rene, Angel, Khamrah
 *Fontes: fragrantica*
 
 ## Jawhari Daniel Rene
@@ -125,7 +125,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 386 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9456/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Angel, Jawhari, The Embrace
+**Sugestão mais próxima / similares:** Angel, Khamrah Qahwa, Khamrah
 *Fontes: fragrantica*
 
 ## Jewel Avri
@@ -137,7 +137,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 54 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9815/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** FAYORA, Odyssey Pink Pop, Dallah Arabica
+**Sugestão mais próxima / similares:** Cheirosa '40, Junoon Noir, FAYORA
 *Fontes: fragrantica*
 
 ## Pearfect Match
@@ -148,8 +148,8 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Acordes:** floral branco (100), floral (31), lactónico (15), animalico (14), amadeirado (13), fresco (10), rosa (6), cítrico (6)
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Miami Shake, Nuha Bon Bon, Cotton Candy
-**Perfil oposto:** Date Caramel, Oud for Greatness
+**Sugestão mais próxima / similares:** Eden Plush Pear | 23 Eau de Parfum, Miami Shake, Nuha Bon Bon
+**Perfil oposto:** Khamrah Qahwa, Lovely Chèrie
 *Fontes: fragrantica*
 
 ## Rubi Avri
@@ -161,8 +161,8 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 45 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8889/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Sexy Ruby, Q by Dolce & Gabbana, Riche & Royale Femme
-**Perfil oposto:** Ragheeb, Luzane
+**Sugestão mais próxima / similares:** Sexy Ruby, Bombshell Midnight, Bombshell Intense
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Sapphire Avri
@@ -174,7 +174,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 60 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4333/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Bake Me Happy, Zukhruf Peach Please, Bent Al Ezz Nadiyah
+**Sugestão mais próxima / similares:** Lira, Italian Cello, Lemon Cake
 *Fontes: fragrantica*
 
 ## Shahrazada
@@ -184,5 +184,5 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Notas de fundo:** Baunilha, Almíscar Branco
 **Acordes:** floral branco (100), almiscarado (50), mel (50), animalico (33), âmbar (25), doce (20), floral (15), aromático (15)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Bianco Latte, Delicious Bouquet, Kouros
+**Sugestão mais próxima / similares:** Bianco Latte, Acacia Bliss, Metamorphose Lilas Cuir
 *Fontes: fragrantica*

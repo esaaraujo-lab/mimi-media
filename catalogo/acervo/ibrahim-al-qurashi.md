@@ -15,7 +15,7 @@
 **Desempenho (comunidade, 130 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Lyric Man, Black Aoud, Velvet Rose & Oud
+**Sugestão mais próxima / similares:** Lyric Man, Black Aoud, Armani Privé Rose d'Arabie
 *Fontes: fragrantica*
 
 ## Emerald Soul Diamond
@@ -27,7 +27,7 @@
 **Desempenho (comunidade, 250 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.448/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Erba Pura, Obsession, Vanille Bouquet
+**Sugestão mais próxima / similares:** Erba Pura, Erba Gold, Dangerous Arrogate
 *Fontes: fragrantica*
 
 ## Grey Pearl Diamond
@@ -39,7 +39,7 @@
 **Desempenho (comunidade, 96 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9792/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Ilham al Oud, 2000 - The Roots, Amazonas Solstice
+**Sugestão mais próxima / similares:** Amber Aoud, Tuwaiq Arabs, Lazy Sunday Morning
 *Fontes: fragrantica*
 
 ## Nude Coral Diamond
@@ -51,7 +51,7 @@
 **Desempenho (comunidade, 187 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3904/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Althaïr, Liquid Brun, Island Vanilla Dunes
+**Sugestão mais próxima / similares:** Althaïr, Vanilla Powder, Liquid Brun
 *Fontes: fragrantica*
 
 ## Purple Heart Diamond
@@ -63,8 +63,8 @@
 **Desempenho (comunidade, 96 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Hundred Silent Ways, Prada Paradoxe, AMNIA
-**Perfil oposto:** Oud Luxuria, Saaq Al Oud
+**Sugestão mais próxima / similares:** Black Opium, Hundred Silent Ways, Gucci Guilty
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Vicuña LTHR
@@ -76,7 +76,7 @@
 **Desempenho (comunidade, 21 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.8095/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Dior Homme Parfum, Bal d'Afrique, Obsidian
+**Sugestão mais próxima / similares:** Dior Homme Parfum, Dior Homme Intense 2007, Bal d'Afrique
 *Fontes: fragrantica*
 
 ## Vintage Tobacco
@@ -88,8 +88,8 @@
 **Desempenho (comunidade, 66 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5909/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Royal Blend Sequoia, Sharaf Divine, Lovely Chèrie
-**Perfil oposto:** Venti Sublime, Basil & Neroli
+**Sugestão mais próxima / similares:** Angels' Share Paradis, Royal Blend Sequoia, Sharaf Divine
+**Perfil oposto:** Craze Bleu, Niche Royal Vert
 *Fontes: fragrantica*
 
 ## White Regent Diamond
@@ -101,5 +101,5 @@
 **Desempenho (comunidade, 338 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5858/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Al Noor, Francique 63.55, Just Peach
+**Sugestão mais próxima / similares:** Gris Charnel Extrait, Gris Charnel, Liam
 *Fontes: fragrantica*

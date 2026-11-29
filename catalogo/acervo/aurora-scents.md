@@ -31,7 +31,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 1 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Aurora, Let's Move Salsa, Black & Gold Elegant Combination
+**Sugestão mais próxima / similares:** Si Golden Bow, Le Violon, Brixton Opium
 *Fontes: fragrantica*
 
 ## Adore Pour Homme
@@ -43,7 +43,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Mr. Burberry, Optimystic, His Highness Platinum
+**Sugestão mais próxima / similares:** Eau de Lune, Drowning in Zest, 8882 Km Noisy Shanghai
 *Fontes: fragrantica*
 
 ## Al Fakher
@@ -54,8 +54,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Acordes:** âmbar (100), especiado quente (94), couro (58), especiado fresco (50), defumado (46), oud (42), almiscarado (42), canela (42)
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Oud Allure, Heritage Man, Sultan The Conqueror
-**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Ameer, Bogart CityTower, Solution No.8
+**Perfil oposto:** Club de Nuit Precieux IV, La Rosa
 *Fontes: fragrantica*
 
 ## Amour
@@ -67,7 +67,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.4/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Si, Chic, My Party
+**Sugestão mais próxima / similares:** Gucci Rush, Si, Rouge Seduction
 *Fontes: fragrantica*
 
 ## Arabesque
@@ -80,7 +80,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Intense Cafe, Rose 01, Roses Vanille
-**Perfil oposto:** Lelas Chilly Chill, Cotton Candy Musk
+**Perfil oposto:** Derby Club House Blanche, Dublin Leather
 *Fontes: fragrantica*
 
 ## Arabesque Hayat
@@ -91,7 +91,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Acordes:** especiado quente (100), amadeirado (81), aromático (57), patchouli (48), cítrico (48), especiado suave (36), baunilha (33), doce (31)
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Glorious Black Pour Femme, Odyssey Revolution, Spectre Ghost
+**Sugestão mais próxima / similares:** Lost In Dream, Bossman, Golden Scale
 *Fontes: fragrantica*
 
 ## Aroma II
@@ -103,7 +103,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 2.75/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, B Rouge, Buds Rouge
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Propus, Titawin
 *Fontes: fragrantica*
 
 ## Aroma IV
@@ -115,7 +115,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Wood Intense, Camaro Homme Intense, Colonia Intensa
+**Sugestão mais próxima / similares:** Dior Homme Intense 2011, Valentino Uomo, Wood Intense
 *Fontes: fragrantica*
 
 ## Aroma IX
@@ -127,7 +127,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Terre d'Hermès, Toro Pour Homme, Three Dimensions
+**Sugestão mais próxima / similares:** Terre d'Hermès, Three Dimensions, Terre d'Hermes Flacon H 2020 Eau de Toilette
 *Fontes: fragrantica*
 
 ## Aroma Senora I
@@ -139,7 +139,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Kismet for Women, SHAGAF AL WARD, Donna Margherita
+**Sugestão mais próxima / similares:** Good Girl Gone Bad, Kismet for Women, The Queen of Sheba
 *Fontes: fragrantica*
 
 ## Aroma Senora III
@@ -151,8 +151,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Burberry Her, Optimystic Her, Khumar Wardi
-**Perfil oposto:** Ragheeb, Luzane
+**Sugestão mais próxima / similares:** Burberry Her, Badgley Mischka Couture, Arc-en-Ciel № 21
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Aroma Senora VI
@@ -164,7 +164,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 4 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 2.25/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Pi, Wulong Cha, Zeno
+**Sugestão mais próxima / similares:** Fresh, True Story, Yuzu Doré
 *Fontes: fragrantica*
 
 ## Aroma Senora VIII
@@ -176,7 +176,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** My Way, Deciduous Autumn, JAMEELA EAU DE PARFUM
+**Sugestão mais próxima / similares:** My Way, So Scandal!, Ghawi
 *Fontes: fragrantica*
 
 ## Aroma V
@@ -188,7 +188,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8182/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Ocean Deep, Monte Leone Legende Gold, Azzaro Pour Homme
+**Sugestão mais próxima / similares:** Kalos Sport, La Noche, Monte Leone Legende Gold
 *Fontes: fragrantica*
 
 ## Aroma VII
@@ -200,7 +200,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Black Gold, L'Interdit, Celestia Hazel
+**Sugestão mais próxima / similares:** Absinth, Encelade, Encre Noire A L'Extreme
 *Fontes: fragrantica*
 
 ## Atmosphere
@@ -212,8 +212,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 136 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9118/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Mawj Moscow Mule, Zodiac Solmaris, Paradiso Azzurro
-**Perfil oposto:** RAA'D, 2000 - The Roots
+**Sugestão mais próxima / similares:** Mawj Moscow Mule, Blue Moon Ginger Dash, The Game
+**Perfil oposto:** Eclaire, Miss Armaf Attitude
 *Fontes: fragrantica*
 
 ## Aura Gold
@@ -225,8 +225,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** doçura quente e viciante — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Bianco Latte, Raheeq, NAYA
-**Perfil oposto:** Nicocello, Turath Malaki
+**Sugestão mais próxima / similares:** Bianco Latte, Eclaire, Coconut Vanille
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Aura Silver
@@ -238,7 +238,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Jacob, Monte Leone Voyager, Optus VII
+**Sugestão mais próxima / similares:** Marshoud 4 White, Reef 21, bravoure
 *Fontes: fragrantica*
 
 ## Azure Intense
@@ -250,7 +250,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** MYSLF Eau de Parfum, Splendid Black Pour Homme, Redriguez Pour Homme
+**Sugestão mais próxima / similares:** MYSLF Eau de Parfum, Joy, Velvet Iris
 *Fontes: fragrantica*
 
 ## BLACK ROUGE
@@ -262,7 +262,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 46 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8043/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Girl of Now, Hypnotic Poison, Girl of Now Shine
+**Sugestão mais próxima / similares:** Girl of Now, Hypnotic Poison, Amandes Orientales
 *Fontes: fragrantica*
 
 ## Black Elixir
@@ -274,7 +274,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2727/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Emir You're Drugged, The Other Side of Oud, Glacier Gold
+**Sugestão mais próxima / similares:** Gentleman Society Eau de Parfum Extrême, A*Men Pure Malt Creation, A*Men Pure Shot
 *Fontes: fragrantica*
 
 ## Black Marquina
@@ -286,7 +286,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8462/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Hamdan The Hero, SILKY SAFFRON EAU DE PARFUM, Oudh Zuid
+**Sugestão mais próxima / similares:** L'Homme Libre, Camelia Intrepide, MDM White
 *Fontes: fragrantica*
 
 ## Black Obsidian
@@ -298,7 +298,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 169 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.6213/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Terre d'Hermès, Hacivat, LIWAN
+**Sugestão mais próxima / similares:** Terre d'Hermès, Tygar, Hacivat
 *Fontes: fragrantica*
 
 ## Black Potion
@@ -310,7 +310,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Layton, Royal Paragon, Leyden
+**Sugestão mais próxima / similares:** Layton Eau de Parfum, Détour Noir, La Nuit de L'Homme Bleu Électrique
 *Fontes: fragrantica*
 
 ## Black Python
@@ -322,7 +322,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 38 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9737/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** PHARAOH, Dubai Nights Midnight, Artistic Perfumery OR
+**Sugestão mais próxima / similares:** Blackpepper, Majestueux Vetiver, Promise
 *Fontes: fragrantica*
 
 ## CAFÉ CITADEL
@@ -334,7 +334,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 64 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Hawas Fire, African Leather, Icon
+**Sugestão mais próxima / similares:** Hawas Fire, Imperial Valley, Zenit Nomad
 *Fontes: fragrantica*
 
 ## CHERRY IN THE WOODS
@@ -346,7 +346,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 167 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3293/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Solitude Night, Hypnotic, YUM YUM
+**Sugestão mais próxima / similares:** Color Feeling Red, Indecent Cherry, Cherry Syrup Exclusive
 *Fontes: fragrantica*
 
 ## CHERRY IN THE WOODS EXTRAIT
@@ -361,8 +361,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 55 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8545/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Elie Saab Le Parfum Eau de Toilette, all of me, Narciso
-**Perfil oposto:** Oud Luxuria, Fresh
+**Sugestão mais próxima / similares:** Cristobal, Elie Saab Le Parfum Eau de Toilette, all of me
+**Perfil oposto:** KenzoKi Ginger Flower (Euphoric), Spiced Green Tea
 *Fontes: fragrantica*
 
 ## Call Of The Wild
@@ -374,7 +374,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Amethyst, Meliora, Cotton Malaki
+**Sugestão mais próxima / similares:** Amethyst, Meliora, Shadowed Vanilla
 *Fontes: fragrantica*
 
 ## Chevalier
@@ -386,7 +386,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 2.6/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Ma'ani, Absolu Aventus, Phantom Parfum
+**Sugestão mais próxima / similares:** Mandragora, Absolu Aventus, Green Walk
 *Fontes: fragrantica*
 
 ## Chrome
@@ -397,7 +397,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Acordes:** amadeirado (100), especiado fresco (70), cítrico (68), aromático (50), terroso (43), especiado quente (33), rosa (33), musgoso (33)
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Grey Vetiver, Black Star Him, Soir de Lune
+**Sugestão mais próxima / similares:** Chrome Azure, Colonia Quercia, Culture by Tabac
 *Fontes: fragrantica*
 
 ## Chrome Sport
@@ -409,7 +409,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Voyager, Acqua di Giò Absolu, Romance d’Amour Aqva
+**Sugestão mais próxima / similares:** Voyager, Fact, Sultan Vetiver
 *Fontes: fragrantica*
 
 ## Cuban Incense
@@ -421,8 +421,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5333/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Zahi, Così Blu, Acqua di Nabeel Absolute
-**Perfil oposto:** Infinite Pour Homme, Allure Homme Sport
+**Sugestão mais próxima / similares:** Comme des Garcons 2, Lattitude Brave, Zahi
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Cuban Wood
@@ -434,8 +434,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 21 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Ace, Zahi, Proud of You Tobacco
-**Perfil oposto:** Craze Noir, Surf
+**Sugestão mais próxima / similares:** By the Fireplace, Ameer Al Oudh Intense Oud, Ace
+**Perfil oposto:** Odyssey Aqua, Danger
 *Fontes: fragrantica*
 
 ## DECIDUOUS WINTER
@@ -447,8 +447,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 15 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Delina, 1872 for Women, Cinder
-**Perfil oposto:** Anamaria Prodan, CLEOPATRA
+**Sugestão mais próxima / similares:** Orazuli, Delina, Festival de Humor
+**Perfil oposto:** CLEOPATRA, Twin Gold 2
 *Fontes: fragrantica*
 
 ## Dancing in Snowfall
@@ -460,7 +460,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Scent of Desire, Safanad, Niche Royal Rouge
+**Sugestão mais próxima / similares:** Rare Flowers Night Orchid, Nuits de Scherrer, Nuit d’Opale
 *Fontes: fragrantica*
 
 ## Deciduous Autumn
@@ -472,7 +472,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 18 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4444/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Aroma Senora VIII, Marfa, Habanera White
+**Sugestão mais próxima / similares:** Body Fantasies Signature Twilight Mist, Sticky Dates, Naughty Dates
 *Fontes: fragrantica*
 
 ## Deciduous Spring
@@ -484,7 +484,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6875/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Coco Mademoiselle, Aurora, Hayati
+**Sugestão mais próxima / similares:** Coco Mademoiselle, Aquatic Rose, Debut by Night
 *Fontes: fragrantica*
 
 ## Deciduous Summer
@@ -496,8 +496,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** God of Fire, Tropical Vibe, Amaal
-**Perfil oposto:** Ruh Al Ward, Aqua
+**Sugestão mais próxima / similares:** Forbidden Fruit, God of Fire, Papilefiko
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Delicate
@@ -509,8 +509,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 3 votos):** fixação muito longa
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Irresistible Givenchy, Rose Seduction Secret Femme, Wind Flowers
-**Perfil oposto:** Artistic Perfumery GJ-02, Femme Sport
+**Sugestão mais próxima / similares:** Irresistible Givenchy, Attraction, Prima (Dreams)
+**Perfil oposto:** Touch Oud, Femme Sport
 *Fontes: fragrantica*
 
 ## Delicate Rose
@@ -522,7 +522,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 3 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** La Belle, One Night in Arabia, Ahl
+**Sugestão mais próxima / similares:** La Belle, NoMad Tanzanite, Moments
 *Fontes: fragrantica*
 
 ## Ehsas
@@ -534,7 +534,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 2 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Imperial, Turath Malaki, Rasasi
+**Sugestão mais próxima / similares:** Dior Homme Intense 2011, Temptation, Eau du Soir 2004
 *Fontes: fragrantica*
 
 ## Elite
@@ -546,7 +546,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Italia, MUHARIB, Hawas Gold Digger
+**Sugestão mais próxima / similares:** XJ 1861 Naxos, Italia, MUHARIB
 *Fontes: fragrantica*
 
 ## Elite VIP
@@ -559,7 +559,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Avaliação da comunidade:** 4.4706/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Althaïr, Liquid Brun, Historic Sahara
-**Perfil oposto:** Of Course, A Chaos In The Ocean
+**Perfil oposto:** Odyssey Aqua, Megara
 *Fontes: fragrantica*
 
 ## Elixir
@@ -571,7 +571,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 15 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.0667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Megamare, Rumz Al Rasasi 9459 Pour Lui, Evoke
+**Sugestão mais próxima / similares:** Megamare, Atlas, Turkuaz
 *Fontes: fragrantica*
 
 ## Epic Oud
@@ -583,8 +583,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 4 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 3.25/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Black Afgano, Burj Dubai Pure Oud, Oud Forest
-**Perfil oposto:** Infinite Pour Homme, Allure Homme Sport
+**Sugestão mais próxima / similares:** Black Afgano, Intense Oud, Aria di Patchouli
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Explorer Black
@@ -596,7 +596,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Gentleman Society, Odyssey Homme White Edition, Romance d’Amour Aqva
+**Sugestão mais próxima / similares:** Laudano Nero, Contra For You, Turgut Alp
 *Fontes: fragrantica*
 
 ## Explorer Gold
@@ -608,7 +608,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Mukhallat Nagham, Fahrenheit Parfum, Yuzu
+**Sugestão mais próxima / similares:** Carmen, Belen, Wistful Aroma Body Mist
 *Fontes: fragrantica*
 
 ## Explorer Silver
@@ -620,7 +620,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Pegasus, Craze, Craze Noir
+**Sugestão mais próxima / similares:** Pegasus, Craze, Black Sense
 *Fontes: fragrantica*
 
 ## Forbidden Love
@@ -632,7 +632,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.1667/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Melted Desire, Emporia, Red Velvet
+**Sugestão mais próxima / similares:** Passion Struck, Love, Lis
 *Fontes: fragrantica*
 
 ## GEMINI NOIR
@@ -644,7 +644,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 6 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Mandarino di Amalfi, Tool Box Silver, Chill Spectrum
+**Sugestão mais próxima / similares:** Mandarino di Amalfi, Amalfi Coast, Ciel de Thé
 *Fontes: fragrantica*
 
 ## Garden of Eden
@@ -656,8 +656,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1111/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Royal Green, Ahla Awqat, Echoes In Saffron
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Hot Couture, Suerzu, Royal Green
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Gold Calacatta
@@ -669,8 +669,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.1667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Decadence, La Vie Est Belle Intensément, L'Interdit
-**Perfil oposto:** Iconic Dubai I, Hawas Fire
+**Sugestão mais próxima / similares:** Poppy, Ferre Eau de Parfum, Rosa’s Lipstick
+**Perfil oposto:** M/Mink, Al Dar Blend
 *Fontes: fragrantica*
 
 ## Grey Ash
@@ -682,7 +682,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Emir Acadia Intenso, Verve Matin, Chrome Sport
+**Sugestão mais próxima / similares:** Statement, Encre Noire Sport, One Man Show Emerald Edition
 *Fontes: fragrantica*
 
 ## Habanera Black
@@ -694,8 +694,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 116 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3879/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Philos Messenger, REGENT, Dunescape
-**Perfil oposto:** Ilham al Oud, Hawas Venom
+**Sugestão mais próxima / similares:** Vibrato, Tygar, Portraits Of Portofino
+**Perfil oposto:** Furious, Immortal
 *Fontes: fragrantica*
 
 ## Habanera Pink
@@ -707,7 +707,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 33 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2121/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Prada Paradoxe, Léonie, Pink Eclipse
+**Sugestão mais próxima / similares:** Prada Paradoxe, Nexa Musée, Léonie
 *Fontes: fragrantica*
 
 ## Habanera Red
@@ -719,7 +719,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 22 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5909/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Very Good Girl, Draco, Mon Paris Intensément
+**Sugestão mais próxima / similares:** Very Good Girl, Red Static, Black Opium
 *Fontes: fragrantica*
 
 ## Habanera White
@@ -743,8 +743,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Si Passione, Olivia Blossom, Mon Amour
-**Perfil oposto:** Star Magnolia, Femme Sport
+**Sugestão mais próxima / similares:** Tropical Crush, Red Amethyste, (I am) a Sex Goddess
+**Perfil oposto:** Honour Woman, Star Magnolia
 *Fontes: fragrantica*
 
 ## Her Majesty
@@ -756,8 +756,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Soirée, Antar, Habanera White
-**Perfil oposto:** Gharam, Luzane
+**Sugestão mais próxima / similares:** Soirée, Baku Nights Black, Fiori di Chiffon
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Iconic
@@ -769,7 +769,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Acqua di Giò Profumo, Tajal Aroosah, Oud Amber Noir
+**Sugestão mais próxima / similares:** Acqua di Giò Profumo, An Urban Original 2 for Him, Stilettos on Lex
 *Fontes: fragrantica*
 
 ## Iconic Inverse
@@ -781,7 +781,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 28 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5357/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Acqua di Giò Profumo, Acqua di Gio Parfum, Jazzab Silver
+**Sugestão mais próxima / similares:** Acqua di Giò Profumo, Acqua di Gio Parfum, Suqraat
 *Fontes: fragrantica*
 
 ## Illicit
@@ -793,7 +793,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.913/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Bouquet of Euphoria, Nebula I, Odyssey Marshmallow
+**Sugestão mais próxima / similares:** Utopia Vanilla Coco 21, Intimately Beckham, Bouquet of Euphoria
 *Fontes: fragrantica*
 
 ## Immortal
@@ -805,7 +805,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Black Afgano, Centaurus, Arabia Black Aromato
+**Sugestão mais próxima / similares:** Black Afgano, Nero Nepal, Maahir Black Edition
 *Fontes: fragrantica*
 
 ## Imperial Belle
@@ -816,8 +816,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Acordes:** baunilha (100), floral (75), rosa (67), âmbar (67), atalcado (60), frutado (42), doce (40), almiscarado (33)
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Musc Noir Rose for Her, Art D' Amour pour Femme, Emporio Armani Because It's You
-**Perfil oposto:** Asaateer, Mera Gold
+**Sugestão mais próxima / similares:** Potion for Women, Rose & Tonka, Musc Noir Rose for Her
+**Perfil oposto:** Asaateer, Al Andalus
 *Fontes: fragrantica*
 
 ## Imperial Liberty
@@ -829,7 +829,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Individuel, Iconic Dubai III, Masterpiece Safran Mandarin
+**Sugestão mais próxima / similares:** Dior Homme Intense 2011, Armani Code Profumo, Declaration
 *Fontes: fragrantica*
 
 ## Imperial Tiara
@@ -841,8 +841,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.4/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Musk 74 Poudre, Dark Door Intense, D'Hommes Intense
-**Perfil oposto:** Anamaria Prodan, Miraj Exclusif
+**Sugestão mais próxima / similares:** Nivea Eau de Toilette, Fior di Talco, Iris Vainilla
+**Perfil oposto:** Sugar Me Dulce de Leche, MAHA
 *Fontes: fragrantica*
 
 ## In The Nowhere Land
@@ -854,7 +854,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 36 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3611/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Tuscan Leather, Daisy, Godolphin
+**Sugestão mais próxima / similares:** Tuscan Leather, Daisy, Mauboussin
 *Fontes: fragrantica*
 
 ## Infinity Intense
@@ -866,7 +866,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Atom Grey, Monte Leone Legende, Monte Leone Legende Gold
+**Sugestão mais próxima / similares:** Atom Grey, Monte Leone Legende, Gentleman
 *Fontes: fragrantica*
 
 ## Infinity Silver
@@ -878,7 +878,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 3 votos):** fixação longa
 **Avaliação da comunidade:** 2.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Eau Sauvage, Noora Onyx, Aseer Al Shawq Bronze
+**Sugestão mais próxima / similares:** Blu Infini, Rockford, Kings Road
 *Fontes: fragrantica*
 
 ## Journey
@@ -890,7 +890,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 3 votos):** projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Eau de Minthe, FAIRYLAND, Nashwa Oud
+**Sugestão mais próxima / similares:** Sale Perfume 02. Ribes oud., Green Geranium, Eau de Minthe
 *Fontes: fragrantica*
 
 ## Juliet
@@ -902,7 +902,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8889/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Flora by Flora, Rayhaan Divine, Tag Her Donna di Terra
+**Sugestão mais próxima / similares:** Tendre Reverence, Sleeping on the Roof, Velvet Flora
 *Fontes: fragrantica*
 
 ## La Bete du Gevaudan
@@ -914,7 +914,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 28 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1071/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Black Afgano, The Library Collection Opus VII, Terroni
+**Sugestão mais próxima / similares:** Black Afgano, Bvlgari Man Terrae Essence, The Library Collection Opus VII
 *Fontes: fragrantica*
 
 ## La Nuit Pour Femme
@@ -926,7 +926,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Savoury Royal Essence, Deciduous Autumn, Overdose
+**Sugestão mais próxima / similares:** Beach Life, Royal Punk, Into The Oud
 *Fontes: fragrantica*
 
 ## La Nuit Pour Homme
@@ -937,7 +937,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Acordes:** âmbar (100), amadeirado (88), balsâmico (40), especiado quente (37), atalcado (32), baunilha (20), tuberosa (19), cítrico (19)
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Savoury Royal Essence, Soleil de Feu, La Nuit Pour Femme
+**Sugestão mais próxima / similares:** Silver Bloom, Lyra, Style
 *Fontes: fragrantica*
 
 ## La Nuit Uomo
@@ -949,7 +949,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Moon Dust, Olfactory Music Fest, Oud Allure
+**Sugestão mais próxima / similares:** Midnight in Paris, Leather Cloak, Moon Dust
 *Fontes: fragrantica*
 
 ## La Nuit de L'Amour
@@ -961,7 +961,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7143/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** The Chant, Narissa Ambre, Chameleon
+**Sugestão mais próxima / similares:** The Chant, Narciso Eau de Parfum Ambrée, La Dompteuse Encagée
 **Perfil oposto:** Femme Sport, Rose Light Pink
 *Fontes: fragrantica*
 
@@ -974,7 +974,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Aventus, Supremacy Not Only Intense, Iquna
+**Sugestão mais próxima / similares:** Aventus, Trouble-Fête, Sameer
 *Fontes: fragrantica*
 
 ## Melody
@@ -986,8 +986,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção enorme
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Musc Noir Rose for Her, Narissa Rose Musc For Her, Lady Million Fabulous
-**Perfil oposto:** Aqua, Abeer
+**Sugestão mais próxima / similares:** Pandora #1, Peachy Queen, Flawless
+**Perfil oposto:** Magnifique, AYKA
 *Fontes: fragrantica*
 
 ## Mon Amour
@@ -999,7 +999,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Dallah Turkish, Harmony, Si Passione
+**Sugestão mais próxima / similares:** Fontainebleau, I Love Me Pop Vinyl, I Loewe Me
 *Fontes: fragrantica*
 
 ## Monument GOLD
@@ -1011,7 +1011,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8667/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Dazzling, Tribute Pink, Cotton Candy
+**Sugestão mais próxima / similares:** Dolce Class, Enchanted Masquerade, Graceful Green
 *Fontes: fragrantica*
 
 ## Monument Pour Femme
@@ -1023,7 +1023,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7778/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Nafais Sharq, In The Nowhere Land, La Vie Est Belle Intensément
+**Sugestão mais próxima / similares:** Nafais Sharq, Baciami, La Vie Est Belle Intensément
 *Fontes: fragrantica*
 
 ## Monument Pour Homme
@@ -1035,7 +1035,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.7143/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Black Potion, Ornament pour Homme, Individuel
+**Sugestão mais próxima / similares:** IKKS For A Kiss Urban Bloom, Perfect Life, Romantic For Him
 *Fontes: fragrantica*
 
 ## Moon Dust
@@ -1047,7 +1047,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** La Nuit Uomo, Challenging Game, Roadster Sport
+**Sugestão mais próxima / similares:** Patchouli, Voodoo Chic, La Nuit Uomo
 *Fontes: fragrantica*
 
 ## OLIBANUM
@@ -1059,7 +1059,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Azzaro Pour Homme, Romance d’Amour Light, Ambre Fruite
+**Sugestão mais próxima / similares:** Horus, Azzaro Pour Homme, Taboo
 *Fontes: fragrantica*
 
 ## Omega
@@ -1071,8 +1071,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Qadr, Bavaria Man Intense, Signature Night
-**Perfil oposto:** Solo Pour Homme Blue, Nice Feelings
+**Sugestão mais próxima / similares:** Bvlgari Man In Black, Spicebomb, Bvlgari Man In Black Eau de Parfum Intense
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## One Night in Arabia
@@ -1084,7 +1084,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** J'adore, Oud Silsila, Passion Of New York
+**Sugestão mais próxima / similares:** J´Aime, Águas Frescas Flora, Queen's
 *Fontes: fragrantica*
 
 ## Overrun
@@ -1096,7 +1096,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Gucci Guilty Absolute, African Leather, CAFÉ CITADEL
+**Sugestão mais próxima / similares:** Gucci Guilty Absolute, African Leather, Consistent Improver
 *Fontes: fragrantica*
 
 ## PHARAOH
@@ -1108,7 +1108,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 52 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Sauvage Elixir, Emir Frenetic Men, Kings & Queens Elixir
+**Sugestão mais próxima / similares:** Sauvage Elixir, Lexus, Asad Elixir
 *Fontes: fragrantica*
 
 ## Porturo
@@ -1120,8 +1120,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Mint Tonic, Auris, Factory Edition: Ultra Citrus
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Neroli & Citron, Cedrat Enivrant, Ginger
+**Perfil oposto:** Asad, Gentleman
 *Fontes: fragrantica*
 
 ## Rage Of The Ocean
@@ -1133,7 +1133,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.3182/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Platinum Edition, Invicto, Victorioso Legend
+**Sugestão mais próxima / similares:** Angel Blush, Surf the Wave, Pacífico 34
 *Fontes: fragrantica*
 
 ## Roadster
@@ -1145,7 +1145,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Sartorial, Italiano Nero, Libre Le Parfum
+**Sugestão mais próxima / similares:** Gucci Guilty Intense Pour Homme, Focus, Kari Original Blue
 *Fontes: fragrantica*
 
 ## Roadster Intense
@@ -1157,8 +1157,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Dior Homme Parfum, Tafaseel, Iris Patchouli
-**Perfil oposto:** Solo Pour Homme Blue, Boss Bottled Unlimited
+**Sugestão mais próxima / similares:** Hommage à l'Homme Eau de Toilette, Dior Homme Parfum, Eau Triple Iris de Malte
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Roadster Noir
@@ -1170,7 +1170,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.2/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** The Blazing Mr Sam, Apex, Charuto Regal Reserve
+**Sugestão mais próxima / similares:** The Blazing Mr Sam, Spicebomb, Noir
 *Fontes: fragrantica*
 
 ## Roadster Sport
@@ -1182,7 +1182,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 4 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 2.75/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Shades Blue, Rumz Al Rasasi 9459 Pour Lui, Club de Nuit Urban Man
+**Sugestão mais próxima / similares:** Aqva Pour Homme, Live The Moment, Montecristo Deleggend Signature
 *Fontes: fragrantica*
 
 ## Rodeo
@@ -1194,8 +1194,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 6 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Red Jeans, Layla, Ash'aa Mauve
-**Perfil oposto:** Eau Debonaire, Fresh
+**Sugestão mais próxima / similares:** Gris Dior, Eve Embrace, Delicious Kisses
+**Perfil oposto:** Jean Lowe Immortal, Lynked Freedom
 *Fontes: fragrantica*
 
 ## Romance D'Amour Hot
@@ -1207,8 +1207,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Chocolate Greedy, Choco Musk, Le Parfum Eau de Parfum Intense
-**Perfil oposto:** Absolute Chill, Fresh
+**Sugestão mais próxima / similares:** Cologne of the Missions, Supreme Vanilla, Chocolate Greedy
+**Perfil oposto:** Checkmate Queen, Craze Bleu
 *Fontes: fragrantica*
 
 ## Romance d’Amour Aqva
@@ -1220,7 +1220,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Hawas Ice, Frost Ice, Oceanic
+**Sugestão mais próxima / similares:** Invictus Aqua, Hawas Ice, Cursed
 *Fontes: fragrantica*
 
 ## Romance d’Amour Light
@@ -1232,7 +1232,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Halfeti, Ignite Oud, Opus VII – Reckless Leather
+**Sugestão mais próxima / similares:** Ignite Oud, Allumer Oud, Meydan
 *Fontes: fragrantica*
 
 ## Romeo
@@ -1244,8 +1244,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Oath for Him, Chrome, Granada
-**Perfil oposto:** Ilham al Oud, ASQ Intense for Men
+**Sugestão mais próxima / similares:** Jimmy Choo Man Ice, Dior Homme Cologne 2013, Dior Homme Cologne 2022
+**Perfil oposto:** Asad, Qaed Al Fursan
 *Fontes: fragrantica*
 
 ## Royal Green
@@ -1257,8 +1257,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 21 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9048/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Garden of Eden, Primas, Echoes In Saffron
-**Perfil oposto:** HADI, Fierte Luna
+**Sugestão mais próxima / similares:** Miss Dior Originale Harrods 175 Anniversary Edition Amphora, Coriandre, Portrait of a Lady
+**Perfil oposto:** Craze Bleu, Tres Altin
 *Fontes: fragrantica*
 
 ## Saffron Extrait
@@ -1270,8 +1270,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 18 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8889/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Guilty Elixir de Parfum Pour Femme, Emir Smoky Leather, Sharina
-**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
+**Sugestão mais próxima / similares:** Safran Colognise, Guilty Elixir de Parfum Pour Femme, Cuir Oud Padishah
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## Saher
@@ -1283,7 +1283,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** THRONE ECLIPSE, MASTERPIECE, Glacier Ultra
+**Sugestão mais próxima / similares:** Alexandria II Anniversary, Punto Alexandria, Alexander The Great
 *Fontes: fragrantica*
 
 ## Sailor Black
@@ -1295,7 +1295,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 2 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Fahrenheit Parfum, Expedition, Royal Princess Oud
+**Sugestão mais próxima / similares:** Fahrenheit Parfum, Mitsy (2012), Violette
 *Fontes: fragrantica*
 
 ## Sailor Gold
@@ -1307,7 +1307,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Le Parfum, Scandal, Le Parfum in White
+**Sugestão mais próxima / similares:** Sì Fiori, Le Parfum, Scandal
 *Fontes: fragrantica*
 
 ## Sailor Silver
@@ -1320,7 +1320,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Silver Mountain Water, Silver, Chrome
-**Perfil oposto:** Ilham al Oud, 1 Million
+**Perfil oposto:** Elixir, La Nuit de L'Homme
 *Fontes: fragrantica*
 
 ## Symphony
@@ -1332,7 +1332,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Signorina, La Nuit Rose, Opus Femme
+**Sugestão mais próxima / similares:** La Nuit Trésor à la Folie, Miss Florale, Signorina
 *Fontes: fragrantica*
 
 ## The Enchanted Moon
@@ -1344,7 +1344,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Al Ajhar Imperial Rouge, Ifrah, Coco Vanille
+**Sugestão mais próxima / similares:** Vanilla Powder, Honeymoon Медовый Месяц, Sable & Soleil
 *Fontes: fragrantica*
 
 ## The Guardian Of Heaven
@@ -1356,7 +1356,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 19 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6316/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Turathi Blue, Habanera Black, Divin Asylum
+**Sugestão mais próxima / similares:** Encre Noire Sport, Encre Noire A L'Extreme, Tygar
 *Fontes: fragrantica*
 
 ## Tobacco Oud
@@ -1368,8 +1368,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7273/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Ombré Leather, Galatea, Amber & Leather
-**Perfil oposto:** His Highness Victory, Arabia Heroes
+**Sugestão mais próxima / similares:** Ombré Leather, Galatea, Royal Leather
+**Perfil oposto:** Qaed Al Fursan, Club De Nuit Lionheart Man
 *Fontes: fragrantica*
 
 ## VANILLA ESPRESSO
@@ -1381,7 +1381,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 148 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.473/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Vanilla 01, Black Opium Le Parfum, Viva La Juicy
+**Sugestão mais próxima / similares:** Vanilla 01, Black Opium Le Parfum, Vanille Divinity
 *Fontes: fragrantica*
 
 ## Volakas
@@ -1393,7 +1393,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** The Library Collection Opus VII, Opus VII – Reckless Leather, Irth
+**Sugestão mais próxima / similares:** Esencia, Burberrys for Men (1981), Vetiver e Poivre
 *Fontes: fragrantica*
 
 ## Voyager Black
@@ -1405,8 +1405,8 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Red Tobacco, Carlisle, Cassius
-**Perfil oposto:** Acqua di Giò, Le Gemme Gyan
+**Sugestão mais próxima / similares:** Red Tobacco, Carlisle, Figue Orientale
+**Perfil oposto:** Odyssey Aqua, Le Gemme Gyan
 *Fontes: fragrantica*
 
 ## Voyager Gold
@@ -1417,7 +1417,7 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Acordes:** cítrico (100), frutado (67), floral branco (52), doce (46), atalcado (34), baunilha (33), rosa (33), almiscarado (33)
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Prada Paradoxe, Pink Eclipse, Sailor Gold
+**Sugestão mais próxima / similares:** Prada Paradoxe, Make Me Fever Off White, Warm Emotion
 *Fontes: fragrantica*
 
 ## Voyager Silver
@@ -1429,5 +1429,5 @@ Aurora Scents é uma marca disponível na Maison de MiMi com entrega em todo Bra
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7143/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Aventus, Club de Nuit Intense Man, Supremacy Silver
+**Sugestão mais próxima / similares:** Aventus, Kaiak Ultra Masculino, Club de Nuit Intense Man
 *Fontes: fragrantica*

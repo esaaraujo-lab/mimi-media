@@ -23,7 +23,7 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Notas de fundo:** Benjoim, Praliné, Almíscar
 **Acordes:** doce (100), baunilha (60), cítrico (48), âmbar (38), almiscarado (34), frutado (34), floral (34), atalcado (28)
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Lemon Soufflé, Aurum, Strawberry Daiquiri
+**Sugestão mais próxima / similares:** Capri in a Bottle Lemon Sugar | 14 Eau de Parfum, Lemon Soufflé, Lemon Candy Of Capri 14
 *Fontes: fragrantica*
 
 ## Al Ajhar Imperial Rouge
@@ -34,7 +34,7 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Acordes:** floral branco (100), doce (85), baunilha (65), coco (50), frutado (35), fresco (35), atalcado (25), lactónico (22)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Cabana Sunset, Ifrah, Coco Vanille
+**Sugestão mais próxima / similares:** Hello Kitty Navidad, Scent Of Kiss My Heart, Sole di Puglia
 *Fontes: fragrantica*
 
 ## Atheer Divine
@@ -45,7 +45,7 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Acordes:** almiscarado (100), floral branco (67), amadeirado (63), atalcado (60), aldeídico (33), doce (30), animalico (28), ensaboado (27)
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Noble Cedar, Blanc Kogane, Riyaz Kalsekar Classic
+**Sugestão mais próxima / similares:** Noble Cedar, Cedar Chic, Pierre de Velay No. 23
 *Fontes: fragrantica*
 
 ## COTTON WARDI
@@ -60,8 +60,8 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Desempenho (comunidade, 210 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4905/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Khair Felicity, SAHEB EMOTIONS, Orza
-**Perfil oposto:** Lelas Chilly Chill, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Mod Vanilla, The Wedding Silk Santal | 36, Khair Felicity
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Cotton Malaki
@@ -73,7 +73,7 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Desempenho (comunidade, 37 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8378/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Lutfah First Love, Call Of The Wild, Bint Al Amal
+**Sugestão mais próxima / similares:** Mango, Trend X Antoine Cotton, Libre Intense
 *Fontes: fragrantica*
 
 ## Cotton Rouge Royal
@@ -85,7 +85,7 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Club de Nuit White Imperiale, La Charmante Eclatant, Lalibela
+**Sugestão mais próxima / similares:** Desired Rose, Zahra Royal Attar Perfume Oil, Thais Feeling
 *Fontes: fragrantica*
 
 ## Cotton Wardi Royal
@@ -97,7 +97,7 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Desempenho (comunidade, 22 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3636/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Prada Paradoxe, Raneen, Pink Eclipse
+**Sugestão mais próxima / similares:** Prada Paradoxe, Wicked For Good – Elphaba Enchanted, Raneen
 *Fontes: fragrantica*
 
 ## MAMLAKAT AFRAH CHERRY
@@ -127,7 +127,7 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.7778/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Devotion, Shahoor Elixir, Bianco Latte
+**Sugestão mais próxima / similares:** Devotion, Shahoor Elixir, Victoria
 *Fontes: fragrantica*
 
 ## Mulhim
@@ -137,8 +137,8 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Notas de fundo:** Sândalo, Fava Tonka, Baunilha, Almíscar
 **Acordes:** âmbar (100), amadeirado (86), baunilha (63), doce (61), especiado quente (57), almiscarado (54), atalcado (52), balsâmico (39)
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Elixir of Dubai, Faris Al Arab, Sawaar Vanille Blanc
-**Perfil oposto:** Fresh, Pacific Blue
+**Sugestão mais próxima / similares:** Dark Chocolate, Sweet Heaven, The Way You Kiss Me
+**Perfil oposto:** Miss Armaf Chic, Pacific Blue
 *Fontes: fragrantica*
 
 ## Vanilla Madness
@@ -148,5 +148,5 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Notas de fundo:** Baunilha
 **Acordes:** baunilha (100), especiado fresco (55), lavanda (50), cacau (50), especiado quente (30), fresco (25), doce (22), aromático (20)
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Goddess, Hirfah, Club De Nuit Lionheart Woman
+**Sugestão mais próxima / similares:** Goddess, Angham, Hirfah
 *Fontes: fragrantica*

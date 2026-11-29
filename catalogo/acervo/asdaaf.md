@@ -19,8 +19,8 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 266 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2707/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Y Eau de Toilette, Yeah!, Odyssey Mega
-**Perfil oposto:** Ilham al Oud, Hawas Venom
+**Sugestão mais próxima / similares:** Y Eau de Toilette, Fakhar Black, Yeah!
+**Perfil oposto:** Furious, Immortal
 *Fontes: fragrantica*
 
 ## AMEERAT AL ARAB PRIVE ROSE
@@ -45,7 +45,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 69 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** KHAIR CONFECTION, La Belle, Elysia Vanilla Sugar
+**Sugestão mais próxima / similares:** Vanilla Candy Rock Sugar | 42, KHAIR CONFECTION, La Belle
 *Fontes: fragrantica*
 
 ## Abiyad
@@ -60,7 +60,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 394 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8401/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Colonia Essenza, Roadster Sport, Jewel
+**Sugestão mais próxima / similares:** LoveMe The Emerald Elixir, Les Belles de Ricci Delice d'Epices, Sondos
 *Fontes: fragrantica*
 
 ## Ameer Al Arab
@@ -72,7 +72,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 184 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Hugo, John Gustav Homme Classic, Eternity for Men
+**Sugestão mais próxima / similares:** La Nuit de l'Homme, Bvlgari Man Wood Essence, Sheikh Shuyukh Final Edition
 *Fontes: fragrantica*
 
 ## Ameer Al Oudh
@@ -87,8 +87,8 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 1640 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0616/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** My Way, AMEERATI, L'Eau de Neroli
-**Perfil oposto:** Amazonas Solstice, Oud Madness
+**Sugestão mais próxima / similares:** My Way, AMEERATI, Woman by Ralph Lauren
+**Perfil oposto:** Khamrah Qahwa, Mayar
 *Fontes: fragrantica*
 
 ## Andaleeb Flora
@@ -100,8 +100,8 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 43 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9302/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Coco Mademoiselle, Sandra, Valentino Donna Born in Roma
-**Perfil oposto:** CLEOPATRA, Artistic Perfumery GJ-02
+**Sugestão mais próxima / similares:** Symphony Harmony, Coco Mademoiselle, Sandra
+**Perfil oposto:** Sugar Me Dulce de Leche, CLEOPATRA
 *Fontes: fragrantica*
 
 ## Aqmar
@@ -116,8 +116,8 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 113 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0708/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Aurum Winter, Light Blue Summer Vibes, CK Be
-**Perfil oposto:** Almas, Amazonas Solstice
+**Sugestão mais próxima / similares:** Cubia, Power Self, Baby Doll
+**Perfil oposto:** Angham, Asad Elixir
 *Fontes: fragrantica*
 
 ## Atlantis Coral
@@ -129,7 +129,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.5455/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Marfa, Club de Nuit Precieux IV, Chameleon
+**Sugestão mais próxima / similares:** Poggia, Attraction Sensation, Ravoir 1960 In London
 *Fontes: fragrantica*
 
 ## Badria
@@ -141,8 +141,8 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5714/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Million Gold For Her, Starry Nights, Céleste
-**Perfil oposto:** Expose Unisexe, Patchouli
+**Sugestão mais próxima / similares:** Dalal, Million Gold For Her, Starry Nights
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## Bawadi
@@ -154,8 +154,8 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 25 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.08/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Shaghaf Oud, Cream Velvet, Star Men
-**Perfil oposto:** Infinite Pour Homme, Ghazi
+**Sugestão mais próxima / similares:** Sheikh Al Shuyukh Luxe Edition, Oud Mood, Shaghaf Oud
+**Perfil oposto:** Odyssey Aqua, Le Gemme Gyan
 *Fontes: fragrantica*
 
 ## Blue Sapphire
@@ -176,7 +176,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 33 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5758/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Bergamask, Club De Nuit Urban Man Elixir, Insijam
+**Sugestão mais próxima / similares:** Nitro White, Asad Bourbon, Bergamask
 *Fontes: fragrantica*
 
 ## Ghaid
@@ -186,8 +186,8 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Red Tobacco, Angel Nova, Super Scent for Women
-**Perfil oposto:** Alia, D'light
+**Sugestão mais próxima / similares:** Red Tobacco, Angel Nova, Bakhoor Hindi
+**Perfil oposto:** Narissa For Her, La Yuqawam Femme
 *Fontes: fragrantica*
 
 ## Ghali
@@ -208,7 +208,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 60 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Red Jeans, Blanche Collection III, Potion for Women
+**Sugestão mais próxima / similares:** Parisienne A L'Extreme, Arome Arthes Secret, Double Je
 *Fontes: fragrantica*
 
 ## Majd Al Sultan
@@ -220,7 +220,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 761 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.226/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Opus Magnum, Hunter Killer Man, Overdose Killer Oud
+**Sugestão mais próxima / similares:** Ameer Al Oudh Intense Oud, By the Fireplace, L'Eau d'Issey Pour Homme Noir Ambré
 *Fontes: fragrantica*
 
 ## Moud
@@ -251,7 +251,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Avaliação da comunidade:** 3.4615/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Valentino Donna Born in Roma, La Belle, Glacier Bella
-**Perfil oposto:** Expose Unisexe, Patchouli
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## Rana
@@ -263,7 +263,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 17 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.6471/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Nyla Vani-Elle, Le Parfait Azure Femme, Special Nights Silver
+**Sugestão mais próxima / similares:** Yara, Nyla Vani-Elle, Sexy Florever
 *Fontes: fragrantica*
 
 ## Raneen
@@ -275,7 +275,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 391 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1714/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Prada Paradoxe, Pink Eclipse, Whisper
+**Sugestão mais próxima / similares:** Prada Paradoxe Intense, Prada Paradoxe, Pink Eclipse
 *Fontes: fragrantica*
 
 ## Rose Taif
@@ -296,7 +296,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7273/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Andaleeb Flora, Encore, Ignite Rose
+**Sugestão mais próxima / similares:** Andaleeb Flora, Encore, Silver Concentrated Perfume Oil
 *Fontes: fragrantica*
 
 ## Shaham
@@ -332,8 +332,8 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0909/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Watani Intense, Oud Al Layl, Private Oud
-**Perfil oposto:** Daring Blue For Life, Voyage d'Hermès
+**Sugestão mais próxima / similares:** Lail Maleki, Watani Intense, Oud Al Layl
+**Perfil oposto:** Craze Bleu, Tres Nuit Lyric
 *Fontes: fragrantica*
 
 ## Wadi
@@ -354,7 +354,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 46 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2826/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Si, Instance, Mademoiselle
+**Sugestão mais próxima / similares:** Burberry Her Elixir de Parfum, Si, Impadia
 *Fontes: fragrantica*
 
 ## Zahra

@@ -18,8 +18,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** aromático (100), cítrico (97), terroso (68), amadeirado (58), rosa (53), ozónico (53), almiscarado (53), musgoso (53)
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Wulong Cha, Sama, Last Swim
-**Perfil oposto:** Funoon Beauty, Valentino Donna Born in Roma Intense
+**Sugestão mais próxima / similares:** Wulong Cha, Agua Geranium, To Sur with Love
+**Perfil oposto:** Fakhar Rose, Yara Tous
 *Fontes: fragrantica*
 
 ## 1975
@@ -32,7 +32,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Avaliação da comunidade:** 4.2778/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Hawas Ice, Blenheim Bouquet, Clever Man
-**Perfil oposto:** Amazonas Solstice, Tonquin Giza
+**Perfil oposto:** Angham, Khamrah Qahwa
 *Fontes: fragrantica*
 
 ## 90°
@@ -44,8 +44,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.3333/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Bleu de Chanel, Aqua Marine, Greenley
-**Perfil oposto:** Oud Madness, Qasr Al Oud
+**Sugestão mais próxima / similares:** Drakkar Noir, Bleu de Chanel, Aqua Marine
+**Perfil oposto:** Miss Armaf Attitude, Hawas Elixir
 *Fontes: fragrantica*
 
 ## ALSAFEER
@@ -57,7 +57,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Blue de Chance, Bleu de Chanel Parfum, Zirwa
+**Sugestão mais próxima / similares:** Blue de Chance, Bleu de Chanel Parfum, Musk Air
 *Fontes: fragrantica*
 
 ## Aali Almaqam
@@ -69,7 +69,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Noir Extreme, Dhikra, Colony
+**Sugestão mais próxima / similares:** Imperial Valley, Aventus Cologne, Absolu Aventus 2023
 *Fontes: fragrantica*
 
 ## Abeer Al Sharq
@@ -79,8 +79,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 11 votos):** fixação fraca · projecção enorme
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Hawas for Him, Anfas Al Oud, Asalat Al Sharq
-**Perfil oposto:** Sumu Woman, Andira
+**Sugestão mais próxima / similares:** Roberto Cavalli Gold Edition, Hawas for Him, Zâferan
+**Perfil oposto:** Edition One, Kismet for Women
 *Fontes: fragrantica*
 
 ## Africana
@@ -90,7 +90,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 273 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.4029/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Extraordinary Red Pour Homme, Narissa Peach, Splendid Black Pour Homme
+**Sugestão mais próxima / similares:** Heliotrope, Salma, Mukhallat
 *Fontes: fragrantica*
 
 ## Al Fakhamah
@@ -102,7 +102,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 3.4/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Ma 'Alaina, Musk Al Arab, Wisal
+**Sugestão mais próxima / similares:** Rosa 23, Oud Hypnotique, Rahaf
 *Fontes: fragrantica*
 
 ## Al Fares
@@ -115,7 +115,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Avaliação da comunidade:** 3.9212/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Eternity for Men, Polo Sport, Dirham
-**Perfil oposto:** Ilham al Oud, Galactic Men Intense
+**Perfil oposto:** Qaed Al Fursan, Club de Nuit Precieux
 *Fontes: fragrantica*
 
 ## Al Hanouf
@@ -125,8 +125,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 112 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9821/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Mukhallat Da’aim, Malik Al Atoor, Mokhalat Al Rehab
-**Perfil oposto:** Shalki Yellow, Yashita
+**Sugestão mais próxima / similares:** 1881, Safeena Al Arab, Taif Rose
+**Perfil oposto:** Angel, Angel Muse
 *Fontes: fragrantica*
 
 ## Al Nourus
@@ -136,7 +136,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 158 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7468/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Mango Jugoso, Mango Musk, Mudiyah
+**Sugestão mais próxima / similares:** Pacific Paradise, Rockin' Rio, Love Dance
 *Fontes: fragrantica*
 
 ## Al Rehab Tower
@@ -146,7 +146,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Mokhalat Hawa, Al Reda, Sahar
+**Sugestão mais próxima / similares:** Mokhalat Hawa, Al Reda, Chat Noir
 *Fontes: fragrantica*
 
 ## Al Shariga
@@ -156,7 +156,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Khaltat Al Oudh, Noria, Ameer
+**Sugestão mais próxima / similares:** Khaltat Al Oudh, Noria, Opulent Oud
 *Fontes: fragrantica*
 
 ## Al Sharquiah
@@ -166,8 +166,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 501 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9461/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Velvet Rose & Oud, Khaltat Al Oudh, Lailat Elomer
-**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
+**Sugestão mais próxima / similares:** Velvet Rose & Oud, Aoud, Khaltat Al Oudh
+**Perfil oposto:** Art Du’ Parfum Abstracto, Tres Nuit Lyric
 *Fontes: fragrantica*
 
 ## Alf Zahra
@@ -177,8 +177,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 18 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** J'adore, Aromatics Elixir, Super Scent for Women
-**Perfil oposto:** Nicocello, Patchouli
+**Sugestão mais próxima / similares:** Belle de Nuit, Alf Zahra, Portrait of a Lady
+**Perfil oposto:** Art Du’ Parfum Abstracto, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Alghalia
@@ -188,7 +188,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 26 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3077/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** My Way, Ameerat Al Arab, Arabisque Concentrated Perfume Oil
+**Sugestão mais próxima / similares:** Irrésistible Givenchy Eau de Toilette Fraiche, My Way, Ameerat Al Arab
 *Fontes: fragrantica*
 
 ## Alhayah Helwa
@@ -200,7 +200,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** La Vie Est Belle, Hawas Dreams, Colonia Essenza
+**Sugestão mais próxima / similares:** La Vie Est Belle, Chance Eau Vive, Hawas Dreams
 *Fontes: fragrantica*
 
 ## Allure of Love
@@ -212,7 +212,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Odyssey Pink Pop, Odyssey French Kiss, Nyla
+**Sugestão mais próxima / similares:** Gabrielle Essence, Odyssey Pink Pop, Skin Couture Rouge
 *Fontes: fragrantica*
 
 ## Allure of Love Rouge
@@ -223,7 +223,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** doce (100), frutado (76), couro (62), amadeirado (58), verde (46), aromático (44), lactónico (31), cítrico (31)
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Black Incense, Essence de Matcha, Nihlah
+**Sugestão mais próxima / similares:** Jardin Exclusif, Dora and Boots, Batman
 *Fontes: fragrantica*
 
 ## Allure of Oud
@@ -240,8 +240,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 1 votos):** fixação muito fraca
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Anfas Al Oud, Shamokhi, Karina Rose
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Mukhallat, Oud Bouquet Eau de Parfum, Anfas Al Oud
+**Perfil oposto:** Ana Abiyedh, Yara
 *Fontes: fragrantica*
 
 ## Alrehab Grapes
@@ -251,7 +251,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 106 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4717/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Wulong Cha, Rixos for Man, Bleu Seduction
+**Sugestão mais próxima / similares:** Grape Cake, Sweetie Pop, Sugar Vineyard
 *Fontes: fragrantica*
 
 ## Alyoum
@@ -261,8 +261,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8571/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Dirham Gold, Chocola Addict, Saraya
-**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Collision Leather & Cookies, Dirham Gold, Overflowing Glory
+**Perfil oposto:** Derby Club House Blanche, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Amber Rose
@@ -272,7 +272,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 54 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.1296/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Wisal Dhahab, Al Hanouf, Oud Pure Oud Galazaid
+**Sugestão mais próxima / similares:** Madinah, Ardent Rose, Arthes Essential Rose Damascus
 *Fontes: fragrantica*
 
 ## Ameer
@@ -294,7 +294,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 1 votos):** fixação muito fraca · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Amor Amor, My Dear, Le Paon
+**Sugestão mais próxima / similares:** Amor Amor, Bourbon Strawberry & Vanilla, Le Jardin Amor Amor
 *Fontes: fragrantica*
 
 ## Anfas Al Musk
@@ -304,8 +304,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 21 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Oud Al Rehab, Zenzbar, Alf Zahra
-**Perfil oposto:** Nicocello, Patchouli
+**Sugestão mais próxima / similares:** Carboneum, Daanat Al Duniya, Ghair 1
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Anfas Al Oud
@@ -315,8 +315,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 27 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Almaqam Oud, Karina Rose, Abeer Al Sharq
-**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Mahasin Crystal, Almaqam Oud, Rose Oud
+**Perfil oposto:** Ana Abiyedh, Yara
 *Fontes: fragrantica*
 
 ## Anfas Al Ward
@@ -326,8 +326,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 10 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Istanbul Rose, Sandal Rose, Alhayah Helwa
-**Perfil oposto:** Ignite, Funoon Beauty
+**Sugestão mais próxima / similares:** Istanbul Rose, Rose, Arthes Essential Rose Damascus
+**Perfil oposto:** Club De Nuit Lionheart Woman, The Pride Of Armaf Pour Femme Rouge
 *Fontes: fragrantica*
 
 ## Anwar
@@ -337,8 +337,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Khawla, Moshriqa, Let's Move Salsa
-**Perfil oposto:** Blueberry Punch, Libre
+**Sugestão mais próxima / similares:** Raneem, Moshriqa, Aryam
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Aqua Marine
@@ -349,7 +349,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** almiscarado (100), amadeirado (77), âmbar (70), frutado (65), musgoso (53), cítrico (53), terroso (51), atalcado (35)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Aventus, Absolu Aventus, Avenue
+**Sugestão mais próxima / similares:** Aventus, Salted Breeze, Absolu Aventus 2023
 *Fontes: fragrantica*
 
 ## Arabisque Concentrated Perfume Oil
@@ -361,7 +361,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 79 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8861/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Starry Nights, Inspiration, Nadine
+**Sugestão mais próxima / similares:** Maze, Starry Nights, Bohemia Midnight
 *Fontes: fragrantica*
 
 ## Arafat Concentrated Perfume Oil
@@ -369,8 +369,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas:** Âmbar, Aromatic Notes
 **Acordes:** âmbar (100), animalico (20), atalcado (15), especiado suave (10)
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Al Shariga, Aroos AL-Bahrain, Zahir Cobalt
-**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Ágilis, No Comment, 360° Degree
+**Perfil oposto:** Art Du’ Parfum Abstracto, Checkmate Queen
 *Fontes: fragrantica*
 
 ## Arooq Al Dahab
@@ -380,7 +380,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 9 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Arooq Al Oud
@@ -390,8 +390,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 53 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3585/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Alf Lail o Lail, Oudh al Mithali, Faqat Lil Rijal
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Alf Lail o Lail, Oudh al Mithali, Golden Oud
+**Perfil oposto:** Miss Armaf Chic, So Candid
 *Fontes: fragrantica*
 
 ## Aroos AL-Bahrain
@@ -401,8 +401,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Al Shariga, Al Hanouf, Mokhalat Al Rehab
-**Perfil oposto:** Highness X, An Equestrian Series Haydan
+**Sugestão mais próxima / similares:** Al Hanouf, Al Shariga, Dehn Amber
+**Perfil oposto:** Club de Nuit Intense Extrait, Club de Nuit Intense Man
 *Fontes: fragrantica*
 
 ## Aroosah
@@ -412,8 +412,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 286 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6049/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Aromatics Elixir, Mubakhar, Muheeb
-**Perfil oposto:** Amazonas Solstice, Oud Madness
+**Sugestão mais próxima / similares:** Aromatics Elixir, Mubakhar, A Book Liason In Lisbon
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Aseel
@@ -423,7 +423,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 299 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7926/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Lamya, Nasaem, Al Mas
+**Sugestão mais próxima / similares:** Aoud Rose Petals, Hasna, Lamya
 *Fontes: fragrantica*
 
 ## Avenue
@@ -447,7 +447,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** frescor clássico e sereno — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Absolu Aventus, Aventus, Sauvage Eau de Parfum
+**Sugestão mais próxima / similares:** Absolu Aventus 2023, Absolu Aventus, Aventus
 *Fontes: fragrantica*
 
 ## Avenue Homme Concentrated Perfume Oil
@@ -457,7 +457,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Almíscar, Âmbar
 **Acordes:** especiado fresco (100), floral branco (67), patchouli (67), almiscarado (67), cítrico (67), âmbar (67), especiado quente (60), atalcado (50)
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Modhesh Noble, Valor Chivalry, Galloway
+**Sugestão mais próxima / similares:** Piton, Modhesh Noble, Valor Chivalry
 *Fontes: fragrantica*
 
 ## Bahrain Pearl
@@ -467,7 +467,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 83 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1687/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Nagham, Sabaya, Kashkha 6
+**Sugestão mais próxima / similares:** Nagham, Sabaya, Very Valentino
 *Fontes: fragrantica*
 
 ## Bakhoor Adeni
@@ -484,8 +484,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 375 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6107/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Rania, Amal, Mokhalat Al Rehab
-**Perfil oposto:** Fresh, Rider Blue
+**Sugestão mais próxima / similares:** Velvet Flowers, Rania, Amal
+**Perfil oposto:** Oud Is Great, Spectrum
 *Fontes: fragrantica*
 
 ## Bakhour Concentrated Perfume Oil
@@ -495,8 +495,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Notas Frutadas, Notas Florais
 **Acordes:** floral (100), âmbar (100), amadeirado (33), animalico (20), especiado suave (7), atalcado (5)
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Jewel, Bakhour, Amber
-**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
+**Sugestão mais próxima / similares:** Eclipse Royale, Fleurs Royales, Jewel
+**Perfil oposto:** Opera Rouge, Supremacy in Oud
 *Fontes: fragrantica*
 
 ## Bali
@@ -508,7 +508,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 10 votos):** fixação muito fraca · projecção íntima
 **Avaliação da comunidade:** 3.7/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** BATIKH Watermelon, Tajal Aroosah, III L’Impressio
+**Sugestão mais próxima / similares:** Tajal Aroosah, Midori, Beauty Abroad
 *Fontes: fragrantica*
 
 ## Balkis
@@ -518,8 +518,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 644 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9519/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Wigdan, Classique, Rose Wood
-**Perfil oposto:** Expose Unisexe, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Red Pearl, Wigdan, Classique
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Ballarina Pink
@@ -536,8 +536,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1111/5
 **Sensação e ocasiões (leitura editorial):** doçura dourada e quente — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Intense Addiction, NAYA, Jasmine
-**Perfil oposto:** Asaateer, Club De Nuit Woman Perfume Oil
+**Sugestão mais próxima / similares:** Raghba, 24 Gold, Bouquet Ideale
+**Perfil oposto:** Magnifique, Riwayat El Misk
 *Fontes: fragrantica*
 
 ## Black Horse
@@ -549,7 +549,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 45 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9333/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Shawq, Zeno, Odyssey Mega Body Spray
+**Sugestão mais próxima / similares:** Shawq, L'Homme Ultime, Promise
 *Fontes: fragrantica*
 
 ## Blanc
@@ -559,7 +559,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 159 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9245/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Lovely, Dynamo, Eau Plurielle
+**Sugestão mais próxima / similares:** Eau de Lacoste L.12.12. White, Eau de Lacoste L.12.12 Blanc Limited Edition, 8.0 Zara
 *Fontes: fragrantica*
 
 ## Blue
@@ -571,7 +571,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 26 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9231/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Polo Blue, Legend Spirit, Beautiful
+**Sugestão mais próxima / similares:** Polo Blue, Aqva Pour Homme, Legend Spirit
 *Fontes: fragrantica*
 
 ## Blue Oud
@@ -581,8 +581,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Mukhalat Malaki, Khaltat Al Khasa, Tohfa
-**Perfil oposto:** ODYSSEY BA HA MAS, Parfum 5 Thirsty
+**Sugestão mais próxima / similares:** Yahya Sadeeq, Al Buraq, Sahara Nights
+**Perfil oposto:** Miss Armaf Chic, Como Moiselle
 *Fontes: fragrantica*
 
 ## Bulgarian Rose
@@ -592,8 +592,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 28 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Istanbul Rose, Bulgarian Rose, Royal Blend
-**Perfil oposto:** Khashab Al Oud, Jade
+**Sugestão mais próxima / similares:** Bulgarian Rose, Istanbul Rose, Bulgarian Rose
+**Perfil oposto:** Angham, Asad Elixir
 *Fontes: fragrantica*
 
 ## CHE BELLA
@@ -603,7 +603,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Madeira de Cedro, Âmbar, Almíscar
 **Acordes:** frutado (100), floral branco (82), doce (69), almiscarado (53), atalcado (47), amadeirado (45), cítrico (43), rosa (41)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Chloé Eau de Parfum, Yumun, Silver Concentrated Perfume Oil
+**Sugestão mais próxima / similares:** Chloé Eau de Parfum, Pop Rock!, Stacey
 *Fontes: fragrantica*
 
 ## CLEOPATRA
@@ -615,7 +615,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Bubbly, Ambassador Intense, Fierte
+**Sugestão mais próxima / similares:** Magie Noire, Sweet Tobacco Spirits, Sweet Temptation
 *Fontes: fragrantica*
 
 ## Candy Crush
@@ -634,8 +634,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 62 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8065/5
 **Sensação e ocasiões (leitura editorial):** doçura quente e viciante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Molten Caramel, Creme of Clouds, Cheirosa 62
-**Perfil oposto:** Absolute Chill, Ameer Al Arab
+**Sugestão mais próxima / similares:** Molten Caramel, Cheirosa '71, Praline & Pistachio
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Carnival
@@ -643,7 +643,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas:** Cotton Candy, Cítricos, Notas Florais
 **Acordes:** doce (100), floral (100), cítrico (100), caramelo (60), fresco (50), atalcado (20), especiado fresco (20), aromático (5)
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Sundazed, Zenzbar, Lovely
+**Sugestão mais próxima / similares:** Summer Vanillas Lemon, Sundazed, Magnetic Candy
 *Fontes: fragrantica*
 
 ## Champion
@@ -654,7 +654,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Aseel, Guapo, Oud Al Rehab
-**Perfil oposto:** Chichi, L'Homme
+**Perfil oposto:** Qaed Al Fursan, Futura La Homme Intense
 *Fontes: fragrantica*
 
 ## Champion Black
@@ -664,8 +664,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 138 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9855/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Green Irish Tweed, Tres Nuit, Ylang 49
-**Perfil oposto:** Cardamom and Apple, Craze Noir
+**Sugestão mais próxima / similares:** Green Irish Tweed, Tres Nuit, Vodka Limited Edition
+**Perfil oposto:** Qaed Al Fursan, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Charisma Pour Femme
@@ -675,7 +675,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Sândalo, Patchouli, Madeira de Cedro, Baunilha
 **Acordes:** floral branco (100), amadeirado (87), cítrico (52), floral (50), especiado quente (43), atalcado (40), especiado fresco (40), doce (37)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Scent of Desire, 24, Faubourg, Zahrat Alarjuwan
+**Sugestão mais próxima / similares:** Eau de Lotus Bleu, Scent of Desire, Crystal Noir
 *Fontes: fragrantica*
 
 ## Charisma Pour Homme
@@ -687,7 +687,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.2/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Carlisle, Emporio Armani Stronger With You Absolutely, Your Touch
+**Sugestão mais próxima / similares:** Carlisle, Emporio Armani Stronger With You Absolutely, By the Fireplace
 *Fontes: fragrantica*
 
 ## Chelsea Man
@@ -699,7 +699,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2308/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Polo Blue, Coach Blue, Qurashi Blend Royal
+**Sugestão mais próxima / similares:** Polo Blue, Coach Blue, Oud & Menthe
 *Fontes: fragrantica*
 
 ## Cherry Flower
@@ -711,8 +711,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 203 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7192/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Delina, Starry Nights, Miss Dior Rose N'Roses
-**Perfil oposto:** Oud Greatest, Veteran Oud
+**Sugestão mais próxima / similares:** Cherry Blossom, Green Tea Cherry Blossom, Japanese Cherry Blossom Eau de Toilette
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## Choco Musk
@@ -722,8 +722,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 6499 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.222/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Chocolate Greedy, Vanille Absolu :, Eilish
-**Perfil oposto:** Cotton Candy Musk, Dirham
+**Sugestão mais próxima / similares:** Chocolate Greedy, Amour De Cacao, Vanille Absolu :
+**Perfil oposto:** Derby Club House Blanche, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Choco Musk Marshmallow
@@ -733,8 +733,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 427 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7096/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** MARSHMALLOW BLUSH, SHAMS AL EMARAT PINK BLUSH, Cloud Candy
-**Perfil oposto:** Turath Malaki, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Yum Boujee Marshmallow | 81, MARSHMALLOW BLUSH, SHAMS AL EMARAT PINK BLUSH
+**Perfil oposto:** Fakhar Black, Tres Nuit Lyric
 *Fontes: fragrantica*
 
 ## Choco Musk Pistachhio
@@ -746,7 +746,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 27 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7778/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Choco Musk Pistachio, KHAIR PISTACHIO, Vanilla Haze
+**Sugestão mais próxima / similares:** Choco Musk Pistachio, Yum Pistachio Gelato | 33, Affection
 *Fontes: fragrantica*
 
 ## Choco Musk Pistachio
@@ -758,7 +758,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 45 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 3.8222/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** KHAIR PISTACHIO, Choco Musk Pistachhio, Rose Arabia Almond
+**Sugestão mais próxima / similares:** KHAIR PISTACHIO, Choco Musk Pistachhio, Affection
 *Fontes: fragrantica*
 
 ## Classic
@@ -768,8 +768,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 281 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7687/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Pink Coral, Como Moiselle, Walhan Alaik Arabs
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Essence Pure Pour Femme, Pink Coral, Chanel N°5 (Vintage)
+**Perfil oposto:** So Candid, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Cleopatra Intense
@@ -781,7 +781,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** SHAMS AL EMARAT KHUSUSI GLAZE & GLOW, Amorous Intense, Zahi
+**Sugestão mais próxima / similares:** Aoud Rose Petals, Wild Pears, Vanilla Candy Rock Sugar | 42
 *Fontes: fragrantica*
 
 ## Clever Man
@@ -793,7 +793,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 40 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.15/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Jimmy Choo Man, Blanc, Individuel
+**Sugestão mais próxima / similares:** Eau de Lacoste L.12.12. White, Invictus, Jimmy Choo Man
 *Fontes: fragrantica*
 
 ## Cobra
@@ -801,7 +801,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 341 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9736/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Poison
+**Sugestão mais próxima / similares:** Poison, Cobra, Ysatis
 *Fontes: fragrantica*
 
 ## Cotton Candy
@@ -812,7 +812,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** doce (100), cítrico (100), frutado (53), amadeirado (47), floral amarelo (33), aromático (33), almiscarado (30), verde (30)
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Soft, Colony, Skin Couture
+**Sugestão mais próxima / similares:** Pink Sugar, Soft, Lagerfeld Femme
 *Fontes: fragrantica*
 
 ## Crimson
@@ -822,8 +822,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Madeira de Cedro, Patchouli
 **Acordes:** amadeirado (100), rosa (60), cítrico (60), floral branco (57), violeta (57), patchouli (57), fresco (57), atalcado (51)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Uno Sensuale, Sensuous Night, Al Jamal
-**Perfil oposto:** Ateeq, Pure Power
+**Sugestão mais próxima / similares:** Abeyan,  Phantom Angel EDP, Orpheon
+**Perfil oposto:** Qaed Al Fursan, Club De Nuit Lionheart Man
 *Fontes: fragrantica*
 
 ## Crystal
@@ -833,8 +833,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 129 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8837/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Angel, Bakhour, Awsaaf
-**Perfil oposto:** Eau Debonaire, Wicked Noir
+**Sugestão mais próxima / similares:** Angel, Bakhour, Nuits de Noho
+**Perfil oposto:** Jean Lowe Immortal, Royal Water
 *Fontes: fragrantica*
 
 ## Crystal Oud
@@ -844,7 +844,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.7143/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Crystalline for Men
@@ -881,7 +881,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 12 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.25/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Cup Cake, Invictus Victory, Happiness Oud
+**Sugestão mais próxima / similares:** Vanilla Cake & Lemon, Iced Lemon Pound Cake, Cup Cake
 *Fontes: fragrantica*
 
 ## Dakar
@@ -891,7 +891,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 606 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2079/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Skin Couture Wood, Blu Femme, Gentleman Society
+**Sugestão mais próxima / similares:** Drakkar Noir, Lomani pour Homme, Taxi
 *Fontes: fragrantica*
 
 ## Dalal
@@ -901,7 +901,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 1663 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8948/5
 **Sensação e ocasiões (leitura editorial):** doçura quente e viciante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Viva La Juicy Gold Couture, Chocolic, Khadlaj 25 Trust
+**Sugestão mais próxima / similares:** Botrytis, Escada Collection, Venezia
 *Fontes: fragrantica*
 
 ## Dehn Al Oud
@@ -911,8 +911,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 243 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6708/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Sultan Al Oud, Dhanal Oudh Nashwah, Taifi Rose
-**Perfil oposto:** Anhaar Valley, Iconic Dubai I
+**Sugestão mais próxima / similares:** Dark Aoud, Sultan Al Oud, Bye Baby
+**Perfil oposto:** Pure White Cologne, Al Dar Blend
 *Fontes: fragrantica*
 
 ## Dehn Amber
@@ -922,8 +922,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7333/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Dior Homme Parfum, Al Shariga, Aroos AL-Bahrain
-**Perfil oposto:** ODYSSEY BA HA MAS, Khumar Pistache
+**Sugestão mais próxima / similares:** Oudi, M7, Prada Amber Pour Homme Intense
+**Perfil oposto:** Checkmate Queen, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Delightful
@@ -933,7 +933,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 123 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.6992/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Rawan, Delight, Strawberry Daiquiri
+**Sugestão mais próxima / similares:** Liberté, Christian Lacroix Bijou, Rawan
 *Fontes: fragrantica*
 
 ## Deluxe
@@ -952,7 +952,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Aali Almaqam, Cuir Ylang, Emir Cosmopolitan London
+**Sugestão mais próxima / similares:** Imperial Valley, Moschino Forever Sailing, Les Exclusifs de Chanel Cuir de Russie
 *Fontes: fragrantica*
 
 ## Diala
@@ -964,7 +964,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 10 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Haya, Arabia Haya, TIBYAN
+**Sugestão mais próxima / similares:** Yara, Haya, Secret Lover
 *Fontes: fragrantica*
 
 ## Diamond
@@ -976,7 +976,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 117 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8547/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Lovely, Sadaf, Midnight
+**Sugestão mais próxima / similares:** Taj Sunset, Lovely, Sadaf
 *Fontes: fragrantica*
 
 ## Distance
@@ -986,8 +986,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 89 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7416/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Al Nourus, Super Scent for Women, Jenan Silver
-**Perfil oposto:** Coco Noir, Asaateer
+**Sugestão mais próxima / similares:** Island Kiss, Clinique Happy Heart 2012, Al Nourus
+**Perfil oposto:** Coco Noir, L'Interdit Intense
 *Fontes: fragrantica*
 
 ## Diwan
@@ -997,8 +997,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oud Mirage, Wood Intense, Musk Le Sorcier
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Khamrah, Kenzo Jungle L'Elephant, Khamrah Qahwa
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Ebdaa Al Rehab
@@ -1008,8 +1008,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Aseel, Fakher Elnesa, Taj Al Rehab
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Aseel, Fakher Elnesa, Remax
+**Perfil oposto:** Red Ruby, Desirable Addiction
 *Fontes: fragrantica*
 
 ## Elena
@@ -1019,7 +1019,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 367 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6131/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Poison, Taraf White, Delina La Rosée
+**Sugestão mais próxima / similares:** Ananya Perfume Oil, Tapage, 273 Rodeo Drive
 *Fontes: fragrantica*
 
 ## Elixir
@@ -1029,7 +1029,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Baunilha, Âmbar, Sândalo
 **Acordes:** floral branco (100), âmbar (67), amadeirado (33), floral (30), rosa (28), animalico (18), atalcado (17), especiado quente (13)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Musk Rose Concentrated Perfume Oil, Gold Man, Miss Rose Concentrated Perfume Oil
+**Sugestão mais próxima / similares:** Pink Cashmere, Gold Man, Miss Rose Concentrated Perfume Oil
 **Perfil oposto:** Vogue Night, Cerise
 *Fontes: fragrantica*
 
@@ -1040,7 +1040,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Cedro da Virgínia, Patchouli
 **Acordes:** amadeirado (100), especiado quente (79), floral branco (59), patchouli (59), cítrico (59), amêndoa (59), amendoado (35), floral (32)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Decadence, Girl of Now, BLACK ROUGE
+**Sugestão mais próxima / similares:** Decadence, Botanicals Bergamota e Frésia, Tome 1 La Purete For Him Collector
 *Fontes: fragrantica*
 
 ## Fakher Elnesa
@@ -1050,8 +1050,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 2 votos):** fixação muito longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Ebdaa Al Rehab, Taj Al Rehab, Sagaya Allail
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Ebdaa Al Rehab, Remax, Sagaya Allail
+**Perfil oposto:** Red Ruby, Desirable Addiction
 *Fontes: fragrantica*
 
 ## Fantastic
@@ -1061,8 +1061,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 221 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0769/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Fantasy, Sandra, Cassiopea
-**Perfil oposto:** Club De Nuit Woman Perfume Oil, Mera Gold
+**Sugestão mais próxima / similares:** Fantasy, Sandra, Rocker Femme Fantasy
+**Perfil oposto:** Hope Women, Miss Dior
 *Fontes: fragrantica*
 
 ## First Edition
@@ -1073,7 +1073,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** atalcado (100), íris (79), baunilha (46), aromático (46), balsâmico (39), floral (34), herbal (33), especiado fresco (33)
 **Desempenho (comunidade, 0 votos):** fixação longa · projecção moderada
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Waqar, Safari, Le Pavillon d'Or
+**Sugestão mais próxima / similares:** Dione, Iris von Arnim, Waqar
 *Fontes: fragrantica*
 
 ## First Look
@@ -1083,8 +1083,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 1 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Soft, Maisoon, Andira
-**Perfil oposto:** Gharam, Venetian Girl Edition Rogue
+**Sugestão mais próxima / similares:** Orchidée Vanille, Soft, Drive Them Wild
+**Perfil oposto:** Hope Women, Luna
 *Fontes: fragrantica*
 
 ## Florida
@@ -1094,7 +1094,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Almíscar, Notas Amadeiradas, Âmbar
 **Acordes:** cítrico (100), amadeirado (37), verde (37), aromático (35), almiscarado (33), lavanda (33), especiado fresco (33), âmbar (33)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Deux Cent Douze Men, Omniya Silver, Sedley
+**Sugestão mais próxima / similares:** Intrepid, Sedley, Sauville pour Homme
 *Fontes: fragrantica*
 
 ## For Men
@@ -1106,8 +1106,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 104 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9231/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Blue For Men, Radical Blue Man, Opulentia Inverno
-**Perfil oposto:** Ilham al Oud, Hawas Venom
+**Sugestão mais próxima / similares:** Fierce, Blue For Men, Maahir Legacy
+**Perfil oposto:** Qaed Al Fursan, Evoke Red Him
 *Fontes: fragrantica*
 
 ## French Coffee
@@ -1117,8 +1117,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 962 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5707/5
 **Sensação e ocasiões (leitura editorial):** intensidade torrada e adulta — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Eternal Coffee, Tiramisu S’mores, Caffe Latte
-**Perfil oposto:** Lelas Chilly Chill, Turath Malaki
+**Sugestão mais próxima / similares:** Eternal Coffee, Coffee Addict, Followed
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Fresh
@@ -1128,8 +1128,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.3125/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Layali Rouge, Toy 2, Orient
-**Perfil oposto:** Kayaan Classic, Jade
+**Sugestão mais próxima / similares:** Layali Rouge, Toy 2, Eau Folle
+**Perfil oposto:** Asad Elixir, Eclaire
 *Fontes: fragrantica*
 
 ## Fruit
@@ -1139,7 +1139,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 176 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5909/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Rihanat, Boss Bottled Unlimited, Äican
+**Sugestão mais próxima / similares:** Dewberry Perfume Oil, Rihanat, PINK MOLéCULE 090.09
 *Fontes: fragrantica*
 
 ## Full
@@ -1149,7 +1149,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 595 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0319/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Olene, Jasmin, Rasha Concentrated Perfume Oil
+**Sugestão mais próxima / similares:** Jasmin Full, Olene, A La Nuit
 *Fontes: fragrantica*
 
 ## Gayah
@@ -1159,8 +1159,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Sândalo, Patchouli, Ládano
 **Acordes:** amadeirado (100), âmbar (74), especiado quente (44), rosa (37), patchouli (37), amendoado (37), balsâmico (32), doce (30)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Guidance, Gold, Decadent Dream
-**Perfil oposto:** Gharam, Butterfly 3
+**Sugestão mais próxima / similares:** Guidance, Elan, Gold
+**Perfil oposto:** The Revenge of Lady Blanche, Olene
 *Fontes: fragrantica*
 
 ## Gentle
@@ -1172,7 +1172,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** 212 Heroes, 9am Dive, Jazzab Silver
+**Sugestão mais próxima / similares:** Invictus, 212 Heroes, Najdia
 *Fontes: fragrantica*
 
 ## Ghala Al Bahrain
@@ -1184,7 +1184,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Art D' Amour pour Femme, Odyssey Pink Pop, CK One
+**Sugestão mais próxima / similares:** Charlie White, Rava Luxuré, Paris Chic
 *Fontes: fragrantica*
 
 ## Ghyoom
@@ -1194,7 +1194,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Notas Florais
 **Acordes:** floral branco (100), floral (97), rosa (33), animalico (5)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Zahrat Alkhulood, Randa Concentrated Perfume Oil, Spring Rose
+**Sugestão mais próxima / similares:** Randa Concentrated Perfume Oil, Zahrat Alkhulood, Full
 *Fontes: fragrantica*
 
 ## Glowing Night
@@ -1204,7 +1204,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 31 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8387/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** La Nuit Trésor, Arabian Prestige Rose, Ifrah
+**Sugestão mais próxima / similares:** La Nuit Trésor, Cotton Blush, Fresh & Cozy
 *Fontes: fragrantica*
 
 ## Golden
@@ -1214,8 +1214,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 304 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7303/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** French Portrait, Dune, Golden Sand
-**Perfil oposto:** Cotton Candy Musk, Absolute Chill
+**Sugestão mais próxima / similares:** Van Cleef, Dehn Oud Al Khulood. White Oudh, French Portrait
+**Perfil oposto:** Derby Club House Blanche, Tres Nuit Lyric
 *Fontes: fragrantica*
 
 ## Golden Concentrated Perfume Oil
@@ -1225,8 +1225,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Agarwood (Oud)
 **Acordes:** âmbar (100), floral (67), animalico (20), especiado suave (7), atalcado (5)
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Mokhalat Al Rehab, Bakhour Concentrated Perfume Oil, Musk Al Ajeeb
-**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Bakhour Concentrated Perfume Oil, Mokhalat Al Rehab, Al Hanouf
+**Perfil oposto:** Art Du’ Parfum Abstracto, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Golden Dreams
@@ -1238,8 +1238,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1111/5
 **Sensação e ocasiões (leitura editorial):** doçura dourada e quente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Golden, Bakhour, Bavaria The Gemstone Azlan
-**Perfil oposto:** Absolute Chill, Sceptre Bronzite
+**Sugestão mais próxima / similares:** Scandal Gold, Golden, Khurafi
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Golden Glitters
@@ -1249,7 +1249,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 2.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** My Dear, Bakhour, Idôle Now
+**Sugestão mais próxima / similares:** Luxury Summer Swim, Baby Roses, Sublime
 *Fontes: fragrantica*
 
 ## Golden Sand
@@ -1259,8 +1259,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 1256 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.09/5
 **Sensação e ocasiões (leitura editorial):** doçura quente e viciante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Casablanca, Golden, Scandal Le Parfum
-**Perfil oposto:** Cotton Candy Musk, Absolute Chill
+**Sugestão mais próxima / similares:** Casablanca, Midnight Shimmer, Vanilla Woods
+**Perfil oposto:** Derby Club House Blanche, Tres Nuit Lyric
 *Fontes: fragrantica*
 
 ## Granada
@@ -1270,7 +1270,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.5714/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Shiyaaka Sky, Platinum, Crystal Oud
+**Sugestão mais próxima / similares:** Merengue, Chloé Narcisse, Skin Scent Man
 *Fontes: fragrantica*
 
 ## Green Tea
@@ -1280,8 +1280,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 344 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8517/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Menthe Fraîche, Dj Homme, Ege
-**Perfil oposto:** Kayaan Classic, Jade
+**Sugestão mais próxima / similares:** Green Tea, The Vert, Fuji Green Tea
+**Perfil oposto:** Asad Elixir, Eclaire
 *Fontes: fragrantica*
 
 ## Guapo
@@ -1291,8 +1291,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 21 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4762/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Champion, Oud Al Rehab, Al Hajjar Al'Aswad
-**Perfil oposto:** Chichi, L'Homme
+**Sugestão mais próxima / similares:** Cerruti 1881 Black, Ambré, Perceive for Men
+**Perfil oposto:** Qaed Al Fursan, Futura La Homme Intense
 *Fontes: fragrantica*
 
 ## Half Moon
@@ -1304,7 +1304,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 3.7692/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Bleu de Chanel, Tag Him Man, Voyage Bleu
+**Sugestão mais próxima / similares:** Bleu de Chanel, Bleu de Chanel All-Over Spray, Tag Him Man
 *Fontes: fragrantica*
 
 ## Hams Al Warood
@@ -1316,7 +1316,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 19 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1053/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Jasmere, Tilia, Hummingbird
+**Sugestão mais próxima / similares:** Grand Amour, Dalissime, Ozbek
 *Fontes: fragrantica*
 
 ## Haybah
@@ -1326,8 +1326,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Almíscar (100), Madeira de Cedro (57)
 **Acordes:** almiscarado (100), amadeirado (63), atalcado (63), floral branco (50), rosa (47), frutado (43), floral (38), cítrico (36)
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Oravéa, Silver Concentrated Perfume Oil, CHE BELLA
-**Perfil oposto:** CLEOPATRA, Artistic Perfumery GJ-02
+**Sugestão mais próxima / similares:** Chance Eau Splendide, Oravéa, Silver Concentrated Perfume Oil
+**Perfil oposto:** Antique Aged Aoud, Abeer Al Sharq
 *Fontes: fragrantica*
 
 ## Imperial Oud
@@ -1337,7 +1337,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.625/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Your Touch Oud, Proud of You Oud, Jimmy Choo Man Blue
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Oud, Emporio Armani Stronger With You Leather, Stronger With Dua Oud
 *Fontes: fragrantica*
 
 ## Inspiration
@@ -1349,7 +1349,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7273/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Arabisque Concentrated Perfume Oil, Expose Pour Lui, Perle D'or
+**Sugestão mais próxima / similares:** Desire Blue, Desire for a Man, Colour Me Green
 *Fontes: fragrantica*
 
 ## Ishq
@@ -1361,7 +1361,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Peridot, Hili, Skin Couture Gold
+**Sugestão mais próxima / similares:** Armani Prive Vert Malachite, Floral Overdose, French Oud
 *Fontes: fragrantica*
 
 ## Istanbul Rose
@@ -1371,8 +1371,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 85 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.5647/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Red Roses, Anfas Al Ward, Sandal Rose
-**Perfil oposto:** Khashab Al Oud, Jade
+**Sugestão mais próxima / similares:** Bulgarian Rose, Tea Rose, Red Roses
+**Perfil oposto:** Angham, Asad Elixir
 *Fontes: fragrantica*
 
 ## JASMINA
@@ -1382,8 +1382,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Ládano (75), Benjoim (75), Âmbar (75), Singapore Patchouli (75), Amber Xtreme (75), Almíscar Branco (50), Baunilha Bourbon
 **Acordes:** âmbar (100), floral branco (82), amadeirado (39), floral (37), balsâmico (26), especiado quente (25), tuberosa (25), patchouli (25)
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Poison, Soleil de Feu, Mosaic Topaz Malaky
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Poison, Secret Ruby, Lumière d'Orient
+**Perfil oposto:** Karat, Vision
 *Fontes: fragrantica*
 
 ## JASMINA NIGHT
@@ -1394,8 +1394,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** floral branco (100), amadeirado (68), almiscarado (54), âmbar (46), tuberosa (36), rosa (36), defumado (29), balsâmico (29)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** JASMINA, Poison, Red Rose Concentrated Perfume Oil
-**Perfil oposto:** ODYSSEY BA HA MAS, Aubade
+**Sugestão mais próxima / similares:** ESTINA ROSE BLACK, The Femme, Men in Roses
+**Perfil oposto:** Checkmate Queen, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Japanese Rose
@@ -1407,7 +1407,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Icy Roses, Lust in Paradise, Iris Debonair
+**Sugestão mais próxima / similares:** Divine, Visions Of Venice, Closer Apart Hair Mist
 *Fontes: fragrantica*
 
 ## Jasmin
@@ -1417,7 +1417,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 179 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.2123/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Full, Jasmin Musk, Pure Musk
+**Sugestão mais próxima / similares:** Waikiki Pikake, Lust, Tunisian Jasmine
 *Fontes: fragrantica*
 
 ## Jasmin Musk
@@ -1427,7 +1427,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 29 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8966/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Pure Poison, Jasmin, Musc Invisible
+**Sugestão mais próxima / similares:** Pure Poison, Indian Night Jasmine, Jasmin
 *Fontes: fragrantica*
 
 ## Karina Rose
@@ -1437,8 +1437,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 68 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6912/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Rehab, Ameer Al-Oud Classic, Rasha
-**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Cabotine Rosalie, Agent Provocateur, Gold Flowers
+**Perfil oposto:** Club de Nuit Milestone, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Khaliji
@@ -1448,7 +1448,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 320 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8906/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Rose 31, Voyage d'Hermès, Al Fares
+**Sugestão mais próxima / similares:** Rose 31, Declaration, Voyage d'Hermès
 *Fontes: fragrantica*
 
 ## Khayal
@@ -1460,8 +1460,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Libra, Oud Satin Mood, Venti Carisma
-**Perfil oposto:** Yashita, MEMORIES POUR FEMME
+**Sugestão mais próxima / similares:** Black Opium Over Red, Elegance, Sport
+**Perfil oposto:** Tres Jour Pour Femme, Tres Jour
 *Fontes: fragrantica*
 
 ## Kinzy Men
@@ -1486,8 +1486,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Eau Sauvage, Versace Pour Homme, VALOR BLUE
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Eau Sauvage, Versace Pour Homme, Armani Eau Pour Homme
+**Perfil oposto:** Asad, Qaed Al Fursan
 *Fontes: fragrantica*
 
 ## L'elegance Oud
@@ -1497,7 +1497,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Âmbar (100), Carvalho (100), Musgo (50), Patchouli
 **Acordes:** amadeirado (100), cítrico (88), âmbar (80), especiado fresco (72), terroso (44), musgoso (40), fresco (40), aromático (40)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Legend Spirit, L elegance, Quercia
+**Sugestão mais próxima / similares:** Bentley For Men Absolute, Legend Spirit, Citron Soleil
 *Fontes: fragrantica*
 
 ## LATREVO
@@ -1509,7 +1509,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Odyssey Pink Pop, La Fleur Bouquet, Jewel Avri
+**Sugestão mais próxima / similares:** Pop, Reverence, Bleu Infini
 *Fontes: fragrantica*
 
 ## Lailat Elomer
@@ -1519,8 +1519,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 23 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2609/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Black Aoud, Oud Al Mubakhar, Lyric Woman
-**Perfil oposto:** Yashita, Hayaz Pearl
+**Sugestão mais próxima / similares:** Black Aoud, Oud Al Mubakhar, Rosam
+**Perfil oposto:** Artemisia, Light Blue Forever
 *Fontes: fragrantica*
 
 ## Lamar
@@ -1528,6 +1528,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção enorme
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia
+**Sugestão mais próxima / similares:** Summer Mink, Joyful
 *Fontes: fragrantica*
 
 ## Lamis
@@ -1572,7 +1573,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0435/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Eclipse Extrait Nova, SABAH AL WARD SUGAR, Fleur Enigmatique
+**Sugestão mais próxima / similares:** You're My Jam, Candy Eau de Parfum, Hello Kitty
 *Fontes: fragrantica*
 
 ## Lord
@@ -1582,7 +1583,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 297 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9394/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Kouros, Angel Stellar, Yes for Men
+**Sugestão mais próxima / similares:** Kouros, One Man Show Gold Edition, Musk Aoud Absolue Précieux
 *Fontes: fragrantica*
 
 ## Lord Blue
@@ -1594,7 +1595,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 19 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8421/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Sauvage Elixir, Salvo Elixir, Artistic Perfumery OR
+**Sugestão mais próxima / similares:** Sauvage Elixir, Asad, Salvo Elixir
 *Fontes: fragrantica*
 
 ## Lord Concentrated Perfume Oil
@@ -1604,7 +1605,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Musgo, Fava Tonka, Almíscar, Costus, Patchouli
 **Acordes:** aromático (100), doce (80), terroso (70), herbal (65), especiado fresco (65), cítrico (65), âmbar (65), almiscarado (61)
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Luna Rossa Ocean, Odyssey Aqua Body Mist, Cosmic Pepper
+**Sugestão mais próxima / similares:** Numero Uno, Emerald, Luna Rossa Ocean
 *Fontes: fragrantica*
 
 ## Love Apple
@@ -1616,7 +1617,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 666 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0495/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Casablanca, Golden Sand, Qasamat Ebhar
+**Sugestão mais próxima / similares:** Boum Vanille Sa Pomme d'Amour, Casablanca, Golden Sand
 *Fontes: fragrantica*
 
 ## Lovely
@@ -1626,7 +1627,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 731 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9124/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Diamond, Blanc, Eau Plurielle
+**Sugestão mais próxima / similares:** Escada Moon Sparkle, Wink, Belle de Nuit
 *Fontes: fragrantica*
 
 ## Lovely Concentrated Perfume Oil
@@ -1636,8 +1637,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Notas Amadeiradas, Âmbar Cinzento
 **Acordes:** floral branco (100), floral (67), verde (62), cítrico (54), amadeirado (22), especiado fresco (10), ozónico (6), aromático (6)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Cotton Candy Musk, Kashkha 2, Menthe Fraîche
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Sugestão mais próxima / similares:** Sous Les Palmes, Queens Avenue, Red 红莲寺•大红袍
+**Perfil oposto:** Angham, Khamrah Qahwa
 *Fontes: fragrantica*
 
 ## Lubna
@@ -1649,7 +1650,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 53 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0377/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** J'adore, Black, Gray
+**Sugestão mais próxima / similares:** J'adore, Sexxy Shoo Black Stiletto, Coach the Fragrance
 *Fontes: fragrantica*
 
 ## Lumiere
@@ -1659,7 +1660,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Sândalo (20), Baunilha
 **Acordes:** floral branco (100), floral (87), cítrico (68), frutado (60), tropical (54), doce (46), tuberosa (41), amadeirado (22)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Aqua Allegoria Florabloom, Daisy Ever So Fresh, Paraty Women
+**Sugestão mais próxima / similares:** Suddenly Madame Glamour, Bali DPS, Mango Tropical
 *Fontes: fragrantica*
 
 ## Luzane
@@ -1669,8 +1670,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 158 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6203/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** J'adore, Surf, Decosta Essence Sport
-**Perfil oposto:** Funoon Beauty, Valentino Donna Born in Roma Intense
+**Sugestão mais próxima / similares:** J'adore, 18 Sensual, O Oui!
+**Perfil oposto:** Hawas Pink for Her, Shaghaf Pour Femme
 *Fontes: fragrantica*
 
 ## Manarah
@@ -1688,8 +1689,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 1 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Eilish No. 2, Lord, Bent Al Ezz Hana
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Eilish No. 2, Lord, Comedìa Delle Dune Di Sabbia
+**Perfil oposto:** Club de Nuit Precieux IV, Craze Bleu
 *Fontes: fragrantica*
 
 ## Maram
@@ -1701,7 +1702,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1818/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Soir de Lune, The Library Collection Opus I, Mélodie de l'Amour
+**Sugestão mais próxima / similares:** Paradis Lointains, Amoureuse, Nasaj
 *Fontes: fragrantica*
 
 ## Marc
@@ -1717,8 +1718,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Caramelo, Baunilha, Almíscar
 **Acordes:** floral branco (100), almiscarado (25), fresco (22), floral (22), especiado fresco (12), verde (10), animalico (8), ensaboado (5)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Zephyr, Artistic Perfumery PM-02, Rouge 5
-**Perfil oposto:** Shalki Yellow, Anamaria Prodan
+**Sugestão mais próxima / similares:** 8 марта, Zephyr, Happy New Year
+**Perfil oposto:** Flower of Immortality, Angel Muse
 *Fontes: fragrantica*
 
 ## Marta
@@ -1726,6 +1727,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia
+**Sugestão mais próxima / similares:** Coach the Fragrance
 *Fontes: fragrantica*
 
 ## Maysoon
@@ -1742,8 +1744,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Flower by Kenzo, Raffaello, Lullaby
-**Perfil oposto:** Khashab Al Oud, Patchouli
+**Sugestão mais próxima / similares:** Flower by Kenzo, Raffaello, Rose D'Amalfi
+**Perfil oposto:** Art Du’ Parfum Abstracto, Italiano Nero
 *Fontes: fragrantica*
 
 ## Midnight
@@ -1755,7 +1757,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 123 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0407/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Diamond, Qafila Choco Latte, L'Extase
+**Sugestão mais próxima / similares:** Midnight Fantasy, Dark Kiss, Night Illusion
 *Fontes: fragrantica*
 
 ## Midnight Desire
@@ -1766,8 +1768,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** amadeirado (100), aromático (79), cítrico (74), floral branco (71), rosa (55), fresco (54), especiado fresco (43), atalcado (41)
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Qisar, Ashwaq, Bergamask
-**Perfil oposto:** Aura, Nile Whispers
+**Sugestão mais próxima / similares:** Energy, Xtra Red Women, Union
+**Perfil oposto:** Fakhar Rose, Yara Tous
 *Fontes: fragrantica*
 
 ## Midnight Oud
@@ -1789,7 +1791,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3571/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Million Gold For Her, Libre Vanille Couture, Queen of the Night
+**Sugestão mais próxima / similares:** Million Gold For Her, Okinawa, Crystal Violet Musk
 *Fontes: fragrantica*
 
 ## Mira
@@ -1801,7 +1803,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 78 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.6026/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Coco Mademoiselle, Tag Her Donna Colorata, Adore Pour Femme
+**Sugestão mais próxima / similares:** Coco Mademoiselle, Agua de Loewe Ella, Miss Dior Cherie
 *Fontes: fragrantica*
 
 ## Miss Rose Concentrated Perfume Oil
@@ -1811,8 +1813,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Sândalo, Patchouli, Notas Amadeiradas
 **Acordes:** âmbar (100), rosa (67), amadeirado (47), especiado quente (43), atalcado (38), almiscarado (33), animalico (25), floral (20)
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Musk Rose Concentrated Perfume Oil, Mukhallat Dahn Al Oudh Al Muattaq Silver Jubilee, Gold Man
-**Perfil oposto:** Vogue Night, Cerise
+**Sugestão mais próxima / similares:** Musk Rose Concentrated Perfume Oil, Gold Man, DCCLIII Per La Donna
+**Perfil oposto:** Al Mukhtalif Women, Vogue Night
 *Fontes: fragrantica*
 
 ## Mister
@@ -1820,6 +1822,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 73 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9863/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia
+**Sugestão mais próxima / similares:** Cheap & Chic I Love Love, Versace Man Eau Fraiche, Cedre Atlas
 *Fontes: fragrantica*
 
 ## Mokhalat Adany
@@ -1827,7 +1830,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Paris
+**Sugestão mais próxima / similares:** Aoud Purple Rose, 1889 Moulin Rouge, Paris
 *Fontes: fragrantica*
 
 ## Mokhalat Al Oud
@@ -1837,7 +1840,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 18 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7778/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Mokhalat Al Rehab
@@ -1847,8 +1850,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 80 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.2625/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Bakhour, Noora, Oud Al Layl
-**Perfil oposto:** ODYSSEY BA HA MAS, Khumar Pistache
+**Sugestão mais próxima / similares:** Bakhour, Aoud Velvet, Black Intensitive Aoud
+**Perfil oposto:** White Diamond, Bright Peach
 *Fontes: fragrantica*
 
 ## Mokhalat Dubai
@@ -1858,7 +1861,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 53 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.717/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Musk Makkah, Lure for Him, Lord
+**Sugestão mais próxima / similares:** Baghdad, Musk Makkah, Lure for Him
 *Fontes: fragrantica*
 
 ## Mokhalat Hawa
@@ -1867,7 +1870,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** especiado quente (100), floral (71), âmbar (53), rosa (39), almiscarado (18), cítrico (2)
 **Desempenho (comunidade, 0 votos):** fixação muito longa · projecção enorme
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Al Rehab Tower, Sahar, Walhan Alaik Arabs
+**Sugestão mais próxima / similares:** Al Rehab Tower, Chat Noir, December 2nd
 *Fontes: fragrantica*
 
 ## Moroccan Rose
@@ -1877,7 +1880,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 320 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.025/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Incanto Charms, Musk Mutasallik, Asalat Al Ward
+**Sugestão mais próxima / similares:** Chloé Roses de Chloé, Incanto Charms, Rose Anonyme
 *Fontes: fragrantica*
 
 ## Mubakhar
@@ -1887,8 +1890,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3529/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Aroosah, Sultana, VIP Black
-**Perfil oposto:** Yashita, DUHA
+**Sugestão mais próxima / similares:** Aroosah, Royal Rose, Sirene
+**Perfil oposto:** Ô de l'Orangerie, BLACK ROUGE
 *Fontes: fragrantica*
 
 ## Muheeb
@@ -1899,8 +1902,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** aromático (100), cítrico (88), amadeirado (76), atalcado (74), especiado fresco (70), herbal (65), floral (63), verde (61)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** ALSAFEER, Beautiful, Eau de Campagne
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Cosecha Catalana, Pandora #13, Slate Blue
+**Perfil oposto:** 9PM, Elixir
 *Fontes: fragrantica*
 
 ## Mukhallat Al Wazeer
@@ -1908,6 +1911,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3077/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
+**Sugestão mais próxima / similares:** SOIREE
 *Fontes: fragrantica*
 
 ## Musk Al Aroosah
@@ -1917,8 +1921,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 71 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1549/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Musk Abiyad, Pure Musk, Vanilla Musk
-**Perfil oposto:** Star Magnolia, White Jasmine & Mint
+**Sugestão mais próxima / similares:** Musk Abiyad, Imperial Desire, Kunooz
+**Perfil oposto:** Hope Women, Omnia Coral
 *Fontes: fragrantica*
 
 ## Musk Al Ghazal
@@ -1930,7 +1934,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 41 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.3415/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Gentlewoman, Muheeb, Memoire d'une Odeur
+**Sugestão mais próxima / similares:** Muscs Koublai Khan, Original Musk, Musk de Roy
 *Fontes: fragrantica*
 
 ## Musk Al Sheikh
@@ -1940,8 +1944,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9231/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Roses Vanille, Lovely, Distance
-**Perfil oposto:** Nicocello, Patchouli
+**Sugestão mais próxima / similares:** Sweet Dreams, Roses Vanille, Egyptian Musk
+**Perfil oposto:** Art Du’ Parfum Abstracto, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Musk Makkah
@@ -1961,8 +1965,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Sândalo, Patchouli, Notas Amadeiradas
 **Acordes:** amadeirado (100), rosa (83), âmbar (83), especiado quente (71), atalcado (63), almiscarado (42), floral (25), animalico (23)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Miss Rose Concentrated Perfume Oil, Mukhallat Dahn Al Oudh Al Muattaq Silver Jubilee, Gold Man
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Miss Rose Concentrated Perfume Oil, Gold Man, DCCLIII Per La Donna
+**Perfil oposto:** Pure White Cologne, Spectrum
 *Fontes: fragrantica*
 
 ## Musk al Madinah
@@ -1972,7 +1976,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 182 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9176/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Shatha Al Oudh, Sandal Perfume Oil, Rahaf
+**Sugestão mais próxima / similares:** Intense Oud, Roses Elixir, Shatha Al Oudh
 *Fontes: fragrantica*
 
 ## Mutheer
@@ -1984,7 +1988,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Althaïr, Liquid Brun, Monarque
+**Sugestão mais próxima / similares:** Althaïr, Liquid Brun, Habibi King
 *Fontes: fragrantica*
 
 ## My Dear
@@ -1994,8 +1998,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Bakhour, Jewel, Andira
-**Perfil oposto:** Artistic Perfumery GIS-02, Deserve Women
+**Sugestão mais próxima / similares:** Salsabeel, I ♥ Vanilla, Nightglamour
+**Perfil oposto:** Femme Sport, Artistic Perfumery GIS-02
 *Fontes: fragrantica*
 
 ## My Secret
@@ -2018,7 +2022,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Absolu Aventus, Emporio Armani Stronger With You Absolutely, Tysir
+**Sugestão mais próxima / similares:** Absolu Aventus 2023, Absolu Aventus, Emporio Armani Stronger With You Absolutely
 *Fontes: fragrantica*
 
 ## Nadine
@@ -2028,7 +2032,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 120 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8583/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Shadha, Warda, Sultana
+**Sugestão mais próxima / similares:** Shadha, Cabotine, Warda
 *Fontes: fragrantica*
 
 ## Nafees
@@ -2040,8 +2044,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Pink Jewel, Amber Saffron, Almaqam Oud
-**Perfil oposto:** Star Magnolia, Studio Fiesta
+**Sugestão mais próxima / similares:** Invisible, An Air Of Despair, Femino
+**Perfil oposto:** Hummingbird, Red Roses
 *Fontes: fragrantica*
 
 ## Narjis
@@ -2053,7 +2057,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 70 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8429/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Musk Candy, Rimal, Red Passion
+**Sugestão mais próxima / similares:** Beautiful Magnolia, Mon Paris, Color Feeling Black
 *Fontes: fragrantica*
 
 ## Naseem
@@ -2073,7 +2077,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** mistério defumado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Musk Mubakhar, Boisee, Arabia Khashab
+**Sugestão mais próxima / similares:** Musk Mubakhar, Litania d'Incenso, Comme des Garcons Series 3 Incense: Zagorsk
 *Fontes: fragrantica*
 
 ## Natsumi Pour Femme
@@ -2084,8 +2088,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** floral branco (100), tuberosa (56), rosa (56), almiscarado (56), floral (28), animalico (28), atalcado (19), verde (9)
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Chic, Oath, Rose & Romance
-**Perfil oposto:** Shalki Yellow, Dareen
+**Sugestão mais próxima / similares:** Hanako, Pink Blossom, Scandal Pour Femme Essence De Parfum
+**Perfil oposto:** Coco Noir, Angel
 *Fontes: fragrantica*
 
 ## Nebras
@@ -2095,8 +2099,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 831 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8881/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Zahrat Alkhulood, Connoisseur Man, Y Eau de Toilette
-**Perfil oposto:** Jade, Hyrax
+**Sugestão mais próxima / similares:** Boudoir, Organza, Organza Legere (Eau de Toilette)
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## No. 1
@@ -2108,8 +2112,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** CK One, Buongiorno Al Bacio, Bergamote
-**Perfil oposto:** Expose Unisexe, Amazonas Solstice
+**Sugestão mais próxima / similares:** CK One, Aqua Savon Spa Collection - Yuzu, Yuzu
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## Noble
@@ -2119,8 +2123,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Sândalo, Almíscar
 **Acordes:** cítrico (100), almiscarado (65), amadeirado (55), atalcado (55), aromático (55), lavanda (50), especiado fresco (40), especiado suave (35)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Pride Marine Red Moon, Expose Blanc, Club De Nuit Urban Man Elixir
-**Perfil oposto:** Ilham al Oud, 1 Million
+**Sugestão mais próxima / similares:** Alameda, Asir L’Qalb, Azur
+**Perfil oposto:** Qaed Al Fursan, Elixir
 *Fontes: fragrantica*
 
 ## Noria
@@ -2130,8 +2134,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 41 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.561/5
 **Sensação e ocasiões (leitura editorial):** doçura macia e cremosa — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Noora, Al Shariga, Hypnotic Poison
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Almond Cookie, Noora, Alessandro
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## OUD ROSE
@@ -2143,8 +2147,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 33 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1818/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Black Aoud, Lady Vengeance, Quatre En Rouge
-**Perfil oposto:** Eau Debonaire, Fresh
+**Sugestão mais próxima / similares:** Black Aoud, Rose Gourmand For Her, Rose Oud
+**Perfil oposto:** Jean Lowe Immortal, Lynked Freedom
 *Fontes: fragrantica*
 
 ## Ocean Breeze
@@ -2156,7 +2160,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor clássico e sereno — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Invictus Victory, GENIUS VICTORY, WOMENS MAGIC
+**Sugestão mais próxima / similares:** Invictus Victory, Invictus, Urban Green
 *Fontes: fragrantica*
 
 ## Of Course
@@ -2168,7 +2172,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 65 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7231/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Le Male, Chrome United, Jean Lowe Immortal
+**Sugestão mais próxima / similares:** Le Male, Musc Sauvage, Terra
 *Fontes: fragrantica*
 
 ## Officer
@@ -2178,7 +2182,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Madeira de Cedro, Couro, Ládano
 **Acordes:** especiado fresco (100), amadeirado (90), aromático (82), cítrico (67), especiado quente (38), patchouli (33), couro (33), lavanda (33)
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Azzaro Pour Homme, LIMITLESS EAU DE PARFUM, Riche & Royale
+**Sugestão mais próxima / similares:** Frost Legend, Deep Wood, Wonder Dream
 *Fontes: fragrantica*
 
 ## Officer Concentrated Perfume Oil
@@ -2186,7 +2190,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas:** Cítricos, Lavanda
 **Acordes:** lavanda (100), cítrico (100), especiado fresco (50), fresco (50), aromático (45), herbal (20), floral (10), doce (5)
 **Sensação e ocasiões (leitura editorial):** frescor clássico e sereno — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Hunter Intense, Hatem Ruh Al Mughamarah, Viride
+**Sugestão mais próxima / similares:** Be. Azul, Aqua Imperi, Smells Like Fabuloso
 *Fontes: fragrantica*
 
 ## One Secret
@@ -2198,7 +2202,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 42 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.881/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Secret Man, Diamond, Soleil de Capri :
+**Sugestão mais próxima / similares:** Secret Man, Ideal Style, L'essenziere Estratto 4
 *Fontes: fragrantica*
 
 ## Oriano
@@ -2210,7 +2214,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3 votos):** fixação longa
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Dulzura Vanilla Envie, Jabal Al Lawz, Ode to Dullness
+**Sugestão mais próxima / similares:** L'Instant Magic, So Scandal!, Her Instant Magic
 *Fontes: fragrantica*
 
 ## Orient
@@ -2220,8 +2224,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4375/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Fresh, Sel Marin, Original Wood
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Egoiste Platinum, Bronzeo, L'Eau Rêvée D'Alma
+**Perfil oposto:** Asad, Gentleman
 *Fontes: fragrantica*
 
 ## Original
@@ -2229,6 +2233,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 76 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5789/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para o dia
+**Sugestão mais próxima / similares:** Open, Old Spice Original, Boucheron Pour Homme
 *Fontes: fragrantica*
 
 ## Oud Al Rehab
@@ -2238,8 +2243,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 27 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2593/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Dehn El Oud Shaheen, Oudh al Suifi, Mukhallat
-**Perfil oposto:** Rawaa, Florabellio
+**Sugestão mais próxima / similares:** Dehn El Oud Shaheen, Rouat Al Oud, Bukhoor
+**Perfil oposto:** Fakhar Black, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Oud Al Wazeer
@@ -2249,7 +2254,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Sugestão mais próxima / similares:** Oud Essence
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Oud Fakhir
@@ -2260,7 +2266,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Mukhallat Oudh Siufi
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Oud Mirage
@@ -2270,8 +2276,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Musk Makkah, Diwan, Oudh al Suifi
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Bade'e Al Oud Oud for Glory, Oud Bouquet Eau de Parfum, Cambodi
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Oudy
@@ -2283,8 +2289,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 135 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9852/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Sultan Al Oud, Black Afgano, Champion Black
-**Perfil oposto:** Eternal Meadows, Aseer Al Shawq Silver
+**Sugestão mais próxima / similares:** Sultan Al Oud, Black Afgano, Dark Aoud
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Overdose
@@ -2296,7 +2302,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4583/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kismet Angel, Emir Fire Your Desire, Wameed
+**Sugestão mais próxima / similares:** Khamrah, Angels' Share, Kismet Angel
 *Fontes: fragrantica*
 
 ## Pearls Attar
@@ -2306,8 +2312,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 34 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2941/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Dalal, Jassar, Soft
-**Perfil oposto:** Libre, Miss Dior
+**Sugestão mais próxima / similares:** Dalal, Million, Escada Collection
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Perfume 25
@@ -2317,8 +2323,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.25/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Blue Oud, Oudy
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Pink Breeze
@@ -2330,8 +2335,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 41 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.439/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Good Girl, Kirke, Erba Pura
-**Perfil oposto:** D'light, Asaateer
+**Sugestão mais próxima / similares:** Good Girl, Kirke, I Want Choo
+**Perfil oposto:** Magnifique, AYKA
 *Fontes: fragrantica*
 
 ## Pink Dreams
@@ -2341,8 +2346,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 3.4/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Flowerbomb, Super Scent for Women, Sugar Me Candy Floss
-**Perfil oposto:** Coco Noir, Asaateer
+**Sugestão mais próxima / similares:** Delicious Cotton Candy, Billie, Pink Sugar
+**Perfil oposto:** Memoir Woman, Coco Noir
 *Fontes: fragrantica*
 
 ## Platinum
@@ -2354,7 +2359,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Starry Nights, Hawas for Him, Titanium
+**Sugestão mais próxima / similares:** Egoiste Platinum, L'Homme, Starry Nights
 *Fontes: fragrantica*
 
 ## Pretty Pink
@@ -2366,7 +2371,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7692/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Lovely, Roses Greedy, Momento Lace Woman
+**Sugestão mais próxima / similares:** Gingham Gorgeous, Splendida, Pink Bouquet
 *Fontes: fragrantica*
 
 ## Prince Of Desert
@@ -2374,7 +2379,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 86 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0233/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Shuhrah Pour Homme, La Yuqawam Tobacco Blaze
+**Sugestão mais próxima / similares:** Shuhrah Pour Homme, La Yuqawam Tobacco Blaze, Nur
 *Fontes: fragrantica*
 
 ## Queen of the Night
@@ -2386,7 +2391,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Goddess, Atheer, Rugir
+**Sugestão mais próxima / similares:** Linen Vanilla, Goddess, Lavender, Vanilla, White Flowers
 *Fontes: fragrantica*
 
 ## Rabea Elomer
@@ -2404,8 +2409,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas:** Flowers, Sândalo, Almíscar
 **Acordes:** amadeirado (100), atalcado (100), almiscarado (100), floral (100), especiado quente (40), balsâmico (20), animalico (15), doce (10)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Musk Al Arab, Al Fakhamah, Musk al Madinah
-**Perfil oposto:** Fresh, Green Tea
+**Sugestão mais próxima / similares:** Mariny Summer, Soho Musk, Shillin 6 Perfume
+**Perfil oposto:** Versencia Oro, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Randa
@@ -2415,8 +2420,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 219 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7169/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Rasha, Rehab, Karina Rose
-**Perfil oposto:** Skin Couture, Hawwa Red
+**Sugestão mais próxima / similares:** Rumba, Rumba, Diva
+**Perfil oposto:** Ria, Vogue Night
 *Fontes: fragrantica*
 
 ## Randa Concentrated Perfume Oil
@@ -2426,7 +2431,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Almíscar, Âmbar
 **Acordes:** floral (100), âmbar (100), floral branco (67), rosa (67), almiscarado (33), animalico (28), especiado suave (10), fresco (7)
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Faten White, Supremacy Pink, Luxe Journey
+**Sugestão mais próxima / similares:** Crescent Beach,  GREEN GARDEN ROSE, Citrus Green Apple
 *Fontes: fragrantica*
 
 ## Rasha
@@ -2436,8 +2441,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 680 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8191/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** X for Women, Randa, Rehab
-**Perfil oposto:** Skin Couture, Hawwa Red
+**Sugestão mais próxima / similares:** Gucci Rush, Bruno Banani Woman, X for Women
+**Perfil oposto:** Ria, Vogue Night
 *Fontes: fragrantica*
 
 ## Rasha Concentrated Perfume Oil
@@ -2448,8 +2453,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** âmbar (100), floral branco (67), rosa (67), oud (67), floral (33), especiado quente (28), animalico (23), metálico (17)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Rasha, Randa, Full
-**Perfil oposto:** Skin Couture, Hawwa Red
+**Sugestão mais próxima / similares:** Gucci Rush, Full, Randa
+**Perfil oposto:** Ria, Vogue Night
 *Fontes: fragrantica*
 
 ## Rawan
@@ -2461,7 +2466,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 136 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7941/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Italiano Donna, Delightful, Emporio Armani She
+**Sugestão mais próxima / similares:** Dolce&Gabbana Pour Femme Intense, Italiano Donna, Delightful
 *Fontes: fragrantica*
 
 ## Rawdat Taibah
@@ -2473,7 +2478,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Raffaello, I Will, Posh Omega
+**Sugestão mais próxima / similares:** Eau d'Ombré Leather, No Limit$ Super Fre$h, Conciergerie
 *Fontes: fragrantica*
 
 ## Raw’a
@@ -2485,7 +2490,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Cheirosa 62, Candy Musk, Minya
+**Sugestão mais próxima / similares:** Cheirosa 62, Aubade, Candy Musk
 *Fontes: fragrantica*
 
 ## Red Rose
@@ -2497,8 +2502,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 690 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.913/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Flower by Kenzo, Red Rose Concentrated Perfume Oil, Mubakhar
-**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Flower by Kenzo, Flower by Kenzo Essentielle, Flower by Kenzo Le Parfum
+**Perfil oposto:** Derby Club House Blanche, Victory
 *Fontes: fragrantica*
 
 ## Red Rose Concentrated Perfume Oil
@@ -2508,8 +2513,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Almíscar, Sândalo
 **Acordes:** rosa (100), atalcado (50), baunilha (40), almiscarado (40), âmbar (36), defumado (32), balsâmico (30), amadeirado (24)
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Red Rose, Spicy Amber, Incense Alchemy
-**Perfil oposto:** Warda, Alluring Dawn
+**Sugestão mais próxima / similares:** Red Rose, Muscat Theatre, Royal Rose
+**Perfil oposto:** Olene, Miss Dior
 *Fontes: fragrantica*
 
 ## Red Spot
@@ -2519,7 +2524,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Terre d'Hermès, Virtual, Loaded
+**Sugestão mais próxima / similares:** Terre d'Hermès, Siesta, Brummel
 *Fontes: fragrantica*
 
 ## Reem
@@ -2536,8 +2541,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Herod, Karina Rose, Rasha
-**Perfil oposto:** Gharam, Samia
+**Sugestão mais próxima / similares:** Herod, Black Opium, Randa
+**Perfil oposto:** Hope Women, Ria
 *Fontes: fragrantica*
 
 ## Remal
@@ -2553,7 +2558,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 2.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Ghair 4, Classic, Walhan Alaik Arabs
+**Sugestão mais próxima / similares:** Interlude, Aragem, Glamorous Silk
 *Fontes: fragrantica*
 
 ## Rihanat
@@ -2565,7 +2570,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 41 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.3659/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Fruit, Un Jardin sur le Nil, The Player 2
+**Sugestão mais próxima / similares:** Fruit, Carrot Blossom & Fennel, Un Jardin sur le Nil
 *Fontes: fragrantica*
 
 ## Rio
@@ -2575,7 +2580,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5385/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Sauvage, Club De Nuit Urban Man Elixir, Ventana Pour Homme
+**Sugestão mais próxima / similares:** Sauvage, The Icon, Club De Nuit Urban Man Elixir
 *Fontes: fragrantica*
 
 ## Romani
@@ -2591,8 +2596,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Chrome, Un Jardin sur le Nil, Black O Man
-**Perfil oposto:** 1 Million, La Nuit de L'Homme
+**Sugestão mais próxima / similares:** Chrome, Un Jardin Sur Le Toit, Romance Silver
+**Perfil oposto:** 9PM, Elixir
 *Fontes: fragrantica*
 
 ## Rony
@@ -2615,7 +2620,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 200 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.535/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Red Roses, Moroccan Rose, Supreme Musk
+**Sugestão mais próxima / similares:** Tea Rose, Rose Absolue, Red Roses
 *Fontes: fragrantica*
 
 ## Royal
@@ -2624,8 +2629,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** rosa (100), floral (97), cítrico (5)
 **Desempenho (comunidade, 0 votos):** projecção enorme
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Zahrat Alkhulood, Al Rehab Tower, Mokhalat Hawa
-**Perfil oposto:** Ignite, Funoon Beauty
+**Sugestão mais próxima / similares:** Zahrat Alkhulood
+**Perfil oposto:** Club De Nuit Lionheart Woman, The Pride Of Armaf Pour Femme Rouge
 *Fontes: fragrantica*
 
 ## Royal Men
@@ -2637,7 +2642,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Sui Generis, Legend Night, Genuine Man Giovany Society
+**Sugestão mais próxima / similares:** Hayaati Al Maleky, Valentino Uomo Born In Roma Coral Fantasy, Jasoor
 *Fontes: fragrantica*
 
 ## Saaq Al Oud
@@ -2649,7 +2654,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Club De Nuit Man Perfume Oil, Tangier, Overture Woman
+**Sugestão mais próxima / similares:** Hibiscus Mahajád, Magic Of Hibiscus, Hibiscus
 *Fontes: fragrantica*
 
 ## Saat Safa
@@ -2659,8 +2664,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 428 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9252/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Sondos, Attar Mubakhar, Evoke
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Sondos, Genny, Oud Ispahan
+**Perfil oposto:** Club de Nuit Precieux IV, Craze Bleu
 *Fontes: fragrantica*
 
 ## Sabaya
@@ -2670,8 +2675,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 536 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9328/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Elie Saab Le Parfum Eau de Toilette, Hareem Al Sultan, Bahrain Pearl
-**Perfil oposto:** Funoon Beauty, Valentino Donna Born in Roma Intense
+**Sugestão mais próxima / similares:** Mahasin Crystal, Just Pink, Elie Saab Le Parfum Eau de Toilette
+**Perfil oposto:** Hawas Pink for Her, Shaghaf Pour Femme
 *Fontes: fragrantica*
 
 ## Sagaya
@@ -2689,8 +2694,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Kalemat, Fakher Elnesa, Ebdaa Al Rehab
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** 24 Gold, Raghba, Kalemat
+**Perfil oposto:** Red Ruby, Desirable Addiction
 *Fontes: fragrantica*
 
 ## Sandal
@@ -2700,7 +2705,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 22 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8182/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Sandal Rose, Yes for Men, Musk al Madinah
+**Sugestão mais próxima / similares:** Pure Oil of Sandalwood, Oriental Sweets (Vostochnye Sladosti), Oud Assam
 *Fontes: fragrantica*
 
 ## Sandal Rose
@@ -2710,7 +2715,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 41 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0732/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Sandal Rose, Santal Sohar, Sandalwood Flowers
+**Sugestão mais próxima / similares:** Cabotine Moon Flower, Oudi, Bashert
 *Fontes: fragrantica*
 
 ## Sandra
@@ -2721,7 +2726,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Avaliação da comunidade:** 3.9218/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Fantasy, Fantastic, Cassiopea
-**Perfil oposto:** Al Andalus, Cinderella
+**Perfil oposto:** Al Andalus, Femme Sport
 *Fontes: fragrantica*
 
 ## Sara
@@ -2733,7 +2738,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.2/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Good Girl Blush, Genius Blush, Lush Noir
+**Sugestão mais próxima / similares:** Good Girl Blush, Good Girl Blush Bowtastic Edition, Genius Blush
 *Fontes: fragrantica*
 
 ## Saraya
@@ -2743,8 +2748,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 1 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** AL MAHA SILVER CPO, Suède et Safran, Jaathbia Collection Mukhallat
-**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Tawakkul Royal Perfume Oil, Ruby Saffron, Montana Collection Edition 4
+**Perfil oposto:** Derby Club House Blanche, Como Moiselle
 *Fontes: fragrantica*
 
 ## Scent of Desire
@@ -2755,7 +2760,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** floral branco (100), cítrico (97), atalcado (38), amadeirado (34), doce (34), floral (23), especiado fresco (20), floral amarelo (18)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Dancing in Snowfall, Marfa, Charisma Pour Femme
+**Sugestão mais próxima / similares:** Gucci Rush, Yellow Sunflower, Charisma Pour Femme
 *Fontes: fragrantica*
 
 ## Secret Lady
@@ -2765,8 +2770,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 160 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8875/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Le Femme, Sandra, This is Her!
-**Perfil oposto:** MEMORIES POUR FEMME, Al Andalus
+**Sugestão mais próxima / similares:** Le Femme, Cherry in the Air, Hasna
+**Perfil oposto:** MEMORIES POUR FEMME, Riwayat El Misk
 *Fontes: fragrantica*
 
 ## Secret Man
@@ -2776,7 +2781,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 203 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8867/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** One Secret, Tommy Girl, Secret Man Concentrated Perfume Oil
+**Sugestão mais próxima / similares:** One Secret, Mar Eterna Extrait De Parfum, Acqua
 *Fontes: fragrantica*
 
 ## Secret Man Concentrated Perfume Oil
@@ -2786,7 +2791,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Cítricos
 **Acordes:** amadeirado (100), especiado quente (55), cítrico (53), rosa (50), verde (50), atalcado (25), fresco (25), floral (15)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Secret Man, Silver, CK One
+**Sugestão mais próxima / similares:** Secret Man, Suha, Aux Fleurs De Safran
 *Fontes: fragrantica*
 
 ## Shadha
@@ -2796,8 +2801,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 262 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7481/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Nadine, Manarah, Zahrat Alkhulood
-**Perfil oposto:** MANAAL, Luscious
+**Sugestão mais próxima / similares:** Cabotine, Nadine, Tendre Poison
+**Perfil oposto:** The Pride Of Armaf Pour Femme Rouge, Memoir Woman
 *Fontes: fragrantica*
 
 ## Shaharazad
@@ -2807,7 +2812,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Sândalo (50), Baunilha (50), Âmbar (50)
 **Acordes:** floral branco (100), cítrico (38), doce (30), amadeirado (25), baunilha (25), frutado (25), âmbar (25), atalcado (24)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Portia, La Fede White Forest Strawberry, Parisian in Love
+**Sugestão mais próxima / similares:** Burberry Her Elixir de Parfum, Portia, Scirocco
 *Fontes: fragrantica*
 
 ## Shaheen
@@ -2819,7 +2824,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Amaris, Marhaba Million, Mr. Edge
+**Sugestão mais próxima / similares:** Bois Impérial, Amaris, Musk Abu Dhabi
 *Fontes: fragrantica*
 
 ## Shaheen Oud
@@ -2831,8 +2836,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Azzure Oud, Hurriya, Oud Glorious
-**Perfil oposto:** Lelas Chilly Chill, Turath Malaki
+**Sugestão mais próxima / similares:** Oud Maracujá, Oud, Art Of Nature I
+**Perfil oposto:** Fakhar Black, Beau Acute
 *Fontes: fragrantica*
 
 ## Shaikhah
@@ -2842,7 +2847,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 279 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8459/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Sultana, Tiff Tiff, Oud Noir Intense Parfum
+**Sugestão mais próxima / similares:** Burj, Maze, Sultana
 *Fontes: fragrantica*
 
 ## Shajarat Al Oud
@@ -2852,7 +2857,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Sugestão mais próxima / similares:** Hajar
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Shams Al Rehab
@@ -2862,8 +2868,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Fakher Elnesa, Ebdaa Al Rehab, Taj Al Rehab
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Dream, Ebdaa Al Rehab, Fakher Elnesa
+**Perfil oposto:** Red Ruby, Desirable Addiction
 *Fontes: fragrantica*
 
 ## Shumoukh
@@ -2881,7 +2887,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Avaliação da comunidade:** 3.8595/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Silver Mountain Water, Al Wisam Day, Derby Club House Blanche
-**Perfil oposto:** Amazonas Solstice, Oud Madness
+**Perfil oposto:** Khamrah Qahwa, Amber & Leather
 *Fontes: fragrantica*
 
 ## Silver Concentrated Perfume Oil
@@ -2891,8 +2897,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Sândalo, Madeira de Cedro, Âmbar, Almíscar
 **Acordes:** amadeirado (100), cítrico (85), floral (71), atalcado (65), frutado (60), floral branco (42), rosa (42), almiscarado (42)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Haybah, Aretha, Cotton Candy
-**Perfil oposto:** Ateeq, Pure Power
+**Sugestão mais próxima / similares:** Haybah, Musk Rose, Liebe
+**Perfil oposto:** Club De Nuit Lionheart Man, Glacier Pour Homme
 *Fontes: fragrantica*
 
 ## Silver Star
@@ -2916,7 +2922,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Dolce
+**Sugestão mais próxima / similares:** Dolce, Baby Touch
 *Fontes: fragrantica*
 
 ## Sofana
@@ -2933,7 +2939,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3165 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9637/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Acqua e Zucchero, Shams Al Emarat, Pearls Attar
+**Sugestão mais próxima / similares:** Pink Sugar, Acqua e Zucchero, Lira
 *Fontes: fragrantica*
 
 ## Soft Concentrated Perfume Oil
@@ -2944,7 +2950,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** aromático (100), floral branco (91), verde (85), especiado fresco (61), âmbar (61), especiado quente (42), balsâmico (42), atalcado (33)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Soft, Platinum, Oudh Al Misk
+**Sugestão mais próxima / similares:** Soft, Femme Chic, Royall Yacht
 *Fontes: fragrantica*
 
 ## Sondos
@@ -2966,7 +2972,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.2/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Hugo, Hawwa, MILENA
+**Sugestão mais próxima / similares:** Individual Blue for Him, Prince d'Or, Mon Roi
 *Fontes: fragrantica*
 
 ## Spanish Vanilla
@@ -2978,8 +2984,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 37 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5946/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Spanish Vanilla Concentrated Perfume Oil, Caramel Rush, Matcha Latte
-**Perfil oposto:** Nicocello, Turath Malaki
+**Sugestão mais próxima / similares:** Spanish Vanilla Concentrated Perfume Oil, Vanille Extreme Eau de Toilette, Indulge Me
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Spanish Vanilla Concentrated Perfume Oil
@@ -2991,8 +2997,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 80 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.375/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Spanish Vanilla, Cup Cake, Caramel Rush
-**Perfil oposto:** Nicocello, Turath Malaki
+**Sugestão mais próxima / similares:** Spanish Vanilla, Cup Cake, Vanilla
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Sponsor
@@ -3004,7 +3010,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 2.4/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Explorer Ultra Blue, Sel Marin, Khumar Gio Elixir
+**Sugestão mais próxima / similares:** El Paso, Explorer Ultra Blue, Greek Keys Absolue Miniature
 *Fontes: fragrantica*
 
 ## Sport
@@ -3012,6 +3018,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5455/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
+**Sugestão mais próxima / similares:** Vibrant Leather Cologne, Reminiscent 2022, Dior Homme Cologne 2022
 *Fontes: fragrantica*
 
 ## Spring Rose
@@ -3024,7 +3031,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** all of me intense, La Belle, Pear Inc.
-**Perfil oposto:** Shalki Yellow, Mera Gold
+**Perfil oposto:** Angel, Angel Muse
 *Fontes: fragrantica*
 
 ## Sulatan
@@ -3032,6 +3039,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
+**Sugestão mais próxima / similares:** Concrete, The Hedonist
 *Fontes: fragrantica*
 
 ## Sultan
@@ -3041,7 +3049,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 718 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0933/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Platinum, Opus 1870, Factory Edition: Warm Leather
+**Sugestão mais próxima / similares:** Chic Shaik No 70, Platinum, Old Spice Whitewater
 *Fontes: fragrantica*
 
 ## Sultan Al Oud
@@ -3051,8 +3059,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 557 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0898/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Black Afgano, Oudy, Classic
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Black Afgano, Ameer Al Oudh, Stercus
+**Perfil oposto:** Ana Abiyedh, Yara
 *Fontes: fragrantica*
 
 ## Sultana
@@ -3062,8 +3070,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 62 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0968/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Shaikhah, Mubakhar, Nadine
-**Perfil oposto:** Vogue Night, My Glamour
+**Sugestão mais próxima / similares:** Scherzo, Arthes Essential Rose Damascus, Shaikhah
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Super Scent for Men
@@ -3073,8 +3081,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Virtual, Orient, Florida
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Zion, Orient, Always Sunny
+**Perfil oposto:** Asad, Gentleman
 *Fontes: fragrantica*
 
 ## Super Scent for Women
@@ -3083,8 +3091,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** almiscarado (100), frutado (100), floral (100), doce (60), atalcado (50), animalico (15), ácido (5)
 **Desempenho (comunidade, 0 votos):** fixação moderada · projecção forte
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Chichi Crazy Girl, Whisper, Badr
-**Perfil oposto:** Coco Noir, Asaateer
+**Sugestão mais próxima / similares:** Nawty, Spirit VIP for Women, Attar Jamid Kausar
+**Perfil oposto:** Coco Noir, L'Interdit Intense
 *Fontes: fragrantica*
 
 ## Superman
@@ -3094,7 +3102,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 345 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9043/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Santal, White Oud, Nomad
+**Sugestão mais próxima / similares:** Jacomo de Jacomo, Montana Black Edition, Virgin Island Bay Rum
 *Fontes: fragrantica*
 
 ## Susan
@@ -3104,7 +3112,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 433 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9723/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Blue Lady, Sandra, Nomad
+**Sugestão mais próxima / similares:** Amarige, Elysees, Blue Lady
 *Fontes: fragrantica*
 
 ## Sweet Oud
@@ -3114,8 +3122,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4545/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kalemat, Kalemat Black
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Sugestão mais próxima / similares:** Sugar Lychee, Kalemat, Kalemat Black
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Tahani
@@ -3123,7 +3131,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Coco Mademoiselle
+**Sugestão mais próxima / similares:** Coco Mademoiselle, Portrait of a Lady, Aoud Purple Rose
 *Fontes: fragrantica*
 
 ## Taif
@@ -3133,7 +3141,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 69 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.5652/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Al Ward Al Taifi, Taif Roses, Red Rose
+**Sugestão mais próxima / similares:** Rosa, Al Ward Al Taifi, Taif Roses
 *Fontes: fragrantica*
 
 ## Taj Al Ameer
@@ -3143,7 +3151,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Âmbar, Almíscar, Baunilha, Musgo de Carvalho, Patchouli
 **Acordes:** rosa (100), especiado fresco (93), aldeídico (70), âmbar (67), aromático (63), especiado quente (62), fresco (40), terroso (40)
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Ameer, Orchestra Tempo Tune, Fen Al Arab
+**Sugestão mais próxima / similares:** Taif Aoud, Skybound Towers, Rosarium
 *Fontes: fragrantica*
 
 ## Taj Al Rehab
@@ -3152,8 +3160,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** amadeirado (100), especiado quente (100), floral (100), âmbar (90), almiscarado (30)
 **Desempenho (comunidade, 0 votos):** projecção moderada
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Fakher Elnesa, Ebdaa Al Rehab, Sagaya Allail
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Ebdaa Al Rehab, Fakher Elnesa, Remax
+**Perfil oposto:** Red Ruby, Desirable Addiction
 *Fontes: fragrantica*
 
 ## Taj Al Wazeer
@@ -3172,7 +3180,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 29 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8966/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Iconic, Shaghaf Oud Ahmar, Vicolo Fiori
+**Sugestão mais próxima / similares:** Island Kiss, Avon Luck for Her, Charlie White
 *Fontes: fragrantica*
 
 ## Tender
@@ -3200,7 +3208,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Baunilha
 **Acordes:** especiado quente (100), baunilha (100), tabaco (100), doce (70), aromático (50), atalcado (30), uísque (20), especiado suave (15)
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Charuto Tobacco Vanille, Proud of You Tobacco, Spicebomb Extreme
+**Sugestão mais próxima / similares:** Tabac Soleil, Dancing With A Stranger, Atar
 *Fontes: fragrantica*
 
 ## Tooty Musk
@@ -3212,8 +3220,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 501 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5489/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Nadeen, Harmony, Dallah Arabica
-**Perfil oposto:** Mera Gold, Avenue Blanc
+**Sugestão mais próxima / similares:** Flamenco, Body Fantasies Signature Raspberry, Mayar
+**Perfil oposto:** Hope Women, Miss Dior
 *Fontes: fragrantica*
 
 ## Tower
@@ -3243,7 +3251,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Santal 33, Explorer Platinum, Versus Ocean Bleu
+**Sugestão mais próxima / similares:** Santal 33, Explorer Platinum, Double Infinity
 *Fontes: fragrantica*
 
 ## Tulip
@@ -3255,8 +3263,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 58 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4828/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** La Tulipe, Menthe Fraîche, Viking
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Sugestão mais próxima / similares:** La Tulipe, High Line, Tulip Silk
+**Perfil oposto:** Khamrah Qahwa, Amber & Leather
 *Fontes: fragrantica*
 
 ## Tuscany
@@ -3268,7 +3276,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para a noite
-**Sugestão mais próxima / similares:** Y Eau de Toilette, White Oud, White Horse
+**Sugestão mais próxima / similares:** Y Eau Fraiche, Y Eau de Toilette, Y Le Parfum
 *Fontes: fragrantica*
 
 ## U2
@@ -3280,7 +3288,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8636/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Kingdom, Quercia, Grey Vetiver
+**Sugestão mais próxima / similares:** Duc de Vervins L'Extreme, Duc de Vervins, Lomani pour Homme
 *Fontes: fragrantica*
 
 ## VALOR BLUE
@@ -3292,7 +3300,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para a noite
-**Sugestão mais próxima / similares:** Percival, Bal d'Afrique, Libre Le Parfum
+**Sugestão mais próxima / similares:** Nightflight, Percival, Bal d'Afrique
 *Fontes: fragrantica*
 
 ## VALOR OUD
@@ -3304,7 +3312,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud for Greatness, Taaj Al Oud, Oud Al Saqr Peregrine
+**Sugestão mais próxima / similares:** Oud for Greatness, Saat Safa, Original Oud Noir
 *Fontes: fragrantica*
 
 ## VIP Black
@@ -3314,8 +3322,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Almíscar, Sândalo
 **Acordes:** amadeirado (100), rosa (91), atalcado (91), oud (91), almiscarado (91), âmbar (82), especiado quente (73), defumado (73)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Boutique Oud, Mubakhar, Shahrezad
-**Perfil oposto:** Infinite Pour Homme, Allure Homme Sport
+**Sugestão mais próxima / similares:** Desir d'Orient, Kannauj, Deep Inside
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## VIP Blend Amber
@@ -3325,8 +3333,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Patchouli, Fava Tonka, Madeira de Âmbar
 **Acordes:** defumado (100), âmbar (85), amadeirado (81), balsâmico (81), especiado quente (77), patchouli (38), baunilha (27), terroso (15)
 **Sensação e ocasiões (leitura editorial):** mistério defumado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Material, Al Bashiq, Bavaria The Gemstone Aryv
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Favourite, Patchouli Absolute, Petits Papiers
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## VIP Blend Oud
@@ -3336,8 +3344,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Âmbar, Baunilha, Fava Tonka, Musgo
 **Acordes:** âmbar (100), rosa (80), doce (48), especiado quente (42), musgoso (40), terroso (32), floral (24), metálico (20)
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Evoke, Saat Safa, Arabians Tonka
-**Perfil oposto:** Cotton Candy Musk, Absolute Chill
+**Sugestão mais próxima / similares:** Vesper, Bouquet of Crimson Cherries, Evoke
+**Perfil oposto:** Club de Nuit Milestone, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Vanilla Coffee
@@ -3347,7 +3355,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Mel, Fava Tonka, Tabaco
 **Acordes:** âmbar (100), tabaco (86), doce (69), baunilha (50), especiado quente (49), mel (29), verde (29), aromático (29)
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** French Coffee, Le Male Elixir, Mystic Elixir
+**Sugestão mais próxima / similares:** French Coffee, Autograph Silver, Muhaarib
 *Fontes: fragrantica*
 
 ## Vanilla Musk
@@ -3357,8 +3365,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 91 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7802/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Pink Coral, Musk Al Aroosah, Batool
-**Perfil oposto:** Nicocello, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Pink Coral, Miranda, Eclaire
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Velvet Musk
@@ -3369,7 +3377,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** atalcado (100), frutado (89), amadeirado (76), doce (65), aromático (62), floral (57), floral branco (54), baunilha (54)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Sumu Woman, Manifesto, Acqua di Nabeel
+**Sugestão mais próxima / similares:** Aramis, Gold Intense, Sumu Woman
 *Fontes: fragrantica*
 
 ## Velvet Vanilla
@@ -3381,7 +3389,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Wonderstruck, Valaya, Aira
+**Sugestão mais próxima / similares:** Wonderstruck, Midnight Shimmer, Silky Woods
 *Fontes: fragrantica*
 
 ## Victory
@@ -3391,8 +3399,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.3077/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Lovely, White Musk, Vanilla Musk
-**Perfil oposto:** Vie Sol, Jacques Yves Imaginari
+**Sugestão mais próxima / similares:** Black Musk, Украина - Ukraine, Украина одеколон - Ukraine Eau de Cologne
+**Perfil oposto:** Qaed Al Fursan, Bois Nuit
 *Fontes: fragrantica*
 
 ## WOMENS MAGIC
@@ -3404,7 +3412,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Libre Le Parfum, Ocean Breeze, Liquid Brun Limited Edition
+**Sugestão mais próxima / similares:** Libre Le Parfum, Ce La Vi, Splendore
 *Fontes: fragrantica*
 
 ## Waqar
@@ -3416,7 +3424,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Armani Code Parfum, Celestia Hazel, Aariz Intense
+**Sugestão mais próxima / similares:** Armani Code Parfum, Gentleman Society Eau de Parfum Ambrée, Bois Bohème
 *Fontes: fragrantica*
 
 ## White Full Concentrated Perfume Oil
@@ -3426,7 +3434,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Ylang-Ylang
 **Acordes:** floral branco (100), floral amarelo (25), floral (17), doce (12), amadeirado (10), especiado suave (9), animalico (9), fresco (7)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Full, Ishq, Tuberóza
+**Sugestão mais próxima / similares:** Full, Jasmin Full, Parfum 80
 *Fontes: fragrantica*
 
 ## White Horse
@@ -3438,7 +3446,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 91 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9231/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Intro Joyness Oud, Wulong Cha, Happiness Oud
+**Sugestão mais próxima / similares:** Reem Acra Eau de Parfum, Avon Luck for Her, Pure Grace
 *Fontes: fragrantica*
 
 ## White Musk
@@ -3448,8 +3456,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 597 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8777/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Musc Invisible, Lovely, Vanilla Musk
-**Perfil oposto:** Nicocello, Patchouli
+**Sugestão mais próxima / similares:** Body Fantasies Signature Fresh White Musk, Musc Blanc, Moschus Wild Love
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## White Oud
@@ -3459,8 +3467,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 11 votos):** fixação muito longa · projecção moderada
 **Avaliação da comunidade:** 3.8182/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Santal, Arooq Al Oud, Superman
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** White Oud, White Oudh, Santal
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Wigdan
@@ -3471,7 +3479,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Avaliação da comunidade:** 4.0182/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Balkis, Euphoria, Classique
-**Perfil oposto:** Kayaan Classic, Passion Nova
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Windy
@@ -3481,8 +3489,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 67 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Zidan, Crystal, Secret Man
-**Perfil oposto:** His Highness Victory, Arabia Heroes
+**Sugestão mais próxima / similares:** Life Essence, Zidan, Envy
+**Perfil oposto:** Qaed Al Fursan, Club De Nuit Lionheart Man
 *Fontes: fragrantica*
 
 ## Yes for Men
@@ -3494,7 +3502,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** A*Men, Lyric Woman, Zahee
+**Sugestão mais próxima / similares:** A*Men, Intoxicated, Euro
 *Fontes: fragrantica*
 
 ## Zahrat Alarjuwan
@@ -3505,7 +3513,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Acordes:** cítrico (100), especiado fresco (59), aromático (48), amadeirado (44), fresco (21), frutado (20), doce (10), atalcado (9)
 **Desempenho (comunidade, 0 votos):** fixação longa · projecção forte
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Club de Nuit Woman, Charisma Pour Femme, Wulong Cha
+**Sugestão mais próxima / similares:** Club de Nuit Woman, Blue Laverne Sport, Kaikoken
 *Fontes: fragrantica*
 
 ## Zahrat Alkhulood
@@ -3515,8 +3523,8 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Notas de fundo:** Sândalo (25), Patchouli (25), Baunilha (25), Madeira de Cedro
 **Acordes:** cítrico (100), floral branco (49), rosa (49), fresco (34), aromático (24), floral (17), aldeídico (7), animalico (2)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Calèche, Grecia Rosa Extrait, Nebras
-**Perfil oposto:** MANAAL, Luscious
+**Sugestão mais próxima / similares:** Magenta Divine, Immaculate, Purpleshine
+**Perfil oposto:** Flower of Immortality, Burberry Her
 *Fontes: fragrantica*
 
 ## Zahrat Hawai
@@ -3526,7 +3534,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 623 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8652/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Cerise, Zahrat Hawaii EDP, Banana Bliss
+**Sugestão mais próxima / similares:** Cerise, Escada Rockin' Rio 2011, Selena Gomez Eau de Parfum
 *Fontes: fragrantica*
 
 ## Zahrat Hawaii EDP
@@ -3538,7 +3546,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 7 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Zahrat Hawai, Le Beau Le Parfum, DXB Jumeirah
+**Sugestão mais próxima / similares:** Touch Of Paradise, Sin, Gratia Aestiva
 *Fontes: fragrantica*
 
 ## Zenzbar
@@ -3550,7 +3558,7 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 2 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Yellow Diamond, Soft, Lovely
+**Sugestão mais próxima / similares:** Yellow Diamond, Blanc, Lovely
 *Fontes: fragrantica*
 
 ## Zidan
@@ -3560,5 +3568,5 @@ Al Rehab é marca saudita popular por perfumes acessíveis. Choco Musk é body s
 **Desempenho (comunidade, 173 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9595/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Windy, Classique, Inspiration
+**Sugestão mais próxima / similares:** Life Essence, Windy, Apparition Homme Intense
 *Fontes: fragrantica*

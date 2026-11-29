@@ -19,7 +19,7 @@ Rave é marca árabe emergente. Valhalla (collab com Aldo Ragnar) é dupe aclama
 **Desempenho (comunidade, 5 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Soleil Blanc, Cinder, The One
+**Sugestão mais próxima / similares:** Olympéa, Soleil Blanc, The One
 *Fontes: fragrantica*
 
 ## Luxuré Man
@@ -31,7 +31,7 @@ Rave é marca árabe emergente. Valhalla (collab com Aldo Ragnar) é dupe aclama
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1053/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Mahd Al Dhahab, Hawas Private Luceo, Avant
+**Sugestão mais próxima / similares:** Pure Crystal, Mahd Al Dhahab, Malik Al Tayoor Concentrated
 *Fontes: fragrantica*
 
 ## Nardo Red
@@ -43,7 +43,7 @@ Rave é marca árabe emergente. Valhalla (collab com Aldo Ragnar) é dupe aclama
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0833/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Polo Red, Obsidian, L'Interdit
+**Sugestão mais próxima / similares:** Polo Red, Invictus Aqua, Nitro Red
 *Fontes: fragrantica*
 
 ## Now
@@ -55,7 +55,7 @@ Rave é marca árabe emergente. Valhalla (collab com Aldo Ragnar) é dupe aclama
 **Desempenho (comunidade, 1224 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1814/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** 9 PM Rebel, Tysir, Night Club
+**Sugestão mais próxima / similares:** Qaed Al Fursan, 9 PM Rebel, Vibrant Leather Bogoss
 *Fontes: fragrantica*
 
 ## Now Black
@@ -70,7 +70,7 @@ Rave é marca árabe emergente. Valhalla (collab com Aldo Ragnar) é dupe aclama
 **Desempenho (comunidade, 166 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5663/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Polo Blue, Lamar Caviar, Bleu de Chanel
+**Sugestão mais próxima / similares:** Polo Blue, Eternity Aqua for Men, Versace Pour Homme Dylan Blue
 *Fontes: fragrantica*
 
 ## Now Rouge
@@ -82,7 +82,7 @@ Rave é marca árabe emergente. Valhalla (collab com Aldo Ragnar) é dupe aclama
 **Desempenho (comunidade, 91 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.978/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** K by Dolce&Gabbana, Eternal Meadows, Celestia Hazel
+**Sugestão mais próxima / similares:** Ra'ed Luxe, K by Dolce&Gabbana, Dream Woods
 *Fontes: fragrantica*
 
 ## Now White
@@ -106,7 +106,7 @@ Rave é marca árabe emergente. Valhalla (collab com Aldo Ragnar) é dupe aclama
 **Desempenho (comunidade, 1724 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.022/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Burberry Her, Space Age, Alora
+**Sugestão mais próxima / similares:** Burberry Her Elixir de Parfum, Burberry Her, Her Intense 2024
 *Fontes: fragrantica*
 
 ## Nuit Parfaite
@@ -118,7 +118,7 @@ Rave é marca árabe emergente. Valhalla (collab com Aldo Ragnar) é dupe aclama
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** MYSLF Eau de Parfum, Aventus, Venti
+**Sugestão mais próxima / similares:** MYSLF Eau de Parfum, Aventus, Mystery For Him
 *Fontes: fragrantica*
 
 ## RAVE BRULANT EDP 100ML
@@ -133,7 +133,7 @@ Rave é marca árabe emergente. Valhalla (collab com Aldo Ragnar) é dupe aclama
 **Desempenho (comunidade, 24 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.375/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Hugo Just Different, Paradigme, Rage Black
+**Sugestão mais próxima / similares:** Hugo Just Different, Born in Roma Extradose Uomo, Paradigme
 *Fontes: fragrantica*
 
 ## Rave Au Soleil
@@ -151,7 +151,7 @@ Rave é marca árabe emergente. Valhalla (collab com Aldo Ragnar) é dupe aclama
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5833/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Reflection 45 Man, Shiyaaka For Men, John Gustav Homme Le Parfum
+**Sugestão mais próxima / similares:** Reflection 45 Man, Lafayette Street, Shiyaaka For Men
 *Fontes: fragrantica*
 
 ## Valhalla (Aldo Ragnar collab)

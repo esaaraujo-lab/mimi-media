@@ -19,7 +19,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Alien, Forbidden Sugar, Jovian
+**Sugestão mais próxima / similares:** Alien, Forbidden Sugar, Skyfall Mystery
 *Fontes: fragrantica*
 
 ## Allusion Eau Sport Extreme
@@ -32,7 +32,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 101 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2673/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Grand Soir, Barakkat Ambre Eve, Soir
+**Sugestão mais próxima / similares:** Grand Soir, Barakkat Ambre Eve, Neuf IX77
 *Fontes: fragrantica*
 
 ## Armour Code Uomo
@@ -44,7 +44,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 20 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Armani Code Parfum, Bound For Men, Obsidian
+**Sugestão mais próxima / similares:** Armani Code Profumo, Armani Code Parfum, Bound For Men
 *Fontes: fragrantica*
 
 ## Attractus
@@ -56,7 +56,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Crystal Noir, CK One, The Italian Artists of Via Solferino
+**Sugestão mais próxima / similares:** Attrape-Rêves, Arome De Reverie, Volta
 *Fontes: fragrantica*
 
 ## Bachelor Homme Sport
@@ -71,8 +71,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Black Orchid, La Yuqawam Femme, Oud 24 Hours
-**Perfil oposto:** Eau Debonaire, Basil & Neroli
+**Sugestão mais próxima / similares:** Black Orchid, La Yuqawam Femme, To Be Camouflage Pink
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Blackberry Wish
@@ -84,8 +84,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 24 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.0417/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Blackberry & Bay, Belgravia, Imperium Intense
-**Perfil oposto:** Oud Madness, Qasr Al Oud
+**Sugestão mais próxima / similares:** Blackberry & Bay, Prakt, Flying Water
+**Perfil oposto:** Angham, Fakhar Black
 *Fontes: fragrantica*
 
 ## Blossom Delight
@@ -97,8 +97,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Berries Weekend Pink Edition
-**Perfil oposto:** Alia, D'light
+**Sugestão mais próxima / similares:** Berries Weekend Pink Edition, Nuage № 10, Voyage
+**Perfil oposto:** Kismet for Women, Narissa For Her
 *Fontes: fragrantica*
 
 ## Camaro Homme Intense
@@ -110,8 +110,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 198 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4848/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kayaan Classic, Dark Door Intense, Dior Homme Parfum
-**Perfil oposto:** Amazonas Solstice, Oud Madness
+**Sugestão mais próxima / similares:** Dior Homme Intense 2007, Dior Homme Intense 2011, Kayaan Classic
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Charuto Mysterious Tobacco
@@ -123,7 +123,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 211 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1801/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Red Tobacco, Carlisle, Exclusif Tabac
+**Sugestão mais próxima / similares:** Red Tobacco, Mystery Tobacco, Carlisle
 *Fontes: fragrantica*
 
 ## Charuto Regal Reserve
@@ -135,7 +135,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 44 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0455/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Opus XIV – Royal Tobacco, Opus Magnum, Oud Zarian
+**Sugestão mais próxima / similares:** Opus XIV – Royal Tobacco, Opus Magnum, Goodness Oud Black
 *Fontes: fragrantica*
 
 ## Charuto Tobacco Vanille
@@ -147,8 +147,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 670 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1866/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Tobacco Vanille, Tobacco Touch, Eternal Touch
-**Perfil oposto:** Eau Debonaire, Venti Sublime
+**Sugestão mais próxima / similares:** Tobacco Vanille, Tobacco Touch, Amber Oud Tobacco Edition
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Citronation
@@ -160,7 +160,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Elara, Artistry, Adonis Icarus
+**Sugestão mais próxima / similares:** Janan Platinum, Zafira, Seoritsu
 *Fontes: fragrantica*
 
 ## Cornflower Delight
@@ -172,8 +172,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 40 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Oat & Cornflower, Vetiver Moloko, Eau de Campagne
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Sugestão mais próxima / similares:** Oat & Cornflower, Shire, Fat Electrician Semi-Modern Vetiver
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Doris Pink
@@ -185,7 +185,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Strawberry Daiquiri, Luna, Moonlit
+**Sugestão mais próxima / similares:** Versace Pour Femme Dylan Blush Pink, Highs + Lows Perfume Oil, Pink Confetti
 *Fontes: fragrantica*
 
 ## Dusky Vanilla
@@ -197,8 +197,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 65 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4923/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Sawaar Vanille Blanc, Vanilla Skin, Tiramisu S’mores
-**Perfil oposto:** Star Magnolia, Gharam
+**Sugestão mais próxima / similares:** Bare Sueded Vanilla, Vanilla Skin Fragrance Mist, Sawaar Vanille Blanc
+**Perfil oposto:** Star Magnolia, Olene
 *Fontes: fragrantica*
 
 ## Ecstatic Blanc Fleur
@@ -210,7 +210,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Le Parfum in White, Lilac Love, Love Delight
+**Sugestão mais próxima / similares:** Le Parfum in White, Hudson Valley, Tanseeq
 *Fontes: fragrantica*
 
 ## English Leather
@@ -220,7 +220,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Tuscan Leather, Toscano Leather, Cuero Pura
+**Sugestão mais próxima / similares:** Tuscan Leather, Toscano Leather, Cuoium
 *Fontes: fragrantica*
 
 ## Enormity
@@ -232,7 +232,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** HARRIER ABSOULTE, Espada Azul, Blonde Amber
+**Sugestão mais próxima / similares:** Tygar, HARRIER ABSOULTE, The Decay Of The Angel
 *Fontes: fragrantica*
 
 ## Fig Fete
@@ -244,8 +244,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 27 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Fig & Lotus Flower, Buongiorno Al Bacio, Chrome
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Sugestão mais próxima / similares:** Fig & Lotus Flower, Ex Vetiver, Keflavik KEF
+**Perfil oposto:** Khamrah Qahwa, Amber & Leather
 *Fontes: fragrantica*
 
 ## HARRIER ABSOULTE
@@ -255,7 +255,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Notas de fundo:** Âmbar (100), Patchouli
 **Acordes:** especiado fresco (100), cítrico (83), aromático (65), âmbar (42), floral branco (28), patchouli (28), especiado quente (24), amadeirado (21)
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Harrier, Night Club Absolute, Coco Noir
+**Sugestão mais próxima / similares:** Harrier, Jaguar For Men Privé, Vesen
 *Fontes: fragrantica*
 
 ## Harrier
@@ -266,7 +266,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Acordes:** especiado fresco (100), cítrico (74), patchouli (37), âmbar (37), aromático (33), amadeirado (26), especiado quente (19), canforado (19)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** HARRIER ABSOULTE, Le Bois Blanc, Tag Him Man
+**Sugestão mais próxima / similares:** Invictus, 02 Days In The Trees, Jack Black Signature
 *Fontes: fragrantica*
 
 ## Hidden Halo
@@ -278,7 +278,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4545/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Goddess, The Most Wanted Parfum, Khadlaj 25 Trust
+**Sugestão mais próxima / similares:** Rare, Angham, Goddess
 *Fontes: fragrantica*
 
 ## Honeyed Fantasy
@@ -290,8 +290,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 41 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.3171/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Shaghaf Oud Azraq, Obsession, 1 Million Privé
-**Perfil oposto:** Cotton Candy Musk, Absolute Chill
+**Sugestão mais próxima / similares:** Honey Aoud, Shaghaf Oud Azraq, Obsession
+**Perfil oposto:** Beau Acute, Club de Nuit Milestone
 *Fontes: fragrantica*
 
 ## Intense Wayfarer
@@ -303,7 +303,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 71 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4507/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** The Most Wanted Parfum, Wolf, Shalki Yellow
+**Sugestão mais próxima / similares:** The Most Wanted Parfum, Wolf, Valentino Uomo Born In Roma Intense
 *Fontes: fragrantica*
 
 ## Intima Red
@@ -315,7 +315,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** L'Interdit Rouge, Mosaic Topaz Malaky, Malaki Secret
+**Sugestão mais próxima / similares:** L'Interdit Rouge, Confidence d'Orient, Alluring Empress
 *Fontes: fragrantica*
 
 ## Just Peach
@@ -339,8 +339,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 33 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** La Nuit Trésor, Signature True, Le Parfait Mon Amour
-**Perfil oposto:** Deserve Women, Femme Sport
+**Sugestão mais próxima / similares:** La Nuit Trésor, Very Irresistible Sensual, Taste of Kiss
+**Perfil oposto:** Femme Sport, Artistic Perfumery PM-02
 *Fontes: fragrantica*
 
 ## Lullaby
@@ -352,7 +352,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** La Bomba, Kiaana Vibes, Girl of Now
+**Sugestão mais próxima / similares:** La Bomba, Kiaana Vibes, Volume 01 The Purity
 *Fontes: fragrantica*
 
 ## Madonna de Femme
@@ -376,7 +376,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** God of Fire, Vulcan Feu, Odyssey Go Mango
+**Sugestão mais próxima / similares:** God of Fire, Vulcan Feu, Opulent Dubai
 *Fontes: fragrantica*
 
 ## Milano Prive
@@ -388,7 +388,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 79 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.481/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** 1 Million Privé, Oajan, Fawah Midnight Edition
+**Sugestão mais próxima / similares:** 1 Million Privé, Royce Black, Oajan
 *Fontes: fragrantica*
 
 ## My Glamour
@@ -400,7 +400,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor clássico e sereno — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Mon Guerlain Intense, Hunter Intense, Hatem Ruh Al Mughamarah
+**Sugestão mais próxima / similares:** Mon Guerlain Intense, Guess Seductive Noir Women, Lavanda
 *Fontes: fragrantica*
 
 ## Nectarine Haze
@@ -412,7 +412,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Nectarine Blossom & Honey, X for Women, Noa
+**Sugestão mais próxima / similares:** Nectarine Blossom & Honey, The Beekeeper, Sparkling Peach
 *Fontes: fragrantica*
 
 ## Neon Star
@@ -424,7 +424,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Angel Nova, Alive Now, Safa
+**Sugestão mais próxima / similares:** Angel Nova, Mayar, Rosa de Lichia
 *Fontes: fragrantica*
 
 ## Noir d'Arabie
@@ -436,8 +436,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 119 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3445/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Arabians Tonka, Karus Secret Musk, Oud Pure Oud Jumeirah
-**Perfil oposto:** Cotton Candy Musk, Absolute Chill
+**Sugestão mais próxima / similares:** Arabians Tonka, Karus Secret Musk, Momento
+**Perfil oposto:** Beau Acute, Club de Nuit Milestone
 *Fontes: fragrantica*
 
 ## Notorious
@@ -449,7 +449,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Fahrenheit Parfum, Wayfarer Infusion, LIWAN
+**Sugestão mais próxima / similares:** Fahrenheit Parfum, Fahrenheit Le Parfum, Plus d’Or
 *Fontes: fragrantica*
 
 ## Nuit de Passion
@@ -461,7 +461,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 31 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0645/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Passion De Night, Le Parfum Royal, Aurum Elixir
+**Sugestão mais próxima / similares:** Midnight Poison, Passion De Night, Elle
 *Fontes: fragrantica*
 
 ## Oud Holidays
@@ -473,7 +473,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 43 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8837/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Vibrant Spicy Tobacco, Qadr, Leather and Oud
+**Sugestão mais próxima / similares:** Oud Island, Black Noir, Jaywan
 *Fontes: fragrantica*
 
 ## Pendora Boozy Cherry
@@ -485,8 +485,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 20 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Lost Cherry, Lush Cherry, Royal Blend Sequoia
-**Perfil oposto:** Eau Debonaire, Venti Sublime
+**Sugestão mais próxima / similares:** Lost Cherry, Lush Cherry, Cherry Fire
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Poppy Pulse
@@ -498,8 +498,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 33 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9394/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Scarlet Poppy Intense, Sweet Paradise, Delphinus
-**Perfil oposto:** Asaateer, MEMORIES POUR FEMME
+**Sugestão mais próxima / similares:** Scarlet Poppy Intense, Sweet Paradise, Rolling in Love
+**Perfil oposto:** MEMORIES POUR FEMME, Riwayat El Misk
 *Fontes: fragrantica*
 
 ## Rose de Nuit
@@ -511,7 +511,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Trésor Midnight Rose, Muntasafail Lail, Miss Dior Absolutely Blooming
+**Sugestão mais próxima / similares:** Trésor Midnight Rose, Rose, Duchess
 *Fontes: fragrantica*
 
 ## Saviour
@@ -535,8 +535,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** So Candid, Signorina Misteriosa, Love Tuberose
-**Perfil oposto:** Alia, Coco Noir
+**Sugestão mais próxima / similares:** So Scandal!, F by Ferragamo, Honey & Milk
+**Perfil oposto:** Hope Women, La Yuqawam Femme
 *Fontes: fragrantica*
 
 ## Solitude Night
@@ -548,7 +548,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Appealing Red Pour Homme, OH HONEY, Places Of New York
+**Sugestão mais próxima / similares:** Scandal By Night, Lady Million Eau de Parfum Collector Edition, OH HONEY
 *Fontes: fragrantica*
 
 ## Veteran Oud
@@ -560,8 +560,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 37 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5405/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Reserved Oud, Corium, Oud Madness
-**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Oud, Emporio Armani Stronger With You Leather, Ameer Al Oudh Intense Oud
+**Perfil oposto:** Beau Acute, Club de Nuit Milestone
 *Fontes: fragrantica*
 
 ## Vivant Sunlit
@@ -572,8 +572,8 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Acordes:** cítrico (100), frutado (23), almiscarado (22), especiado fresco (21), amadeirado (18), aromático (18), especiado suave (17), patchouli (17)
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Jubilant Vitality, Private Key To My Life, Absolu Aventus
-**Perfil oposto:** Ilham al Oud, ASQ Intense for Men
+**Sugestão mais próxima / similares:** Eros Energy, Citrus Craving, Dreams
+**Perfil oposto:** Asad, Elixir
 *Fontes: fragrantica*
 
 ## Voyager
@@ -584,7 +584,7 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Acordes:** almiscarado (100), couro (100), cítrico (100), balsâmico (100), âmbar (100), animalico (75), amadeirado (70), especiado quente (50)
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Explorer, Memoir Woman, Qafiya 4
+**Sugestão mais próxima / similares:** Explorer, -L-, Chic Magnet
 *Fontes: fragrantica*
 
 ## Wayfarer Infusion
@@ -596,5 +596,5 @@ Pendora Scents é marca árabe emergente com clones de qualidade. Saviour (Sauva
 **Desempenho (comunidade, 5 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Forever Wanted Elixir, Private Key To My Dreams, Fahrenheit Parfum
+**Sugestão mais próxima / similares:** Forever Wanted Elixir, Fahrenheit Parfum, Oligarch
 *Fontes: fragrantica*

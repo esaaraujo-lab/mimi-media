@@ -15,8 +15,8 @@
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Qasr Al Oud, Wameed, Hayat
-**Perfil oposto:** Anhaar Valley, Last Swim
+**Sugestão mais próxima / similares:** Khamrah, Angels' Share, Dahab
+**Perfil oposto:** Pure White Cologne, Eau Parfumée au Thé Vert
 *Fontes: fragrantica*
 
 ## Khumar Absolute
@@ -28,7 +28,7 @@
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Absolu Aventus, Aventus, Club de Nuit Precieux I
+**Sugestão mais próxima / similares:** Absolu Aventus 2023, Absolu Aventus, Aventus
 *Fontes: fragrantica*
 
 ## Khumar Born and Roma
@@ -38,7 +38,7 @@
 **Notas de fundo:** Vetiver
 **Acordes:** aromático (100), baunilha (91), lavanda (91), amadeirado (64), terroso (55), atalcado (27), especiado fresco (27), doce (23)
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Valentino Uomo Born in Roma, Artistic Perfumery VT, Phantom Parfum
+**Sugestão mais próxima / similares:** Valentino Uomo Born In Roma Intense, Valentino Uomo Born in Roma, Artistic Perfumery VT
 *Fontes: fragrantica*
 
 ## Khumar Citrus
@@ -59,7 +59,7 @@
 **Notas de fundo:** Patchouli, Ládano, Couro, Vetiver
 **Acordes:** cítrico (100), amadeirado (85), aromático (80), especiado fresco (75), patchouli (50), marinho (50), couro (50), terroso (50)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Acqua di Giò Elixir, Sponsor, Vitesse
+**Sugestão mais próxima / similares:** Acqua di Giò Elixir, Aqua Infinite, Zest
 *Fontes: fragrantica*
 
 ## Khumar Hermes
@@ -69,7 +69,7 @@
 **Notas de fundo:** Notas Amadeiradas, Stone, Lava
 **Acordes:** especiado fresco (100), amadeirado (73), especiado quente (67), café (67), cítrico (67), especiado suave (60), mineral (33), doce (27)
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Musk Al Qamar, Reception, Safari La Femme
+**Sugestão mais próxima / similares:** Terre d’Hermès Intense, Café Bistrô, Nobile 26
 *Fontes: fragrantica*
 
 ## Khumar L'Absolu
@@ -81,7 +81,7 @@
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Dubai Nights Midnight, Versus Crystal Noir, Match Point
+**Sugestão mais próxima / similares:** MYSLF L’Absolu, Nitro Elixir, Dubai Nights Midnight
 *Fontes: fragrantica*
 
 ## Khumar L'Immensite
@@ -93,7 +93,7 @@
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Jean Lowe Immortal, Jacques Yves L'infinite, Saviour Intense
+**Sugestão mais próxima / similares:** Jean Lowe Immortal, Essence of Vast Citrus Water, Daluh
 *Fontes: fragrantica*
 
 ## Khumar Luban
@@ -105,7 +105,7 @@
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Purpose 50, Purpose, Purpose 50 Royal Drop
+**Sugestão mais próxima / similares:** Purpose 50, Purpose, One's Calling
 *Fontes: fragrantica*
 
 ## Khumar Parcival
@@ -116,7 +116,7 @@
 **Acordes:** aromático (100), amadeirado (77), especiado quente (69), especiado fresco (68), âmbar (68), cítrico (54), almiscarado (51), floral (42)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Percival, Kaaf, Walaa
+**Sugestão mais próxima / similares:** Percival, Kaaf, Vert Land
 *Fontes: fragrantica*
 
 ## Khumar Parfum
@@ -127,7 +127,7 @@
 **Acordes:** especiado suave (100), aromático (92), especiado quente (85), baunilha (77), couro (77), lavanda (77), cítrico (77), canela (77)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Parfum, Your Touch, Kings & Queens Elixir
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Parfum, Yours Truly Essence, Dominant With You
 *Fontes: fragrantica*
 
 ## Khumar Perseus
@@ -137,7 +137,7 @@
 **Notas de fundo:** Madeira de Caxemira, Fava Tonka, Balsam Fir, Âmbar Cinzento, Dry Wood, Cedro
 **Acordes:** amadeirado (100), aromático (68), cítrico (64), especiado fresco (55), âmbar (40), frutado (26), balsâmico (19), animalico (16)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Luminous Vivid, Perseus, Imperium
+**Sugestão mais próxima / similares:** Luminous Vivid, Perseus, Legendary Founder
 *Fontes: fragrantica*
 
 ## Khumar Pistache
@@ -147,7 +147,7 @@
 **Notas de fundo:** Chantilly, Cotton Candy, Marshmallow, Sândalo, Fava Tonka, Loukhoum, Cedro, Cacau
 **Acordes:** doce (100), amadeirado (53), especiado quente (40), frutado (37), fresco (32), aromático (32), floral branco (30), baunilha (27)
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** KHAIR PISTACHIO, Magnificent Jardin, La Fede Aura Pista Dessert
+**Sugestão mais próxima / similares:** Yum Pistachio Gelato | 33, L’Atelier Pistache Prestige, Pistachio
 *Fontes: fragrantica*
 
 ## Khumar Revision
@@ -159,7 +159,7 @@
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Decision, Decision 42 Man, Opus XVI – Timber
+**Sugestão mais próxima / similares:** Decision, No Comment, Dirty Amber
 *Fontes: fragrantica*
 
 ## Khumar Sahara
@@ -181,7 +181,7 @@
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Search, Coach Blue, Note Di Colonia Iii
+**Sugestão mais próxima / similares:** Search, Fiero, Halite
 *Fontes: fragrantica*
 
 ## Khumar Sequence
@@ -193,8 +193,8 @@
 **Desempenho (comunidade, 3 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Sequence, Oud 01, Cuir Infrarouge
-**Perfil oposto:** HADI, Fresh
+**Sugestão mais próxima / similares:** Sequence, Oud 01, Thousand Candles
+**Perfil oposto:** Love Spark, So Candid
 *Fontes: fragrantica*
 
 ## Khumar Suger
@@ -205,8 +205,8 @@
 **Acordes:** frutado (100), doce (60), amadeirado (47), terroso (46), patchouli (37), musgoso (37), coco (37), baunilha (32)
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Juicy Melange, Angel, Couteux
-**Perfil oposto:** Oud Luxuria, Venti Sublime
+**Sugestão mais próxima / similares:** Angel, Dilis Classic Collection No. 40, Private Label IV
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Khumar Tyger
@@ -218,7 +218,7 @@
 **Desempenho (comunidade, 27 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Turathi Blue, Hawas Highness, Sceptre Bronzite
+**Sugestão mais próxima / similares:** Tygar, Turathi Blue, Hawas Highness
 *Fontes: fragrantica*
 
 ## Khumar Velare
@@ -228,7 +228,7 @@
 **Notas de fundo:** Mineral notes, Akigalawood, Cedro, Camurça, Almíscar
 **Acordes:** especiado quente (100), amadeirado (97), almiscarado (81), couro (70), atalcado (54), mineral (54), frutado (54), cítrico (54)
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Ganymede, Minérale, Masterpiece Ambre Musc
+**Sugestão mais próxima / similares:** Ganymede, Exclusive Collection Elegance, Minérale
 *Fontes: fragrantica*
 
 ## Khumar Wardi
@@ -240,7 +240,7 @@
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Burberry Her, Now Women, Optimystic Her
+**Sugestão mais próxima / similares:** Burberry Her, Now Women, Crimson Desire
 *Fontes: fragrantica*
 
 ## Khumar Zahra
@@ -252,7 +252,7 @@
 **Desempenho (comunidade, 0 votos):** fixação fraca · projecção enorme
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Guidance 46, Guidance, Decadent Dream
-**Perfil oposto:** Libbra, NAJME
+**Perfil oposto:** Desirable Addiction, La Voie
 *Fontes: fragrantica*
 
 ## Khumar Zanzibar
@@ -262,7 +262,7 @@
 **Notas de fundo:** Baunilha, Incenso
 **Acordes:** especiado fresco (100), baunilha (77), lavanda (77), íris (77), atalcado (69), âmbar (69), especiado quente (62), defumado (62)
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Ighraa, Phantom My Hero In Las Vegas, Urban Man Le Parfum
+**Sugestão mais próxima / similares:** Asad Zanzibar, Illuminati Blue, Mezghenna
 *Fontes: fragrantica*
 
 ## Silk Musk
@@ -286,5 +286,5 @@
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Very Good Girl, Alive Now, White Lava
+**Sugestão mais próxima / similares:** Very Good Girl, Alive Now, Elvie Summer Magic
 *Fontes: fragrantica*

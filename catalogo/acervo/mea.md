@@ -13,8 +13,8 @@
 **Notas:** Lychee, Jasmim, Bergamota
 **Acordes:** floral branco (100), cítrico (100), frutado (70), tropical (60), especiado fresco (50), fresco (50), floral (35), aromático (30)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Charm of New York, Miracle, Gharam
-**Perfil oposto:** Anamaria Prodan, MANAAL
+**Sugestão mais próxima / similares:** Dreamlight, Nela, Lion Heart Seychelles
+**Perfil oposto:** Prada Candy, Craft Aura
 *Fontes: fragrantica*
 
 ## Burgeon's Dew
@@ -26,7 +26,7 @@
 **Desempenho (comunidade, 8 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Burberry Her, Benzaldehyde Cherry, SABAH AL WARD SUGAR
+**Sugestão mais próxima / similares:** Burberry Her, Mansa, Chris 1947
 *Fontes: fragrantica*
 
 ## Celestial iris
@@ -36,7 +36,7 @@
 **Notas de fundo:** Fava Tonka, Cocoa, Baunilha, Praliné, Sândalo, Almíscar, Âmbar, Madeira de Caxemira, Canela, Patchouli, Cedro
 **Acordes:** amadeirado (100), especiado quente (84), doce (77), floral branco (76), cítrico (69), atalcado (64), âmbar (54), baunilha (47)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Diva Glamorous Girl, B.A.D Femme, B.A.D. Femme
+**Sugestão mais próxima / similares:** Pełnia for Her, Diva Glamorous Girl, Tucana
 *Fontes: fragrantica*
 
 ## Dearest Dream
@@ -44,7 +44,7 @@
 **Notas:** Âmbar, Laranja, Jasmim, Açafrão
 **Acordes:** floral branco (100), cítrico (100), âmbar (100), especiado quente (85), metálico (50), couro (40), tabaco (30), doce (30)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Is It Me, Mezyuna, Rehab
+**Sugestão mais próxima / similares:** Taj 1653, Dusk, Shahryar
 *Fontes: fragrantica*
 
 ## Enigma Twister
@@ -56,8 +56,8 @@
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Rabab Pulp, Faith, Aqua Allegoria Florabloom
-**Perfil oposto:** Ragheeb, Luzane
+**Sugestão mais próxima / similares:** Live Luxe, Fiji Sunshine, Canyon Sky For Her
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Honey moon
@@ -67,7 +67,7 @@
 **Notas de fundo:** Baunilha, Âmbar, Patchouli
 **Acordes:** cítrico (100), floral branco (98), doce (73), baunilha (51), rosa (49), patchouli (49), mel (49), frutado (49)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Friendly Lady, Lady Friendly Extreme, Angel
+**Sugestão mais próxima / similares:** Theleme, La Diva, Golden Babe
 *Fontes: fragrantica*
 
 ## Kinky Vanilla
@@ -79,8 +79,8 @@
 **Desempenho (comunidade, 10 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.7/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Choco Musk, Just Choco, Choco Cult
-**Perfil oposto:** Star Magnolia, White Jasmine & Mint
+**Sugestão mais próxima / similares:** Brownie, Una Noia Sul Mare d'Inverno x 7Scents, Didone
+**Perfil oposto:** Hope Women, Honour Woman
 *Fontes: fragrantica*
 
 ## Mellow Melody
@@ -92,7 +92,7 @@
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5714/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Lamar, Maya, Hypnotic Passion
+**Sugestão mais próxima / similares:** Pineapple, Musk Areej, White Rose de Alix
 *Fontes: fragrantica*
 
 ## Melting caramel
@@ -102,7 +102,7 @@
 **Notas de fundo:** Sândalo, Akigalawood, Âmbar, Almíscar
 **Acordes:** amadeirado (100), doce (67), almiscarado (57), atalcado (50), aromático (48), floral branco (43), frutado (43), cítrico (43)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Q by Dolce & Gabbana, Exotic, Liyali Al Hilmiya
+**Sugestão mais próxima / similares:** Sun Island, Fraicheur Muskissime Extravagante, Eau Soleil
 *Fontes: fragrantica*
 
 ## Ossom Blossom
@@ -114,7 +114,7 @@
 **Desempenho (comunidade, 6 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Passion Of New York, La Fede Lavish Rouge, Yearn
+**Sugestão mais próxima / similares:** Honeysuckle, Marble Fruit, Harajuku Lovers Sunshine Cuties Music
 *Fontes: fragrantica*
 
 ## Sunshy Records
@@ -126,7 +126,7 @@
 **Desempenho (comunidade, 2 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Pear Inc., Mijaas, LUXE EMERALD
+**Sugestão mais próxima / similares:** Pear Inc., Spring of Paris No. 4, Giglio delle Hawaii
 *Fontes: fragrantica*
 
 ## Sweet orchid
@@ -136,8 +136,8 @@
 **Notas de fundo:** Baunilha, Cocoa, Sândalo
 **Acordes:** doce (100), baunilha (81), atalcado (52), amadeirado (48), floral branco (48), especiado quente (48), coco (48), cacau (48)
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Anniversario, QISSA PINK, Elephant
-**Perfil oposto:** Gharam, Luzane
+**Sugestão mais próxima / similares:** L'Eau so Magic! Mist, Nox, Cookie Dough
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Tonka oracle
@@ -147,7 +147,7 @@
 **Notas de fundo:** Toffee, Baunilha, Âmbar, Sândalo
 **Acordes:** frutado (100), atalcado (78), doce (66), floral (46), cítrico (43), amadeirado (38), fresco (32), rosa (31)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Aurum Summer, Iconic Dubai II, Musk Rose
+**Sugestão mais próxima / similares:** Samouraï Woman Champagne Rose, Tommy Girl Forever, All Of Me - Estelle de Valrose
 *Fontes: fragrantica*
 
 ## Wish Island
@@ -155,6 +155,6 @@
 **Notas:** Tabaco, Canela, Liquor
 **Acordes:** tabaco (100), canela (100), especiado quente (80), alcoólico (70), doce (50), uísque (20), frutado (10)
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Safari Tobacco, Spicebomb Extreme, Side Effect
-**Perfil oposto:** Ruh Al Ward, Star Magnolia
+**Sugestão mais próxima / similares:** Brown Sugar, Cocktail Appalaches, Intense
+**Perfil oposto:** Narissa For Her, Hope Women
 *Fontes: fragrantica*

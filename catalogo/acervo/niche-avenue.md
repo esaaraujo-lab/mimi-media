@@ -19,7 +19,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 3 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Arabians Tonka, Mon Gracieuse Parfum Intense, Eminence Oud
+**Sugestão mais próxima / similares:** Arabians Tonka, Amber Marine, Oud Elixir
 *Fontes: fragrantica*
 
 ## ASER
@@ -31,7 +31,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Blue Talisman, Perle D'or, Ignite Fusion
+**Sugestão mais próxima / similares:** Blue Talisman, Monarch, A*Men Ultra Zest
 *Fontes: fragrantica*
 
 ## ATHEER
@@ -43,7 +43,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Greenley, Pegasus, Historic Olmeda
+**Sugestão mais próxima / similares:** Greenley, Pegasus, Dark Fever
 *Fontes: fragrantica*
 
 ## DAHAB
@@ -55,7 +55,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 6 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 4.8333/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** God of Fire, Valaya, KOHL LUMINOUS
+**Sugestão mais próxima / similares:** God of Fire, Valaya, Flamara
 *Fontes: fragrantica*
 
 ## ENZO RED
@@ -67,8 +67,8 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Platinum Edition, Wicked Legend, Khumar Gio Elixir
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Sugestão mais próxima / similares:** Baccarat Rouge 540 Extrait de Parfum, Shaheen, Victoré
+**Perfil oposto:** Angham, Eclaire
 *Fontes: fragrantica*
 
 ## ENZO TITANIUM
@@ -80,7 +80,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 4 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Layton, Le Male Le Parfum, MYSLF Eau de Parfum
+**Sugestão mais próxima / similares:** Layton Eau de Parfum, Le Male Le Parfum, MYSLF Eau de Parfum
 *Fontes: fragrantica*
 
 ## FAHED
@@ -92,8 +92,8 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.7778/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Turathi Blue, Mousuf Ramadi, REGENT
-**Perfil oposto:** Veteran Oud, White Saffron
+**Sugestão mais próxima / similares:** Tygar, Le Gemme Tygar Extrait, Turathi Blue
+**Perfil oposto:** Angham, Eclaire
 *Fontes: fragrantica*
 
 ## Faris
@@ -105,7 +105,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Althaïr, Liquid Brun, Seville
+**Sugestão mais próxima / similares:** Althaïr, Liquid Brun, Rebel
 *Fontes: fragrantica*
 
 ## HADI
@@ -117,7 +117,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Jean Lowe Azure, Adonis Icarus, SAMA
+**Sugestão mais próxima / similares:** Jean Lowe Azure, Adonis Icarus, Above the Clouds
 *Fontes: fragrantica*
 
 ## HANEEN
@@ -129,7 +129,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 5 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** MARSHMALLOW BLUSH, Cloud Candy, Sugar Mallow
+**Sugestão mais próxima / similares:** Yum Boujee Marshmallow | 81, MARSHMALLOW BLUSH, Cloud Candy
 *Fontes: fragrantica*
 
 ## HAYAT
@@ -141,8 +141,8 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 2 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Plot Twist, Grecia, Basma
-**Perfil oposto:** Nicocello, Patchouli
+**Sugestão mais próxima / similares:** Vanilla Powder, Escapade Vanille des Illes, Alice & The Rabbit
+**Perfil oposto:** Checkmate Queen, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Kenan
@@ -153,7 +153,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Acordes:** cítrico (100), frutado (95), amadeirado (85), terroso (85), aromático (60), doce (52), patchouli (50), ozónico (50)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Absolu Aventus, Absolute Noir, Vanguard
+**Sugestão mais próxima / similares:** Hacivat X, Absolu Aventus, Fatal
 *Fontes: fragrantica*
 
 ## Khayal
@@ -165,7 +165,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 6 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 4.8333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Blonde Amber, Pegasus, Amber Empire
+**Sugestão mais próxima / similares:** Blonde Amber, Pegasus, Art of Arabia III
 *Fontes: fragrantica*
 
 ## MAWJ
@@ -189,8 +189,8 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Bianco Latte, The White Cloud, Qafila Choco Latte
-**Perfil oposto:** Asaateer, Club De Nuit Woman Perfume Oil
+**Sugestão mais próxima / similares:** Bianco Latte, Dolce Bianco, The White Cloud
+**Perfil oposto:** Magnifique, MEMORIES POUR FEMME
 *Fontes: fragrantica*
 
 ## NOOR
@@ -202,8 +202,8 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 3 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Blanche, Infrad Luxe, Anhaar Dune
-**Perfil oposto:** Khashab Al Oud, Nicocello
+**Sugestão mais próxima / similares:** Blanche Bête, Blanche, Zanzibar
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## SAMA
@@ -215,6 +215,6 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Marwa, Hawas Kobra, HADI
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Sugestão mais próxima / similares:** Amber Oud Aqua Dubai, Marwa, Hawas Kobra
+**Perfil oposto:** Khamrah Qahwa, Mayar
 *Fontes: fragrantica*

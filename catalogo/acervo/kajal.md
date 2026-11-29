@@ -18,7 +18,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 1520 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0941/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Arosa, Paris Oud, Kajal Eau de Parfum
+**Sugestão mais próxima / similares:** Fake Love, Freedomland, Electrick Bloom
 *Fontes: fragrantica, scento*
 
 ## Alujain
@@ -30,7 +30,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 111 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8559/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Black Aoud, La Yuqawam Orchid Prairie, Oud Noir Intense Parfum
+**Sugestão mais próxima / similares:** Astaral, Black Aoud, Aoud Night
 *Fontes: fragrantica*
 
 ## Dahab
@@ -42,7 +42,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 1835 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8752/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Kirke, Erba Pura, Lamar
+**Sugestão mais próxima / similares:** Kirke, Erba Pura, Midnight Call
 *Fontes: fragrantica, scento*
 
 ## Dahab Absolu
@@ -78,8 +78,8 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 125 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.048/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Suede Intense, Habanita, London
-**Perfil oposto:** Khashab Al Oud, Patchouli
+**Sugestão mais próxima / similares:** Cuir Impertinent, Chergui, Black Intensitive Aoud
+**Perfil oposto:** Tres Nuit Lyric, Daring Blue For Life
 *Fontes: fragrantica*
 
 ## Jihan
@@ -91,8 +91,8 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 202 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1634/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Shaghaf Oud, Velvet Rose & Oud, Oud Noir Intense Parfum
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Shaghaf Oud, Oud Satin Mood Extrait de Parfum, Velvet Rose & Oud
+**Perfil oposto:** Ana Abiyedh, Yara
 *Fontes: fragrantica*
 
 ## Joorie
@@ -104,8 +104,8 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 361 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1551/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Angel, Illicit, Soir de Lune
-**Perfil oposto:** Anhaar Valley, Iconic Dubai I
+**Sugestão mais próxima / similares:** 1888, Contessa, Mirror Mirror Collection - Miroir des Majestes
+**Perfil oposto:** Pure White Cologne, Eau Parfumée au Thé Vert
 *Fontes: fragrantica*
 
 ## Kajal Eau de Parfum
@@ -117,7 +117,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 346 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8526/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Vanity Femme Essence Woman, Almaz, Leo
+**Sugestão mais próxima / similares:** Grace, The Persian Gold, Vanity Femme Essence Woman
 *Fontes: fragrantica*
 
 ## Kajal Homme
@@ -129,7 +129,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 425 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0235/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Allure Homme Sport Eau Extrême, Andromeda, Layton
+**Sugestão mais próxima / similares:** Allure Homme Sport Eau Extrême, Qaed Al Fursan Untamed, Andromeda
 *Fontes: fragrantica*
 
 ## Kajal Homme II
@@ -141,7 +141,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 327 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0031/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Oud Immortel, Liyali Al Hilmiya, Tool Box Silver
+**Sugestão mais próxima / similares:** Date For Men, Oud Immortel, Emporio Armani Lui
 *Fontes: fragrantica*
 
 ## Kajal III
@@ -153,7 +153,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 449 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3942/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Turathi Blue, Khumar L'Immensite, Sedley
+**Sugestão mais próxima / similares:** Tygar, Vibrato, Turathi Blue
 *Fontes: fragrantica*
 
 ## Kajal IV
@@ -165,7 +165,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 317 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1767/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** 8th Wonder, Arab Tradition, Yasmina
+**Sugestão mais próxima / similares:** Sublimis (formerly Numero V), 8th Wonder, Leather Effecto
 *Fontes: fragrantica*
 
 ## Kajal V
@@ -175,8 +175,8 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Notas de fundo:** Bálsamo do Peru (100), Fava Tonka (50), Almíscar Branco (50), Notas Doces
 **Acordes:** doce (100), âmbar (45), balsâmico (38), tabaco (34), rosa (34), oud (34), almiscarado (34), couro (34)
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** The Whispering Oud, Junoon Leather Pour Femme, Happy Oud
-**Perfil oposto:** Cotton Candy Musk, Ameer Al Arab
+**Sugestão mais próxima / similares:** The Whispering Oud, Aurum Oud, Junoon Leather Pour Femme
+**Perfil oposto:** Art Du’ Parfum Abstracto, Checkmate Queen
 *Fontes: fragrantica*
 
 ## Kolada
@@ -188,7 +188,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 317 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0252/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** DXB Jumeirah, Venus de Milo Nectar, Guava Colada
+**Sugestão mais próxima / similares:** Amore Torrido, White Coco, DXB Jumeirah
 *Fontes: fragrantica*
 
 ## Lamar
@@ -200,7 +200,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 2495 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0782/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Al Mukhtalif Women, Lamar Caviar, Noho of New York
+**Sugestão mais próxima / similares:** Moroccan Medjool, Al Mukhtalif Women, Nel
 *Fontes: fragrantica, scento*
 
 ## Lamar Caviar
@@ -212,7 +212,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 36 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1111/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Lamar, Now Intense, Noho of New York
+**Sugestão mais próxima / similares:** Lamar, Now Intense, Vibrato
 *Fontes: fragrantica*
 
 ## Lamar Noir
@@ -224,8 +224,8 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 277 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9892/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Lamar, Qasamat Bareeq, Dahab Absolu
-**Perfil oposto:** Royal Oak II, HADI
+**Sugestão mais próxima / similares:** Oud Maracujá, Erba Leather, Nerone
+**Perfil oposto:** Angham, Bade’e Al Oud Amethyst
 *Fontes: fragrantica*
 
 ## Masa
@@ -237,7 +237,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 401 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7481/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Club de Nuit Urban Man, Dubai Nights Umbra, Legend Spirit
+**Sugestão mais próxima / similares:** Leather Statement, Oudous Cerasus, Akdeniz
 *Fontes: fragrantica*
 
 ## Ruby
@@ -249,7 +249,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 430 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.907/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Miami Shake, Sensual Vanilla, Bodacious
+**Sugestão mais próxima / similares:** Casablanca, Kirkè Overdose, Miami Shake
 *Fontes: fragrantica*
 
 ## Sareef
@@ -261,8 +261,8 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 184 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2174/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Memoir Man, Ô de Lancôme, Reflection Man
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Sugestão mais próxima / similares:** Absinth, Sole Patchouli, Memoir Man
+**Perfil oposto:** Angham, Khamrah Qahwa
 *Fontes: fragrantica*
 
 ## Sawlaj
@@ -274,7 +274,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 187 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1658/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Trussardi Uomo, Royal Amber Oud pour Homme, Ego Tigre
+**Sugestão mais próxima / similares:** Bel Ami, Puredistance M No. 03, Silhouette
 *Fontes: fragrantica*
 
 ## The Whispering Oud
@@ -285,8 +285,8 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Acordes:** doce (100), frutado (35), oud (32), almiscarado (32), âmbar (26), couro (26), mel (26), baunilha (23)
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Halfeti, Kajal V, Honeyed Fantasy
-**Perfil oposto:** Cotton Candy Musk, Santal Sohar
+**Sugestão mais próxima / similares:** Halfeti, Attraction Closer for Him, White Temple
+**Perfil oposto:** Grise, Jorge di Profondo
 *Fontes: fragrantica*
 
 ## Topaz
@@ -298,7 +298,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 187 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9519/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Devotion Intense, ., 212 VIP, Al Fares Risalah Symphony of Love
+**Sugestão mais próxima / similares:** Aire Loco, Devotion Intense, ., Sun Ice
 *Fontes: fragrantica*
 
 ## Warde
@@ -310,7 +310,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 180 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7889/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Hayati, Jubilation 40 Man, Habeitak
+**Sugestão mais próxima / similares:** Hibernatus, Bois de Paradis, Patchoulilight
 *Fontes: fragrantica*
 
 ## Warek
@@ -322,8 +322,8 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 163 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7975/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Nudiflorum, Sultan The Conqueror, Summer Oud
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Shem, Air Tiger, Iberian Leather
+**Perfil oposto:** Club de Nuit Precieux IV, Craze Bleu
 *Fontes: fragrantica*
 
 ## Yasmina
@@ -335,7 +335,7 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 145 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8759/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Rose Wood, Whiskey Intense, Hyrax
+**Sugestão mais próxima / similares:** Majalis, Aamal, Rose Wood
 *Fontes: fragrantica*
 
 ## Äican
@@ -347,5 +347,5 @@ Kajal is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 761 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2589/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Lamar, Emotion, Nahr Al Oud
+**Sugestão mais próxima / similares:** Passion Island, Anelo, Amber Bloom
 *Fontes: fragrantica*

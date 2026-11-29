@@ -15,7 +15,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Tangerina, Cítricos, Cardamomo, Pimenta Rosa
 **Notas de coração:** Lavanda, Flor de Laranjeira, Rosa, Maçã
 **Notas de fundo:** Madeira de Cedro, Musgo de Carvalho, Patchouli, Almíscar
-**Sugestão mais próxima / similares:** Flora, Acqua di Giò Eau de Toilette, Christian Provenzano III
+**Sugestão mais próxima / similares:** Profil pour Madame, Fisichella, Acqua di Giò Eau de Toilette
 *Fontes: scento*
 
 ## 9 AM Dive
@@ -23,8 +23,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Limão, Pimenta Rosa, Hortelã, Cassis
 **Notas de coração:** Maçã, Incenso, Madeira de Cedro
 **Notas de fundo:** Patchouli, Jasmim, Gengibre, Sândalo
-**Sugestão mais próxima / similares:** Irth, Crysta Oud, 9am Dive
-**Perfil oposto:** Morning Chess, 212 VIP Black
+**Sugestão mais próxima / similares:** Secret Room, Intenso di Nero, Irth
+**Perfil oposto:** L'Heure Bleue, Armani Code
 *Fontes: scento*
 
 ## 9 PM
@@ -32,7 +32,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Bergamota, Lavanda, Canela, Maçã
 **Notas de coração:** Lírio-do-Vale, Flor de Laranjeira
 **Notas de fundo:** Patchouli, Âmbar, Baunilha, Fava Tonka
-**Sugestão mais próxima / similares:** Odyssey Spectra, Odyssey Spectra Body Mist, 9PM
+**Sugestão mais próxima / similares:** Individuel, Luna, Eudora Rosé
 *Fontes: scento*
 
 ## 9 PM Elixir
@@ -40,8 +40,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Noz-Moscada, Elemi, Cardamomo
 **Notas de coração:** Pimento, Lavandin, Couro
 **Notas de fundo:** Ládano, Ládano, Patchouli, Baunilha
-**Sugestão mais próxima / similares:** 9pm Elixir, Maghateer, Al Noor
-**Perfil oposto:** Morning Chess, Buongiorno
+**Perfil oposto:** L'Heure Bleue, Kirke
 *Fontes: scento*
 
 ## 9 PM Night Out
@@ -65,7 +64,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 3758 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2967/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** SUPREMACY COLLECTOR'S EDITION POUR HOMME, Now, Eclipse
+**Sugestão mais próxima / similares:** Qaed Al Fursan, SUPREMACY COLLECTOR'S EDITION POUR HOMME, Now
 *Fontes: fragrantica, scento*
 
 ## 9AM
@@ -77,7 +76,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 457 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6652/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Kafu, Monte Leone Legende Blanc, Azzaro Pour Homme
+**Sugestão mais próxima / similares:** Aqua Vitae Forte, Allure Homme Edition Blanche, Eau de New York
 *Fontes: fragrantica*
 
 ## 9AM POUR FEMME
@@ -89,7 +88,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 341 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9941/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** My Way, Ameerat Al Arab, Oriana
+**Sugestão mais próxima / similares:** My Way, Ameerat Al Arab, Very Hollywood
 *Fontes: fragrantica*
 
 ## 9PM
@@ -101,7 +100,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 18363 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3321/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Ultra Male, Lion, Odyssey Spectra
+**Sugestão mais próxima / similares:** Ultra Male, Ramz Lattafa Silver, Lion
 *Fontes: fragrantica*
 
 ## 9PM NIGHT OUT
@@ -116,8 +115,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 3630 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1554/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** CLUB DE NUIT BLUE ICONIC, Odyssey Aqua Edition, Emir Acadia Intenso
-**Perfil oposto:** RAA'D, 2000 - The Roots
+**Sugestão mais próxima / similares:** Yves Saint Laurent Y, CLUB DE NUIT BLUE ICONIC, Odyssey Aqua Edition
+**Perfil oposto:** Eclaire, Miss Armaf Attitude
 *Fontes: fragrantica*
 
 ## 9pm Elixir
@@ -129,7 +128,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 1967 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2374/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Le Male Elixir Absolu, Le Male Elixir, Zayaan Gold
+**Sugestão mais próxima / similares:** Le Male Elixir Absolu, Le Male Elixir, Khamrah Dukhan
 *Fontes: fragrantica*
 
 ## 9pm Pour Femme
@@ -141,8 +140,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 233 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5021/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Angel Nova, Atomic Rose, Zan
-**Perfil oposto:** Miraj Exclusif, Opio Noir Red Dose
+**Sugestão mais próxima / similares:** Flamenco, Bade'e Al Oud Amethyst, Angel Nova
+**Perfil oposto:** Antique Aged Aoud, Pure Oriental
 *Fontes: fragrantica*
 
 ## AFNAN 9PM REBEL EDP 100ML
@@ -158,7 +157,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Omniya Silver, Tribute Black
+**Sugestão mais próxima / similares:** Attar Amoura
 *Fontes: fragrantica*
 
 ## Adwaa Al Sharq
@@ -168,8 +167,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 214 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.243/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Violet Bouquet, Mirsaal With Love
-**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Baccarat Rouge 540 Extrait de Parfum, Ana Abiyedh Rouge
+**Perfil oposto:** Derby Club House Blanche, Miss Armaf Chic
 *Fontes: fragrantica, scento*
 
 ## Afzal Abeer
@@ -185,7 +184,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 32 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9688/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para a noite
-**Sugestão mais próxima / similares:** Delina, Souvenir Desert Rose, Layali Rouge
+**Sugestão mais próxima / similares:** Delina, Erba Pura, Love Forever Love
 *Fontes: fragrantica*
 
 ## Al Fustan Gold
@@ -195,8 +194,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 4 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Woody Oud, Al Fustan Silver, Dhaneloudh Al Zahab
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Oud et Bois, Bassam, Jaazib
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Al Fustan Silver
@@ -206,8 +205,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 2 votos):** projecção enorme
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Al Fustan Gold, VII, Musk Abiyad
-**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
+**Sugestão mais próxima / similares:** Sardegna, Smoked Oud, Creek Harbour
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## Al Joud
@@ -226,8 +225,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Tender Rose, High End Delicious Peach, Red Sugar
-**Perfil oposto:** Luzane, Sabaya
+**Sugestão mais próxima / similares:** Olympéa, It's Never Too Late, MISS
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Amberythme
@@ -239,8 +238,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 109 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3303/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Arabians Tonka, Instant Crush
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Angels' Share, Baccarat Rouge 540, Arabians Tonka
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Arabian Gems
@@ -252,7 +251,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5714/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Class, Sahret Al Mahabah, Crimson
+**Sugestão mais próxima / similares:** Talisman d'Amour, Malachite, Chypre
 *Fontes: fragrantica*
 
 ## Arjowaan
@@ -262,8 +261,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 33 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8788/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Saat Safa, Crystal, Chichi Crazy Girl
-**Perfil oposto:** Oud Luxuria, Eau Debonaire
+**Sugestão mais próxima / similares:** Saat Safa, Nawty, La Lune Noir
+**Perfil oposto:** Decadent Wonder, Jean Lowe Immortal
 *Fontes: fragrantica*
 
 ## Balquis
@@ -271,6 +270,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia
+**Sugestão mais próxima / similares:** Feminin Pluriel
 *Fontes: fragrantica*
 
 ## Basma
@@ -290,7 +290,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.0762/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Lost Cherry, Lovely Chèrie, Lush Cherry
-**Perfil oposto:** Eau Debonaire, Venti Sublime
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Dehn al Oudh Abiyad
@@ -300,7 +300,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 210 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.919/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Sultan, White Musk, Tuscany
+**Sugestão mais próxima / similares:** 724, Nepal Aoud, Armani Privé Rose d'Arabie
 *Fontes: fragrantica*
 
 ## Delicious Bouquet
@@ -312,7 +312,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 314 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1592/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Devotion, Devotion Intense, ., Shahoor Elixir
+**Sugestão mais próxima / similares:** Devotion, Victoria, Devotion Intense, .
 *Fontes: fragrantica, scento*
 
 ## Ebdaa Concentrated Perfume Oil
@@ -320,7 +320,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Tangerina, Bergamota, Almíscar
 **Notas de coração:** Cassis, Âmbar, Framboesa
 **Notas de fundo:** Powdery notes, Madeira de Cedro, Baunilha
-**Sugestão mais próxima / similares:** Oros Holiday Edition, Sugary Fusion, Confident
+**Sugestão mais próxima / similares:** Oros Holiday Edition, Soleil Exotique, Como Tú Amor
 *Fontes: scento*
 
 ## Edict Amberythme
@@ -328,8 +328,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Âmbar, Canela, Fava Tonka
 **Notas de coração:** Açafrão, Jasmim, Baunilha
 **Notas de fundo:** Sândalo, Madeira de Cedro, Âmbar Cinzento
-**Sugestão mais próxima / similares:** Amberythme, Marj, Pantheon R
-**Perfil oposto:** Morning Chess, Inlé
+**Sugestão mais próxima / similares:** Grace, Sandalvanilla, Niswah
+**Perfil oposto:** Carnal Flower, Lipstick Rose
 *Fontes: scento*
 
 ## Edict Musctique
@@ -337,8 +337,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Almíscar, Cardamomo, Açafrão
 **Notas de coração:** Lírio-do-Vale, Baunilha
 **Notas de fundo:** Hortelã, Almíscar, Oud
-**Sugestão mais próxima / similares:** Ocean, Irth, Hawas Exotic
-**Perfil oposto:** Morning Chess, Riviera Sunrise
+**Sugestão mais próxima / similares:** Oud Desire, Attar Mubakhar Silver, Virelle
+**Perfil oposto:** L'Heure Bleue, Viking
 *Fontes: scento*
 
 ## Fakhr Al Jammal
@@ -358,8 +358,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Miss Dior Absolutely Blooming, Supremacy Pink, Randa Concentrated Perfume Oil
-**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Miss Dior Absolutely Blooming, Citrus Green Apple, Chic Issime
+**Perfil oposto:** Art Du’ Parfum Abstracto, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Gold Wood
@@ -379,7 +379,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 15 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Halley, The Pride of Armaf Rose Oud, Cyan Oud
+**Sugestão mais próxima / similares:** Devine, Night Flower, Royal Amber
 *Fontes: fragrantica*
 
 ## Highness III
@@ -391,7 +391,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 154 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2013/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Polo, Royal Oud, Trussardi Uomo
+**Sugestão mais próxima / similares:** Polo, Royal Oud, Drakon
 *Fontes: fragrantica*
 
 ## Highness IV
@@ -404,7 +404,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Si, Souvenir Desert Rose, DURRAT AL AROOS
-**Perfil oposto:** Portrayal Woman, Alluring Dawn
+**Perfil oposto:** Olene, Miss Dior
 *Fontes: fragrantica*
 
 ## Highness IX
@@ -417,7 +417,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 3.4375/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Madawi, Baccarat Rouge 540, Arabians Tonka
-**Perfil oposto:** Lelas Chilly Chill, Eternal Meadows
+**Perfil oposto:** Your Touch, Material
 *Fontes: fragrantica*
 
 ## Highness V
@@ -429,8 +429,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 25 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.52/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Marfa, Minerva, Le Parfum Lumière
-**Perfil oposto:** Ruh Al Ward, Butterfly 3
+**Sugestão mais próxima / similares:** Marfa, Minerva, Supreme Bouquet
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Highness VI
@@ -442,7 +442,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 134 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4254/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Tribute Blue, SHK I, Desert Star
+**Sugestão mais próxima / similares:** Tribute Blue, Loewe 7 Cobalt, SHK I
 *Fontes: fragrantica*
 
 ## Highness White
@@ -454,7 +454,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Lautus, Silver Mountain Water, Rare Carbon
+**Sugestão mais próxima / similares:** Lautus, Silver Mountain Water, Aqua Fahrenheit
 *Fontes: fragrantica*
 
 ## Highness X
@@ -466,7 +466,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 51 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1765/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Terroni, A Walk on Dirt - Valar Series, Oudy
+**Sugestão mais próxima / similares:** Terroni, Fortis, A Walk on Dirt - Valar Series
 *Fontes: fragrantica*
 
 ## Historic Doria
@@ -478,7 +478,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 222 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7297/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Violet Bouquet, Instant Crush, Magma Love
+**Sugestão mais próxima / similares:** So Scandal!, Nọ 4 - Après l’Amour Eau de Parfum, Baccarat Rouge 540 Extrait de Parfum
 *Fontes: fragrantica*
 
 ## Historic Olmeda
@@ -490,7 +490,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 452 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9469/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Bleu de Chanel, Sauvage, Bleu de Chanel Parfum
+**Sugestão mais próxima / similares:** Versace Pour Homme Dylan Blue, Bleu de Chanel, Sauvage
 *Fontes: fragrantica, scento*
 
 ## Historic Sahara
@@ -514,7 +514,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 45 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6889/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Mukhlat Abiyad, Horoof, Anfas Al Oud Noir
+**Sugestão mais próxima / similares:** Mukhlat Abiyad, Moroccan Leather, Ana Abiyedh Leather
 *Fontes: fragrantica*
 
 ## Inara White
@@ -526,8 +526,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 115 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0609/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Madawi, Endless, Illusion
-**Perfil oposto:** Donna Born in Roma Coral Fantasy, Vert Fougère
+**Sugestão mais próxima / similares:** Madawi, Bouquet Ideale, Endless
+**Perfil oposto:** Mitsouko, Guilty
 *Fontes: fragrantica, scento*
 
 ## KIT AFNAN TURATHI BLUE 3/IN1
@@ -540,7 +540,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 34 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8529/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Attar Mubakhar, Inlé, Andalusi Pink
+**Sugestão mais próxima / similares:** Attar Mubakhar, Inlé, Goldy
 *Fontes: fragrantica*
 
 ## Khayaal
@@ -552,8 +552,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 7 votos):** projecção forte
 **Avaliação da comunidade:** 3.8571/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Dark Purple, Roses Musk, Nadhra
-**Perfil oposto:** Veteran Oud, Tonquin Giza
+**Sugestão mais próxima / similares:** Dark Purple, Roses Musk, After the Rain
+**Perfil oposto:** Khamrah Qahwa, Lovely Chèrie
 *Fontes: fragrantica*
 
 ## Kiaana Angel
@@ -565,7 +565,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 136 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9926/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** KHAIR PISTACHIO, Luscious, Elysia Pista Sundae
+**Sugestão mais próxima / similares:** Yum Pistachio Gelato | 33, KHAIR PISTACHIO, Luscious
 *Fontes: fragrantica*
 
 ## Kiaana Crush
@@ -577,8 +577,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 182 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0385/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Queen of Silk, Venti Silky Princess, La Nuit Trésor
-**Perfil oposto:** Fresh, Pacific Blue
+**Sugestão mais próxima / similares:** Queen of Silk, Ameera, Areebah
+**Perfil oposto:** Pacific Blue, Porto Neroli
 *Fontes: fragrantica, scento*
 
 ## Kiaana Vibes
@@ -590,7 +590,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 70 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** La Bomba, Fayora Oshino, Let's Move Tango
+**Sugestão mais próxima / similares:** La Bomba, Fayora Oshino, Jouri
 *Fontes: fragrantica*
 
 ## La Fleur Bouquet
@@ -602,7 +602,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 380 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9553/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Fleur Narcotique, Mystique Bouquet, My Way
+**Sugestão mais próxima / similares:** Fleur Narcotique, Azora, Mystique Bouquet
 *Fontes: fragrantica, scento*
 
 ## Lilia
@@ -614,7 +614,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 23 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3478/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Honour Woman, Black, Mosaic Topaz Malaky
+**Sugestão mais próxima / similares:** Tender Touch, Tygar, Honour Woman
 *Fontes: fragrantica*
 
 ## Lynked Forever
@@ -626,7 +626,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 310 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4161/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** MILENA, Million Gold For Her, Soleil Blanc
+**Sugestão mais próxima / similares:** Born in Roma the Gold Donna, MILENA, Million Gold For Her
 *Fontes: fragrantica, scento*
 
 ## Lynked Freedom
@@ -638,7 +638,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 1013 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5104/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** The Most Wanted Parfum, MYSLF Eau de Parfum, Magnificent Blue
+**Sugestão mais próxima / similares:** The Most Wanted Parfum, MYSLF Le Parfum, MYSLF Eau de Parfum
 *Fontes: fragrantica*
 
 ## Made for Her
@@ -660,6 +660,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 31 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.2258/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
+**Sugestão mais próxima / similares:** Insurrection II Wild, A*Men Pure Havane, Honey Havane
 *Fontes: fragrantica*
 
 ## Majestic Femme
@@ -679,8 +680,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2083/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oudi, Shuhrah Pour Homme, Fougère D'Argent
-**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
+**Sugestão mais próxima / similares:** Soleil de Jeddah, Enigma, Oudi
+**Perfil oposto:** Odyssey Aqua, Glacier Le Noir
 *Fontes: fragrantica*
 
 ## Majestic Oud
@@ -690,8 +691,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Amber Oudh, Khasab & Oud, Oudh Al Aswad
-**Perfil oposto:** Dark Door Intense, Deep Blue
+**Sugestão mais próxima / similares:** Amber Oudh, Amber Absolute, Armani Privé Oud Royal
+**Perfil oposto:** Club de Nuit Intense Extrait, Club de Nuit Intense Man
 *Fontes: fragrantica*
 
 ## Majestic Sport
@@ -699,6 +700,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia
+**Sugestão mais próxima / similares:** Eau de Lacoste L.12.12. White, Eau de Lacoste L.12.12 Blanc Limited Edition
 *Fontes: fragrantica*
 
 ## Malak
@@ -706,8 +708,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Marshmallow, Limão, Maçã, Floral notes
 **Notas de coração:** Almíscar, Coco, Flor de Laranjeira
 **Notas de fundo:** Âmbar, Baunilha, Açúcar
-**Sugestão mais próxima / similares:** Luna, Strawberry Daiquiri, Odyssey Pink Pop
-**Perfil oposto:** Morning Chess, Viking Cologne
+**Sugestão mais próxima / similares:** Luna, Rare Passion, Marshmallow
+**Perfil oposto:** Viking, Riflesso
 *Fontes: scento*
 
 ## Mirsaal With Love
@@ -719,8 +721,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 92 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8261/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Adwaa Al Sharq, Instant Crush
-**Perfil oposto:** Ruh Al Ward, Studio Fiesta
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Ana Abiyedh Rouge, Opulent Musk
+**Perfil oposto:** Kismet for Women, Olene
 *Fontes: fragrantica*
 
 ## Mirsaal of Trust
@@ -744,8 +746,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 696 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1509/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** La Nuit Trésor, Signature True, Alya
-**Perfil oposto:** Aqua, Deserve Women
+**Sugestão mais próxima / similares:** La Nuit Trésor, Taste of Kiss, La Nuit Trésor Intense
+**Perfil oposto:** Narissa For Her, Aqua
 *Fontes: fragrantica, scento*
 
 ## Modest Pour Homme Une
@@ -767,8 +769,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 166 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.4578/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Crazy In Love :, Inara Black, Zahir Cobalt
-**Perfil oposto:** Fresh, iS Intense
+**Sugestão mais próxima / similares:** Aoud Cuir d’Arabie, Crazy In Love :, Opulent Oud
+**Perfil oposto:** Miss Armaf Chic, Pacific Blue
 *Fontes: fragrantica*
 
 ## Musctique
@@ -780,7 +782,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 150 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4867/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Sultani, Amiri, Evoke Midnight Edition
+**Sugestão mais próxima / similares:** Sultani, Marshoud 4 White, Reef 21
 *Fontes: fragrantica*
 
 ## Musk Abiyad
@@ -790,8 +792,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 296 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1284/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Musk Al Aroosah, Pure Musk, Ajmal II
-**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
+**Sugestão mais próxima / similares:** Khalis Musk (Pure Musk), Musk Mood, Musk Al Aroosah
+**Perfil oposto:** Ana Abiyedh, Yara
 *Fontes: fragrantica*
 
 ## Mystique Bouquet
@@ -815,8 +817,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1111/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** A La Rose, Ricci Ricci, Twilly d'Hermès
-**Perfil oposto:** Oud for Greatness, Veteran Oud
+**Sugestão mais próxima / similares:** Floral Satin, Magnolia Stellata, Heaven Pink
+**Perfil oposto:** Khamrah Qahwa, Lovely Chèrie
 *Fontes: fragrantica*
 
 ## Naema Black
@@ -833,7 +835,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 5 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** AMEERATI, Erolfa, Khaliji
+**Sugestão mais próxima / similares:** Shumukh, Erolfa, Invincible
 *Fontes: fragrantica*
 
 ## Naseej Al Ehsaas
@@ -846,7 +848,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Nudiflorum
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Naseej Al Khuzama
@@ -858,8 +860,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 7 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Tuscan Leather, Amethyst Love, Qamar Alzeyan
-**Perfil oposto:** ODYSSEY BA HA MAS, Scentasy Matcha Magix
+**Sugestão mais próxima / similares:** Tuscan Leather, Mystical Oud, Stallion 32992
+**Perfil oposto:** Derby Club House Blanche, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Naseej Al Kiswah
@@ -871,8 +873,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Rare Carbon, Majestic Gold, Mouj
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Nesmat Al Oud, Tayf Al Ehsas, Labdanum Dusk Eau de Parfum
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Naseej Al Oud
@@ -884,8 +886,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Faqat Lil Rijal, Oud Rising, Smoke Show
-**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
+**Sugestão mais próxima / similares:** Faqat Lil Rijal, Oud Rising, Khanjar
+**Perfil oposto:** Checkmate Queen, Club de Nuit Precieux IV
 *Fontes: fragrantica*
 
 ## Naseej Al Ward
@@ -897,8 +899,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 2.6/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Kashaf, Khawla, Nasaem
-**Perfil oposto:** Fresh, Pacific Blue
+**Sugestão mais próxima / similares:** Kashaf, Rose Oud, Epices Sultanes
+**Perfil oposto:** Fakhar Black, Pacific Blue
 *Fontes: fragrantica*
 
 ## Naseej Al Zafaran
@@ -910,7 +912,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Bling Noir, Exclusif Oud, Magnifique
+**Sugestão mais próxima / similares:** SAFFRAN AL BAHA, Exclusif Oud, Bling Noir
 *Fontes: fragrantica*
 
 ## Omniya Gold
@@ -920,7 +922,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Rubi Avri, Nuha Cherry Blush, Bodacious
+**Sugestão mais próxima / similares:** Priscilla, Belle, Ruby
 *Fontes: fragrantica*
 
 ## Omniya Silver
@@ -930,7 +932,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Original Vetiver, Polo, Starry Nights
+**Sugestão mais próxima / similares:** Carlo Corinto, Original Vetiver, Polo
 *Fontes: fragrantica*
 
 ## Ornament Pour Femme
@@ -942,8 +944,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 181 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8343/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Mignon Black, Evoke Silver Edition, Island Bliss
-**Perfil oposto:** Riqqa Pour Femme, Club De Nuit Woman Perfume Oil
+**Sugestão mais próxima / similares:** Olympéa Intense, Mercurial Cashmere, Mignon Black
+**Perfil oposto:** Magnifique, Aseel
 *Fontes: fragrantica, scento*
 
 ## Ornament Purple
@@ -951,7 +953,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Tangerina, Framboesa, Toranja
 **Notas de coração:** Toffee, Flores Brancas, Anis, Cardamomo
 **Notas de fundo:** Almíscar, Baunilha, Patchouli
-**Sugestão mais próxima / similares:** Ornament Purple Allure, Confident, Terra
+**Sugestão mais próxima / similares:** Beaute Noire, Slut, Black Death Perfume Oil
 *Fontes: scento*
 
 ## Ornament Purple Allure
@@ -963,7 +965,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 77 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8312/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Juicy Melange, Oriana, Reyna
+**Sugestão mais próxima / similares:** Juicy Melange, Flowerbomb Ruby Orchid, Aura Mugler
 *Fontes: fragrantica*
 
 ## Ornament pour Homme
@@ -975,7 +977,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 147 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2789/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Absolutely, Wanted by Night, Layton
+**Sugestão mais próxima / similares:** 1 Million Elixir, Emporio Armani Stronger With You Absolutely, Wanted by Night
 *Fontes: fragrantica, scento*
 
 ## Oud Rising
@@ -997,7 +999,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Sugestão mais próxima / similares:** Dark Aoud
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Ouddiction
@@ -1009,7 +1012,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 58 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2759/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud Wood, Halfeti, Gucci Guilty Absolute
+**Sugestão mais próxima / similares:** Honor, Oud Wood, Halfeti
 *Fontes: fragrantica*
 
 ## Oudh al Amiri
@@ -1018,7 +1021,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Acordes:** oud (100), especiado fresco (20)
 **Avaliação da comunidade:** 2.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Oudh al Bahar
@@ -1028,8 +1031,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 15 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kalemat, ODYSSEY BLACK FOREST, Portrait Revival
-**Perfil oposto:** Absolute Chill, Venti Sublime
+**Sugestão mais próxima / similares:** Raghba, Asrar, Jardin Exclusif
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Paris Oud
@@ -1041,7 +1044,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 37 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.7838/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Grand Soir, Almaz, YUM YUM
+**Sugestão mais próxima / similares:** Soleil de Jeddah, Ambar, Arpege Eau Delicieuse
 *Fontes: fragrantica, scento*
 
 ## Patchouli on Fire
@@ -1053,7 +1056,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 78 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8974/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Wild Aoud, Figment Man, Boss Bottled Infinite
+**Sugestão mais próxima / similares:** Patchouli Intense, Adeeb, Sole Patchouli
 *Fontes: fragrantica, scento*
 
 ## Portrait Abstract
@@ -1065,7 +1068,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 157 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3822/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Fabulous, Maghateer, Pantheon R
+**Sugestão mais próxima / similares:** Encelade, L'Alliance Stellar, Fabulous
 *Fontes: fragrantica, scento*
 
 ## Portrait Revival
@@ -1077,8 +1080,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 90 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2889/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Sharaf Blend, ODYSSEY BLACK FOREST, Kismet Angel
-**Perfil oposto:** Morning Chess, Miss Dior Rose N'Roses
+**Sugestão mais próxima / similares:** Khamrah, Sharaf Blend, Khamrah Qahwa
+**Perfil oposto:** Pour Homme, Baiser Volé
 *Fontes: fragrantica, scento*
 
 ## Precious Black
@@ -1096,8 +1099,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Kaan Ya Makaan, Dehn al Oudh Abiyad, Pure Musk
-**Perfil oposto:** Star Magnolia, White Jasmine & Mint
+**Sugestão mais próxima / similares:** Musc, White Musk, Carboneum
+**Perfil oposto:** Hope Women, Omnia Coral
 *Fontes: fragrantica*
 
 ## Precious Oudh
@@ -1107,8 +1110,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7692/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Red Aoud, The Other Side of Oud, Almass
-**Perfil oposto:** Deep Blue, Quercus
+**Sugestão mais próxima / similares:** Red Aoud, Oud Touch, Oeillet Bengale
+**Perfil oposto:** Club de Nuit Intense Man Parfum, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Precious Pink
@@ -1118,8 +1121,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Le Femme, Womanity, Arjowaan
-**Perfil oposto:** Alia, D'light
+**Sugestão mais próxima / similares:** Le Femme, Womanity, Frutal
+**Perfil oposto:** Narissa For Her, La Yuqawam Femme
 *Fontes: fragrantica*
 
 ## Provoke Black
@@ -1127,7 +1130,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7273/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Abdul Samad Al Qurashi Blend
+**Sugestão mais próxima / similares:** Abdul Samad Al Qurashi Blend, Soleil de Jeddah
 *Fontes: fragrantica*
 
 ## Provoke White
@@ -1135,7 +1138,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.375/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Silver Mountain Water, Silver, Silver Shade
+**Sugestão mais próxima / similares:** Silver Mountain Water, Silver, Aigner White Man
 *Fontes: fragrantica*
 
 ## Pure Musk
@@ -1147,8 +1150,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 528 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9527/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Violet Musc, Musk 74 Poudre, Sultanah
-**Perfil oposto:** Nicocello, Patchouli
+**Sugestão mais próxima / similares:** Khalis Musk (Pure Musk), Musk Mood, Violet Musc
+**Perfil oposto:** Art Du’ Parfum Abstracto, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Rahaal
@@ -1158,7 +1161,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 18 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Lamar, Niswah, Souvenir Desert Rose
+**Sugestão mais próxima / similares:** Fofa!, Dolly: Scent From Above, Feelin' Para Ela
 *Fontes: fragrantica*
 
 ## Rare Carbon
@@ -1170,7 +1173,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 1393 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1299/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Ombré Leather, La Yuqawam Homme, Tuscan Leather
+**Sugestão mais próxima / similares:** Ombré Leather, La Yuqawam Homme, Velvet Oud
 *Fontes: fragrantica, scento*
 
 ## Rare Passion
@@ -1182,7 +1185,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 102 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8431/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Lumière Elle, Amor Amor, Prestige Ruby
+**Sugestão mais próxima / similares:** Lumière Elle, Ma Belle, Butterfly – Hanae Mori
 *Fontes: fragrantica, scento*
 
 ## Rare Reef
@@ -1194,7 +1197,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 2469 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.241/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Pacific Aura, Jean Lowe Vibe, Vision
+**Sugestão mais próxima / similares:** Pacific Aura, Pacific Chill, Jean Lowe Vibe
 *Fontes: fragrantica, scento*
 
 ## Rare Tiffany
@@ -1206,8 +1209,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 323 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8916/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Idylle, White Misk, Midnight Love
-**Perfil oposto:** Artistic Perfumery GJ-02, Libre
+**Sugestão mais próxima / similares:** Idylle, Icy Hard Candy, Fleur des Fleurs
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Reyaam
@@ -1217,8 +1220,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 8 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.375/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Black Afgano, Sahar, Crystal
-**Perfil oposto:** Andira, Aqua
+**Sugestão mais próxima / similares:** Black Afgano, Rose Oud, Greenwich Village
+**Perfil oposto:** Kismet for Women, Narissa For Her
 *Fontes: fragrantica*
 
 ## Riwayat El Misk
@@ -1230,7 +1233,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 2 votos):** projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Narciso, Club de Nuit Intense Man Extreme Edition, Club de Nuit Intense Man Parfum
+**Sugestão mais próxima / similares:** Narciso, Aventur Niche, Blushing Rose
 *Fontes: fragrantica*
 
 ## SUPREMACY COLLECTOR'S EDITION POUR HOMME
@@ -1242,7 +1245,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 10137 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.496/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Club de Nuit Precieux I, Absolu Aventus, 9 PM Rebel
+**Sugestão mais próxima / similares:** Absolu Aventus 2023, Club de Nuit Precieux I, Absolu Aventus
 *Fontes: fragrantica, scento*
 
 ## Silver Musk
@@ -1254,8 +1257,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 55 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8909/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Musk Abiyad, Roses Vanille, Dehn Al Oudh Nibraas
-**Perfil oposto:** Nicocello, Patchouli
+**Sugestão mais próxima / similares:** Madinah, Silver Musk, Musk Abiyad
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Souvenir Blooming Bliss
@@ -1267,8 +1270,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 245 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0449/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Fursan White, Infrad Luxe, Sugar Me Crème Brulée
-**Perfil oposto:** Ameer Al Arab, Saaq Al Oud
+**Sugestão mais próxima / similares:** Vanilla Powder, Fursan White, Queen Of Arabia
+**Perfil oposto:** Checkmate Queen, Miss Armaf Chic
 *Fontes: fragrantica, scento*
 
 ## Souvenir Desert Rose
@@ -1280,7 +1283,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 164 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.561/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kirke, Erba Pura, La Yuqawam Jasmine Wisp
+**Sugestão mais próxima / similares:** Kirke, Erba Pura, Confidential Private Gold
 *Fontes: fragrantica, scento*
 
 ## Souvenir Floral Bouquet
@@ -1304,8 +1307,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.8636/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Jewel, Ahasees, Musc Supreme
-**Perfil oposto:** Patchouli, Cotton Candy Musk
+**Sugestão mais próxima / similares:** On Love, War and Haute Couture, Aurum, Auric
+**Perfil oposto:** Art Du’ Parfum Abstracto, Grise
 *Fontes: fragrantica*
 
 ## Supremacy Collectors Edition
@@ -1313,8 +1316,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Abacaxi, Bergamota, Maçã, Floral notes
 **Notas de coração:** Flor de Laranjeira, Bétula, Âmbar
 **Notas de fundo:** Musgo de Carvalho, Almíscar, Âmbar Cinzento
-**Sugestão mais próxima / similares:** SUPREMACY COLLECTOR'S EDITION POUR HOMME, Supremacy Silver, Ego Tigre
-**Perfil oposto:** Morning Chess, Buongiorno
+**Sugestão mais próxima / similares:** SUPREMACY COLLECTOR'S EDITION POUR HOMME, Haider, Poseidon's Cali Life
+**Perfil oposto:** L'Heure Bleue, Viking
 *Fontes: scento*
 
 ## Supremacy Gala
@@ -1326,8 +1329,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 111 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7207/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Flora Gorgeous Gardenia, Tribute Pink, Blooming Flower Gardenia
-**Perfil oposto:** Buongiorno, Note Di Colonia Ii
+**Sugestão mais próxima / similares:** Flora Gorgeous Gardenia, Gran Ballo, RiRi
+**Perfil oposto:** Viking, K by Dolce&Gabbana
 *Fontes: fragrantica, scento*
 
 ## Supremacy Gold
@@ -1339,8 +1342,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 267 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7865/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Bitter Peach, Rouge Assassin, Royal Princess Oud
-**Perfil oposto:** Patchouli on Fire, Boss Bottled Triumph Elixir
+**Sugestão mais próxima / similares:** Noir, Saks Fifth Ave. Las Vegas, Matin a Mogador
+**Perfil oposto:** Eau d'Hadrien, Private Label
 *Fontes: fragrantica, scento*
 
 ## Supremacy In Heaven
@@ -1352,8 +1355,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 1662 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9627/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Silver Mountain Water, Club de Nuit Sillage, Al Wisam Day
-**Perfil oposto:** Oud Madness, Veteran Oud
+**Sugestão mais próxima / similares:** Silver Mountain Water, Club de Nuit Sillage, Mefisto
+**Perfil oposto:** Miss Armaf Attitude, Amber & Leather
 *Fontes: fragrantica, scento*
 
 ## Supremacy Incense
@@ -1377,7 +1380,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 526 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0323/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Private Label, Russe Leather, Morning Chess
+**Sugestão mais próxima / similares:** Bottega Veneta Pour Homme Extreme, Loewe 7 Anonimo, Kraft
 *Fontes: fragrantica*
 
 ## Supremacy Not Only Intense
@@ -1401,7 +1404,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 217 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8848/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Chloé Eau de Parfum, Roses Musk, Rose of Dreams
+**Sugestão mais próxima / similares:** Chloé Eau de Parfum, Rosa Galore, Roses Musk
 *Fontes: fragrantica, scento*
 
 ## Supremacy Pour Homme
@@ -1416,7 +1419,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 222 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9279/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Erba Pura, Kirke, Souvenir Desert Rose
+**Sugestão mais próxima / similares:** Erba Pura, Kirke, Amber Oud Gold Edition
 *Fontes: fragrantica, scento*
 
 ## Supremacy Silver
@@ -1440,7 +1443,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 156 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9615/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Mystique Bouquet, Valaya, Angel Nova
+**Sugestão mais próxima / similares:** Duchessa, Mystique Bouquet, Valaya
 *Fontes: fragrantica*
 
 ## Supremacy in Oud
@@ -1452,7 +1455,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 1525 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2118/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oud for Greatness, Haltane, Odyssey Aoud
+**Sugestão mais próxima / similares:** Oud for Greatness, Bade'e Al Oud Oud for Glory, Haltane
 *Fontes: fragrantica*
 
 ## Supreme Amber
@@ -1462,8 +1465,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Starry Nights, Riqqa Pour Femme, Musk Al Ajeeb
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Supreme Amber Eau de Parfum, Starry Nights, Riqqa Pour Femme
+**Perfil oposto:** Como Moiselle, L’Intrude
 *Fontes: fragrantica*
 
 ## Supreme Musk
@@ -1473,7 +1476,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 51 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2745/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Delina, The Myth, Rare Passion
+**Sugestão mais próxima / similares:** Supreme Musk Eau de Parfum, Venice, Delina
 *Fontes: fragrantica*
 
 ## TURATHI ELETRIC
@@ -1484,7 +1487,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 63 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8254/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** 212 VIP Rose
+**Sugestão mais próxima / similares:** Maze, 212 VIP Rose, Fleur à Fleur
 *Fontes: fragrantica*
 
 ## Tobacco Rush
@@ -1496,7 +1499,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 321 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1931/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Red Tobacco, Phantom in Red, Ouddiction
+**Sugestão mais próxima / similares:** Mystery Tobacco, Red Tobacco, Al Areeq Silver
 *Fontes: fragrantica*
 
 ## Tribute Black
@@ -1509,7 +1512,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.0952/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Black Aoud, Gold Rose Oudh, Oud Satin Mood
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Perfil oposto:** Pure White Cologne, Spectrum
 *Fontes: fragrantica*
 
 ## Tribute Blue
@@ -1521,8 +1524,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 374 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1818/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Desert Star, Highness VI, Spicy Amber
-**Perfil oposto:** Jour d'Hermès, Eau de Soleil Blanc
+**Sugestão mais próxima / similares:** Loewe 7, Desert Star, Highness VI
+**Perfil oposto:** Carnal Flower, Armani Code
 *Fontes: fragrantica, scento*
 
 ## Tribute Pink
@@ -1546,7 +1549,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Dolce, Galloway, Musk Therapy
+**Sugestão mais próxima / similares:** Trussardi Donna (2011), Dolce, Galloway
 *Fontes: fragrantica*
 
 ## Turathi Blue
@@ -1558,7 +1561,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 8305 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3114/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Ranger Army Edition, Xrome Legende, Saqar Platinum
+**Sugestão mais próxima / similares:** Tygar, Vibrato, Théorème Homme
 *Fontes: fragrantica, scento*
 
 ## Turathi Brown Homme
@@ -1582,7 +1585,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 1859 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0554/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Blue Talisman, Legacy, Azure Royal
+**Sugestão mais próxima / similares:** Blue Talisman, Art Of Universe, Legacy
 *Fontes: fragrantica, scento*
 
 ## Turathi Homme
@@ -1590,7 +1593,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Coentro, Folha de Violeta, Bergamota
 **Notas de coração:** Rosa, Pimenta
 **Notas de fundo:** Baunilha, Patchouli, Âmbar
-**Sugestão mais próxima / similares:** Tag Him Uomo Nero, Modest Pour Homme Une, Individuel
+**Sugestão mais próxima / similares:** Tag Him Uomo Nero, Enigma, Dune
 *Fontes: scento*
 
 ## Turathi Purple
@@ -1602,8 +1605,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 79 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3165/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** La Vie Est Belle, Quercia, Aqua Sapphire
-**Perfil oposto:** Jour d'Hermès, Donna Born in Roma Coral Fantasy
+**Sugestão mais próxima / similares:** Valentino Uomo Intense 2021, La Vie Est Belle, Sperone
+**Perfil oposto:** Pour Homme, Eau d'Hadrien
 *Fontes: fragrantica, scento*
 
 ## Turathi Red
@@ -1615,8 +1618,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 40 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.05/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** La Fille de Berlin, Roses Greedy, Al Hamra
-**Perfil oposto:** Oros Pure Blooming Maguey, Tag Him Uomo Rosso
+**Sugestão mais próxima / similares:** Rose Oud, Ivoire, La Fille de Berlin
+**Perfil oposto:** 9 PM Elixir, Kenzo Homme
 *Fontes: fragrantica, scento*
 
 ## Violet Bouquet
@@ -1628,7 +1631,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 325 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.5446/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Aristocrat for Her, Amber Is Great
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Baccarat Rouge 540 Extrait de Parfum, Aristocrat for Her
 *Fontes: fragrantica, scento*
 
 ## Zabarjad
@@ -1640,7 +1643,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 45 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2444/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** 9AM, Kalemat, Limitless Shopping Via della Spiga
+**Sugestão mais próxima / similares:** O2, 9AM, I Want Choo Le Parfum
 *Fontes: fragrantica*
 
 ## Zahrat Al Oud
@@ -1652,7 +1655,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Ubar, Layali CPO, Layali
+**Sugestão mais próxima / similares:** Hindi Tabac, Oud Hindi, Arktos
 *Fontes: fragrantica*
 
 ## Zimaya Wujood

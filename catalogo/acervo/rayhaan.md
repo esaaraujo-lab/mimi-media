@@ -19,7 +19,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 3 votos):** fixação muito fraca · projecção íntima
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Delina La Rosée, Delina, Florenza
+**Sugestão mais próxima / similares:** Delina La Rosée, Smoke & Mirrors, Delina
 *Fontes: fragrantica*
 
 ## Adonis Icarus
@@ -43,7 +43,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 2993 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3896/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Virgin Island Water, Coconut Lagoon, Choco Craze
+**Sugestão mais próxima / similares:** Virgin Island Water 2007, Virgin Island Water, Malibu - Party in the Bay
 *Fontes: fragrantica*
 
 ## Azul
@@ -55,8 +55,8 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 528 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1572/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** For Men, Acqua di Giò Elixir, Radical Blue Man
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Dior Homme Cologne 2022, Dior Homme Cologne 2013, Jimmy Choo Man Ice
+**Perfil oposto:** Qaed Al Fursan, Evoke Red Him
 *Fontes: fragrantica*
 
 ## Cadiz
@@ -68,7 +68,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 25 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Luna Rossa Black, Tasmeem Men, Pharaoh
+**Sugestão mais próxima / similares:** Luna Rossa Black, Experimentum Crucis, D Pour Homme
 *Fontes: fragrantica*
 
 ## Cedrus Blanc
@@ -80,8 +80,8 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 346 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2139/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Noble Cedar, Bal d'Afrique, Soothing Zephyr
-**Perfil oposto:** Amazonas Solstice, 2000 - The Roots
+**Sugestão mais próxima / similares:** Cedar Chic, Noble Cedar, Bal d'Afrique
+**Perfil oposto:** Eclaire, Khamrah Qahwa
 *Fontes: fragrantica*
 
 ## Cordova
@@ -93,7 +93,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 114 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8158/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Secret Adventure, Absolute Pour Homme
+**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Perfect Oud, Niche Emarati Vintage Castle
 *Fontes: fragrantica*
 
 ## Corium
@@ -105,7 +105,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 504 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3929/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, Emporio Armani Stronger With You Parfum, Emporio Armani Stronger With You Absolutely
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Leather, Emporio Armani Stronger With You Intensely, Emporio Armani Stronger With You Parfum
 *Fontes: fragrantica*
 
 ## Crimson
@@ -117,7 +117,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 718 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1365/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Centaurus, Barakkat Ambre Eve, Evoke Red Edition
+**Sugestão mais próxima / similares:** Centaurus, Royal Taboo, Taureau De Combat
 *Fontes: fragrantica*
 
 ## Dahliya
@@ -130,7 +130,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** J'adore, J'adore Parfum d'eau, Valaya
-**Perfil oposto:** Anamaria Prodan, Miraj Exclusif
+**Perfil oposto:** Sugar Me Dulce de Leche, Antique Aged Aoud
 *Fontes: fragrantica*
 
 ## Dark Leather
@@ -142,7 +142,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 60 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0167/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Irish Leather, Rare Carbon, Ombré Leather
+**Sugestão mais próxima / similares:** Irish Leather, Rare Carbon, Irish Oud
 *Fontes: fragrantica*
 
 ## Divine
@@ -153,7 +153,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Notas de topo:** Bergamota, Artemísia
 **Notas de coração:** Lavanda, Benjoim
 **Notas de fundo:** Baunilha, Fava Tonka
-**Sugestão mais próxima / similares:** Le Male Elixir Absolu, J'Ose, Le Male
+**Sugestão mais próxima / similares:** J'Ose, Le Male, Le Male Elixir Absolu
 *Fontes: scento*
 
 ## Ellwood
@@ -163,8 +163,8 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1765/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Ghayath, Dedicate
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Bvlgari Man Wood Essence, Iberian Leather
+**Perfil oposto:** 9PM, Elixir
 *Fontes: fragrantica*
 
 ## Fresh Wave
@@ -176,7 +176,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Green Irish Tweed, Tres Nuit, Versace Pour Homme
+**Sugestão mais próxima / similares:** Green Irish Tweed, Tres Nuit, Cool Water Man Summer Edition 2019
 *Fontes: fragrantica*
 
 ## Granada
@@ -188,7 +188,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 30 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0667/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Hawas for Him, Hawas Ice, Hawas Atlantis
+**Sugestão mais próxima / similares:** Invictus, Hawas for Him, Hawas Ice
 *Fontes: fragrantica*
 
 ## Imperia
@@ -201,7 +201,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Avaliação da comunidade:** 3.8253/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Aventus, Club de Nuit Intense Man, Supremacy Not Only Intense
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Perfil oposto:** 9PM, Elixir
 *Fontes: fragrantica*
 
 ## Imperia Legacy
@@ -213,7 +213,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 21 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7143/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Kouros, Trussardi Uomo, Layali Al Hub
+**Sugestão mais próxima / similares:** Kouros, The Man Silver, Aramis
 *Fontes: fragrantica*
 
 ## Italia
@@ -225,7 +225,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 1229 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3987/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Fierte Luna, MUHARIB, Ateeq
+**Sugestão mais próxima / similares:** XJ 1861 Naxos, Fierte Luna, MUHARIB
 *Fontes: fragrantica*
 
 ## Jungle Vibe
@@ -237,7 +237,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 886 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2652/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Bamboo Reflection, Aventos Green, Crab Apple Blossom
+**Sugestão mais próxima / similares:** Santal Greenery, King of Seduction Summerland, Green Sandalwood
 *Fontes: fragrantica*
 
 ## Jungle Vibes
@@ -252,8 +252,8 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 370 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8351/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Miami Shake, Infrad Luxe, Molten Caramel
-**Perfil oposto:** Star Magnolia, White Jasmine & Mint
+**Sugestão mais próxima / similares:** Choux Choux, Miami Shake, Minnie Mouse The Fragrance
+**Perfil oposto:** Hope Women, Memoir Woman
 *Fontes: fragrantica*
 
 ## Lion
@@ -265,7 +265,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 1730 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4942/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Ultra Male, 9PM, Odyssey Spectra
+**Sugestão mais próxima / similares:** Ultra Male, 9PM, Ramz Lattafa Silver
 *Fontes: fragrantica*
 
 ## Nava Sol
@@ -277,7 +277,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 230 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1696/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Mojave Ghost, Palatine, Rose Arabia White
+**Sugestão mais próxima / similares:** Mojave Ghost Absolu, Mojave Ghost, Dead Serious
 *Fontes: fragrantica*
 
 ## Nocturno
@@ -301,8 +301,8 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 458 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0961/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Bleu de Chanel Parfum, Icon, Risala
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Bleu de Chanel Parfum, Bleu de Chanel L'Exclusif, Icon
+**Perfil oposto:** Elixir, Y
 *Fontes: fragrantica*
 
 ## Obsidian
@@ -314,7 +314,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 1343 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3797/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Dior Homme Parfum, Noirè, Attar Al Sheila
+**Sugestão mais próxima / similares:** Dior Homme Parfum 2025, Dior Homme Parfum, Prada L'Homme Intense
 *Fontes: fragrantica*
 
 ## Ocean Rush
@@ -327,7 +327,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Avaliação da comunidade:** 3.4328/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Versace Pour Homme, Pacific Aura, Light Blue Eau Intense Pour Homme
-**Perfil oposto:** Ilham al Oud, ASQ Intense for Men
+**Perfil oposto:** Asad, Qaed Al Fursan
 *Fontes: fragrantica*
 
 ## PACIFIC ALOHA
@@ -339,7 +339,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 228 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1228/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa, como brisa do mar — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Atlantis Extrait, Coconut Lagoon, Cerise
+**Sugestão mais próxima / similares:** Wavechild, Atlantis Extrait, Ana Abiyedh Coral
 *Fontes: fragrantica*
 
 ## Pacific
@@ -351,7 +351,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 365 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0329/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Hawas for Him, Legend Spirit, I Will
+**Sugestão mais próxima / similares:** Hawas for Him, Legend Spirit, Invictus Legend
 *Fontes: fragrantica*
 
 ## Pacific Aura
@@ -363,7 +363,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 1930 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2819/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Rare Reef, Jean Lowe Vibe, Pinnace
+**Sugestão mais próxima / similares:** Rare Reef, Pacific Chill, Jean Lowe Vibe
 *Fontes: fragrantica, scento*
 
 ## Pharaoh
@@ -375,7 +375,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 241 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9129/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Babycat, Side Effect, Iconic Dubai IV
+**Sugestão mais próxima / similares:** Caden, Babycat, Side Effect
 *Fontes: fragrantica*
 
 ## Pretty In Pink
@@ -399,7 +399,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 1471 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2821/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Le Male Elixir, Hawas Elixir, Club De Nuit Lionheart Man
+**Sugestão mais próxima / similares:** Le Male Elixir, The Kingdom For Men, Hawas Elixir
 *Fontes: fragrantica*
 
 ## RAYHAAN FRESH WAVE FOR HIM
@@ -426,8 +426,8 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 378 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0899/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Coco Mademoiselle, Club de Nuit Woman, Infinity For Men
-**Perfil oposto:** Valentino Donna Born in Roma Intense, Miraj Exclusif
+**Sugestão mais próxima / similares:** Attrape-Rêves, Coco Mademoiselle, Rêveur
+**Perfil oposto:** Hawas Pink for Her, Valentino Donna Born in Roma Intense
 *Fontes: fragrantica*
 
 ## Royal Wood
@@ -439,7 +439,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 27 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.1852/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Jubilation XXV, Moonlight Patchouli, Tag Him Prestige
+**Sugestão mais próxima / similares:** Jubilation XXV, Very Irresistible Givenchy Fresh Attitude, Pasha Cartier
 *Fontes: fragrantica*
 
 ## Seville
@@ -463,7 +463,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 1876 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3156/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Outlands, Ramad Oriental, Patchouli 01
+**Sugestão mais próxima / similares:** Outlands, Ramad Oriental, Bottled Absolu
 *Fontes: fragrantica*
 
 ## Tiger
@@ -475,8 +475,8 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 792 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.197/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Halfeti, The Blazing Mr Sam, Apex
-**Perfil oposto:** Infinite Pour Homme, Disclosure Adventure
+**Sugestão mais próxima / similares:** Halfeti, The Blazing Mr Sam, Mohra
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Tonquin Giza
@@ -488,7 +488,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 226 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.7655/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Arab Tradition, ODYSSEY EAU DE MONTAGNE, Pi
+**Sugestão mais próxima / similares:** Ombre Tonka, Oro Tonka, Arab Tradition
 *Fontes: fragrantica*
 
 ## Tropical Vibe
@@ -500,8 +500,8 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 824 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0789/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Beach Party, Gelato Mango Tango, Aiman
-**Perfil oposto:** Saaq Al Oud, Fresh
+**Sugestão mais próxima / similares:** Summer Hammer, Chapter I, Beach Party
+**Perfil oposto:** Optus VII, Pacific Blue
 *Fontes: fragrantica*
 
 ## Tropical Vibes
@@ -516,8 +516,8 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 521 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.382/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Royal Blend Sequoia, Sharaf Divine, Kismet Magic
-**Perfil oposto:** Solo Pour Homme Blue, Surf
+**Sugestão mais próxima / similares:** Royal Blend Sequoia, Angels' Share Paradis, Fire On Ice
+**Perfil oposto:** Odyssey Aqua, Danger
 *Fontes: fragrantica*
 
 ## Wolf
@@ -529,7 +529,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 340 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5676/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** The Most Wanted Parfum, Emporio Armani Stronger With You Intensely, Odyssey Homme White Edition
+**Sugestão mais próxima / similares:** The Most Wanted Parfum, Asad Bourbon, Ansaam Silver
 *Fontes: fragrantica*
 
 ## Wood Noir

@@ -17,8 +17,8 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 65 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8308/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Afdak, Black Saffron
-**Perfil oposto:** Khashab Al Oud, Léonie Intense
+**Sugestão mais próxima / similares:** Bandit, Patchouli Absolu, My Heroine
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Cuir Bourbon
@@ -28,8 +28,8 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 104 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1058/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** DURRAT AL AROOS LOVE, Babycat, Khaleejiah
-**Perfil oposto:** Cotton Candy Musk, Dirham
+**Sugestão mais próxima / similares:** Cuir Noir, Vanille Patchouli Eau de Parfum, Magnificent Gold
+**Perfil oposto:** Fakhar Black, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Cuir Patchouli
@@ -39,8 +39,8 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 94 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.2021/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Patchouli Wood, Eragon, Mysterium
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Borneo 1834, Les Exclusifs de Chanel Coromandel, Patchouli Wood
+**Perfil oposto:** Club de Nuit Precieux IV, Craze Bleu
 *Fontes: fragrantica*
 
 ## Cuir Ylang
@@ -50,8 +50,8 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 68 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.1324/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Nuit Noor, Dhikra, Just for You Femme Woman
-**Perfil oposto:** Anhaar Valley, Amber Sogara
+**Sugestão mais próxima / similares:** MV Agusta, No Limit$, Nuit Noor
+**Perfil oposto:** Checkmate Queen, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Elie Saab Le Parfum Eau de Toilette
@@ -63,7 +63,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 2362 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0999/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Le Parfum, Hamsah, Le Parfum Resort Collection (2017)
+**Sugestão mais próxima / similares:** Le Parfum, Just Precious, Hamsah
 *Fontes: fragrantica*
 
 ## Elie Saab Le Parfum Rose Couture
@@ -75,7 +75,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 1124 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7829/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** L'Extase, Magic Rose, Bonbon
+**Sugestão mais próxima / similares:** Miss Dior Blooming Bouquet Couture Edition, L'Extase Caresse de Roses, L'Extase
 *Fontes: fragrantica*
 
 ## Elixir
@@ -87,7 +87,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 512 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.709/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** La vie est belle Iris Absolu, Elixir Love, Iris Patchouli
+**Sugestão mais próxima / similares:** La vie est belle Iris Absolu, Elixir Love, Spettacolore
 *Fontes: fragrantica*
 
 ## Elixir Love
@@ -99,8 +99,8 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 136 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Le Femme, Elixir, Gharami
-**Perfil oposto:** Gharam, Aqua
+**Sugestão mais próxima / similares:** Le Femme, Hexensalbe, Tumbuktu
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Ellie Saab Le Parfum L'Edition Argent
@@ -112,7 +112,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 68 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.2647/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Le Parfum, Le Parfum in White, Le Parfum Eclat d'Or
+**Sugestão mais próxima / similares:** Le Parfum, Le Parfum in White, United Dreams Stay Positive
 *Fontes: fragrantica*
 
 ## Essence No. 1 Rose
@@ -122,8 +122,8 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 722 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2271/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Oud Satin Mood, Le Parfum Royal, Enigma Quatre
-**Perfil oposto:** Khashab Al Oud, Jade
+**Sugestão mais próxima / similares:** Tocade 2018, Attar de Roses, Rose Sauvage
+**Perfil oposto:** Angham, Asad Elixir
 *Fontes: fragrantica*
 
 ## Essence No. 10 Amande Tonka
@@ -133,7 +133,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 227 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.1894/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Myrrh & Tonka, Pi, Royal Cherry
+**Sugestão mais próxima / similares:** Fève Tonka de Canaima, Parti Pris, Hattai
 *Fontes: fragrantica*
 
 ## Essence No. 2 Gardenia
@@ -143,7 +143,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 353 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1105/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Jannet El Firdaus Black, Prisca, Pure Poison
+**Sugestão mais próxima / similares:** Fleur Burlesque, Gardenia Petale, Tubereuse Noir
 *Fontes: fragrantica*
 
 ## Essence No. 3 Ambre
@@ -153,8 +153,8 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 476 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2437/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Grand Soir, Ambre Premier, Slow Dance
-**Perfil oposto:** Absolute Chill, Basil & Neroli
+**Sugestão mais próxima / similares:** Grand Soir, Ambre Lumiere, Ambre Premier
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Essence No. 4 Oud
@@ -164,7 +164,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 297 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2559/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Sajwaa, Oud Wood, Onyx Silver
+**Sugestão mais próxima / similares:** BOSS The Collection Damask Oud, Dark Aoud, Bois d'Encens
 *Fontes: fragrantica*
 
 ## Essence No. 6 Vetiver
@@ -174,7 +174,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 251 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.3625/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Vetiver Moloko, Brooklyn, Mr. Burberry
+**Sugestão mais próxima / similares:** La Collection Couturier Parfumeur Vetiver, Haitian Vetiver, Vetiver Moloko
 *Fontes: fragrantica*
 
 ## Essence No. 7 Neroli
@@ -184,7 +184,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 190 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0842/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Rixos for Woman, Noble Cedar, Sueño
+**Sugestão mais próxima / similares:** Neroli Boheme, Knot, Nobaria
 *Fontes: fragrantica*
 
 ## Essence No. 8 Santal
@@ -194,7 +194,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 142 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9437/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Santal Blush, Wonderwood, Al Qubah
+**Sugestão mais próxima / similares:** Santal Blush, Wonderwood, Gris Charnel
 *Fontes: fragrantica*
 
 ## Essence No. 9 Tuberose
@@ -204,7 +204,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 265 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0981/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Overdose, Chic, V
+**Sugestão mais próxima / similares:** Nuit de Tubereuse, Tubereuse Absolue, Private Collection Tuberose Gardenia
 *Fontes: fragrantica*
 
 ## Girl of Now
@@ -216,7 +216,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 6190 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.025/5
 **Sensação e ocasiões (leitura editorial):** doçura macia e cremosa — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Girl of Now Shine, Poison Girl, Girl of Now Lovely
+**Sugestão mais próxima / similares:** Girl of Now Shine, Violet Blossom, Poison Girl
 *Fontes: fragrantica, scento*
 
 ## Girl of Now Forever
@@ -228,7 +228,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 1815 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.827/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Let's Move Tango, La Rosee, Khalsat
+**Sugestão mais próxima / similares:** DKNY Be Tempted, Fancy, Golden Nectar
 *Fontes: fragrantica*
 
 ## Girl of Now Lovely
@@ -240,7 +240,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 494 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9474/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Girl of Now, Libre Le Parfum, Pi
+**Sugestão mais próxima / similares:** Girl of Now, Libre Le Parfum, Emeraude Gourmande
 *Fontes: fragrantica*
 
 ## Girl of Now Rose Petal
@@ -252,7 +252,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 216 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8287/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Delina La Rosée, La Fede Aura Crisp Flower, Noor Al Sabah
+**Sugestão mais próxima / similares:** Delina La Rosée, Ferre Rose, Pivoine Suzhou
 *Fontes: fragrantica*
 
 ## Girl of Now Shine
@@ -264,7 +264,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 2241 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0098/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Girl of Now, Poison Girl, BLACK ROUGE
+**Sugestão mais próxima / similares:** Girl of Now, Poison Girl, Flower by Kenzo L'Absolue
 *Fontes: fragrantica*
 
 ## L'Eau Couture
@@ -276,7 +276,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 2467 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9935/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Wonderlust, Girl of Now, Q Essence Woman
+**Sugestão mais próxima / similares:** Lulu, 4711 Acqua Colonia Matcha & Frangipani, Herve Leger
 *Fontes: fragrantica*
 
 ## L'Homme
@@ -300,7 +300,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 31 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9355/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Ombré Leather, L'Homme, Irish Leather
+**Sugestão mais próxima / similares:** Ombré Leather, L'Homme, Le Parfum
 *Fontes: fragrantica*
 
 ## Le Parfum
@@ -312,7 +312,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 9637 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0083/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Elie Saab Le Parfum Eau de Toilette, Le Parfum Eau de Parfum Intense, Hamsah
+**Sugestão mais próxima / similares:** Elie Saab Le Parfum Eau de Toilette, Le Parfum Eau de Parfum Intense, Love Never Dies Black Jewel
 *Fontes: fragrantica, scento*
 
 ## Le Parfum Absolu
@@ -324,8 +324,8 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 100 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.74/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Le Parfum Eau de Parfum Intense, Le Parfum, Mia Dolcezza
-**Perfil oposto:** Ruh Al Ward, Venetian Girl Edition Rogue
+**Sugestão mais próxima / similares:** Le Parfum Eau de Parfum Intense, Classique Essence de Parfum, Olympea Elixir
+**Perfil oposto:** Club de Nuit Woman, 9pm Pour Femme
 *Fontes: fragrantica*
 
 ## Le Parfum Bridal
@@ -337,7 +337,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 285 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Material, Aurum, Pink Eclipse
+**Sugestão mais próxima / similares:** Incarnata, Dior Homme Intense 2025, Nigritella
 *Fontes: fragrantica*
 
 ## Le Parfum Eau de Parfum Intense
@@ -349,7 +349,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 2192 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2797/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Le Parfum, Le Parfum Eclat d'Or, Le Parfum Edition Feuilles d'Or
+**Sugestão mais próxima / similares:** Le Parfum, Just Precious, Love Never Dies Black Jewel
 *Fontes: fragrantica*
 
 ## Le Parfum Eclat d'Or
@@ -361,7 +361,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 108 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.3241/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Le Parfum, Elie Saab Le Parfum Eau de Toilette, Le Parfum L'Edition Or
+**Sugestão mais próxima / similares:** Le Parfum, Elie Saab Le Parfum Eau de Toilette, Tiare delle Indie
 *Fontes: fragrantica*
 
 ## Le Parfum Edition Feuilles d'Or
@@ -385,7 +385,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 740 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8378/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Attimo, Today & Tomorrow Pour Femme, Le Parfum Lumière
+**Sugestão mais próxima / similares:** Latin Lover, Mystic Luna, I Loewe You
 *Fontes: fragrantica*
 
 ## Le Parfum L'Edition Or
@@ -409,7 +409,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 660 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9833/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Le Parfum, Le Parfum Eau de Parfum Intense, Tuberóza
+**Sugestão mais próxima / similares:** Le Parfum, Le Parfum Eau de Parfum Intense, Flora Luminare Eau de Parfum
 *Fontes: fragrantica*
 
 ## Le Parfum Resort Collection
@@ -421,7 +421,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 710 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8704/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Blooming Flower Gardenia, Le Parfum Resort Collection (2017), Supremacy Gala
+**Sugestão mais próxima / similares:** Roberto Cavalli Acqua, Very Irresistible Givenchy Edition Croisiere, Sky Blossom
 *Fontes: fragrantica*
 
 ## Le Parfum Resort Collection (2017)
@@ -433,7 +433,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 573 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0489/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Elie Saab Le Parfum Eau de Toilette, Le Parfum, Le Parfum Resort Collection
+**Sugestão mais próxima / similares:** Elie Saab Le Parfum Eau de Toilette, Le Parfum, Daily
 *Fontes: fragrantica*
 
 ## Le Parfum Rose Couture
@@ -441,7 +441,6 @@ Lebanese couture house with glamorous floral fragrances.
 **Notas de topo:** Peónia, Rosa
 **Notas de coração:** Jasmim, Rosa
 **Notas de fundo:** Patchouli, Sândalo
-**Sugestão mais próxima / similares:** Le Parfum, Elie Saab Le Parfum Rose Couture
 *Fontes: scento*
 
 ## Le Parfum Royal
@@ -453,7 +452,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 1675 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8985/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Eminent Royal, Ambre Premier, Rose Prick
+**Sugestão mais próxima / similares:** Mazaaji, Eminent Royal, Cœur Battant
 *Fontes: fragrantica, scento*
 
 ## Le Parfum in White
@@ -465,7 +464,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 1829 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.082/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Ellie Saab Le Parfum L'Edition Argent, The One, The love in my Heart
+**Sugestão mais próxima / similares:** Classique Intense, Orissima, Royal Sapphire
 *Fontes: fragrantica*
 
 ## Nuit Noor
@@ -475,6 +474,6 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 391 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0716/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Black Orchid, La Yuqawam Femme, Gold Rose Oudh
-**Perfil oposto:** Gharam, Butterfly 3
+**Sugestão mais próxima / similares:** Black Orchid, Maremma, La Yuqawam Femme
+**Perfil oposto:** The Revenge of Lady Blanche, Olene
 *Fontes: fragrantica*

@@ -19,7 +19,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 20 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.95/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** III L’Impressio, FAIRY TALE, Hugo Woman
+**Sugestão mais próxima / similares:** D&G Anthology L'Imperatrice 3, III L’Impressio, Gold Coast
 *Fontes: fragrantica*
 
 ## ALLURE COUTURE
@@ -31,7 +31,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 93 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2151/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Devotion, Delicious Bouquet, Desirable Addiction
+**Sugestão mais próxima / similares:** Devotion, Victoria, Delicious Bouquet
 *Fontes: fragrantica*
 
 ## Abraaj Carmine
@@ -43,7 +43,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 38 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6053/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Crimson Rocks, SHK IV, Legion
+**Sugestão mais próxima / similares:** Crimson Rocks, Passion Dance, Clair de Lune
 *Fontes: fragrantica*
 
 ## Abraaj Enclosure
@@ -55,7 +55,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 31 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4516/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Enclave, Maghateer, Epic Man
+**Sugestão mais próxima / similares:** Enclave, Sex & Cognac, Sex Bomb
 *Fontes: fragrantica*
 
 ## Abraaj Memento
@@ -65,8 +65,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5714/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Memoir Man, Amiri, Musk Al Ajeeb
-**Perfil oposto:** An Evening Twilight, Fresh
+**Sugestão mais próxima / similares:** Memoir Man, The Hype, DKNY Be Delicious Latte Vanilla Body Mist
+**Perfil oposto:** Grise, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Abraaj Revere
@@ -78,7 +78,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.2381/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Honour Man, Égoïste, Epic Man
+**Sugestão mais próxima / similares:** Honour Man, Saltus, Égoïste
 *Fontes: fragrantica*
 
 ## Abraaj Valour
@@ -90,7 +90,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5455/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Interlude Man, Midnight Oud, Ethnic Oud
+**Sugestão mais próxima / similares:** Interlude Man, Killer Oud, Midnight Oud
 *Fontes: fragrantica*
 
 ## Abraaj Valour 50
@@ -114,8 +114,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 31 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2258/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Viking, Colonia Il Profumo, Faris
-**Perfil oposto:** 1 Million, Ghazi Oud
+**Sugestão mais próxima / similares:** Viking, Maahir Legacy, Seven Seas
+**Perfil oposto:** Asad, Elixir
 *Fontes: fragrantica*
 
 ## Absolute Oud Magnificent 7
@@ -127,7 +127,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 57 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0877/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** L’Oudh, Burj Dubai Pure Oud, Abraaj Valour 50
+**Sugestão mais próxima / similares:** La Collection M7 Oud Absolu, M7, D7
 *Fontes: fragrantica*
 
 ## Absolute Pour Homme
@@ -139,7 +139,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Secret Adventure, Asateer
+**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Oud Ultime, Secret Adventure
 *Fontes: fragrantica*
 
 ## Accent Overpower
@@ -151,8 +151,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 2.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Rasheeqa, Dedication, Polo Sport
-**Perfil oposto:** Oud Madness, Oud for Greatness
+**Sugestão mais próxima / similares:** Accento Overdose, Chance Eau de Toilette, She Is Love
+**Perfil oposto:** Bade’e Al Oud Amethyst, Eclaire
 *Fontes: fragrantica*
 
 ## Ace
@@ -164,8 +164,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 223 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3632/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Factory Edition: Camp Fire, Hypnotic Oud, Cuban Wood
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** By the Fireplace, Ameer Al Oudh Intense Oud, King Blue Deep
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Adicto Noir
@@ -177,7 +177,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 64 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9219/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Manifesto, La Fede White Forest Strawberry, Andira
+**Sugestão mais próxima / similares:** Dior Addict, Van Cleef 2025, Travel New York
 *Fontes: fragrantica*
 
 ## Ador
@@ -189,7 +189,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2353/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** J'adore, Jardin de Paris, Passion Of New York
+**Sugestão mais próxima / similares:** J'adore, Pure Tiffany, In Love
 *Fontes: fragrantica*
 
 ## Affogato
@@ -202,7 +202,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 4.0204/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Amore Caffè, French Coffee, Eternal Coffee
-**Perfil oposto:** Cotton Candy Musk, Absolute Chill
+**Perfil oposto:** Beau Acute, Club de Nuit Milestone
 *Fontes: fragrantica*
 
 ## Aftermath
@@ -215,7 +215,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 4.163/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Side Effect, After Effect, Farah
-**Perfil oposto:** Absolute Chill, Sceptre Bronzite
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Al Emir
@@ -227,7 +227,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.2353/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Alien Man, Chastity Men, Boss Bottled Infinite
+**Sugestão mais próxima / similares:** Opulent Shaik Classic No 77, Alien Man, Jaguar Classic Gold
 *Fontes: fragrantica*
 
 ## Al Sheik Platinum Edition
@@ -239,7 +239,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 1.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Hawas for Him, Platinum Edition, Velocity For Him
+**Sugestão mais próxima / similares:** Invictus, Hawas for Him, Platinum Edition
 *Fontes: fragrantica*
 
 ## Al Sheik Rich Special Edition
@@ -275,7 +275,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 80 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.275/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Bavaria Man Intense, Mandarino di Amalfi, Ultimate
+**Sugestão mais próxima / similares:** Spicebomb, Pink Pepper, Black Pepper & Amber, Neroli
 *Fontes: fragrantica*
 
 ## Amber D'OR
@@ -287,7 +287,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 43 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3023/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Erba Pura, Kirke, Ashwaq Noir
+**Sugestão mais próxima / similares:** Erba Pura, Amber Oud Gold Edition, Ana Abiyedh
 *Fontes: fragrantica*
 
 ## Ambroise Pour Femme
@@ -299,8 +299,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 34 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.1765/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Pinkling, Benzaldehyde Cherry, Libra
-**Perfil oposto:** Star Magnolia, White Jasmine & Mint
+**Sugestão mais próxima / similares:** Cherry Oud, Ambroisé, Pinkling
+**Perfil oposto:** Hope Women, Honour Woman
 *Fontes: fragrantica*
 
 ## Ameer Al Oud Arabian Noir
@@ -312,8 +312,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oud for Greatness, Divin Aoud, Heritage Man
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Oud for Greatness, Bade'e Al Oud Oud for Glory, Saqral Waha
+**Perfil oposto:** Miss Armaf Chic, So Candid
 *Fontes: fragrantica*
 
 ## Ameer Al Oud VIP White Oud
@@ -325,7 +325,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** L'Uomo, Cotton Candy Musk, La Uno Forever Blue
+**Sugestão mais próxima / similares:** Oud Mood, Ameer Al Oudh Intense Oud, L'Uomo
 *Fontes: fragrantica*
 
 ## Amour de Leuxe
@@ -337,8 +337,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.25/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** J'adore Infinissime, Alchemy, Mosaic Topaz Malaky
-**Perfil oposto:** Tiramisu S’mores, Love Apple
+**Sugestão mais próxima / similares:** L'Amour, Amour Sans Detour, Collection Heritage Deux Amours
+**Perfil oposto:** Flower of Immortality, Prada Candy
 *Fontes: fragrantica*
 
 ## Amytise
@@ -349,7 +349,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** frutado (100), doce (27), rosa (27), floral (19), almiscarado (14), fresco (10), violeta (10), especiado suave (9)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Amethyst, Romance Reverie, Myst
+**Sugestão mais próxima / similares:** Amethyst, Berries Weekend Violet, Simply Red
 *Fontes: fragrantica*
 
 ## An Evening Twilight
@@ -361,7 +361,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 18 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7222/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Enclave, Charisma Pour Homme, Kings & Queens Excellence
+**Sugestão mais próxima / similares:** A Gloaming Night, Portrait of a Lady, KLĒA
 *Fontes: fragrantica*
 
 ## Anaqeed
@@ -373,7 +373,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Layton, Layton Exclusif, Miraj Absolu
+**Sugestão mais próxima / similares:** Layton Eau de Parfum, Rose Amber, Desert Rose
 *Fontes: fragrantica*
 
 ## Aoud Alchemy
@@ -385,7 +385,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5714/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Blue Sapphire, Homage, Ombre Oud Intense Black
+**Sugestão mais próxima / similares:** Mana, Blue Sapphire, Rule of 72
 *Fontes: fragrantica*
 
 ## Apex
@@ -409,7 +409,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 44 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6136/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Aqua Vitae, Hawwa, Hawas Love
+**Sugestão mais próxima / similares:** Aqua Vitae Cologne Forte, Aqua Vitae, Gran Ballo
 *Fontes: fragrantica*
 
 ## Aqua Pura
@@ -421,7 +421,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 225 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9422/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Megamare, Megara, A Chaos In The Ocean
+**Sugestão mais próxima / similares:** Megamare, Atlas, Megara
 *Fontes: fragrantica*
 
 ## Aqua de Classic Eau de Parfum
@@ -433,8 +433,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7857/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Acqua di Gio Parfum, Jorge di Profumo Aqua, Aventos Green
-**Perfil oposto:** Ilham al Oud, 1 Million
+**Sugestão mais próxima / similares:** Lisboa Colombo Avenida do Colegio Militar 2022, Acqua di Gio Parfum, Jorge di Profumo Aqua
+**Perfil oposto:** Qaed Al Fursan, 9PM
 *Fontes: fragrantica*
 
 ## Aqua de Classic Profumo
@@ -446,7 +446,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 27 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1111/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Acqua di Giò Profumo, Jorge di Profumo, Acqua di Gio Parfum
+**Sugestão mais próxima / similares:** Acqua di Giò Profumo, Suqraat, Jorge di Profumo
 *Fontes: fragrantica*
 
 ## Arabian Incense Artisan Perfumery
@@ -458,7 +458,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 100 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.05/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Material, Capricorn, Wonderwood
+**Sugestão mais próxima / similares:** Larmes du Désert, Sahara Noir, Embers
 *Fontes: fragrantica*
 
 ## Atom Grey
@@ -468,7 +468,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Notas de fundo:** Sândalo, Fava Tonka
 **Acordes:** aromático (100), cítrico (95), doce (86), frutado (83), amadeirado (75), especiado fresco (63), rosa (50), baunilha (47)
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kaaf, Percival, Monte Leone Legende
+**Sugestão mais próxima / similares:** Fierce, Kaaf, Percival
 *Fontes: fragrantica*
 
 ## Aventos Blue for Him
@@ -480,7 +480,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 25 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Erolfa, Al Dirgham, Platinum Edition
+**Sugestão mais próxima / similares:** Erolfa, Al Dirgham, Versace Pour Homme Dylan Blue
 *Fontes: fragrantica*
 
 ## Aventos For Her
@@ -492,8 +492,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Green Irish Tweed, Aventus For Her, Secret Scent
-**Perfil oposto:** Star Magnolia, My Secret
+**Sugestão mais próxima / similares:** I Want Choo, Green Irish Tweed, Aventus For Her
+**Perfil oposto:** Star Magnolia, Miss Dior
 *Fontes: fragrantica*
 
 ## Aventos Green
@@ -505,8 +505,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.3158/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Green Irish Tweed, Silver Mountain Water, Brown Orchid Blanc Edition
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Green Irish Tweed, NO 1 Bergamot, Tea Leaves, Sandal Wood, Musky Green Tea
+**Perfil oposto:** Elixir, La Nuit de L'Homme
 *Fontes: fragrantica*
 
 ## Azara Man
@@ -518,8 +518,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5294/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Black Orchid, Arabia Orchid, Elysia Sugar Patchouli
-**Perfil oposto:** His Highness Victory, Of Course
+**Sugestão mais próxima / similares:** Black Orchid, Orchid Noir, Arabia Orchid
+**Perfil oposto:** Odyssey Aqua, Salvo Intense
 *Fontes: fragrantica*
 
 ## B Gentle Gold
@@ -531,7 +531,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 31 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3871/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Barakkat Gentle Gold, Roses Vanille, Amazonas Sierra
+**Sugestão mais próxima / similares:** Barakkat Gentle Gold, Gentle Fluidity Gold, Roses Vanille
 *Fontes: fragrantica*
 
 ## B Rouge
@@ -543,7 +543,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 33 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7879/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Baroque Rouge 540, Hawas Majestic
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Ana Abiyedh Rouge, Baroque Rouge 540
 *Fontes: fragrantica*
 
 ## B Rouge Extrait
@@ -555,8 +555,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 27 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5926/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Baroque Rouge Extrait, Barakkat Rouge 540 Extrait de Parfum, Baccarat Rouge 540
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Baccarat Rouge 540 Extrait de Parfum, Baroque Rouge Extrait, Barakkat Rouge 540 Extrait de Parfum
+**Perfil oposto:** Miss Armaf Chic, Pure White Cologne
 *Fontes: fragrantica*
 
 ## B Satin Oud
@@ -569,7 +569,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 4.2368/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oud Satin Mood, Barakkat Satin Oud, Baroque Satin Oud
-**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
+**Perfil oposto:** Derby Club House Blanche, Derby Club House Fairmount
 *Fontes: fragrantica*
 
 ## Bad Lad Le Parfum
@@ -581,7 +581,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 46 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1087/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Bad Boy Le Parfum, Bad Boy, ODYSSEY TYRANT SPECIAL EDITION
+**Sugestão mais próxima / similares:** Bad Boy Le Parfum, Bross London Classic, Bad Boy
 *Fontes: fragrantica*
 
 ## Bad Lad Pour Homme
@@ -593,7 +593,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1333/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Bad Boy, B.A.D. Homme, B.a.d Homme
+**Sugestão mais próxima / similares:** Bad Boy, B.a.d Homme, Bad Boy Gold Fantasy
 *Fontes: fragrantica*
 
 ## Barakkat Ambre Eve
@@ -605,7 +605,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 420 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Grand Soir, Amber Grand Pendora, Soir
+**Sugestão mais próxima / similares:** Grand Soir, Eternal Oud, Amber Grand Pendora
 *Fontes: fragrantica*
 
 ## Barakkat Aqua Stellar
@@ -617,8 +617,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 154 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7922/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Aqua Celestia, Porto Neroli, Skin Couture Classic
-**Perfil oposto:** Expose Unisexe, Eternal Meadows
+**Sugestão mais próxima / similares:** Aqua Celestia Cologne Forte, Aqua Celestia, Aqua Celestia Forte
+**Perfil oposto:** Angham, Asad Elixir
 *Fontes: fragrantica*
 
 ## Barakkat Gentle Gold
@@ -630,7 +630,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 283 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3852/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** B Gentle Gold, Roses Vanille, Amazonas Sierra
+**Sugestão mais próxima / similares:** Gentle Fluidity Gold, B Gentle Gold, Roses Vanille
 *Fontes: fragrantica*
 
 ## Barakkat Rouge 540 Extrait de Parfum
@@ -642,8 +642,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 184 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8152/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Baroque Rouge Extrait, Club de Nuit Untold, Baccarat Rouge 540
-**Perfil oposto:** Fierte Luna, Fresh
+**Sugestão mais próxima / similares:** Baccarat Rouge 540 Extrait de Parfum, Baroque Rouge Extrait, Club de Nuit Untold
+**Perfil oposto:** Tres Altin, Desirable Addiction
 *Fontes: fragrantica*
 
 ## Barakkat Satin Oud
@@ -656,7 +656,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 4.2026/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oud Satin Mood, B Satin Oud, Baroque Satin Oud
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Perfil oposto:** Optus VII, So Candid
 *Fontes: fragrantica*
 
 ## Base Orange
@@ -668,7 +668,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Bronze for Man, Zero To Legend, Monte Leone Eminent
+**Sugestão mais próxima / similares:** Bronze for Man, L'Homme Lacoste, Amyi IX
 *Fontes: fragrantica*
 
 ## Bavaria Man Intense
@@ -680,8 +680,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 81 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5679/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Eau De Spice Extreme, Hercules, Spicebomb Extreme
-**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
+**Sugestão mais próxima / similares:** Bvlgari Man In Black, Eau De Spice Extreme, Hercules
+**Perfil oposto:** Odyssey Aqua, Danger
 *Fontes: fragrantica*
 
 ## Bavaria Onyx
@@ -693,8 +693,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Royal Oud, Varakh Gold, Smoke Show
-**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
+**Sugestão mais próxima / similares:** Royal Oud, Gray Oud, Varakh Gold
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Bavaria Pour Homme
@@ -706,7 +706,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0435/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Aquilo, Chrome, Ibreez Pour Homme
+**Sugestão mais próxima / similares:** Aqva Pour Homme, AQUILO POUR HOMME, Chrome
 *Fontes: fragrantica*
 
 ## Bavaria The Gemstone Aryv
@@ -718,8 +718,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Vie Eau (Elements Of Life), VIP Blend Amber, Patchouli of New York
-**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
+**Sugestão mais próxima / similares:** Gyan, Vie Eau (Elements Of Life), Tygar
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Bavaria The Gemstone Azlan
@@ -731,7 +731,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Vie Feu, Golden Dreams, Club de Nuit Untold
+**Sugestão mais próxima / similares:** Azaran, Vie Feu, Cupid Volo Parfum
 *Fontes: fragrantica*
 
 ## Bavaria The Gemstone Hawk
@@ -743,8 +743,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Vigour, Sceptre Amazonite, Emir Cosmopolitan Dubai
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Falkar, Vigour, Sceptre Amazonite
+**Perfil oposto:** Club de Nuit Precieux IV, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Bavaria The Gemstone Lapurd
@@ -756,7 +756,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 20 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.05/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Vie Ciel, Shuhrah Elixir, Oscar Platinum
+**Sugestão mais próxima / similares:** Tygar, Vie Ciel, Shuhrah Elixir
 *Fontes: fragrantica*
 
 ## Belle Céline Beauty
@@ -780,7 +780,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 30 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1333/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Blossom Delight, Pure Moments, Divine
+**Sugestão mais próxima / similares:** Blossom Delight, Jimmy Choo Love, Bella Rouge Intenso
 *Fontes: fragrantica*
 
 ## Berries Weekend Violet
@@ -790,7 +790,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Scandal, SABAH AL WARD SUGAR, In Perfect Harmony
+**Sugestão mais próxima / similares:** Scandal, SABAH AL WARD SUGAR, Ultraviolet
 *Fontes: fragrantica*
 
 ## Black Ink
@@ -802,8 +802,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Mr. England Touch, Prometheus, Shahrayar Men
-**Perfil oposto:** Le Gemme Tygar, 1 Million
+**Sugestão mais próxima / similares:** Encre Noire, Cedarise, Nocturnal
+**Perfil oposto:** Miss Armaf Mystique, 9PM
 *Fontes: fragrantica*
 
 ## Black Leather
@@ -815,7 +815,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9231/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Aventus, Al Sheik Rich Special Edition, Iquna
+**Sugestão mais próxima / similares:** Aventus, Shaheen Silver, Al Sheik Rich Special Edition
 *Fontes: fragrantica*
 
 ## Blazing
@@ -827,7 +827,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 47 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1489/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** The Blazing Mr Sam, Apex, Hunter Jungle Man
+**Sugestão mais próxima / similares:** The Blazing Mr Sam, Apex, Mohra
 *Fontes: fragrantica*
 
 ## Bleu Seduction
@@ -839,7 +839,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.5714/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Polo Red Rush, Oniro Extrait, Wulong Cha
+**Sugestão mais próxima / similares:** Splash Blue Seduction for Men, Intense Touch, Wulong Cha
 *Fontes: fragrantica*
 
 ## Blooming Flower Gardenia
@@ -851,7 +851,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Flora Gorgeous Gardenia, Supremacy Gala, Samaa
+**Sugestão mais próxima / similares:** Flora Gorgeous Gardenia, Flueris, Lana Divine
 *Fontes: fragrantica*
 
 ## Blue Magician
@@ -875,7 +875,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 67 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1791/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Bois Blanc, Signature Brown, ALSAFEER
+**Sugestão mais próxima / similares:** Bois Impérial, Bois Blanc, Signature Brown
 *Fontes: fragrantica*
 
 ## Bouquet of Euphoria
@@ -887,8 +887,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 112 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1875/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Scandal Le Parfum, Zukhruf Pink, Gelato Viva La Vanilla
-**Perfil oposto:** Club De Nuit Woman Perfume Oil, Mera Gold
+**Sugestão mais próxima / similares:** Scandal Le Parfum, Zukhruf Pink, Gran Ballo
+**Perfil oposto:** Hope Women, Miss Dior
 *Fontes: fragrantica*
 
 ## Brone Pour Homme
@@ -900,8 +900,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Eau de Campagne, Eau de Rochas, Grey Vetiver
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Brioni, Profil for Men, Don’t Ask
+**Perfil oposto:** Asad, 9PM
 *Fontes: fragrantica*
 
 ## Brown Orchid
@@ -925,8 +925,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.2/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Silver Mountain Water, Club de Nuit Sillage, Musk Khususi
-**Perfil oposto:** Oud Madness, Veteran Oud
+**Sugestão mais próxima / similares:** Silver Mountain Water, Club de Nuit Sillage, Green Tea
+**Perfil oposto:** Angham, Fakhar Black
 *Fontes: fragrantica*
 
 ## Brown Orchid Gold Edition
@@ -938,8 +938,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Black Orchid, Brown Orchid Rose Edition, Brown Orchid
-**Perfil oposto:** Absolute Chill, Fresh
+**Sugestão mais próxima / similares:** Saphire Collection No. 8, Night Flower, Kasanga
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Brown Orchid Oud Edition
@@ -951,8 +951,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Turathi Brown Homme, Alien, Classique
-**Perfil oposto:** Of Course, Chichi
+**Sugestão mais próxima / similares:** Turathi Brown Homme, London, Alien
+**Perfil oposto:** Qaed Al Fursan, Connoisseur Man
 *Fontes: fragrantica*
 
 ## Brown Orchid Rose Edition
@@ -976,7 +976,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 140 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.5071/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Salted Caramel Artisan Perfumery, Empressa, Magnificent pour Femme
+**Sugestão mais próxima / similares:** Red Wine Brown Sugar, Bloody Wood, Bello Rabelo
 *Fontes: fragrantica*
 
 ## Bubbly
@@ -1001,7 +1001,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 4.2215/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Amore Caffè, Tiramisu Coco, Caffe Latte
-**Perfil oposto:** Cotton Candy Musk, Daring Blue For Life
+**Perfil oposto:** Craze Bleu, Tres Nuit Lyric
 *Fontes: fragrantica*
 
 ## Cacao
@@ -1013,8 +1013,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 68 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6324/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Chocolait, Oud Forest, Chapter 1
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Masters, Masters Signature, Cacao Porcelana
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Caliber Declaration
@@ -1026,7 +1026,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9167/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Narciso Rodriguez For Him Bleu Noir, Noora Onyx, Debonair
+**Sugestão mais próxima / similares:** Declaration, Narciso Rodriguez For Him Bleu Noir, Fleuve Tendre
 *Fontes: fragrantica*
 
 ## Canale di Blue
@@ -1050,8 +1050,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9231/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Bleu de Chanel Parfum, Espada Azul, Voyage Bleu
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Bleu de Chanel Parfum, Coisa Mais Linda, Union
+**Perfil oposto:** Evoke Red Him, Furious
 *Fontes: fragrantica*
 
 ## Caramel Macchiato
@@ -1063,8 +1063,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 253 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9605/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** ODYSSEY DUBAI CHOCOLAT, Royal Blend, Royal Blend Nero
-**Perfil oposto:** Venti Sublime, Saaq Al Oud
+**Sugestão mais próxima / similares:** Khamrah Qahwa, Khamrah, ODYSSEY DUBAI CHOCOLAT
+**Perfil oposto:** Craze Bleu, Niche Royal Vert
 *Fontes: fragrantica*
 
 ## Casamorando La Bruta
@@ -1076,7 +1076,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0417/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Night Club Green Tweed, Night Club Silver, Icy Roses
+**Sugestão mais próxima / similares:** La Tosca, Elise, Crème D'Nude
 *Fontes: fragrantica*
 
 ## Casamorando Mafesto
@@ -1088,8 +1088,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 32 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Silver Shade, Club de Nuit Sillage, Supremacy In Heaven
-**Perfil oposto:** Amazonas Solstice, 2000 - The Roots
+**Sugestão mais próxima / similares:** Mefisto, Silver Shade, Club de Nuit Sillage
+**Perfil oposto:** Angham, Eclaire
 *Fontes: fragrantica*
 
 ## Casamorando Royale
@@ -1101,7 +1101,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 100 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.14/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Voux Zeste, Sapphire Avri, 212 Sexy
+**Sugestão mais próxima / similares:** Lira, Lara, Voux Zeste
 *Fontes: fragrantica*
 
 ## Casamorati 1888
@@ -1113,7 +1113,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 60 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Abeer, Jasmin Rouge, Rose Origami
+**Sugestão mais próxima / similares:** 1888, Rumba, Spicebomb
 *Fontes: fragrantica*
 
 ## Catch De Noire
@@ -1137,8 +1137,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.8571/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Varakh Gold, Cuero Pura, Heritage Man
-**Perfil oposto:** Hawas Dreams, Macaque
+**Sugestão mais próxima / similares:** Chimaera, M7, Silver Olibanum
+**Perfil oposto:** Club de Nuit Milestone, Club de Nuit White Imperiale
 *Fontes: fragrantica*
 
 ## Celestia Blu
@@ -1150,7 +1150,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 18 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3889/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Supremacy Not Only Intense, Urban Man Elixir, Valor Chivalry
+**Sugestão mais próxima / similares:** Office For Men, Supremacy Not Only Intense, Rouge
 *Fontes: fragrantica*
 
 ## Celestia Hazel
@@ -1162,8 +1162,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Waqar, Aura, Now Rouge
-**Perfil oposto:** ODYSSEY BA HA MAS, Hawas Love
+**Sugestão mais próxima / similares:** Tabacco, Exceptional Florence Bridge, Somewhere, Miles Away
+**Perfil oposto:** Checkmate Queen, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Celestia Viola
@@ -1173,7 +1173,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Notas de fundo:** Patchouli, Baunilha
 **Acordes:** especiado quente (100), especiado fresco (96), cítrico (93), floral branco (74), baunilha (74), rosa (74), patchouli (74), âmbar (74)
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Instant Crush, Zafferano, Passion De Night
+**Sugestão mais próxima / similares:** Instant Crush, Sexy Secret Noir Body Mist, Miss Acqua di Alassio
 *Fontes: fragrantica*
 
 ## Champ De Rose
@@ -1185,7 +1185,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 22 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 3.9545/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Jacques Yves Tempete, Rose of Dreams, The Only One Intense
+**Sugestão mais próxima / similares:** Yahya Sadeeq, Jacques Yves Tempete, Elliur
 *Fontes: fragrantica*
 
 ## Champion G.O.A.T
@@ -1197,7 +1197,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 27 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0741/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** MYSLF Eau de Parfum, Night Club Absolute, Coach For Men
+**Sugestão mais próxima / similares:** MYSLF Eau de Parfum, Messi Elixir, Messi Platinum
 *Fontes: fragrantica*
 
 ## Champion Money
@@ -1209,7 +1209,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Le Male Elixir, RAYHAAN ELIXIR, Le Male Elixir Absolu
+**Sugestão mais próxima / similares:** Le Male Elixir, The Kingdom For Men, RAYHAAN ELIXIR
 *Fontes: fragrantica*
 
 ## Champion Sugar
@@ -1221,7 +1221,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.375/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Eros, 9 PM Rebel, MYSLF Eau de Parfum
+**Sugestão mais próxima / similares:** Absolu Aventus 2023, Eros, 9 PM Rebel
 *Fontes: fragrantica*
 
 ## Change de Canal Eau D'Or
@@ -1233,7 +1233,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Chance Eau Tendre, Escentric 02, Via Verri
+**Sugestão mais próxima / similares:** Chance Eau Tendre, Gabrielle Chanel Hair Mist, Cupid Love
 *Fontes: fragrantica*
 
 ## Change de Canal Eau Fresh
@@ -1245,8 +1245,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1818/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Chance Eau Fraîche, Gelsomino A Freddo, Ignite Fusion
-**Perfil oposto:** Anamaria Prodan, CLEOPATRA
+**Sugestão mais próxima / similares:** Chance Eau Fraîche, Chance Eau Fraiche Hair Mist, Pure Eau Fraiche
+**Perfil oposto:** Sugar Me Dulce de Leche, Antique Aged Aoud
 *Fontes: fragrantica*
 
 ## Cheek for Men
@@ -1258,7 +1258,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 18 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Radical Blue Man, Opus 1870, Tool Box Silver
+**Sugestão mais próxima / similares:** Pink Heart, Radical Blue Man, Designer
 *Fontes: fragrantica*
 
 ## Cherry Buzz
@@ -1270,8 +1270,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 43 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.907/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Love Spark, Irida, Bodacious
-**Perfil oposto:** Santal Sohar, Enigma Trois
+**Sugestão mais próxima / similares:** Electric Cherry, Love Spark, Irida
+**Perfil oposto:** Exquisite Prive, Grise
 *Fontes: fragrantica*
 
 ## Cherry Incense
@@ -1283,8 +1283,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 126 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0397/5
 **Sensação e ocasiões (leitura editorial):** mistério defumado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Just Anabi, Ophidian Black Cherry, Tuscany Leather
-**Perfil oposto:** Léonie Intense, Royal Oak II
+**Sugestão mais próxima / similares:** Cherry Smoke, La Collection d'antiquités 1505, Just Anabi
+**Perfil oposto:** Odyssey Artisto, Desirable Addiction
 *Fontes: fragrantica*
 
 ## Chic Unique
@@ -1296,8 +1296,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6875/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Portrait Abstract, Rien, Vie Brise
-**Perfil oposto:** HADI, Hawas Love
+**Sugestão mais próxima / similares:** Raw Human, Pêche Mirage, Garçon Manqué
+**Perfil oposto:** Decadent Wonder, Desirable Addiction
 *Fontes: fragrantica*
 
 ## Classy Chic Girl
@@ -1309,7 +1309,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3125/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Good Girl, B.A.D. Femme, B.A.D Femme
+**Sugestão mais próxima / similares:** Good Girl, B.A.D Femme, Azizi
 *Fontes: fragrantica*
 
 ## Cocktail Intense
@@ -1321,8 +1321,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 632 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3829/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kismet Magic, Kismet Angel, Royal Blend
-**Perfil oposto:** Absolute Chill, Basil & Neroli
+**Sugestão mais próxima / similares:** Angels' Share, Kismet Magic, Kismet Angel
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Colosseum
@@ -1334,8 +1334,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 117 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Lustre, Red Tobacco, Halfeti Cedar
-**Perfil oposto:** Venti Sublime, Basil & Neroli
+**Sugestão mais próxima / similares:** Triumph Of Bacchus, Lustre, Magnetic Blend 8
+**Perfil oposto:** Craze Bleu, Pacific Blue
 *Fontes: fragrantica*
 
 ## Conviction Pour Homme
@@ -1347,8 +1347,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Marrakesh, Jorge di Profumo Aqua, Fraiche Intense
-**Perfil oposto:** Taraf Black, Le Gemme Tygar
+**Sugestão mais próxima / similares:** Marrakesh, Davidoff Cool Water National Geographic Pristine Seas, Tokyo City
+**Perfil oposto:** Miss Armaf Mystique, Reckless
 *Fontes: fragrantica*
 
 ## Creme of Clouds
@@ -1358,8 +1358,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 957 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2226/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Venus de Milo Nectar, Creamy Biscuit, Cloud
-**Perfil oposto:** Nicocello, Turath Malaki
+**Sugestão mais próxima / similares:** Creme Brûlée, Cheirosa '39, Coco Cabana
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Cuero Pura
@@ -1369,7 +1369,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 34 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6471/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Nudiflorum, Black Afgano, Catherine
+**Sugestão mais próxima / similares:** Cuoium, Fortis, Nudiflorum
 *Fontes: fragrantica*
 
 ## Cuir Leather
@@ -1393,8 +1393,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2143/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Cuir Leather, Amber & Leather, Atardecer
-**Perfil oposto:** Khashab Al Oud, Bahiya Ruby
+**Sugestão mais próxima / similares:** Cuir Leather, Amber & Leather, Aarewasser
+**Perfil oposto:** Ana Abiyedh, Asad Elixir
 *Fontes: fragrantica*
 
 ## Cuir Noir
@@ -1406,7 +1406,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Cuir Leather, Black Saffron, Ombré Leather
+**Sugestão mais próxima / similares:** Cuir Leather, Black Saffron, Cuir Noir
 *Fontes: fragrantica*
 
 ## D'Hommes Intense
@@ -1418,8 +1418,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 42 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0714/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Dark Door Intense, Obsidian, Aroma IV
-**Perfil oposto:** Taraf Black, Le Gemme Tygar
+**Sugestão mais próxima / similares:** Dior Homme Intense 2011, Dark Door Intense, Obsidian
+**Perfil oposto:** Hawas for Him, Elixir
 *Fontes: fragrantica*
 
 ## D'hommes Sport
@@ -1431,7 +1431,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 66 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0303/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Dark Door Sport, Suits, Qahwa
+**Sugestão mais próxima / similares:** Dark Door Sport, 8 Element Sport, Suits
 *Fontes: fragrantica*
 
 ## Dark As Wood
@@ -1443,8 +1443,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 101 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1683/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Wood Intense, Qahwa, Tafaseel
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Bois d'Armenie, Ébano Salvia, Wood Intense
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## De Costa Pour Femme
@@ -1456,7 +1456,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Saif, Ashjan, CK One
+**Sugestão mais próxima / similares:** Lacoste Pour Femme, easy daisy so sweet peach, Humilitas
 *Fontes: fragrantica*
 
 ## De Costa Rouge
@@ -1468,8 +1468,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Passion De Night, The Way Of Roses, Celoud
-**Perfil oposto:** Solo Pour Homme Blue, Boss Bottled Unlimited
+**Sugestão mais próxima / similares:** Desire for a Man, PATCHOULI ROSE, Passion De Night
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Decosta Essence Sport
@@ -1481,8 +1481,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Jean Lowe Immortal, Zirwa, Solo Pour Homme Blue
-**Perfil oposto:** Galactic Men Intense, Spectre Wraith
+**Sugestão mais próxima / similares:** Lacoste Essential Sport, City Of The Sun, 40º a l'Ombre
+**Perfil oposto:** Qaed Al Fursan, Club de Nuit Precieux
 *Fontes: fragrantica*
 
 ## Decosta Noir 20
@@ -1494,7 +1494,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Craze Noir, Posh Omega, Radical Blue Man
+**Sugestão mais próxima / similares:** Eau de Lacoste L.12.12. Noir, Craze Noir, Champion
 *Fontes: fragrantica*
 
 ## Demure Luxe
@@ -1506,8 +1506,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Safari La Femme, Le Parfait Mon Amour, Opio Noir
-**Perfil oposto:** Ruh Al Ward, Studio Fiesta
+**Sugestão mais próxima / similares:** Black Opium, Ume, Rebel
+**Perfil oposto:** Kismet for Women, Red Roses
 *Fontes: fragrantica*
 
 ## Des Tentations
@@ -1519,7 +1519,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 28 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Eros, Versencia Oro, Eros Parfum
+**Sugestão mais próxima / similares:** Eros, Versencia Oro, Imperial Blue
 *Fontes: fragrantica*
 
 ## Des Tentations Flame
@@ -1543,7 +1543,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** No. 2 Men, His Highness Platinum, Attitude for Men
+**Sugestão mais próxima / similares:** No. 2 Men, His Highness Platinum, Arbo Botanic
 *Fontes: fragrantica*
 
 ## Deux Cent Douze Sexy Men
@@ -1555,7 +1555,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 7 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.5714/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Le Male, Black Potion, CK One
+**Sugestão mais próxima / similares:** Le Male, Malbec X, The Essence
 *Fontes: fragrantica*
 
 ## Deux Cent Douze VIP Black
@@ -1567,7 +1567,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** 212 VIP Black, Proud of You Amber, Invictus Victory
+**Sugestão mais próxima / similares:** 212 VIP Black, Versace Pour Homme Dylan Blue, Eron
 *Fontes: fragrantica*
 
 ## Deux Cent Douze Women
@@ -1591,8 +1591,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0588/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Special Nights Silver, Le Fleur Narcotique, While in Love... Forever
-**Perfil oposto:** Tiramisu S’mores, CLEOPATRA
+**Sugestão mais próxima / similares:** Jardin de Sistelle, Special Nights Silver, Style Heel Roses
+**Perfil oposto:** Flower of Immortality, Sugar Me Dulce de Leche
 *Fontes: fragrantica*
 
 ## Diva Glamorous Girl
@@ -1604,7 +1604,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Good Girl, B.A.D Femme, B.A.D. Femme
+**Sugestão mais próxima / similares:** Good Girl, Tucana, Ceyhan
 *Fontes: fragrantica*
 
 ## Divin Aoud
@@ -1616,7 +1616,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 37 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0541/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Amber Oud, Irth, Zumar
+**Sugestão mais próxima / similares:** Amber Aoud, Aoud, Amber Aoud Absolue Precieux
 *Fontes: fragrantica*
 
 ## Divin Asylum
@@ -1628,7 +1628,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 242 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3554/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Imperium, Spectrum, Arabia Hamad
+**Sugestão mais próxima / similares:** Elysium Pour Homme Parfum Cologne, Elysium Pour Homme Parfum, Imperium
 *Fontes: fragrantica*
 
 ## Divin Vert
@@ -1640,7 +1640,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 8 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Imperium X, Tribute Blue, Jarrah
+**Sugestão mais próxima / similares:** Apex, Imperium X, Tribute Blue
 *Fontes: fragrantica*
 
 ## Divine
@@ -1652,8 +1652,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5556/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Musk Silk Supreme, Ilio, Hexa Modkilla
-**Perfil oposto:** Expose Unisexe, Patchouli
+**Sugestão mais próxima / similares:** Divine Idol, Musc Oli, Musk Silk Supreme
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## Double Espresso
@@ -1665,7 +1665,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 123 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0569/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Qahwa, Elysian Onyx, Rifaaqat Adorn
+**Sugestão mais próxima / similares:** Qahwa, Awake, Coffee
 *Fontes: fragrantica*
 
 ## Eau De Spice Extreme
@@ -1677,8 +1677,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 106 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0472/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Spicebomb Extreme, Nuke 2.0, Bavaria Man Intense
-**Perfil oposto:** A Chaos In The Ocean, Infinite Pour Homme
+**Sugestão mais próxima / similares:** Spicebomb Extreme, Nuke 2.0, Spicebomb
+**Perfil oposto:** Qaed Al Fursan, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Eau de Neige
@@ -1690,7 +1690,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0526/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Acqua di Gio Parfum, Memoir Man, Club de Nuit Iconic
+**Sugestão mais próxima / similares:** Acqua di Gio Parfum, Memoir Man, AXIOMA TRIUMPH
 *Fontes: fragrantica*
 
 ## Eau de Soleil
@@ -1702,8 +1702,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 139 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2734/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Papillon des Vents, Elysia Sweet Banana, Nude
-**Perfil oposto:** Oud Luxuria, Fresh
+**Sugestão mais próxima / similares:** Flora Gorgeous Orchid, Atheeri, Papillon des Vents
+**Perfil oposto:** Jean Lowe Immortal, Optus VII
 *Fontes: fragrantica*
 
 ## Ebony Fume
@@ -1727,7 +1727,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6923/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Noa, Aura D'Eclat, Souvenir Floral Bouquet
+**Sugestão mais próxima / similares:** Eclat d’Arpège, Noa, Lotus & Bamboo
 *Fontes: fragrantica*
 
 ## Eclat Weekend
@@ -1739,7 +1739,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.3/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Very Good Girl, Sehar, Chapter 3
+**Sugestão mais próxima / similares:** Eclat Weekend, Ocean, Idôle Peach ‘N Roses
 *Fontes: fragrantica*
 
 ## Eclipse Extrait
@@ -1751,7 +1751,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Limitless Shopping Via della Spiga, Blue Talisman, Sindbad
+**Sugestão mais próxima / similares:** Miel d'Arabie, Wild Cherry, Limitless Shopping Via della Spiga
 *Fontes: fragrantica*
 
 ## Eclipse Extrait Nova
@@ -1762,8 +1762,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** doce (100), atalcado (82), frutado (73), amadeirado (70), violeta (61), baunilha (61), cereja (61), âmbar (61)
 **Avaliação da comunidade:** 3.1667/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Benzaldehyde Cherry, SABAH AL WARD SUGAR, Swar Venin
-**Perfil oposto:** Artistic Perfumery GIS-02, Rawnaq
+**Sugestão mais próxima / similares:** French Defense, Angels' Powder, Cherry Love
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Elysia Apple Rouge
@@ -1775,7 +1775,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 121 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2562/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** La Fede Aura Kiss of Rose, Plum Liquor, Elysia Lychee Fizz
+**Sugestão mais próxima / similares:** Eden Juicy Apple | 01 Eau De Parfum, Bade'e Al Oud Sublime, La Fede Aura Kiss of Rose
 *Fontes: fragrantica*
 
 ## Elysia Elegance
@@ -1786,7 +1786,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 71 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1408/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Delina Exclusif, Irresistible Givenchy, AMEERAT AL ARAB PRIVE ROSE
+**Sugestão mais próxima / similares:** Fleur Majesty Rose Royale | 31, Delina Exclusif, Irresistible Givenchy
 *Fontes: fragrantica*
 
 ## Elysia Lychee Fizz
@@ -1798,7 +1798,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 135 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1259/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** KHAIR FUSION, Sara, Lychee Musk
+**Sugestão mais próxima / similares:** Eden Sparkling Lychee | 39 Eau de Parfum, KHAIR FUSION, Heavenly Lychee
 *Fontes: fragrantica*
 
 ## Elysia Marshmallow
@@ -1810,8 +1810,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 182 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4176/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** MARSHMALLOW BLUSH, Cloud Candy, SHAMS AL EMARAT PINK BLUSH
-**Perfil oposto:** White Jasmine & Mint, Asaateer
+**Sugestão mais próxima / similares:** Yum Boujee Marshmallow | 81, MARSHMALLOW BLUSH, Cloud Candy
+**Perfil oposto:** Hope Women, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Elysia Pista Sundae
@@ -1823,7 +1823,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 180 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** KHAIR PISTACHIO, Luscious, INEKAS SOLIS
+**Sugestão mais próxima / similares:** Yum Pistachio Gelato | 33, KHAIR PISTACHIO, Affection
 *Fontes: fragrantica*
 
 ## Elysia Sugar Patchouli
@@ -1835,8 +1835,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 133 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8271/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** December Vanilla, Azara Man, Arabia Orchid
-**Perfil oposto:** Aqua, Deserve Women
+**Sugestão mais próxima / similares:** Vanilla Royale Sugared Patchouli | 64 Eau De Parfum Intense, December Vanilla, Angelique Extrait de Vanilla
+**Perfil oposto:** Narissa For Her, Aqua
 *Fontes: fragrantica*
 
 ## Elysia Sweet Banana
@@ -1848,8 +1848,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 138 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0072/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Ifrah, Fanoos, Eau de Soleil
-**Perfil oposto:** Oud Luxuria, Saaq Al Oud
+**Sugestão mais próxima / similares:** Maui in a Bottle Sweet Banana | 37 Eau de Parfum, Ifrah, Fanoos
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Elysia Vanilla
@@ -1861,8 +1861,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 468 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3077/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Eshal Vanilla, Ramsh Diva, VANILLA SEDUCTION
-**Perfil oposto:** Studio Fiesta, Rawnaq
+**Sugestão mais próxima / similares:** Vanilla | 28, Eshal Vanilla, Ramsh Diva
+**Perfil oposto:** Olene, J'adore Parfum d'eau
 *Fontes: fragrantica*
 
 ## Elysia Vanilla Sugar
@@ -1874,8 +1874,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 192 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.151/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** KHAIR CONFECTION, La Belle, Red Sugar
-**Perfil oposto:** Ruh Al Ward, Star Magnolia
+**Sugestão mais próxima / similares:** Vanilla Candy Rock Sugar | 42, KHAIR CONFECTION, La Belle
+**Perfil oposto:** Narissa For Her, Honour Woman
 *Fontes: fragrantica*
 
 ## Eminence Oud
@@ -1886,7 +1886,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** especiado fresco (100), especiado quente (90), patchouli (67), oud (67), almiscarado (67), lavanda (67), amadeirado (40), atalcado (40)
 **Desempenho (comunidade, 0 votos):** fixação longa · projecção moderada
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud for Greatness, Oud Wood, Supremacy in Oud
+**Sugestão mais próxima / similares:** Oud for Greatness, Oud Wood, Bade'e Al Oud Oud for Glory
 *Fontes: fragrantica*
 
 ## Emporia
@@ -1898,7 +1898,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Euphoria, Yuzu, Arabian Fashion Milan
+**Sugestão mais próxima / similares:** Euphoria, An.na, Euphoric Red
 *Fontes: fragrantica*
 
 ## Emporia Men
@@ -1910,7 +1910,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Euphoria Men, Mr. Burberry, Jimmy Choo Man Blue
+**Sugestão mais próxima / similares:** Euphoria Men, Alto Mare, Animale Intense
 *Fontes: fragrantica*
 
 ## Euphoric Oud
@@ -1922,7 +1922,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 7 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 3.1429/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Happiness Oud, Intro Joyness Oud, Casamorando Royale
+**Sugestão mais próxima / similares:** Oud for Happiness, Happiness Oud, Intro Joyness Oud
 *Fontes: fragrantica*
 
 ## Exchange Unlimited
@@ -1946,7 +1946,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Ultra Male, 9PM, Exchange Unlimited
+**Sugestão mais próxima / similares:** Ultra Male, 9PM, Ramz Lattafa Silver
 *Fontes: fragrantica*
 
 ## Explore
@@ -1958,7 +1958,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Empressa, Atom Grey, Monte Leone Legende Gold
+**Sugestão mais próxima / similares:** Silver, Valentino Uomo Born In Roma Rockstud Noir, Colore Colore Pink
 *Fontes: fragrantica*
 
 ## Expose Pour Elle
@@ -1970,8 +1970,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Musk Therapy, Blanche, Kashmir Musk
-**Perfil oposto:** Eclipse Extrait, Dareen
+**Sugestão mais próxima / similares:** Musk Therapy, Blanche, Tresor Midnight Rose Elixir D’Orient
+**Perfil oposto:** Coco Noir, Angel Muse
 *Fontes: fragrantica*
 
 ## Expose Pour Lui
@@ -1983,7 +1983,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Amiri, Intense Gold Pour Femme, Ignite Shine
+**Sugestão mais próxima / similares:** His Thrilling Shit!, Magic, Mandarine Sultane
 *Fontes: fragrantica*
 
 ## Expose Unisexe
@@ -1995,7 +1995,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Armani Code Absolu, Pour Me Wild, AL EMBRATUR ELIXIR
+**Sugestão mais próxima / similares:** Armani Code Absolu, Black Phantom, Emerald Wilderness
 *Fontes: fragrantica*
 
 ## Extreme Aoud
@@ -2007,7 +2007,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Asalah, Ganymede, Hayba
+**Sugestão mais próxima / similares:** Gold Intensive Aoud, The Aoud, Musk Abiyad
 *Fontes: fragrantica*
 
 ## Fabulous Life
@@ -2031,7 +2031,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 74 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** La Uno Forever Blue, Daring Blue For Life, Affogato
+**Sugestão mais próxima / similares:** La Uno Forever Blue, Daring Blue For Life Pour Homme, Affogato
 *Fontes: fragrantica*
 
 ## Flora by Flora
@@ -2043,8 +2043,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5556/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Florenza, Tag Her Donna di Terra, Juliet
-**Perfil oposto:** Valentino Donna Born in Roma Intense, Miraj Exclusif
+**Sugestão mais próxima / similares:** Beauty, Meena, Wedding Dress
+**Perfil oposto:** Hawas Pink for Her, Valentino Donna Born in Roma Intense
 *Fontes: fragrantica*
 
 ## Foggy Dusk
@@ -2056,7 +2056,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Indomitable, Chifon Belle, Tag Her
+**Sugestão mais próxima / similares:** Dolce Melodia, Indomitable, Quartz Blossom
 *Fontes: fragrantica*
 
 ## French Portrait
@@ -2068,8 +2068,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 76 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6184/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** The Artist No.1, Identity Unique Portrait, Junoon Velvet for Women
-**Perfil oposto:** Femme Sport, Asdaf
+**Sugestão mais próxima / similares:** Portrait of a Lady, The Artist No.1, Portrait of a Lady Limited Edition 2018
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Fresh As Citrus
@@ -2081,7 +2081,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 72 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5694/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Eau Sauvage, Factory Edition: Ultra Citrus, Eternity for Men
+**Sugestão mais próxima / similares:** Frenchy Lavande, Eau Sauvage, Lalique White
 *Fontes: fragrantica*
 
 ## Friendly Lady
@@ -2093,7 +2093,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Lady Friendly Extreme, Badr Al Bdour, Meillure
+**Sugestão mais próxima / similares:** Diamond Kiss, Lady Friendly Extreme, Badr Al Bdour
 *Fontes: fragrantica*
 
 ## Féminity
@@ -2103,7 +2103,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3125/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Womanity, Rose Seduction Secret Sunkissed, Pegasus
+**Sugestão mais próxima / similares:** Womanity, Rose Seduction Secret Sunkissed, Fig Caviar Wood
 *Fontes: fragrantica*
 
 ## Genuine Man Giovany Reserve
@@ -2115,8 +2115,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 90 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3778/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Gentleman Réserve Privée, Exquisite Prive, Roadster Intense
-**Perfil oposto:** Solo Pour Homme Blue, Boss Bottled Unlimited
+**Sugestão mais próxima / similares:** Gentleman Réserve Privée, Dior Homme Intense 2011, Vendôme
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Genuine Man Giovany Society
@@ -2140,7 +2140,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 31 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5806/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Bois Pacifique, Zino Davidoff, Bad Lad Pour Homme
+**Sugestão mais próxima / similares:** Gentleman Eau de Parfum Boisée, Bois Pacifique, Zino Davidoff
 *Fontes: fragrantica*
 
 ## Giovany Brezza
@@ -2152,8 +2152,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Black, Twilly d'Hermès, Fleurissimo
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Sugestão mais próxima / similares:** Organza, Solar Flower, Regina Vergine
+**Perfil oposto:** Ana Abiyedh, Khamrah Qahwa
 *Fontes: fragrantica*
 
 ## Gold Fame
@@ -2165,7 +2165,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9231/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Alien Goddess, Nada, Fame Parfum
+**Sugestão mais próxima / similares:** Alien Goddess, Yara Tous, Aroon Sawat
 *Fontes: fragrantica*
 
 ## Grandeur
@@ -2177,7 +2177,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 54 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.037/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Ganymede, Celestial, Minérale
+**Sugestão mais próxima / similares:** Ganymede, Masa, Celestial
 *Fontes: fragrantica*
 
 ## Green Sapphire
@@ -2189,7 +2189,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 58 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.069/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Fakhar Al Oud The White Oud, Aqua Sapphire, The Pride Of Armaf Pour Femme Rouge
+**Sugestão mais próxima / similares:** Green Sapphire, Quartz, Oud Malaki
 *Fontes: fragrantica*
 
 ## Harmony Code Absolute
@@ -2201,7 +2201,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 239 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5146/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Armani Code Absolu, Bound For Men, Notes Classics
+**Sugestão mais próxima / similares:** Armani Code Absolu, Armani Code Profumo, Armani Code Absolu Gold
 *Fontes: fragrantica*
 
 ## Harmony Code Intense
@@ -2213,7 +2213,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 41 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4878/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Armani Code, Armani Code Eau de Toilette, Classique
+**Sugestão mais próxima / similares:** Armani Code Ultimate, Armani Code, Armani Code Eau de Toilette
 *Fontes: fragrantica*
 
 ## Harmony Code Pour Homme
@@ -2226,7 +2226,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 4.0612/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Armani Code Parfum, Armani Code, Armani Code Eau de Toilette
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Perfil oposto:** Qaed Al Fursan, 9PM
 *Fontes: fragrantica*
 
 ## Hayaati
@@ -2238,7 +2238,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 43 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3488/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Hawas Ice, Hawas for Him, Emblem
+**Sugestão mais próxima / similares:** Hayaati, Invictus, Hawas Ice
 *Fontes: fragrantica*
 
 ## Hayaati Beau
@@ -2274,8 +2274,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Just Wardi, Zukhruf Pink, Souvenir Blooming Bliss
-**Perfil oposto:** Star Magnolia, Studio Fiesta
+**Sugestão mais próxima / similares:** Yara, Just Wardi, Hayaati Florence
+**Perfil oposto:** Star Magnolia, J'adore Parfum d'eau
 *Fontes: fragrantica*
 
 ## Hayaati Royale
@@ -2287,7 +2287,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 35 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3714/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** 1 Million Lucky, Mousuf, Mickey Mouse
+**Sugestão mais próxima / similares:** 1 Million Lucky, Mousuf, Ishq Al Shuyukh Silver
 *Fontes: fragrantica*
 
 ## Hibiscus Magic Artisan Perfumery
@@ -2299,7 +2299,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 214 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1215/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Ibisco Nirvana, Johra, Hawas Verde
+**Sugestão mais próxima / similares:** Hibiscus Mahajád, Ibisco Nirvana, Johra
 *Fontes: fragrantica*
 
 ## Historic Cedar
@@ -2311,7 +2311,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.5667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Halfeti Cedar, Blazing, The Blazing Mr Sam
+**Sugestão mais próxima / similares:** Halfeti Cedar, Mohra, Blazing
 *Fontes: fragrantica*
 
 ## Homage
@@ -2323,8 +2323,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Tribute Blue, Oud Zarian, Zenith Noire
-**Perfil oposto:** Infinite Pour Homme, Allure Homme Sport
+**Sugestão mais próxima / similares:** Tribute Blue, Loewe 7, Oud Zarian
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Icy Roses
@@ -2336,7 +2336,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 59 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7458/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Reflection Woman, Night Club Silver, Night Club Green Tweed
+**Sugestão mais próxima / similares:** Roses on Ice, Aqua Allegoria Rosa Verde, DKNY Be Delicious
 *Fontes: fragrantica*
 
 ## Ideal L'intense
@@ -2348,7 +2348,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Idôle, Jasmin Cardamom, Heibah
+**Sugestão mais próxima / similares:** Idôle L'Intense, Idôle, Voyageur
 *Fontes: fragrantica*
 
 ## Ideal Nectar
@@ -2372,8 +2372,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 32 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Vanille Absolu :, Sultan, Cocktail Intense
-**Perfil oposto:** Fresh, Pacific Blue
+**Sugestão mais próxima / similares:** Bouquet Ideale, Raghba, Golden Powder
+**Perfil oposto:** Fakhar Black, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Immortal London
@@ -2385,8 +2385,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 39 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8462/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Hawas London, Venice Noir Woman, Ciel de Gum
-**Perfil oposto:** Odyssey Mega Body Spray, Chichi
+**Sugestão mais próxima / similares:** Hawas London, Brompton Immortals, Queen of Roses
+**Perfil oposto:** Qaed Al Fursan, Club de Nuit Intense Man
 *Fontes: fragrantica*
 
 ## Imperial
@@ -2398,7 +2398,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 44 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** KHAIR, Sultan The Founder, Hawas Fire
+**Sugestão mais próxima / similares:** Imperial Valley, KHAIR, Sultan The Founder
 *Fontes: fragrantica*
 
 ## Imperium
@@ -2410,7 +2410,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 375 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.232/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Divin Asylum, Spectrum, Imperium Absolu
+**Sugestão mais próxima / similares:** Elysium Pour Homme Parfum Cologne, Divin Asylum, Spectrum
 *Fontes: fragrantica*
 
 ## Imperium Absolu
@@ -2422,7 +2422,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 69 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4058/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Absolu Aventus, Club de Nuit Precieux I, Imperium
+**Sugestão mais próxima / similares:** Elysium Pour Homme Parfum Cologne, Absolu Aventus 2023, Absolu Aventus
 *Fontes: fragrantica*
 
 ## Imperium Intense
@@ -2434,8 +2434,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 71 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7887/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Imperium Absolu, Divin Asylum, Imperium
-**Perfil oposto:** Oud Madness, Veteran Oud
+**Sugestão mais próxima / similares:** Elysium Pour Homme Eau Intense, Elysium Pour Homme Parfum Cologne, Artisan
+**Perfil oposto:** Angham, Eclaire
 *Fontes: fragrantica*
 
 ## Imperium X
@@ -2447,7 +2447,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 118 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2373/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Polo, Divin Vert, Wanted by Night
+**Sugestão mais próxima / similares:** Apex, Polo, Divin Vert
 *Fontes: fragrantica*
 
 ## Incense Alchemy
@@ -2460,7 +2460,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 4.2714/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Encens Suave, Spicy Amber, Capricorn
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Infinite Pour Homme
@@ -2472,7 +2472,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** profundidade terrosa e natural — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Azzaro Pour Homme, Monte Leone Voyager, Arabia Explorer
+**Sugestão mais próxima / similares:** Ferragamo Intense Leather, Ferragamo, Oro
 *Fontes: fragrantica*
 
 ## Inimitable
@@ -2484,7 +2484,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 53 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Vetiver Moloko, Grey Vetiver, Toro Pour Homme Glace
+**Sugestão mais próxima / similares:** The Inimitable William Penhaligon, Vetiver Moloko, Grey Vetiver
 *Fontes: fragrantica*
 
 ## Inizio For Her
@@ -2496,7 +2496,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 20 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Burberry Her, Now Women, Odyssey French Kiss
+**Sugestão mais próxima / similares:** Burberry Her Elixir de Parfum, Burberry Her, Mon Paris
 *Fontes: fragrantica*
 
 ## Inizio For Him
@@ -2508,7 +2508,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5652/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Allure Homme Sport, Hatem, Rugir
+**Sugestão mais próxima / similares:** Dusk, Allure Homme Sport, Citrus Riviera
 *Fontes: fragrantica*
 
 ## Intense Gold Pour Femme
@@ -2520,7 +2520,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Odyssey Homme White Edition, Vanilla So Sweet, Expose Pour Lui
+**Sugestão mais próxima / similares:** Rave Pure Desire Gold, Marvel Gold, Mystique Love
 *Fontes: fragrantica*
 
 ## Intense Peach
@@ -2532,7 +2532,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 93 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5699/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Bitter Peach, Bright Peach, Taskeen
+**Sugestão mais próxima / similares:** Bitter Peach, Bright Peach, Boosy Peach
 *Fontes: fragrantica*
 
 ## Intro Joyness Oud
@@ -2544,7 +2544,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** King, Eminence Oud, Happiness Oud
+**Sugestão mais próxima / similares:** Oud for Happiness, King, Cannabis
 *Fontes: fragrantica*
 
 ## Invicto
@@ -2556,7 +2556,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4783/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Victorioso, Hawas for Him, Platinum Edition
+**Sugestão mais próxima / similares:** Invictus, Invictus Aqua, Victorioso
 *Fontes: fragrantica*
 
 ## Invicto Intense
@@ -2568,7 +2568,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0714/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Forbidden Sugar, Scandal pour Homme le Parfum, Platinum Edition
+**Sugestão mais próxima / similares:** Invictus Intense, Forbidden Sugar, Scandal pour Homme le Parfum
 *Fontes: fragrantica*
 
 ## Invicto Victorious Absolu
@@ -2580,7 +2580,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 18 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Al Embratur Absolu, Valour Night Iris, Lueur d'Espoir Arena Intense
+**Sugestão mais próxima / similares:** Invictus Victory Absolu, Al Embratur Absolu, Dark Temptation
 *Fontes: fragrantica*
 
 ## Invicto Victorious Elixir
@@ -2604,8 +2604,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 172 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8605/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Jubilation XXV, Spectre Wraith, Galactic Elixir
-**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Pachuli Kozha, Sand Dance, Baraonda
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## Ivory Musk
@@ -2618,7 +2618,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 3.9554/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Musk Therapy, Glorious Oud Royal Blanc, Infini Musk
-**Perfil oposto:** Oud Madness, Veteran Oud
+**Perfil oposto:** Angham, Amber & Leather
 *Fontes: fragrantica*
 
 ## Jack Of Clubs
@@ -2630,7 +2630,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 480 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3042/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Magnificent Blue, Viking Cologne, Dior Homme Sport
+**Sugestão mais próxima / similares:** La Nuit de L'Homme Bleu Électrique, La Nuit de l'Homme, Al Nashama Caprice
 *Fontes: fragrantica*
 
 ## Jacques Yves Imaginari
@@ -2642,7 +2642,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 70 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8429/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Jean Lowe Fantasme, Hawas Kobra, BLUE HEAVEN
+**Sugestão mais próxima / similares:** Jean Lowe Fantasme, Hawas Kobra, Elliur
 *Fontes: fragrantica*
 
 ## Jacques Yves L'infinite
@@ -2654,7 +2654,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 30 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Jean Lowe Immortal, Khumar L'Immensite, Saviour Intense
+**Sugestão mais próxima / similares:** Jean Lowe Immortal, Next Level, The Immencity
 *Fontes: fragrantica*
 
 ## Jacques Yves Tempete
@@ -2666,7 +2666,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 42 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.0476/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Baie 19, Kings & Queens Blue, Mousuf Ramadi
+**Sugestão mais próxima / similares:** Baie 19, Yahya Sadeeq, Golden Hour
 *Fontes: fragrantica*
 
 ## John Gustav Homme Amaze
@@ -2688,7 +2688,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Le Male, Viride, Nocturno Elixir
+**Sugestão mais próxima / similares:** Le Male, Presence, Dora and Boots
 *Fontes: fragrantica*
 
 ## John Gustav Homme Le Parfum
@@ -2712,7 +2712,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 40 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.375/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Light Blue Eau Intense Pour Homme, La Uno Intense Blue, Neroli Portofino
+**Sugestão mais próxima / similares:** Light Blue Eau Intense Pour Homme, Blue Touch, La Uno Intense Blue
 *Fontes: fragrantica*
 
 ## Jovian
@@ -2724,8 +2724,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 29 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.069/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Alien, Juliette, Passion of New York
-**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
+**Sugestão mais próxima / similares:** Alien, White Amber, Chasing the Wind Purple Dream Night
+**Perfil oposto:** Proud of You, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Just Anabi
@@ -2737,8 +2737,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 154 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9416/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Cherry Incense, Ophidian Black Cherry, Pinkling
-**Perfil oposto:** Ruh Al Ward, Star Magnolia
+**Sugestão mais próxima / similares:** Cherry Smoke, La Collection d'antiquités 1505, Cherry Incense
+**Perfil oposto:** Narissa For Her, Honour Woman
 *Fontes: fragrantica*
 
 ## Just Aswad
@@ -2750,7 +2750,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 154 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7143/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Sauvage Elixir, Salvo Elixir, Amazonas Drift
+**Sugestão mais próxima / similares:** Sauvage Elixir, Asad, Salvo Elixir
 *Fontes: fragrantica*
 
 ## Just Azraq
@@ -2774,8 +2774,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 82 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.622/5
 **Sensação e ocasiões (leitura editorial):** doçura escura e indulgente — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** ODYSSEY DUBAI CHOCOLAT, Chocolate Greedy, Cashmere Vanille
-**Perfil oposto:** Lelas Chilly Chill, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Dark Temptation, ODYSSEY DUBAI CHOCOLAT, Chocolate Greedy
+**Perfil oposto:** Fakhar Black, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Just Lychee
@@ -2787,7 +2787,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 41 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7317/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** KHAIR FUSION, Elysia Lychee Fizz, Mousuf Daisy
+**Sugestão mais próxima / similares:** Eden Sparkling Lychee | 39 Eau de Parfum, KHAIR FUSION, Elysia Lychee Fizz
 *Fontes: fragrantica*
 
 ## Just Wardi
@@ -2799,7 +2799,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 67 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.403/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** QISSA PINK, Zukhruf Pink, Shafaq
+**Sugestão mais próxima / similares:** Yara, Pepe Jeans for Her, QISSA PINK
 *Fontes: fragrantica*
 
 ## Kaliber
@@ -2811,7 +2811,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Kirke, Kristal, Karat
+**Sugestão mais próxima / similares:** Kirke, Kristal, Confidential Private Gold
 *Fontes: fragrantica*
 
 ## King
@@ -2823,7 +2823,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 139 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1223/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** MIAMI BLUE, 212 VIP Men, Vulcan Feu
+**Sugestão mais próxima / similares:** Narcos'is, Café Cabanel, Oud for Happiness
 *Fontes: fragrantica*
 
 ## Kohl
@@ -2835,7 +2835,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 101 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4257/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Black Lacquer, Emporio Armani Stronger With You Absolutely, Opus XII – Rose Incense
+**Sugestão mais próxima / similares:** Black Lacquer, The Last Day Of Summer Eau de Parfum, Hala
 *Fontes: fragrantica*
 
 ## Kopi Luwak
@@ -2847,8 +2847,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 129 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6822/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Intense Cafe, The Haunting Blend, Anaqeed
-**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Delox, Intense Cafe, Kopi Luwak Civet
+**Perfil oposto:** Ana Abiyedh, Yara
 *Fontes: fragrantica*
 
 ## Kristal
@@ -2859,7 +2859,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8421/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Kirke, Kaliber, Karat
+**Sugestão mais próxima / similares:** Kirke, Confidential Private Gold, Kaliber
 *Fontes: fragrantica*
 
 ## L'Eau D'Riviere Edition D'Bleu
@@ -2871,7 +2871,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.8333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Aqua de Classic Profumo, Tag Him Man, Aristo Splendour
+**Sugestão mais próxima / similares:** L'Eau Bleue d'Issey Pour Homme, Dynamique, Tag Him Man
 *Fontes: fragrantica*
 
 ## L'Eau D'Riviere Edition De Nuit
@@ -2881,8 +2881,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Nuit d'Issey, Sceptre Desert, Absolute Pour Homme
-**Perfil oposto:** Of Course, A Chaos In The Ocean
+**Sugestão mais próxima / similares:** Nuit d'Issey Pulse Of The Night, Nuit d'Issey, Dilema
+**Perfil oposto:** Qaed Al Fursan, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## L'Eau D'Riviere Pour Homme
@@ -2894,7 +2894,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** L'Eau d'Issey Pour Homme, Wurood Blanc Sapphire, Eternity for Men
+**Sugestão mais próxima / similares:** L'Eau d'Issey Pour Homme, Wurood Blanc Sapphire, Amai Mizu
 *Fontes: fragrantica*
 
 ## L'Uomo
@@ -2906,7 +2906,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 43 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3256/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Jack Of Clubs, Ameer Al Oud VIP White Oud, Dubai Nights Umbra
+**Sugestão mais próxima / similares:** L'Homme, Jack Of Clubs, Ferragamo
 *Fontes: fragrantica*
 
 ## L'Uomo The Night Edition
@@ -2918,7 +2918,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2381/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Jack Of Clubs, Phantom Parfum, Riche & Royale Intense
+**Sugestão mais próxima / similares:** La Nuit de l'Homme, La Nuit de L'Homme L'Intense, 800 Black (2023)
 *Fontes: fragrantica*
 
 ## La Nuit Rose
@@ -2930,8 +2930,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 20 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.15/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Glacier Bella, Niswah, Symphony
-**Perfil oposto:** Femme Sport, Sueño
+**Sugestão mais próxima / similares:** La Nuit Trésor à la Folie, Fleur Magique, Ana Abiyedh Scarlet
+**Perfil oposto:** Femme Sport, Artistic Perfumery PM-02
 *Fontes: fragrantica*
 
 ## La Uno El Uno Para Hombres
@@ -2943,7 +2943,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 11 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.2727/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Optimystic, Suspenso, Polo
+**Sugestão mais próxima / similares:** Herrera for Men Refreshing Ginger, Nyro, Bias
 *Fontes: fragrantica*
 
 ## La Uno Forever Blue
@@ -2955,8 +2955,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 60 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2833/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Daring Blue For Life, Feroce Pour Homme, Perseus
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Daring Blue For Life Pour Homme, Feroce Pour Homme, Perseus
+**Perfil oposto:** Asad, 9PM
 *Fontes: fragrantica*
 
 ## La Uno Intense Blue
@@ -2980,8 +2980,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** The One, Sarab Glow, Naturally Happy
-**Perfil oposto:** Riqqa Pour Femme, Club De Nuit Woman Perfume Oil
+**Sugestão mais próxima / similares:** The One, Lily Eau de Parfum, Alchimie Céleste
+**Perfil oposto:** Hope Women, Memoir Woman
 *Fontes: fragrantica*
 
 ## La Uno Еl Unо Раrа Ноmbrеs Intense
@@ -2993,7 +2993,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 11 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Beloved Woman, Iconic Dubai IV, Al Bashiq
+**Sugestão mais próxima / similares:** The One For Men Eau de Parfum Intense, Rock the Myrrh, Monsieur Bouquet
 *Fontes: fragrantica*
 
 ## La Vie Est Belle
@@ -3021,7 +3021,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 1 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Hayaati Belle, Safari Oud, Magnifique
+**Sugestão mais próxima / similares:** Hayaati Belle, IBERIA, CAPPUCCINO
 *Fontes: fragrantica*
 
 ## Le Bois Blanc
@@ -3033,7 +3033,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 28 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3929/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Esprit du Tigre, Harrier, Tag Him Man
+**Sugestão mais próxima / similares:** CODA, Philosia, King Solomon
 *Fontes: fragrantica*
 
 ## Le Bois Noir
@@ -3045,8 +3045,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4167/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Epic Oud, Irth, Shadow Noir
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Bois Noir, Tobacco, Change The Flow
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Le Fleur Narcotique
@@ -3059,7 +3059,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 4.1961/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Fleur Narcotique, Narcotic Flower, Delilah Blanc
-**Perfil oposto:** Veteran Oud, Caramel Bash
+**Perfil oposto:** Optus VII, Sceptre Oceana
 *Fontes: fragrantica*
 
 ## Leather So Rare
@@ -3071,7 +3071,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 28 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.3571/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Ghayath, Resurrection, KHAIR
+**Sugestão mais próxima / similares:** Iberian Leather, Cuir Intense, Ghayath
 *Fontes: fragrantica*
 
 ## Legion
@@ -3083,8 +3083,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** doçura dourada e quente — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oajan, Courageux, ODYSSEY BLACK FOREST
-**Perfil oposto:** Cotton Candy Musk, Absolute Chill
+**Sugestão mais próxima / similares:** Oajan, Courageux, Zanzibar
+**Perfil oposto:** Club de Nuit Milestone, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Little Black Dress
@@ -3096,7 +3096,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Pi, La Rosee, Queen of Hearts
+**Sugestão mais próxima / similares:** Black Perfecto by La Petite Robe Noire Eau de Toilette Florale, Smarty Susie, Inspire Your Mind For Her
 *Fontes: fragrantica*
 
 ## Lush Cherry
@@ -3109,7 +3109,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 4.0607/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Lost Cherry, Lovely Chèrie, Cherry Bouquet
-**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
+**Perfil oposto:** Beau Acute, Craze Bleu
 *Fontes: fragrantica*
 
 ## Marjan
@@ -3121,7 +3121,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3529/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Marfa, Minerva, Prisca
+**Sugestão mais próxima / similares:** Marfa, Minerva, S.O.T.B.
 *Fontes: fragrantica*
 
 ## Mark & Victor Eau De Spice
@@ -3133,7 +3133,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 28 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3571/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Nuke, Voyage Titan pour Homme, Optimystic
+**Sugestão mais próxima / similares:** Spicebomb, Nuke, Contre Pouvoir
 *Fontes: fragrantica*
 
 ## Midori
@@ -3145,8 +3145,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 109 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1284/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Greenley, Aether, Brown Orchid Blanc Edition
-**Perfil oposto:** Oud Madness, Veteran Oud
+**Sugestão mais próxima / similares:** Greenley, Aether, Sherif
+**Perfil oposto:** Miss Armaf Attitude, Amber & Leather
 *Fontes: fragrantica*
 
 ## Mocha
@@ -3158,7 +3158,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 87 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5747/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Intense Cafe, Irish Leather, Caramel Macchiato
+**Sugestão mais próxima / similares:** Intense Cafe, Irish Leather, Khamrah
 *Fontes: fragrantica*
 
 ## Mocha Wood
@@ -3170,8 +3170,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 269 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1896/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Intense Cafe, Roses Vanille, Star Men
-**Perfil oposto:** Absolute Chill, Venti Sublime
+**Sugestão mais próxima / similares:** Intense Cafe, Hero, Roses Vanille
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Mon Gracieuse Parfum Intense
@@ -3183,7 +3183,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 49 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3469/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Mon Guerlain Intense, Hundred Silent Ways, Mon Guerlain
+**Sugestão mais próxima / similares:** Mon Guerlain Intense, Hundred Silent Ways, Whispers in the Library
 *Fontes: fragrantica*
 
 ## Monte Leone Eminent
@@ -3195,7 +3195,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Emblem, Futura La Homme Intense, Voyage
+**Sugestão mais próxima / similares:** Emblem, 1881 Bella Notte Man, Parfums d'Orient
 *Fontes: fragrantica*
 
 ## Monte Leone Legende
@@ -3207,7 +3207,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Atom Grey, Monte Leone Legende Gold, Phantom My Hero In Miami
+**Sugestão mais próxima / similares:** Atom Grey, Monte Leone Legende Gold, La Noche
 *Fontes: fragrantica*
 
 ## Monte Leone Legende Blanc
@@ -3219,7 +3219,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Legend Spirit, Expose Blanc, Azzaro Pour Homme
+**Sugestão mais próxima / similares:** Legend Spirit, Mercedes-Benz Club Blue, Expose Blanc
 *Fontes: fragrantica*
 
 ## Monte Leone Legende Gold
@@ -3231,7 +3231,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.4/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Legend Eau de Parfum, Monte Leone Legende, Ocean Deep
+**Sugestão mais próxima / similares:** Legend Intense, Legend Eau de Parfum, La Noche
 *Fontes: fragrantica*
 
 ## Monte Leone Voyager
@@ -3242,7 +3242,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** amadeirado (100), aromático (86), especiado quente (68), especiado suave (59), couro (50), patchouli (45), terroso (45), cítrico (45)
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Explorer, Ego Panthera, Infinite Pour Homme
+**Sugestão mais próxima / similares:** Explorer, Zayan, Ace Of Spades
 *Fontes: fragrantica*
 
 ## Monte Leone Voyager Intense Blue
@@ -3254,8 +3254,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Explorer Ultra Blue, Oceanic, Rose Seduction Secret Night
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Explorer Ultra Blue, Fierce, Zephyr
+**Perfil oposto:** Asad, 9PM
 *Fontes: fragrantica*
 
 ## Montera Instant Love
@@ -3268,7 +3268,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 3.9423/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Instant Crush, Emir Super Crush, Baccarat Rouge 540
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Montera Vanilla Petals
@@ -3280,7 +3280,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Roses Vanille, Emir Vanilla and Roses, Montaigne Vanille
+**Sugestão mais próxima / similares:** Roses Vanille, Lahdath, Emir Vanilla and Roses
 *Fontes: fragrantica*
 
 ## Moonlit Night
@@ -3292,7 +3292,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 132 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.303/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Lumière Garçon, MUHARIB, After Effect
+**Sugestão mais próxima / similares:** The One Luminous Night, Lumière Garçon, MUHARIB
 *Fontes: fragrantica*
 
 ## Mr. England Touch
@@ -3304,7 +3304,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.7857/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Redriguez Azure Pour Homme, The One & Only Secret Nights, The One and Only Golden Nights
+**Sugestão mais próxima / similares:** Uomo?, GRAND CUVÉE, Jaguar For Men Imperial
 *Fontes: fragrantica*
 
 ## Mr. England United Kingdom
@@ -3316,7 +3316,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Nuke, Supreme L'homme Extreme, Jacob
+**Sugestão mais próxima / similares:** Cuba Red, Cigar, Jet Black
 *Fontes: fragrantica*
 
 ## My Soulmate
@@ -3328,7 +3328,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** My Burberry, Jacques Yves Tempete, Mon Paris Intensément
+**Sugestão mais próxima / similares:** My Burberry, Jacques Yves Tempete, Cœur Léger Body Mist
 *Fontes: fragrantica*
 
 ## My Soulmate Body
@@ -3340,8 +3340,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 30 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8667/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Wind Flowers, Irresistible Givenchy, Delicate
-**Perfil oposto:** Miraj Exclusif, Opio Noir Red Dose
+**Sugestão mais próxima / similares:** Body, Body Eau de Parfum Intense, Burberry Body Rose Gold
+**Perfil oposto:** Antique Aged Aoud, Arabian Gems
 *Fontes: fragrantica*
 
 ## NUDO GREEN IRIS
@@ -3365,7 +3365,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 65 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6769/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Oriana, Reyna, Fakhama
+**Sugestão mais próxima / similares:** Oriana, Ansaam Gold, Reyna
 *Fontes: fragrantica*
 
 ## NUDO TUTTI FRUTTI
@@ -3377,7 +3377,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 42 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9762/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** KHAIR CONFECTION, Elysia Vanilla Sugar, Kirke
+**Sugestão mais próxima / similares:** KHAIR CONFECTION, Vanilla Candy Rock Sugar | 42, Elysia Vanilla Sugar
 *Fontes: fragrantica*
 
 ## Nectar of Ecstacy
@@ -3389,7 +3389,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 88 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9432/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** AMEERI, Coach Dreams, Noa
+**Sugestão mais próxima / similares:** Versace Pour Femme Dylan Purple, Modern Princess, Hawaii Ting
 *Fontes: fragrantica*
 
 ## Neroli Riviera
@@ -3402,7 +3402,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 4.0783/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Neroli Portofino, Porto Neroli, Neroli Portofino Parfum
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## Night Club
@@ -3414,7 +3414,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Club de Nuit Intense Man, Aventus, Now
+**Sugestão mais próxima / similares:** Club de Nuit Intense Man, Aventus, Nomad
 *Fontes: fragrantica*
 
 ## Night Club Absolute
@@ -3426,7 +3426,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 57 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4386/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** SUPREMACY COLLECTOR'S EDITION POUR HOMME, Venti Absolu, Club de Nuit Precieux I
+**Sugestão mais próxima / similares:** Absolu Aventus 2023, SUPREMACY COLLECTOR'S EDITION POUR HOMME, Venti Absolu
 *Fontes: fragrantica*
 
 ## Night Club Green Tweed
@@ -3438,7 +3438,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3913/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Green Irish Tweed, Tres Nuit, Night Club Irish Green
+**Sugestão mais próxima / similares:** Green Irish Tweed, Tres Nuit, Amber Oud Carbon Edition
 *Fontes: fragrantica*
 
 ## Night Club Irish Green
@@ -3462,8 +3462,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.5294/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Queen of Silk, Kiaana Crush, Venti Silky Princess
-**Perfil oposto:** Aqua, Origami
+**Sugestão mais próxima / similares:** Queen of Silk, Kiaana Crush, Ameera
+**Perfil oposto:** Aqua, Touch Oud
 *Fontes: fragrantica*
 
 ## Night Club Silver
@@ -3476,7 +3476,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 4.3158/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Silver Mountain Water, Club de Nuit Sillage, Silver Shade
-**Perfil oposto:** Ateeq, Pure Power
+**Perfil oposto:** Qaed Al Fursan, Club De Nuit Lionheart Man
 *Fontes: fragrantica*
 
 ## Noir 7
@@ -3488,8 +3488,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 7 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** 1 Million Lucky, Viola 3, Antar
-**Perfil oposto:** Star Magnolia, Gharam
+**Sugestão mais próxima / similares:** Rosendo Mateu Nº 7 Patchouli, Oud, Vanilla, 1 Million Lucky, Coromandel Eau de Parfum
+**Perfil oposto:** Honour Woman, Star Magnolia
 *Fontes: fragrantica*
 
 ## Notes Classics
@@ -3501,7 +3501,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 39 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.359/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Chaos, Harmony Code Absolute, Just Anabi
+**Sugestão mais próxima / similares:** Cherry Punk, Rudis, Chaos
 *Fontes: fragrantica*
 
 ## Notes Jazz
@@ -3513,8 +3513,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 242 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2562/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** ESSENCE OF CASABLANCA, Casablanca, Gladiator's Oath
-**Perfil oposto:** Fresh, Pacific Blue
+**Sugestão mais próxima / similares:** Silky Woods, Mercedes Benz Club Black Eau de Toilette, ESSENCE OF CASABLANCA
+**Perfil oposto:** Fakhar Black, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Nudo Exotic Flowers
@@ -3526,8 +3526,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 201 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0299/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Narcotic Delight, Elysian, Pisces
-**Perfil oposto:** Zahrat Alkhulood, Honour Woman
+**Sugestão mais próxima / similares:** Narcotic Delight, Pink Pepper, Elemi, Cinnamon, Leather, Elysian
+**Perfil oposto:** Honour Woman, Miss Dior
 *Fontes: fragrantica*
 
 ## Nuit
@@ -3551,7 +3551,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 34 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3529/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Nuke 2.0, Rehab, Mark & Victor Eau De Spice
+**Sugestão mais próxima / similares:** Spicebomb, Nuke 2.0, Rehab
 *Fontes: fragrantica*
 
 ## Nuke 2.0
@@ -3561,8 +3561,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 122 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3934/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Spicebomb Extreme, Eau De Spice Extreme, Nuke
-**Perfil oposto:** A Chaos In The Ocean, Infinite Pour Homme
+**Sugestão mais próxima / similares:** Spicebomb Extreme, Eau De Spice Extreme, Bvlgari Man In Black
+**Perfil oposto:** Qaed Al Fursan, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Olfactory Music Fest
@@ -3573,7 +3573,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 224 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0491/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Scorpio, Absolute Noir, D'hommes Sport
+**Sugestão mais próxima / similares:** Jazz Club, Jazz Club 2025 Holiday Limited Edition, Scorpio
 *Fontes: fragrantica*
 
 ## One Self
@@ -3597,7 +3597,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Al Sheik Platinum Edition, Velocity For Him, Ultima
+**Sugestão mais próxima / similares:** Invictus, Gentleman N. 11, Onyx
 *Fontes: fragrantica*
 
 ## Oniro Atom
@@ -3607,7 +3607,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Notas de fundo:** Fava Tonka (100), Sândalo
 **Acordes:** doce (100), frutado (96), lavanda (83), aromático (67), baunilha (58), musgoso (42), âmbar (42), fresco (33)
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Monte Leone Legende Gold, Ocean Deep, Monte Leone Legende
+**Sugestão mais próxima / similares:** Layton, Legend, Séduisant
 *Fontes: fragrantica*
 
 ## Oniro Extrait
@@ -3618,7 +3618,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** aromático (100), frutado (65), especiado quente (64), especiado fresco (62), amadeirado (58), verde (44), doce (40), patchouli (36)
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Bleu Seduction, Individuel, Raaqi
+**Sugestão mais próxima / similares:** Epitome, Bleu Seduction, Virtus
 *Fontes: fragrantica*
 
 ## Oniro Florence
@@ -3628,7 +3628,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Notas de fundo:** Baunilha (100), Sândalo, Almíscar
 **Acordes:** cítrico (100), frutado (55), floral (48), floral branco (46), baunilha (46), amadeirado (45), atalcado (45), almiscarado (40)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Mon Guerlain, Harmony, NUDO SWEET BERRIES
+**Sugestão mais próxima / similares:** Mon Guerlain, Violet Venom, Dune Sun
 *Fontes: fragrantica*
 
 ## Ophylia Legend
@@ -3640,8 +3640,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Elysia Sugar Patchouli, Kaliber, Twin Gold 1
-**Perfil oposto:** Asaateer, Riqqa Pour Femme
+**Sugestão mais próxima / similares:** Olympea Legend, Petra, Elysia Sugar Patchouli
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Ophylia Stellar
@@ -3653,7 +3653,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Ylang 49, Ilang 62, Mosaic Topaz Malaky
+**Sugestão mais próxima / similares:** Olympéa Solar, Histoire D'Amour, Extreme Game
 *Fontes: fragrantica*
 
 ## Opio Noir
@@ -3665,8 +3665,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.6667/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Black Opium Le Parfum, Le Parfait Mon Amour, Safari La Femme
-**Perfil oposto:** Ruh Al Ward, Aqua
+**Sugestão mais próxima / similares:** Black Opium, Black Opium Le Parfum, Black Opium Pure Illusion
+**Perfil oposto:** Narissa For Her, The Revenge of Lady Blanche
 *Fontes: fragrantica*
 
 ## Opio Noir Red Dose
@@ -3678,7 +3678,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 42 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Opera Rouge, Hasaa, Cherry Gossip
+**Sugestão mais próxima / similares:** Black Opium Over Red, Opera Rouge, Hasaa
 *Fontes: fragrantica*
 
 ## Optimystic
@@ -3690,7 +3690,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 18 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.1111/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Boss Bottled, Star Men, La Uno El Uno Para Hombres
+**Sugestão mais próxima / similares:** Boss Bottled, Star Men, Amuro 503
 *Fontes: fragrantica*
 
 ## Optimystic Her
@@ -3702,8 +3702,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 78 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7564/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Burberry Her, Now Women, Khumar Wardi
-**Perfil oposto:** Ragheeb, Luzane
+**Sugestão mais próxima / similares:** Burberry Her, Burberry Her Elixir de Parfum, Now Women
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Optimystic Le Beau
@@ -3727,7 +3727,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Prada Paradoxe, Pink Eclipse, Marfa
+**Sugestão mais próxima / similares:** Prada Paradoxe, Nexa Musée, Pink Eclipse
 *Fontes: fragrantica*
 
 ## Optimystic White
@@ -3749,7 +3749,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7778/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Goddess, Athena, Luna Rossa Sport
+**Sugestão mais próxima / similares:** Goddess, Athena, Warm Vanilla Sugar
 *Fontes: fragrantica*
 
 ## Origami Misty Rose
@@ -3761,7 +3761,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** À La Rose, Kirke, Erba Pura
+**Sugestão mais próxima / similares:** À La Rose, Erba Pura, Kirke
 *Fontes: fragrantica*
 
 ## Oud Intense Saffron
@@ -3773,8 +3773,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Amber Saffron, Turathi Brown Homme, Apex
-**Perfil oposto:** Infinite Pour Homme, Surf
+**Sugestão mais próxima / similares:** Boss Bottled Oud Saffron, Amber Saffron, Turathi Brown Homme
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Oud Madness
@@ -3786,8 +3786,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 288 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2049/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Azzure Oud, Lueur d'Espoir Arena, Oud Glorious
-**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Oud Maracujá, Azzure Oud, L’Heure Dorée
+**Perfil oposto:** Beau Acute, Club de Nuit Milestone
 *Fontes: fragrantica*
 
 ## Oud Nuclear
@@ -3799,8 +3799,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 126 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7937/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Azzure Oud, African Leather, Rhythm of Oud
-**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Oud Stallion, Qaa'ed Al Shabaab, Carnal Desire
+**Perfil oposto:** Ana Abiyedh, Yara
 *Fontes: fragrantica*
 
 ## Oud Wonder
@@ -3824,7 +3824,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 71 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2535/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Nuit de Passion, De Costa Rouge, The Way Of Roses
+**Sugestão mais próxima / similares:** Midnight Poison, La Belle de Russie, Elle
 *Fontes: fragrantica*
 
 ## Pepper So Spicy
@@ -3836,7 +3836,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 43 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9302/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Silver Style, Caliber Declaration, Walking in Porta Venezia
+**Sugestão mais próxima / similares:** Épices Volées, Rose Dunes, Florabotanica
 *Fontes: fragrantica*
 
 ## Perfume For Generation 01
@@ -3847,7 +3847,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** almiscarado (100), âmbar (82), atalcado (74), cítrico (62), animalico (62), floral branco (59), rosa (59), couro (59)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** 2025 The Alchemy Lab, Divin Vert, THRONE
+**Sugestão mais próxima / similares:** Whisky Finest, Safa Aloud Black, Shaghaf Alrouh
 *Fontes: fragrantica*
 
 ## Perfume for Generation 02
@@ -3859,7 +3859,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Jubilation XXV, Epic Man, Liwa
+**Sugestão mais próxima / similares:** Jubilation XXV, Epic Man, Portrait of a Lady
 *Fontes: fragrantica*
 
 ## Picky Rose
@@ -3871,7 +3871,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 34 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5588/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Rose Prick, Rose Petals, Pink Velvet
+**Sugestão mais próxima / similares:** Rose Prick, Rose Petals, Prickly Rose
 *Fontes: fragrantica*
 
 ## Pink Fame
@@ -3883,7 +3883,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 41 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9756/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Alien Goddess, Alien, Explorer Silver
+**Sugestão mais próxima / similares:** Alien Goddess, Alien, Alien Eau Sublime
 *Fontes: fragrantica*
 
 ## Platinum
@@ -3895,8 +3895,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Titanium, Epic Adventure, Ustad
-**Perfil oposto:** Le Gemme Tygar, Infrad Noir
+**Sugestão mais próxima / similares:** Egoiste Platinum, #Youngego, Sikinos
+**Perfil oposto:** Asad, Qaed Al Fursan
 *Fontes: fragrantica*
 
 ## Platinum Edition
@@ -3908,7 +3908,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Al Sheik Platinum Edition, Invicto, Velocity For Him
+**Sugestão mais próxima / similares:** Invictus, Al Sheik Platinum Edition, Velocity For Him
 *Fontes: fragrantica*
 
 ## Pose As Rose
@@ -3920,8 +3920,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 168 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Berries Weekend Violet, Potion for Women, Flower by Kenzo
-**Perfil oposto:** Patchouli, Lelas Chilly Chill
+**Sugestão mais próxima / similares:** Rose Chérie, La Vie est Belle L'Elixir, French Kiss
+**Perfil oposto:** Italiano Nero, Afro Leather
 *Fontes: fragrantica*
 
 ## Posh Alpha
@@ -3945,7 +3945,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 44 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5227/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Star Men Nebula, Galactic Men Intense, Galactic Elixir
+**Sugestão mais próxima / similares:** A*Men Pure Malt, Star Men Nebula, Galactic Men Intense
 *Fontes: fragrantica*
 
 ## Posh Mirage
@@ -3957,7 +3957,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0714/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Bad Lad Le Parfum, Bad Boy Le Parfum, Brooklyn
+**Sugestão mais próxima / similares:** Cannabis Blue, Cannabis, Cannabis Fruttata
 *Fontes: fragrantica*
 
 ## Posh Omega
@@ -3969,7 +3969,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 31 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.7742/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** I Will, Layton, Private Key To My Dreams
+**Sugestão mais próxima / similares:** Le Male Essence de Parfum, Habik For Men, CH Men Prive
 *Fontes: fragrantica*
 
 ## Posh Sirius
@@ -3981,7 +3981,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 20 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Sedley, The Lions Club - Valer, Blue For Men
+**Sugestão mais próxima / similares:** Sedley, Maahir Legacy, The Lions Club - Valer
 *Fontes: fragrantica*
 
 ## Pride
@@ -3994,7 +3994,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 2.7/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Aventus, Club de Nuit Intense Man, Hacivat
-**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
+**Perfil oposto:** Beau Acute, Club de Nuit Milestone
 *Fontes: fragrantica*
 
 ## Pride Marine Red Moon
@@ -4006,8 +4006,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 47 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0851/5
 **Sensação e ocasiões (leitura editorial):** frescor clássico e sereno — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Luna Rossa Ocean, Noble, Casamorando Mafesto
-**Perfil oposto:** Almas, Amazonas Solstice
+**Sugestão mais próxima / similares:** Luna Rossa Ocean, Versace Pour Homme Dylan Blue, Ocean Pour Homme
+**Perfil oposto:** Angham, Asad Elixir
 *Fontes: fragrantica*
 
 ## Pride Red Moon Men
@@ -4019,7 +4019,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 40 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.35/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Luna Rossa, Sedley, Sauville pour Homme
+**Sugestão mais próxima / similares:** Luna Rossa, Luna Rossa 2024, Darkside of the Moon
 *Fontes: fragrantica*
 
 ## Pride by Night
@@ -4031,7 +4031,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Smart Black, Irth, Bankam
+**Sugestão mais próxima / similares:** Onekh, Gold Incense, Smart Black
 *Fontes: fragrantica*
 
 ## Privé Saffron
@@ -4041,8 +4041,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 30 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9333/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Siada Nova, Golden Saffron, Artistic Perfumery FK
-**Perfil oposto:** Léonie Intense, Cosmic Giardino
+**Sugestão mais próxima / similares:** Safran Secret, Siada Nova, La Chatonniere
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## Prohibit Intense
@@ -4054,7 +4054,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** L'Intrude, Elaf Fleur, White As Tuberose
+**Sugestão mais próxima / similares:** L'Intrude, Metaphor, Mashael
 *Fontes: fragrantica*
 
 ## Prohibit Rouge
@@ -4066,7 +4066,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3043/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** L'Interdit Rouge, WATANI PINK, L’Intense Rouge Addiction
+**Sugestão mais próxima / similares:** L'Interdit Rouge, Onyx Elixir, Hypnotic Poison Eau Sensuelle
 *Fontes: fragrantica*
 
 ## Proud Of You Absolute
@@ -4090,7 +4090,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Emporio Armani Because It's You, Tag Him Prestige, Proud of You Intense
+**Sugestão mais próxima / similares:** Emporio Armani Because It's You, Gold Men, El Capitán Elixir
 *Fontes: fragrantica*
 
 ## Proud of You Amber
@@ -4102,7 +4102,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 37 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2432/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Grand Soir, Emporio Armani Stronger With You Intensely, Your Touch Amber
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Amber, Dubai For You Intense, Grand Soir
 *Fontes: fragrantica*
 
 ## Proud of You Intense
@@ -4126,7 +4126,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 24 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.375/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Your Touch Leather, Corium, Oud 24 Hours Majestic Gold
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Leather, Your Touch Leather, Corium
 *Fontes: fragrantica*
 
 ## Proud of You Oud
@@ -4138,7 +4138,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 27 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1852/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Your Touch Oud, Imperial Oud, Corium
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Oud, Your Touch Oud, Imperial Oud
 *Fontes: fragrantica*
 
 ## Proud of You Sandalo
@@ -4150,7 +4150,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 25 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.68/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Zenith Santal, Your Touch Santal, Emporio Armani Stronger With You Parfum
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Sandalwood, Zenith Santal, Your Touch Santal
 *Fontes: fragrantica*
 
 ## Proud of You Tobacco
@@ -4162,8 +4162,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 48 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9583/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Your Touch Tobacco, Opus XIV – Royal Tobacco, Mark & Victor Eau De Spice
-**Perfil oposto:** Craze Noir, Surf
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Tobacco, Your Touch Tobacco, Dubai For You Intense
+**Perfil oposto:** Odyssey Aqua, Danger
 *Fontes: fragrantica*
 
 ## Pur Classique
@@ -4175,7 +4175,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Rose 31, Thé Noir 29, Homage
+**Sugestão mais próxima / similares:** Rose 31, Thé Noir 29, Rose Oil
 *Fontes: fragrantica*
 
 ## Pur Elegance
@@ -4187,7 +4187,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.2727/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Gusta, Silver, Club De Nuit Sillage Perfume Oil
+**Sugestão mais próxima / similares:** Gumin, Gusta, Silver
 *Fontes: fragrantica*
 
 ## Pur Intoxique
@@ -4199,8 +4199,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Lost Cherry, I Want Choo Forever, Lush Cherry
-**Perfil oposto:** Khashab Al Oud, Patchouli
+**Sugestão mais próxima / similares:** Lost Cherry, Batom de Cereja, Cherry Me Up
+**Perfil oposto:** Italiano Nero, Odyssey Aoud
 *Fontes: fragrantica*
 
 ## Pure Passion
@@ -4212,7 +4212,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 27 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8519/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Pure Poison, Twin Paradise, Only White
+**Sugestão mais próxima / similares:** Pure Poison, Jesus Del Pozo In White, Intimately Beckham
 *Fontes: fragrantica*
 
 ## Pure Violet Man
@@ -4224,7 +4224,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Grey Vetiver, Fattan, Genius
+**Sugestão mais próxima / similares:** Live, Avant-Garde Nuit, Deep Blue
 *Fontes: fragrantica*
 
 ## Qadr
@@ -4236,8 +4236,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Roses De Mai, Bavaria Man Intense, Omega
-**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
+**Sugestão mais próxima / similares:** Bvlgari Man In Black, Roses De Mai, Rhythm
+**Perfil oposto:** Odyssey Aqua, Danger
 *Fontes: fragrantica*
 
 ## Qahwa
@@ -4249,7 +4249,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 276 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2464/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Double Espresso, Nabatieh, Fondue Velvet Dip
+**Sugestão mais próxima / similares:** Awake, Double Espresso, Intoxicated
 *Fontes: fragrantica*
 
 ## Queen of Hearts
@@ -4261,8 +4261,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 59 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7797/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Roses De Mai, Lush Cherry, Oud Al Samaawat
-**Perfil oposto:** Khashab Al Oud, Patchouli
+**Sugestão mais próxima / similares:** La Petite Robe Noire Rose Rose Rose, Lolita Lempicka, La Petite Robe Rose Noire
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Rage Black
@@ -4274,7 +4274,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Hugo Just Different, Khayaali, The One & Only Secret Nights
+**Sugestão mais próxima / similares:** Hugo Just Different, Angel Blush, Witch
 *Fontes: fragrantica*
 
 ## Rage Green
@@ -4286,8 +4286,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Hugo, Space, Oud for Greatness Neo
-**Perfil oposto:** Taraf Black, Le Gemme Tygar
+**Sugestão mais próxima / similares:** Hugo, Angel Blush, Space
+**Perfil oposto:** Asad, Reckless
 *Fontes: fragrantica*
 
 ## Redriguez Azure Pour Homme
@@ -4299,7 +4299,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.375/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Narciso Rodriguez For Him Bleu Noir, The One & Only Secret Nights, The One and Only Golden Nights
+**Sugestão mais próxima / similares:** Narciso Rodriguez For Him Bleu Noir, Declaration, Naugeux
 *Fontes: fragrantica*
 
 ## Redriguez For Her Eau de Intense
@@ -4310,7 +4310,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** cítrico (100), amadeirado (93), atalcado (70), floral (70), floral branco (67), baunilha (67), patchouli (67), almiscarado (67)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Redriguez for Her Pink, Redriguez for Her Black, Victoria Flower
+**Sugestão mais próxima / similares:** Narciso Rodriguez Musc for Her, Redriguez for Her Pink, Evening in Milan
 *Fontes: fragrantica*
 
 ## Redriguez Poudré
@@ -4322,7 +4322,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.625/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Narciso Poudree, Narissa Poudrée, Narissa Peach
+**Sugestão mais próxima / similares:** Narciso Poudree, Narissa Poudrée, Posh Powdery
 *Fontes: fragrantica*
 
 ## Redriguez Pour Homme
@@ -4334,8 +4334,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Splendid Black Pour Homme, Extraordinary Red Pour Homme, Africana
-**Perfil oposto:** Cardamom and Apple, Skin Couture Sport
+**Sugestão mais próxima / similares:** Narciso Rodriguez For Him Eau de Parfum Intense, Neon Veil, Love Letter
+**Perfil oposto:** Qaed Al Fursan, Bois Nuit
 *Fontes: fragrantica*
 
 ## Redriguez Prive Musc
@@ -4347,7 +4347,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 3.4375/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** For Her Pure Musc, Adore, Aurum
+**Sugestão mais próxima / similares:** For Her Pure Musc, Adore, Betty Boop Cute
 *Fontes: fragrantica*
 
 ## Redriguez Rouge
@@ -4359,7 +4359,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Narciso Rouge, Narissa Rouge, My Soulmate Body
+**Sugestão mais próxima / similares:** Narciso Rouge, Narissa Rouge, Fer de Lance
 *Fontes: fragrantica*
 
 ## Redriguez for Her Black
@@ -4371,7 +4371,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Flowerbomb, Enchanted Royal, Redriguez For Her Eau de Intense
+**Sugestão mais próxima / similares:** Solar Flare, Sexy 9 Blackberry & Vanilla Musk Eau de Parfum Gold, Enchanted Royal
 *Fontes: fragrantica*
 
 ## Redriguez for Her Pink
@@ -4381,7 +4381,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Notas de fundo:** Patchouli, Baunilha, Gold
 **Acordes:** cítrico (100), atalcado (70), floral branco (67), baunilha (67), patchouli (67), almiscarado (67), âmbar (67), amadeirado (47)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Redriguez For Her Eau de Intense, Hawas Rouge, Aafu
+**Sugestão mais próxima / similares:** Posh Powdery, Nuit Tobacco, This Weekend
 *Fontes: fragrantica*
 
 ## Renheit
@@ -4393,7 +4393,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 77 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0909/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Fahrenheit Parfum, Fortnight, Fahrenheit
+**Sugestão mais próxima / similares:** Fahrenheit Parfum, Fahrenheit Le Parfum, Fortnight
 *Fontes: fragrantica*
 
 ## Reserve Eau Extreme
@@ -4404,7 +4404,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** amadeirado (100), aromático (100), âmbar (86), balsâmico (73), patchouli (57), terroso (57), almiscarado (54), coníferas (34)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Sauvage Elixir, Gentleman Réserve Privée, Ambassador Intense
+**Sugestão mais próxima / similares:** Sauvage Elixir, L'Homme Idéal Extrême, Gentleman Réserve Privée
 *Fontes: fragrantica*
 
 ## Reserve For Man
@@ -4416,7 +4416,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Boss Bottled Tonic, Bois Nuit, Tag Him Prestige
+**Sugestão mais próxima / similares:** Eau D'Ivine, Dominance Gold, Tag Him Prestige
 *Fontes: fragrantica*
 
 ## Riche & Royale
@@ -4440,7 +4440,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Q by Dolce & Gabbana, Queenstown Intense, Rubi Avri
+**Sugestão mais próxima / similares:** Q by Dolce & Gabbana, Queenstown Intense, Princess
 *Fontes: fragrantica*
 
 ## Riche & Royale Intense
@@ -4452,7 +4452,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Riche & Royale, Kingsman, K by Dolce&Gabbana
+**Sugestão mais próxima / similares:** Riche & Royale, Kingsman, Open Road
 *Fontes: fragrantica*
 
 ## Rose Explosion
@@ -4476,7 +4476,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1818/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Pink Shimmer Secret, Narcotic Flower, Butterfly 5
+**Sugestão mais próxima / similares:** Pink Shimmer Secret, Bombshell, Violette Noir
 *Fontes: fragrantica*
 
 ## Rose Seduction Secret Amor
@@ -4487,7 +4487,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** atalcado (100), floral (81), frutado (37), aromático (37), especiado fresco (30), amadeirado (22), fresco (19), doce (15)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Chic Velvet Pink Secret, Individuel, Light Blue Summer Vibes
+**Sugestão mais próxima / similares:** Love Eau de Parfum, Chic Velvet Pink Secret, Belong
 *Fontes: fragrantica*
 
 ## Rose Seduction Secret Essence
@@ -4498,7 +4498,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** baunilha (100), cereja (67), doce (53), floral (33), atalcado (30), fresco (27), rosa (17), amendoado (17)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Pink Shimmer Secret Intense, Let's Move Tango, Vogue Party
+**Sugestão mais próxima / similares:** Bombshell Intense, Pink Shimmer Secret Intense, Mgla
 *Fontes: fragrantica*
 
 ## Rose Seduction Secret Femme
@@ -4510,8 +4510,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Irresistible Givenchy, Delicate, Iris & Berry
-**Perfil oposto:** Coco Noir, Asaateer
+**Sugestão mais próxima / similares:** Irresistible Givenchy, Sweet Desire, The Great Battle in the Garden
+**Perfil oposto:** Coco Noir, L'Interdit Intense
 *Fontes: fragrantica*
 
 ## Rose Seduction Secret Festive
@@ -4523,7 +4523,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Vogue Rouge, The Only One EDP, Musk Al Amir
+**Sugestão mais próxima / similares:** Bombshell Celebration, Amber Elixir Crystal, Rouge Alexandrite
 *Fontes: fragrantica*
 
 ## Rose Seduction Secret Night
@@ -4535,8 +4535,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 1 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Ocean, Monte Leone Voyager Intense Blue, Gaultier Divine
-**Perfil oposto:** Anamaria Prodan, Valentino Donna Born in Roma Intense
+**Sugestão mais próxima / similares:** Night, Beach Angel Summer Edition, Kaori
+**Perfil oposto:** Hawas Pink for Her, The Only One EDP
 *Fontes: fragrantica*
 
 ## Rose Seduction Secret Obsession
@@ -4548,8 +4548,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Trésor Midnight Rose, 212 VIP Rose, Lust in Paradise
-**Perfil oposto:** Miraj Exclusif, Opio Noir Red Dose
+**Sugestão mais próxima / similares:** Bombshell Passion, Green Tea Lychee Lime, Trésor Midnight Rose
+**Perfil oposto:** Antique Aged Aoud, Touch Oud
 *Fontes: fragrantica*
 
 ## Rose Seduction Secret Oud
@@ -4561,7 +4561,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Euphoria, Pink Shimmer Secret Oud, Icy Roses
+**Sugestão mais próxima / similares:** Bombshell Oud, Euphoria, Pink Shimmer Secret Oud
 *Fontes: fragrantica*
 
 ## Rose Seduction Secret Reveal Cloud Of Crème
@@ -4573,8 +4573,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9286/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Musk Abyadh, Empress, Ideal Women
-**Perfil oposto:** Star Magnolia, Studio Fiesta
+**Sugestão mais próxima / similares:** Tease Crème Cloud, White Cashmere, Zenith
+**Perfil oposto:** Star Magnolia, J'adore Parfum d'eau
 *Fontes: fragrantica*
 
 ## Rose Seduction Secret Slanderous
@@ -4586,7 +4586,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação muito fraca · projecção íntima
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Signorina, Lullaby, Raspberry Woman
+**Sugestão mais próxima / similares:** Scandalous, Vanilla Pink, Candy Dust
 *Fontes: fragrantica*
 
 ## Rose Seduction Secret Sunkissed
@@ -4598,7 +4598,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8182/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Féminity, The Pride of Armaf Rose Oud, My Way Ylang
+**Sugestão mais próxima / similares:** Bombshell Sundrenched, Féminity, La Vie Est Belle Soleil Cristal
 *Fontes: fragrantica*
 
 ## Rose Seduction Secret Temptation
@@ -4610,7 +4610,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Jacques Yves Tempete, Aariz, Sunset In Capri
+**Sugestão mais próxima / similares:** Jacques Yves Tempete, Bombshell Seduction, Gilot
 *Fontes: fragrantica*
 
 ## Roses D'emotion
@@ -4622,8 +4622,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 59 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2034/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Rose of No Man's Land, December Rose, Nectarine Blossom & Honey
-**Perfil oposto:** Silver Style 6, Femme Sport
+**Sugestão mais próxima / similares:** Rose of No Man's Land, December Rose, Narciso Rodriguez Fleur Musc for Her
+**Perfil oposto:** Femme Sport, Silver Style 6
 *Fontes: fragrantica*
 
 ## Roses De Mai
@@ -4635,7 +4635,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0769/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Jean Lowe Nouveau, Uniq Oud Forever, Demure Luxe
+**Sugestão mais próxima / similares:** Yahya Sadeeq, Luminous Waves, Luxe Vision Chant On You
 *Fontes: fragrantica*
 
 ## Rouge 5
@@ -4647,8 +4647,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Babycat, 05 Domino Essence, Tuxedo
-**Perfil oposto:** Bahiya Ruby, Expose Unisexe
+**Sugestão mais próxima / similares:** Rosendo Mateu Nº 5 Floral, Amber, Sensual Musk, Babycat, 05 Domino Essence
+**Perfil oposto:** Ana Abiyedh, Asad Elixir
 *Fontes: fragrantica*
 
 ## Safari
@@ -4660,8 +4660,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Neroli Portofino, Neroli Riviera, Pacific Blue
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Sugestão mais próxima / similares:** Neroli Portofino, Neroli Portofino Forte, Portfolio Neroli Canvas
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## Safari Cherry
@@ -4671,8 +4671,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Notas de fundo:** Bálsamo do Peru, Sândalo, Fava Tonka, Patchouli, Canela, Baunilha, Benjoim, Vetiver, Cravo-da-Índia, Cedro
 **Acordes:** amadeirado (100), especiado quente (92), âmbar (62), doce (58), baunilha (55), cereja (54), balsâmico (53), frutado (49)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Lost Cherry, Muharib, Lush Cherry
-**Perfil oposto:** Basil & Neroli, Fresh
+**Sugestão mais próxima / similares:** Lost Cherry, Muharib, La Cerise
+**Perfil oposto:** Craze Bleu, Niche Royal Vert
 *Fontes: fragrantica*
 
 ## Safari Elixir
@@ -4684,7 +4684,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 2.75/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Bitter Peach, Céleste, Intense Peach
+**Sugestão mais próxima / similares:** Bitter Peach, Céleste, Best Peach
 *Fontes: fragrantica*
 
 ## Safari Oud
@@ -4695,7 +4695,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** amadeirado (100), especiado quente (97), aromático (63), floral branco (53), almiscarado (53), âmbar (53), atalcado (34), metálico (26)
 **Desempenho (comunidade, 0 votos):** fixação moderada · projecção moderada
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Oud Wood, Noor Jazz, Confidential
+**Sugestão mais próxima / similares:** Oud Wood, Opulent Musk, Safari Oud
 *Fontes: fragrantica*
 
 ## Safari Rose
@@ -4704,7 +4704,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** rosa (100), patchouli (100), amadeirado (60), especiado quente (50), terroso (40), floral (30), balsâmico (30), cítrico (5)
 **Desempenho (comunidade, 0 votos):** fixação fraca · projecção íntima
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Rose Prick, Touch Maroon, Picky Rose
+**Sugestão mais próxima / similares:** Rose Prick, Nusantara, Lei Rouge
 *Fontes: fragrantica*
 
 ## Safari Tobacco
@@ -4715,8 +4715,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** especiado quente (100), doce (86), frutado (79), tabaco (71), canela (71), cacau (71), uísque (14), ácido (7)
 **Desempenho (comunidade, 0 votos):** fixação moderada · projecção moderada
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Tobacco Vanille, Wish Island, Your Touch Tobacco
-**Perfil oposto:** Turath Malaki, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Tobacco Vanille, Decadence, Vanille en Tobacco
+**Perfil oposto:** Fakhar Black, Beau Acute
 *Fontes: fragrantica*
 
 ## Salt
@@ -4728,8 +4728,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 86 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2907/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Wood Sage & Sea Salt, Yacht Mood, Acqua Di Giò Profondo
-**Perfil oposto:** Ateeq, Ilham al Oud
+**Sugestão mais próxima / similares:** Wood Sage & Sea Salt, Choux Choux, Foconero
+**Perfil oposto:** Qaed Al Fursan, 9PM
 *Fontes: fragrantica*
 
 ## Salted Caramel Artisan Perfumery
@@ -4741,7 +4741,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.4706/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Brown Sugar Artisan Perfumery, New York, Deux Cent Douze Women
+**Sugestão mais próxima / similares:** Sea Salt Caramel, Índia Misteriosa, Brown Sugar Artisan Perfumery
 *Fontes: fragrantica*
 
 ## Savoury Royal Essence
@@ -4753,7 +4753,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0588/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** London, La Nuit Pour Femme, La Nuit Pour Homme
+**Sugestão mais próxima / similares:** Sedbury, Narcotic Venus, Glowing Linen
 *Fontes: fragrantica*
 
 ## Scarlet
@@ -4764,7 +4764,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** floral branco (100), cítrico (83), doce (70), mel (53), frutado (37), patchouli (33), caramelo (33), animalico (32)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Scandal, Angel, Essence de Rouge
+**Sugestão mais próxima / similares:** Scandal, Scandal By Night, Wild Kiss
 *Fontes: fragrantica*
 
 ## Sexy Vanilla
@@ -4776,8 +4776,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 56 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5179/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Sensual Vanilla, Sensual Vanilla, Hypnotic Poison
-**Perfil oposto:** Oud Luxuria, Eau Debonaire
+**Sugestão mais próxima / similares:** Vanilla, Sensual Vanilla, Sensual Vanilla
+**Perfil oposto:** Jean Lowe Immortal, Optus VII
 *Fontes: fragrantica*
 
 ## Shamokhi
@@ -4789,8 +4789,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1111/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Soft, Le Male Elixir, Cacao
-**Perfil oposto:** Turath Malaki, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Soft, Khurafi, Le Male Elixir
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Signature Brown
@@ -4802,7 +4802,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 27 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2963/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Bois de Bois, Ganymede, Aristocrat Coastal
+**Sugestão mais próxima / similares:** Bois Impérial, Bois de Bois, Aqua Fahrenheit
 *Fontes: fragrantica*
 
 ## Signature Pearl
@@ -4815,7 +4815,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 4.2842/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Guidance, Guidance 46, Decadent Dream
-**Perfil oposto:** Fresh, Royal Water
+**Perfil oposto:** Decadent Wonder, Optus VII
 *Fontes: fragrantica*
 
 ## Smart Black
@@ -4827,7 +4827,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Shaghaf Men, Kunafa Crush, Kings & Queens Excellence
+**Sugestão mais próxima / similares:** Voyeur, Ambre Lumiere, Amuro 515
 *Fontes: fragrantica*
 
 ## Soir
@@ -4839,7 +4839,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 198 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1869/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Grand Soir, Barakkat Ambre Eve, Amber Grand Pendora
+**Sugestão mais próxima / similares:** Grand Soir, Eternal Oud, Barakkat Ambre Eve
 *Fontes: fragrantica*
 
 ## Soleil D'Ombre
@@ -4851,7 +4851,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 14 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.5714/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Champ De Rose, Night Shadow, Divin Aoud
+**Sugestão mais próxima / similares:** Boss Bottled Oud, Champ De Rose, Night Shadow
 *Fontes: fragrantica*
 
 ## Solo Black
@@ -4863,8 +4863,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Polo Black, Polo Double Black, Mango Skin
-**Perfil oposto:** Eau Debonaire, Venti Sublime
+**Sugestão mais próxima / similares:** Polo Black, Polo Double Black, Polo Deep Blue Parfum
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Solo Pour Homme Blue
@@ -4876,8 +4876,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Polo Blue, Rider Blue, His Highness Victory
-**Perfil oposto:** Stallion, Spectre
+**Sugestão mais próxima / similares:** Polo Blue, Bomber, Rider Blue
+**Perfil oposto:** Asad, Club de Nuit Precieux
 *Fontes: fragrantica*
 
 ## Star Men
@@ -4890,7 +4890,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 4.2292/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** A*Men, Angel, Jacques Yves Tempete
-**Perfil oposto:** Infinite Pour Homme, Solo Pour Homme Blue
+**Perfil oposto:** Odyssey Aqua, Danger
 *Fontes: fragrantica*
 
 ## Star Men Nebula
@@ -4902,8 +4902,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 606 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3036/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Galactic Men Intense, Posh Malt, Galactic Elixir
-**Perfil oposto:** Of Course, A Chaos In The Ocean
+**Sugestão mais próxima / similares:** A*Men Pure Malt, Galactic Men Intense, A*Men Pure Malt Creation
+**Perfil oposto:** Odyssey Aqua, Megara
 *Fontes: fragrantica*
 
 ## Strings Pour Femme
@@ -4915,8 +4915,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** ARMAF X Christian Provenzano I, Shamokhi, Jazebiya
-**Perfil oposto:** Star Magnolia, White Jasmine & Mint
+**Sugestão mais próxima / similares:** Ishq, Rocca Extrait De Parfum, Flamenco
+**Perfil oposto:** Hope Women, Honour Woman
 *Fontes: fragrantica*
 
 ## Strings Pour Homme
@@ -4928,8 +4928,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** HILM, Siada Regal, Black Fume
-**Perfil oposto:** His Highness Victory, Of Course
+**Sugestão mais próxima / similares:** Gaya, Devi, Oudh Beija Grapevine
+**Perfil oposto:** Bois Nuit, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Suave
@@ -4953,7 +4953,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 24 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Sauvage Elixir, Salvo Elixir, Enigma Une
+**Sugestão mais próxima / similares:** Sauvage Elixir, Salvo Elixir, Asad
 *Fontes: fragrantica*
 
 ## Suave Intense
@@ -4989,7 +4989,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Club Exquisite, Genuine Man Giovany Society, Gentleman Society
+**Sugestão mais próxima / similares:** Gentleman Society Eau de Parfum Extrême, Club Exquisite, Genuine Man Giovany Society
 *Fontes: fragrantica*
 
 ## Suits
@@ -5013,7 +5013,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 66 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3788/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Supreme L'homme Extreme, L'Homme Idéal, Pi
+**Sugestão mais próxima / similares:** Supreme L'homme Extreme, Gisada Uomo, His Ideal
 *Fontes: fragrantica*
 
 ## Supreme L'homme Extreme
@@ -5025,8 +5025,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 280 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.225/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Supreme L'Homme, Nuke, Le Falcon
-**Perfil oposto:** Turath Malaki, Cotton Candy Musk
+**Sugestão mais próxima / similares:** L'Homme Idéal Extrême, Supreme L'Homme, Fructus Virginis
+**Perfil oposto:** Fakhar Black, Beau Acute
 *Fontes: fragrantica*
 
 ## Suspenso
@@ -5038,7 +5038,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.7692/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Suspenso Intense, Azzure Oud, Rhinoceros
+**Sugestão mais próxima / similares:** Suspenso Intense, Dolce&Gabbana Pour Homme Intenso, Azzure Oud
 *Fontes: fragrantica*
 
 ## Suspenso Intense
@@ -5050,7 +5050,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5455/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Azzure Oud, Suspenso, Russe Leather
+**Sugestão mais próxima / similares:** Dolce&Gabbana Pour Homme Intenso, Azzure Oud, Suspenso
 *Fontes: fragrantica*
 
 ## TABAC N' COKE
@@ -5062,7 +5062,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 220 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1045/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Tobacco Vanille, Cherry Cola, Tobacco Touch
+**Sugestão mais próxima / similares:** Tobacco Vanille, Tonka Cola, Cherry Cola
 *Fontes: fragrantica*
 
 ## Taj 2
@@ -5086,7 +5086,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 29 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8966/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Hawas Fire, Iconic Dubai III, Masterpiece Safran Mandarin
+**Sugestão mais próxima / similares:** Reef 33, Vibrato, Hawas Fire
 *Fontes: fragrantica*
 
 ## Terro Pura
@@ -5098,7 +5098,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 33 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0909/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Terroni, Terra, Magical Moment Night
+**Sugestão mais próxima / similares:** Terroni, Terra, Maahir Black Edition
 *Fontes: fragrantica*
 
 ## The Haunting Blend
@@ -5110,8 +5110,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 26 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3846/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** The Serpent, The Trail, Perles de Lalique
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** The Serpent, A Midnight Stroll, Amber d’Orient
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## The One & Only Secret Nights
@@ -5122,7 +5122,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** amadeirado (100), âmbar (76), especiado fresco (63), especiado quente (53), aromático (43), atalcado (34), almiscarado (15), verde (15)
 **Avaliação da comunidade:** 2.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** The One and Only Golden Nights, Redriguez Azure Pour Homme, Romance d’Amour Light
+**Sugestão mais próxima / similares:** The One Mysterious Night, Reef 33, The One and Only Golden Nights
 *Fontes: fragrantica*
 
 ## The One and Only Golden Nights
@@ -5134,7 +5134,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** The One & Only Secret Nights, Redriguez Azure Pour Homme, Romance d’Amour Light
+**Sugestão mais próxima / similares:** The One Royal Night, Absolute By Elite Gentleman, Clinique Happy For Women
 *Fontes: fragrantica*
 
 ## The Panther
@@ -5146,7 +5146,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Couteux, Adorable, Sugar Mallow Pink Cloud
+**Sugestão mais próxima / similares:** La Panthere, Hydra, La Hermosa
 *Fontes: fragrantica*
 
 ## The Player
@@ -5170,7 +5170,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Hacivat, Emotion, Rihanat
+**Sugestão mais próxima / similares:** Hacivat, Elysia Lychee Fizz, Nahr Al Oud
 *Fontes: fragrantica*
 
 ## Three Dimensions
@@ -5182,7 +5182,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7143/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Terre d'Hermès, Toro Pour Homme, Legend
+**Sugestão mais próxima / similares:** Terre d'Hermès, Toro Pour Homme, Terre d'Hermes Flacon H 2020 Eau de Toilette
 *Fontes: fragrantica*
 
 ## Today & Tomorrow Pour Femme
@@ -5194,7 +5194,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Flora Gorgeous Gardenia, Viva La Juicy, Coach Dreams
+**Sugestão mais próxima / similares:** Today Tomorrow Always Gold, Today Tomorrow Always Forever, Today Tomorrow Always Everlasting
 *Fontes: fragrantica*
 
 ## Tragedy
@@ -5205,7 +5205,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 39 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1282/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** The Tragedy of Lord George, Just Azraq, Taj 2
+**Sugestão mais próxima / similares:** Georgian's The King John, Carven Vetiver, Andalous
 *Fontes: fragrantica*
 
 ## Tuscany Leather
@@ -5217,8 +5217,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 28 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9286/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Tuscan Leather, English Leather, Toscano Leather
-**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
+**Sugestão mais próxima / similares:** Tuscan Leather, Bacio Immortale, Brown Leather
+**Perfil oposto:** Beau Acute, Craze Bleu
 *Fontes: fragrantica*
 
 ## URBAN MAN PARADISE
@@ -5242,7 +5242,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 116 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.431/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Le Male Elixir, RAYHAAN ELIXIR, Club De Nuit Lionheart Man
+**Sugestão mais próxima / similares:** Le Male Elixir, The Kingdom For Men, RAYHAAN ELIXIR
 *Fontes: fragrantica*
 
 ## Urban Man Le Parfum
@@ -5278,7 +5278,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 160 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0625/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Cocktail Intense, Kismet Angel, Tasmeem Paris Blu
+**Sugestão mais próxima / similares:** Angels' Share, Cocktail Intense, Kismet Angel
 *Fontes: fragrantica*
 
 ## Vanille Bouquet
@@ -5290,7 +5290,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Erba Pura, Babycat, Philos Pura
+**Sugestão mais próxima / similares:** Erba Pura, Oud Bouquet, Babycat
 *Fontes: fragrantica*
 
 ## Vanille Drama
@@ -5302,7 +5302,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 177 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6893/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Zenith Vanilla, Noir Extreme, Oud
+**Sugestão mais próxima / similares:** Vanilla Diorama, Zenith Vanilla, Noir Extreme
 *Fontes: fragrantica*
 
 ## Vanille en Tobacco
@@ -5315,7 +5315,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 3.9853/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tobacco Vanille, Charuto Tobacco Vanille, Tobacco Touch
-**Perfil oposto:** Amber Sogara, Rawaa
+**Perfil oposto:** Fakhar Black, Avant Ruby
 *Fontes: fragrantica*
 
 ## Varakh Gold
@@ -5327,8 +5327,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** An Equestrian Series Haydan, Ceaser Giovanni Lorenzi, Andalusi
-**Perfil oposto:** Andira, Portrayal Woman
+**Sugestão mais próxima / similares:** 1 Million Golden Oud, Oud for Happiness, An Equestrian Series Haydan
+**Perfil oposto:** Spring Flower, English Pear & Freesia
 *Fontes: fragrantica*
 
 ## Varakh Silver
@@ -5340,7 +5340,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 243 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0741/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Amazonas Sierra, B Gentle Gold, Barakkat Gentle Gold
+**Sugestão mais próxima / similares:** Ta'weel, Elysium Pour Homme Parfum Cologne, Muheeb
 *Fontes: fragrantica*
 
 ## Velocity For Him
@@ -5350,7 +5350,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Notas de fundo:** Madeira de Guaiaco, Âmbar Cinzento, Musgo de Carvalho
 **Acordes:** cítrico (100), amadeirado (65), especiado fresco (60), aromático (60), marinho (53), floral branco (50), musgoso (50), âmbar (50)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Ultima, Al Sheik Platinum Edition, Platinum Edition
+**Sugestão mais próxima / similares:** This is Him! Vibes of Freedom, Invictus, Ultima
 *Fontes: fragrantica*
 
 ## Velvet Rouge
@@ -5362,7 +5362,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 73 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1781/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Colonia Essenza, Black Aoud, Touch Maroon
+**Sugestão mais próxima / similares:** Rouge Velours, Velours Flamboyant Rose, Velvet Rouge
 *Fontes: fragrantica*
 
 ## Venti
@@ -5374,7 +5374,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 28 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3214/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Aventus, Explorer, Club de Nuit Intense Man
+**Sugestão mais próxima / similares:** Aventus, Explorer, Absolu Aventus 2023
 *Fontes: fragrantica*
 
 ## Venti Absolu
@@ -5386,7 +5386,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 40 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Absolu Aventus, Night Club Absolute, SUPREMACY COLLECTOR'S EDITION POUR HOMME
+**Sugestão mais próxima / similares:** Absolu Aventus, Absolu Aventus 2023, Night Club Absolute
 *Fontes: fragrantica*
 
 ## Venti Carisma
@@ -5399,7 +5399,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Avaliação da comunidade:** 3.7931/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Carmina, Charisma Pour Femme, Avant Ruby
-**Perfil oposto:** Yashita, DUHA
+**Perfil oposto:** Ô de l'Orangerie, BLACK ROUGE
 *Fontes: fragrantica*
 
 ## Venti Green Tweed
@@ -5411,7 +5411,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 40 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Green Irish Tweed, Night Club Irish Green, Night Club Green Tweed
+**Sugestão mais próxima / similares:** Green Irish Tweed, Amber Oud Carbon Edition, L'Aventure Knight
 *Fontes: fragrantica*
 
 ## Venti Silky Princess
@@ -5423,8 +5423,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 34 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7941/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Queen of Silk, Kiaana Crush, Night Club Silky
-**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
+**Sugestão mais próxima / similares:** Queen of Silk, Kiaana Crush, Areebah
+**Perfil oposto:** Tres Nuit Lyric, Daring Blue For Life
 *Fontes: fragrantica*
 
 ## Venti Sublime
@@ -5436,7 +5436,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 33 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.3636/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Neroli Riviera, Buongiorno Al Bacio, Safari
+**Sugestão mais próxima / similares:** No. 1, Diaghilev, Parfum de Peau
 *Fontes: fragrantica*
 
 ## Versus Bright Crystal
@@ -5448,7 +5448,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 1 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Bright Crystal, Occasion, Versencia Crystal
+**Sugestão mais próxima / similares:** Bright Crystal, Norah Melody, Crystal
 *Fontes: fragrantica*
 
 ## Versus Crystal Noir
@@ -5460,7 +5460,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 18 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9444/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Crystal Noir, Jubilant Noir, Versencia Noir
+**Sugestão mais próxima / similares:** Crystal Noir, Jubilant Noir, In Red
 *Fontes: fragrantica*
 
 ## Versus Ocean Bleu
@@ -5472,7 +5472,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Dirham Wardi, Trust Me, Icy Roses
+**Sugestão mais próxima / similares:** Versace Pour Homme Dylan Blue, Dirham Wardi, Dominic
 *Fontes: fragrantica*
 
 ## Versus Purple Diamond
@@ -5484,7 +5484,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Dallah Turkish, CLUB DE NUIT INTENSE MAN LIMITED EDITION PARFUM, Club de Nuit Intense Man Limited Edition Parfum 2024
+**Sugestão mais próxima / similares:** Versace Pour Femme Dylan Purple, Brillant Nuage Claire, Sorbetto
 *Fontes: fragrantica*
 
 ## Vert 9
@@ -5495,7 +5495,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** amadeirado (100), atalcado (77), doce (52), aromático (46), almiscarado (43), especiado fresco (43), frutado (39), especiado quente (38)
 **Desempenho (comunidade, 0 votos):** fixação muito longa
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Individuel, Irth, Dahn Al Oud Hindi
+**Sugestão mais próxima / similares:** Rosendo Mateu Nº 9 Wood, Osmanthus, Vanilla, Rose Alba, Individuel
 *Fontes: fragrantica*
 
 ## Vetiver Moloko
@@ -5507,8 +5507,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Vetiver Moloko, Cornflower Delight, Abraaj Viking
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Sugestão mais próxima / similares:** Vetiver Moloko, Milk, Ритм Rhythm
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Vie Brise
@@ -5518,8 +5518,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Infrad Noir, Search, Rien
-**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
+**Sugestão mais próxima / similares:** Onekh, Infrad Noir, Retro Wood
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Vie Ciel
@@ -5531,7 +5531,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 34 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0588/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Turathi Blue, Sceptre Bronzite, Bavaria The Gemstone Lapurd
+**Sugestão mais próxima / similares:** Tygar, Le Gemme Tygar Extrait, Turathi Blue
 *Fontes: fragrantica*
 
 ## Vie Eau (Elements Of Life)
@@ -5542,7 +5542,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 31 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9355/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Bavaria The Gemstone Aryv, Colonia Essenza, Safari Rose
+**Sugestão mais próxima / similares:** Gyan, Bavaria The Gemstone Aryv, Théorème Homme
 *Fontes: fragrantica*
 
 ## Vie Feu
@@ -5554,8 +5554,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 21 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2381/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Bavaria The Gemstone Azlan, Gucci Guilty Absolute, Is It Me
-**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Azaran, Bavaria The Gemstone Azlan, Gucci Guilty Absolute
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## Vie Sol
@@ -5567,7 +5567,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 50 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Nashwa Oud, One-Off, Abadi Opulent
+**Sugestão mais próxima / similares:** Kobraa, Nashwa Oud, 1881 Bella Notte Man
 *Fontes: fragrantica*
 
 ## Viola 3
@@ -5578,7 +5578,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Acordes:** amadeirado (100), cítrico (71), atalcado (55), terroso (49), baunilha (40), aromático (40), doce (36), âmbar (35)
 **Avaliação da comunidade:** 3.25/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Midnight Love, Noir 7, Rumz Al Rasasi 9459 Pour Lui
+**Sugestão mais próxima / similares:** Rosendo Mateu Nº 3 Neroli, Iris, White Musk, Lesedi La Rona I, Chanel No 5 Eau Premiere (2015)
 *Fontes: fragrantica*
 
 ## Violet Sapphire
@@ -5590,7 +5590,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9167/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Erba Pura, Kirke, Club de Nuit Oud
+**Sugestão mais próxima / similares:** Violet Sapphire, Erba Pura, Kirke
 *Fontes: fragrantica*
 
 ## Whiskey Intense
@@ -5602,8 +5602,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Afdak, Hyrax, Toscano Leather
-**Perfil oposto:** Absolute Chill, Sceptre Bronzite
+**Sugestão mais próxima / similares:** Old Fashioned, Aquelarre, Dr. Van Helsing
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## White As Tuberose
@@ -5615,7 +5615,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 94 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2553/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Cruel Gardénia, Prada Paradoxe, Pink Eclipse
+**Sugestão mais próxima / similares:** Cruel Gardénia, Woman by Ralph Lauren, Prada Paradoxe
 *Fontes: fragrantica*
 
 ## Wurood Blanc Sapphire
@@ -5627,7 +5627,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.2/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** L'Eau D'Riviere Pour Homme, Alto Astral, Asala
+**Sugestão mais próxima / similares:** New York, L'Eau D'Riviere Pour Homme, Tactus Angeli
 *Fontes: fragrantica*
 
 ## Xrome Legende
@@ -5651,7 +5651,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 59 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4237/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Yuzu, Odyssey Mega, Arabian Sky
+**Sugestão mais próxima / similares:** Lemon Line, Yuzu, Art of Arabia I
 *Fontes: fragrantica*
 
 ## Zan
@@ -5663,8 +5663,8 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 6 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Coco Mademoiselle, Arabia Madame, Zeno
-**Perfil oposto:** Aura, Symphony
+**Sugestão mais próxima / similares:** Zen, Coco Mademoiselle, Versace Pour Femme Dylan Turquoise
+**Perfil oposto:** Fakhar Rose, Yara Tous
 *Fontes: fragrantica*
 
 ## Zan Elixir Edition
@@ -5676,7 +5676,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Jasmine, Mahboobati, Seine Amour Belvico
+**Sugestão mais próxima / similares:** Colors Pink, Jasmine, Pedal
 *Fontes: fragrantica*
 
 ## Zero To Legend
@@ -5688,7 +5688,7 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Lord, Yeah!, Base Orange
+**Sugestão mais próxima / similares:** Speed Legends Le Mans Classic, Speed Legends Night Drive, Speed Legends Living on the edge
 *Fontes: fragrantica*
 
 ## iS Intense
@@ -5700,5 +5700,5 @@ Fragrance World é uma das maiores marcas árabes em volume. D'Hommes Intense (S
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Unknown N° Deep Woods, Base Orange, Ibisco Nirvana
+**Sugestão mais próxima / similares:** Sì Intense 2021, Sì Intense, Musk Mayssane
 *Fontes: fragrantica*

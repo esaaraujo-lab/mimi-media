@@ -19,7 +19,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 117 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8376/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Cocoa Morado, Kajal IV, Reasons
+**Sugestão mais próxima / similares:** Cocoa Morado, Kajal IV, Desert Suave
 *Fontes: fragrantica*
 
 ## AETHER EXTRAIT
@@ -34,8 +34,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 3211 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1837/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Greenley, Midori, Silver Mountain Water
-**Perfil oposto:** Oud Madness, Veteran Oud
+**Sugestão mais próxima / similares:** Greenley, Sherif, Midori
+**Perfil oposto:** Miss Armaf Attitude, Amber & Leather
 *Fontes: fragrantica*
 
 ## After Effect
@@ -46,7 +46,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Avaliação da comunidade:** 4.196/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Side Effect, Farah, Infini Elixir
-**Perfil oposto:** Absolute Chill, Sceptre Bronzite
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Al Qamar
@@ -58,8 +58,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.4286/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Amber Saffron, Roses De Mai, Hypnotic Oud
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Amber Saffron, Roses De Mai, So Wild Quartz
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Al Qamar Nuit
@@ -71,8 +71,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Amber Saffron, Roses De Mai, Brown
-**Perfil oposto:** Absolute Chill, Sceptre Bronzite
+**Sugestão mais próxima / similares:** Alien Musc Mysterieux, Amber Saffron, Roses De Mai
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Amber Empire
@@ -84,8 +84,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 1456 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2885/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Blonde Amber, Faris Al Arab, Onyx Gold
-**Perfil oposto:** Infinite Pour Homme, Surf
+**Sugestão mais próxima / similares:** Blonde Amber, Faris Al Arab, Art of Arabia III
+**Perfil oposto:** Odyssey Aqua, Le Gemme Gyan
 *Fontes: fragrantica*
 
 ## Amber Saffron
@@ -97,8 +97,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 186 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1774/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Al Qamar, Oud Intense Saffron, Oud for Greatness
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Boss Bottled Oud Saffron, Black Ruby, Al Qamar
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## An Equestrian Series Della
@@ -111,7 +111,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Avaliação da comunidade:** 3.9756/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Delina, Delilah, Souvenir Floral Bouquet
-**Perfil oposto:** MANAAL, Jubilation 25 Woman
+**Perfil oposto:** Angel Muse, Craft Aura
 *Fontes: fragrantica*
 
 ## An Equestrian Series Haydan
@@ -123,7 +123,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 118 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2627/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Haltane, Feroce, Shaghaf Oud Royale
+**Sugestão mais próxima / similares:** Haltane, Haramain Detour Eco, Feroce
 *Fontes: fragrantica*
 
 ## An Equestrian Series Olena
@@ -135,7 +135,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 68 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9706/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Oriana, Reyna, Meethaq Extrait De Rouge
+**Sugestão mais próxima / similares:** Oriana, Reyna, Ansaam Gold
 *Fontes: fragrantica*
 
 ## An Equestrian Series Pierce
@@ -147,7 +147,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 264 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2008/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Perseus, Luminous Vivid, Toro Pour Homme Glace
+**Sugestão mais próxima / similares:** Perseus, Terre d'Hermès Eau Givree, Art Of Wood
 *Fontes: fragrantica*
 
 ## Aquarius
@@ -159,7 +159,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 65 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7385/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Whispers of New York, Aquilo, AQUILO POUR HOMME
+**Sugestão mais próxima / similares:** Acqua di Sale, Coastal Salty Forest, Every Storm a Serenade
 *Fontes: fragrantica*
 
 ## Aries
@@ -171,7 +171,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 93 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2151/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Si Passione, Blue Sky, Dallah Turkish
+**Sugestão mais próxima / similares:** Cavatina, Si Passione, Amuro 620
 **Perfil oposto:** Corium, Eau Parfumée au Thé Vert
 *Fontes: fragrantica*
 
@@ -184,8 +184,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 436 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3532/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Aubade, Gentlewoman, Pi
-**Perfil oposto:** Almas, Boulevard of New York
+**Sugestão mais próxima / similares:** L’Homme Idéal Platine Privé, L’Homme Idéal Cologne, Vivant L'Homme Cologne
+**Perfil oposto:** Angham, Asad Elixir
 *Fontes: fragrantica*
 
 ## Atlantis Extrait
@@ -197,7 +197,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 1829 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2761/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** PACIFIC ALOHA, Avenue, Coconut Lagoon
+**Sugestão mais próxima / similares:** Wavechild, PACIFIC ALOHA, Ana Abiyedh Coral
 *Fontes: fragrantica*
 
 ## Axis
@@ -209,8 +209,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 94 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9787/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Fahad Regal, Gladiator's Oath, Bakhour
-**Perfil oposto:** Fresh, Rider Blue
+**Sugestão mais próxima / similares:** Vanille Antique, Cashmere & Palo Santo, Fahad Regal
+**Perfil oposto:** Oud Is Great, Spectrum
 *Fontes: fragrantica*
 
 ## Azzure Oud
@@ -222,8 +222,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 1777 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7485/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud Madness, Passionfroudh, Itqan Gold
-**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
+**Sugestão mais próxima / similares:** Oud Maracujá, Oud Madness, Art Of Nature I
+**Perfil oposto:** Odyssey Aqua, Danger
 *Fontes: fragrantica*
 
 ## Cancer
@@ -235,7 +235,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 73 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1233/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Libre Berry Crush, Relation Pour Homme, Léonie Intense
+**Sugestão mais próxima / similares:** Libre Intense, Musk Love, Libre L'Absolu Platine
 *Fontes: fragrantica*
 
 ## Capricorn
@@ -247,7 +247,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 127 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2205/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Encens Suave, Babycat, Majd Al Sultan
+**Sugestão mais próxima / similares:** By the Fireplace, Encens Suave, Ameer Al Oudh Intense Oud
 *Fontes: fragrantica*
 
 ## Chaos
@@ -259,8 +259,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 325 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7231/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Cuir Infrarouge, Notes Classics, Noir
-**Perfil oposto:** Patchouli, Lelas Chilly Chill
+**Sugestão mais próxima / similares:** Kirsch Headspace, Cherry Punk, Cuir Infrarouge
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Chaos Extrait
@@ -274,7 +274,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 126 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.2937/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Afdak, Portrait Abstract, Toscano Leather
+**Sugestão mais próxima / similares:** Symphonium, Dark Chocolate, Choco Exclusif
 *Fontes: fragrantica*
 
 ## Chronicles
@@ -286,7 +286,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 43 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9535/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Evoke Red Her, Grand Soir, Delphinus
+**Sugestão mais próxima / similares:** The Majestic Musk, Evoke Red Her, Grand Soir
 *Fontes: fragrantica*
 
 ## Cocoa Morado
@@ -298,8 +298,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 876 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9943/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Swar Seduire, Crying of Evil, Blonde Amber
-**Perfil oposto:** Hawas Dreams, Macaque
+**Sugestão mais próxima / similares:** Oud Cadenza, Swar Seduire, Crying of Evil
+**Perfil oposto:** Club de Nuit Milestone, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Cocolatte Lassi
@@ -311,8 +311,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 31 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.3871/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Boccanera, La Fede Brown Choco, Dusky Vanilla
-**Perfil oposto:** Absolute Chill, Sceptre Bronzite
+**Sugestão mais próxima / similares:** X Xandal, Patchouli Magique, Boccanera
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Coconut Leche
@@ -324,8 +324,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 343 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.1633/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** La Fede Soir de Exclusif Curtis, Kolada, Soleil Blanc
-**Perfil oposto:** Khashab Al Oud, Nicocello
+**Sugestão mais próxima / similares:** Royal Blue, Shining Layla, Coconut
+**Perfil oposto:** Checkmate Queen, Club de Nuit Milestone
 *Fontes: fragrantica*
 
 ## Cosmic Tonka
@@ -337,8 +337,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 62 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0968/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Arabians Tonka, Karus Secret Musk, Noir d'Arabie
-**Perfil oposto:** Cotton Candy Musk, Macaque
+**Sugestão mais próxima / similares:** Arabians Tonka, Karus Secret Musk, Momento
+**Perfil oposto:** Derby Club House Blanche, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Crystal Oud
@@ -348,7 +348,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Notas de fundo:** Almíscar, Âmbar, Sândalo, Oud
 **Acordes:** especiado fresco (100), cítrico (100), âmbar (100), aromático (95), amadeirado (70), almiscarado (70), atalcado (62), oud (50)
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Sauvage Extrait, Infusion, Dark Scudo
+**Sugestão mais próxima / similares:** Sauvage Extrait, Bleu de Chanel L'Exclusif, Blockade
 *Fontes: fragrantica*
 
 ## Diwani Beirut
@@ -360,8 +360,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 144 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0694/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** This is Her!, Ignite Fusion, Acqua di Nabeel Absolute
-**Perfil oposto:** Fresh, iS Intense
+**Sugestão mais próxima / similares:** This is Her!, Fields at Nightfall 2020, Fields at Nightfall Intense 2024
+**Perfil oposto:** Miss Armaf Chic, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Diwani Cairo
@@ -373,8 +373,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 77 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.4805/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Oriana, Fakhama, Sugar Mallow
-**Perfil oposto:** Patchouli, Lelas Chilly Chill
+**Sugestão mais próxima / similares:** Love Don't Be Shy, Oriana, Sintra
+**Perfil oposto:** Italiano Nero, Afro Leather
 *Fontes: fragrantica*
 
 ## Diwani Rabat
@@ -386,7 +386,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 45 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7778/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Kajal III, Turathi Blue, Nomad
+**Sugestão mais próxima / similares:** Tuttle, Kajal III, Tygar
 *Fontes: fragrantica*
 
 ## El Dorado
@@ -398,8 +398,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 128 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2031/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Ganymede, Marj, Sultan The Conqueror
-**Perfil oposto:** Kick, Zidan
+**Sugestão mais próxima / similares:** Ganymede, FUGAZZI by BORNTOSTANDOUT®, Crystal Saffron
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Elinor Green
@@ -411,7 +411,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 67 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0149/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Al Noor, First Love, La Vie Est Belle
+**Sugestão mais próxima / similares:** Father Figure, Niche Emarati Antique, Al Noor
 *Fontes: fragrantica*
 
 ## Elysian
@@ -423,8 +423,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 37 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8649/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Narcotic Delight, Nudo Exotic Flowers, Ambroise Pour Femme
-**Perfil oposto:** Orient, Epic Adventure
+**Sugestão mais próxima / similares:** Narcotic Delight, Infinity, Cherry Smoke
+**Perfil oposto:** Excellus Men, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Elysian Onyx
@@ -436,7 +436,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5238/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** African Leather, Afro Leather, Al Bashiq
+**Sugestão mais próxima / similares:** African Leather, Afro Leather, 11 Psychic Vibes
 *Fontes: fragrantica*
 
 ## Enigma Deux
@@ -447,7 +447,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 54 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9259/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Cocktail Intense, Vanille en Tobacco, Chronicles
+**Sugestão mais próxima / similares:** Angels' Share, Cocktail Intense, Vanille en Tobacco
 *Fontes: fragrantica*
 
 ## Enigma Quatre
@@ -459,7 +459,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3636/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Oud & Roses, Roses De Mai, Colonia Essenza
+**Sugestão mais próxima / similares:** Love Chopard, First Love, Oud & Roses
 *Fontes: fragrantica*
 
 ## Enigma Trois
@@ -471,7 +471,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 29 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8621/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Resurrection, Leather So Rare, Khaltat Al Jabriya
+**Sugestão mais próxima / similares:** Colonia Oud, Grey Flannel, Resurrection
 *Fontes: fragrantica*
 
 ## Enigma Une
@@ -483,7 +483,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 162 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4259/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Sauvage Elixir, Salvo Elixir, Just Aswad
+**Sugestão mais próxima / similares:** Sauvage Elixir, Asad, Salvo Elixir
 *Fontes: fragrantica*
 
 ## Essence de Blanc
@@ -495,7 +495,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 818 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0611/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Marwa, Hawas Kobra, Herbal Aquatica :
+**Sugestão mais próxima / similares:** Marwa, Amber Oud Aqua Dubai, Sunrise On The Red Sand Dunes
 *Fontes: fragrantica*
 
 ## Essence de Matcha
@@ -507,7 +507,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4167/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Thé Matcha 26, Scentasy Matcha Magix, Awatif Pour Homme
+**Sugestão mais próxima / similares:** Thé Matcha 26, Scentasy Matcha Magix, Matcha Meditation
 *Fontes: fragrantica*
 
 ## Essence de Noir
@@ -520,7 +520,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Avaliação da comunidade:** 4.0313/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Noir de Noir, Jean Lowe Matière, Club De Nuit Intense Woman Perfume Oil
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Essence de Rouge
@@ -532,7 +532,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Taskeen Caramel Cascade, Scarlet, Illicit
+**Sugestão mais próxima / similares:** Lira, Viva La Juicy, Yes I Am
 *Fontes: fragrantica*
 
 ## Exotic Rose
@@ -544,8 +544,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 74 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3919/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Radical Rose, Sehr Al Sheila, Rose Prick
-**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Radical Rose, Portrait of a Lady, Sehr Al Sheila
+**Perfil oposto:** Ana Abiyedh, Yara
 *Fontes: fragrantica*
 
 ## Fierte
@@ -557,7 +557,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 388 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3402/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Babycat, Rifaaqat, Nayel Queen
+**Sugestão mais próxima / similares:** Babycat, Rifaaqat, Babycat Raw Bourbon
 *Fontes: fragrantica*
 
 ## Fierte Luna
@@ -569,7 +569,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 307 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.215/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Italia, MUHARIB, Voux Elegante
+**Sugestão mais próxima / similares:** XJ 1861 Naxos, Italia, MUHARIB
 *Fontes: fragrantica*
 
 ## Figue Mysterieuse
@@ -580,7 +580,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Acordes:** salgado (100), frutado (100), doce (63), marinho (50), amadeirado (37), amargo (13)
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Lady Farasha, Crab Apple Blossom, Explorer Ultra Blue
+**Sugestão mais próxima / similares:** Sea Salt & Fig, FigoMoro, Daisy Love Spring
 *Fontes: fragrantica*
 
 ## Firestorm Extrait
@@ -592,7 +592,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 144 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0694/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Vanilla So Sweet, Royal Blend Vintage, Tabac
+**Sugestão mais próxima / similares:** The World According to Arthur, Vanilla So Sweet, Royal Blend Vintage
 *Fontes: fragrantica*
 
 ## Fleuriche Bisou Rose
@@ -604,7 +604,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** AMEERAT AL ARAB PRIVE ROSE, AMEERAT AL ARAB SUGAR CROWN, Just Wardi
+**Sugestão mais próxima / similares:** AMEERAT AL ARAB PRIVE ROSE, AMEERAT AL ARAB SUGAR CROWN, Dorar
 *Fontes: fragrantica*
 
 ## Francique 107.9
@@ -616,7 +616,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 198 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3485/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Vanille en Tobacco, Tranquil Night Musk Collection, Tag Her
+**Sugestão mais próxima / similares:** Rouge Smoking, Living Lalique, Vanille en Tobacco
 *Fontes: fragrantica*
 
 ## Francique 63.55
@@ -628,7 +628,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 222 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3784/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** White Regent Diamond, Elsewhere, Sindbad
+**Sugestão mais próxima / similares:** Gris Charnel, LVERS Copper Edition, Liam
 *Fontes: fragrantica*
 
 ## Gemini
@@ -640,7 +640,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 51 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7647/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Heartstrings, Blue by Ahmed, ASHAA OUD NOIR
+**Sugestão mais próxima / similares:** Faces of Francis, LV Lovers, Mashrabya
 *Fontes: fragrantica*
 
 ## Glorious Oud
@@ -652,7 +652,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 36 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oud for Greatness, Supremacy in Oud, Shaghaf Oud Royale
+**Sugestão mais próxima / similares:** Oud for Greatness, Bade'e Al Oud Oud for Glory, Supremacy in Oud
 *Fontes: fragrantica*
 
 ## Glorious Oud Royal Blanc
@@ -665,7 +665,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Avaliação da comunidade:** 4.0515/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Musk Therapy, Ivory Musk, Infini Musk
-**Perfil oposto:** 2000 - The Roots, Oud Madness
+**Perfil oposto:** Angham, Monocline 02
 *Fontes: fragrantica*
 
 ## Grecia
@@ -677,8 +677,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 356 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0449/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Taskeen Lactéa Divina, SAWSAN, Miauw Miauw
-**Perfil oposto:** Venetian Girl Edition Rogue, Club De Nuit Woman Perfume Oil
+**Sugestão mais próxima / similares:** Blanche Bête, Her Confession, Taskeen Lactéa Divina
+**Perfil oposto:** Hope Women, Omnia Coral
 *Fontes: fragrantica*
 
 ## Grecia Rosa Extrait
@@ -690,8 +690,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 102 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6863/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Rayhaan Divine, Remarkable People, Connoisseur Man
-**Perfil oposto:** Date Caramel, Oud for Greatness
+**Sugestão mais próxima / similares:** Dom Rosa, Dom Rosa Millésimé, Bloody Wood
+**Perfil oposto:** Khamrah Qahwa, Amber & Leather
 *Fontes: fragrantica*
 
 ## Grow
@@ -703,7 +703,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 163 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0123/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Nabatieh, Inej, La Nuit Rose
+**Sugestão mais próxima / similares:** Nabatieh, Moroccan Medjool, Datte Me "Vanille Précieuse"
 *Fontes: fragrantica*
 
 ## Guava Colada
@@ -713,8 +713,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Notas de fundo:** Âmbar (75), Almíscar (75), Baunilha (50), Sândalo (50)
 **Acordes:** frutado (100), tropical (74), coco (65), doce (55), almiscarado (32), âmbar (32), lactónico (23), atalcado (21)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Kolada, The Pride of Armaf Rose Oud, A
-**Perfil oposto:** Patchouli, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Guava Granita, Frozen Guava, Guava Paradise
+**Perfil oposto:** Art Du’ Parfum Abstracto, Afro Leather
 *Fontes: fragrantica*
 
 ## Happiness Oud
@@ -726,7 +726,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 86 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0581/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** King, Oud for Greatness, Intro Joyness Oud
+**Sugestão mais próxima / similares:** Oud for Happiness, King, Narcos'is
 *Fontes: fragrantica*
 
 ## Hypnotic Gold
@@ -738,8 +738,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 60 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8833/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Shaghaf Oud Azraq, Oajan, Hibaaya
-**Perfil oposto:** Absolute Chill, Venti Sublime
+**Sugestão mais próxima / similares:** Honey Aoud, A Night In Marrakesh, Shaghaf Oud Azraq
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Ighwa
@@ -763,7 +763,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 25 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.24/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Herod, Red Tobacco, Exclusif Tabac
+**Sugestão mais próxima / similares:** Herod, Mystery Tobacco, Red Tobacco
 *Fontes: fragrantica*
 
 ## Imperial Ocean
@@ -775,8 +775,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 26 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3846/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Zodiac Solmaris, ODYSSEY BA HA MAS, Kenzo Homme Intense
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Le Sel d’Issey, Zodiac Solmaris, ODYSSEY BA HA MAS
+**Perfil oposto:** Asad, Qaed Al Fursan
 *Fontes: fragrantica*
 
 ## Inej
@@ -788,7 +788,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 29 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1034/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Halfeti Cedar, Historic Cedar, Tiger
+**Sugestão mais próxima / similares:** Halfeti Cedar, Mohra, Historic Cedar
 *Fontes: fragrantica*
 
 ## Intense Addiction
@@ -800,7 +800,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 100 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.06/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Alien, La Yuqawam Orchid Prairie, Melted Sugar
+**Sugestão mais próxima / similares:** Addictive Vibration, Alien, La Yuqawam Orchid Prairie
 *Fontes: fragrantica*
 
 ## Irida
@@ -812,7 +812,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 256 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1328/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Cherry Buzz, Love Spark, Fizzy Cherry
+**Sugestão mais próxima / similares:** Electric Cherry, Cherry Buzz, Indecent Cherry
 *Fontes: fragrantica*
 
 ## Iris Patchouli
@@ -824,8 +824,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 179 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3352/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Thunder Extrait, Bibliothèque, Big Ben London Blanc
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Iris Empire, Thunder Extrait, Bibliothèque
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Jade
@@ -837,8 +837,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 41 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9024/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Opus V – Woods Symphony, Angel Dust, Cashmere Wood
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Opus V – Woods Symphony, Genetic Bliss, Molecule 05
+**Perfil oposto:** Miss Armaf Chic, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Jade Giallo
@@ -862,8 +862,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 209 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4498/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Tilia, Renée Carmine, Mélodie de l'Amour
-**Perfil oposto:** Oud Luxuria, Fresh
+**Sugestão mais próxima / similares:** Tilia, Renée Carmine, Almond Saffron
+**Perfil oposto:** Optus VII, Versencia Oro
 *Fontes: fragrantica*
 
 ## Le Falcon
@@ -875,7 +875,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0714/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Santal 33, Spicebomb Extreme, Red Tobacco
+**Sugestão mais próxima / similares:** Santal 33, 4. Montabaco Intensivo, Spicebomb Extreme
 *Fontes: fragrantica*
 
 ## Le Falcon Dubai
@@ -887,8 +887,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5556/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Babycat, Rifaaqat, Fierte
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Rosendo Mateu Nº 5 Floral, Amber, Sensual Musk, Babycat, Rifaaqat
+**Perfil oposto:** Red Ruby, Desirable Addiction
 *Fontes: fragrantica*
 
 ## Leo
@@ -900,7 +900,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 134 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2015/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Changing Constance, SHAMS AL EMARAT KHUSUSI ICED PETAL, Hawas Malibu
+**Sugestão mais próxima / similares:** Opus 1144, Changing Constance, Magenta Tanzanite
 *Fontes: fragrantica*
 
 ## Libra
@@ -912,8 +912,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 70 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Carmina, Avant Ruby, Charisma Pour Femme
-**Perfil oposto:** Cotton Candy Musk, Absolute Chill
+**Sugestão mais próxima / similares:** Carmina, Avant Ruby, Cuba Prestige Black
+**Perfil oposto:** Craze Bleu, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Liquid Brun
@@ -925,7 +925,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 14529 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4291/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Althaïr, Liquid Brun Limited Edition, Island Vanilla Dunes
+**Sugestão mais próxima / similares:** Althaïr, Liquid Brun Limited Edition, Art Of Nature II
 *Fontes: fragrantica, scento*
 
 ## Liquid Brun Limited Edition
@@ -952,7 +952,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 76 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7368/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Maison Flor Oud, Rare Passion, Albert Einstein Infinity
+**Sugestão mais próxima / similares:** Maison Flor Oud, Rare Passion, Solar
 *Fontes: fragrantica*
 
 ## Lumière Garçon
@@ -964,7 +964,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 461 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3254/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Moonlit Night, After Effect, Side Effect
+**Sugestão mais próxima / similares:** The One Luminous Night, Moonlit Night, After Effect
 *Fontes: fragrantica*
 
 ## Luscious
@@ -976,8 +976,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 237 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8228/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** KHAIR PISTACHIO, Kiaana Angel, Elysia Pista Sundae
-**Perfil oposto:** Star Magnolia, Studio Fiesta
+**Sugestão mais próxima / similares:** Yum Pistachio Gelato | 33, KHAIR PISTACHIO, Affection
+**Perfil oposto:** Honour Woman, Star Magnolia
 *Fontes: fragrantica*
 
 ## Marmara
@@ -989,7 +989,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 278 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9784/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Purpose 50, Ganymede, Purpose
+**Sugestão mais próxima / similares:** Purpose 50, Bois Impérial, Ganymede
 *Fontes: fragrantica*
 
 ## Meringue
@@ -1001,8 +1001,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 211 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7441/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Luna Rossa Black, Supremacy Silver, Nuit
-**Perfil oposto:** Star Magnolia, Deserve Women
+**Sugestão mais próxima / similares:** Crème de Cuir, Luna Rossa Black, Fresh & Clean Crème
+**Perfil oposto:** Honour Woman, Star Magnolia
 *Fontes: fragrantica*
 
 ## Miraj Absolu
@@ -1014,7 +1014,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 295 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4169/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Layton Exclusif, Layton, Anaqeed
+**Sugestão mais próxima / similares:** Layton Exclusif, Detour Noir Exclusif, Layton Eau de Parfum
 *Fontes: fragrantica*
 
 ## Miraj Exclusif
@@ -1026,8 +1026,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 129 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9535/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** The Bewitching Yasmine, Encens Suave, Accord Boise
-**Perfil oposto:** Ruh Al Ward, Gharam
+**Sugestão mais próxima / similares:** The Bewitching Yasmine, Ibiza Trap, Encore Une Fois
+**Perfil oposto:** Club de Nuit Woman, Narissa For Her
 *Fontes: fragrantica*
 
 ## Moonstone Bleu
@@ -1039,7 +1039,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 240 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0708/5
 **Sensação e ocasiões (leitura editorial):** frescor clássico e sereno — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Sartorial, Polo Sport, Y Eau de Toilette
+**Sugestão mais próxima / similares:** Sartorial, His Sartorial, DKNY 24/7 Rush
 *Fontes: fragrantica*
 
 ## Moonstone Noire
@@ -1050,7 +1050,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 173 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3815/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Hawas Venom, Irish Leather, Oud Ulya
+**Sugestão mais próxima / similares:** Old Library, Black, Encelade
 *Fontes: fragrantica*
 
 ## Musc D' Prive
@@ -1062,8 +1062,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Swiss Musk, Noble Cedar, Calèche
-**Perfil oposto:** Qasr Al Oud, Veteran Oud
+**Sugestão mais próxima / similares:** Musc Shamal, Patiala, First Rosée D'Or
+**Perfil oposto:** Khamrah Qahwa, Mayar
 *Fontes: fragrantica*
 
 ## Muse
@@ -1087,8 +1087,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 45 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9556/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Spectre, Saffron Elixir, Pantheon R
-**Perfil oposto:** Absolute Chill, Basil & Neroli
+**Sugestão mais próxima / similares:** Falcon Leather, Spectre, Niche Emarati Khalid
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Mythical Gryphon
@@ -1100,7 +1100,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 65 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.7538/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Lyric Man, Oud Voyager, Lyric Woman
+**Sugestão mais próxima / similares:** Lyric Man, Oud Voyager, Nobody Knows (Into The Woods)
 *Fontes: fragrantica*
 
 ## Nabatieh
@@ -1112,7 +1112,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 120 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.15/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Grow, Side Effect, Guidance 46
+**Sugestão mais próxima / similares:** Grow, Side Effect, Khamrah Qahwa
 *Fontes: fragrantica*
 
 ## Nectare Extradose
@@ -1124,7 +1124,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 337 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7893/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Safanad, Tres Altin, Edition One
+**Sugestão mais próxima / similares:** Bravi, JTC 400, Safanad
 *Fontes: fragrantica*
 
 ## Noble Cedar
@@ -1136,8 +1136,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 53 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1887/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Cedrus Blanc, Musk Therapy, Atheer Divine
-**Perfil oposto:** Amazonas Solstice, Oud Madness
+**Sugestão mais próxima / similares:** Cedar Chic, Cedrus Blanc, Musk Therapy
+**Perfil oposto:** Khamrah Qahwa, Mayar
 *Fontes: fragrantica*
 
 ## Nomad
@@ -1149,7 +1149,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 251 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3466/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Fursan White, Megamare, Acqua di Nabeel Absolute
+**Sugestão mais próxima / similares:** Vanilla Powder, Fursan White, Megamare
 *Fontes: fragrantica*
 
 ## Obsidian
@@ -1161,7 +1161,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 883 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3284/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Pour Me Wild, Royal Blend, Aabinus
+**Sugestão mais próxima / similares:** Angels' Share On The Rocks, Angels' Share, Pour Me Wild
 *Fontes: fragrantica*
 
 ## Ombre Nomade
@@ -1176,7 +1176,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 52 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8269/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Village of New York, Delina La Rosée, Vicolo Fiori
+**Sugestão mais próxima / similares:** Greenwich Village, Game of Spades Win, Florican
 *Fontes: fragrantica*
 
 ## Opus Magnum
@@ -1200,7 +1200,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Khair Peach Delulu, Tropical Vibe, Red Velvet
+**Sugestão mais próxima / similares:** Guava Sorbet, King Narmar, Khair Peach Delulu
 *Fontes: fragrantica*
 
 ## Paradigm
@@ -1212,7 +1212,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 101 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3564/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Paragon, Italian Leather, Skye pour Femme Woman
+**Sugestão mais próxima / similares:** Paragon, Vintage Radio, Al Nashama
 *Fontes: fragrantica*
 
 ## Paradox Azuree
@@ -1224,8 +1224,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.5556/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Blue Sapphire, Al Qurashi Blend, Emir Smoky Leather
-**Perfil oposto:** Charismatic Pour Homme, A Chaos In The Ocean
+**Sugestão mais próxima / similares:** Blue Sapphire, The King, Al Qurashi Blend
+**Perfil oposto:** Odyssey Aqua, Megara
 *Fontes: fragrantica*
 
 ## Paradox Orient
@@ -1236,8 +1236,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Irish Leather, Dublin Leather, Tuscan Leather
-**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Irish Leather, Ana Abiyedh Leather, Dublin Leather
+**Perfil oposto:** Art Du’ Parfum Abstracto, Checkmate Queen
 *Fontes: fragrantica*
 
 ## Paradox Rossa
@@ -1249,8 +1249,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 23 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1739/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Roses Musk, Roses Vanille, Musc Nurasana
-**Perfil oposto:** ODYSSEY BA HA MAS, Hawas Love
+**Sugestão mais próxima / similares:** Roses Musk, Roses Vanille, Odéon
+**Perfil oposto:** Opera Rouge, So Candid
 *Fontes: fragrantica*
 
 ## Paradox Tribute
@@ -1262,8 +1262,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 56 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3929/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Tobacco D'Feu, SECRET ROSE CPO, Supreme L'homme Extreme
-**Perfil oposto:** Turath Malaki, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Tabac Rose, Richwood, Perfect Tobacco
+**Perfil oposto:** Fakhar Black, Beau Acute
 *Fontes: fragrantica*
 
 ## Paradox Vetivier
@@ -1275,7 +1275,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 34 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1471/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Terre d'Hermès Eau Intense Vétiver, Terre d'Hermès, Magnificent Blue
+**Sugestão mais próxima / similares:** Terre d'Hermès Eau Intense Vétiver, Vetiver Chic, Terre d'Hermès
 *Fontes: fragrantica*
 
 ## Pinnace
@@ -1299,7 +1299,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 136 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0588/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Boss Bottled, Victorioso Fearless, MASTERPIECE
+**Sugestão mais próxima / similares:** Boss Bottled Intense, Boss Bottled, Nazih Silver
 *Fontes: fragrantica*
 
 ## Pinnace Oryn
@@ -1323,7 +1323,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 109 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2477/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Hacivat, Club de Nuit Intense Man Parfum, Aventus
+**Sugestão mais próxima / similares:** Absolu Aventus 2023, Y Eau de Parfum Intense, Hacivat
 *Fontes: fragrantica*
 
 ## Prune Hypnose
@@ -1334,7 +1334,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Acordes:** especiado quente (100), couro (56), frutado (41), canela (40), doce (33), mineral (32), especiado fresco (30), animalico (21)
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Espada Prime, Le Falcon, Cocoa Morado
+**Sugestão mais próxima / similares:** Bottega Veneta Eau de Velours, Stallion Leather Sirocco, Nesnas Qareen
 *Fontes: fragrantica*
 
 ## Pure Desert Oud
@@ -1346,8 +1346,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4167/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Velvet Desert Oud, Summer Oud, Ghazi Oud
-**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Velvet Desert Oud, Summer Oud, Century
+**Perfil oposto:** Derby Club House Blanche, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## RAVINE ICE
@@ -1359,7 +1359,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 371 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2803/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Sama, Wood Sage & Sea Salt, Toro Pour Homme Glace
+**Sugestão mais próxima / similares:** Pacific Rock Moss, Sama, Wood Sage & Sea Salt
 *Fontes: fragrantica*
 
 ## Ravine Ginger
@@ -1371,7 +1371,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 379 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.19/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Aristo, Ani, Turathi Blue
+**Sugestão mais próxima / similares:** Ingenious Ginger, Aristo, Vibrato
 *Fontes: fragrantica*
 
 ## Ripple
@@ -1383,7 +1383,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 144 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2639/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Abadi Opulent, Acqua di Giò Profumo, Zodiac Stratos
+**Sugestão mais próxima / similares:** Y Elixir, Fakhar Platin, Abadi Opulent
 *Fontes: fragrantica*
 
 ## Royal Blend
@@ -1395,8 +1395,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 1184 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4519/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kismet Magic, Cocktail Intense, Sharaf Blend
-**Perfil oposto:** Venti Sublime, Basil & Neroli
+**Sugestão mais próxima / similares:** Angels' Share, Kismet Magic, Cocktail Intense
+**Perfil oposto:** Craze Bleu, Pacific Blue
 *Fontes: fragrantica*
 
 ## Royal Blend Bourbon
@@ -1408,7 +1408,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 272 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5368/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Royal Blend Nero, Enclave, Charisma Pour Homme
+**Sugestão mais próxima / similares:** Golden Elixir Reserve, Old Fashioned, Straight to Heaven
 *Fontes: fragrantica*
 
 ## Royal Blend Extrait
@@ -1423,8 +1423,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 946 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5381/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Sharaf Blend, Royal Blend, Proud of You Intense
-**Perfil oposto:** Enigma Trois, Long Island Sunset
+**Sugestão mais próxima / similares:** Khamrah, Sharaf Blend, Sava
+**Perfil oposto:** Arya, Inflorescence
 **Na loja MAISON de MiMi:** código  · R$ 380 · sob encomenda
 *Fontes: fragrantica*
 
@@ -1437,8 +1437,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 1157 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2869/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Valhalla, Sharaf Divine, Royal Blend
-**Perfil oposto:** Eau Debonaire, Venti Sublime
+**Sugestão mais próxima / similares:** Angels' Share Paradis, Fire On Ice, Valhalla
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Royal Blend Vintage
@@ -1450,7 +1450,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 255 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0196/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Firestorm Extrait, Voyager Black, Jasmin et Cigarette
+**Sugestão mais próxima / similares:** Old Fashioned, Single Malt, Firestorm Extrait
 *Fontes: fragrantica*
 
 ## SH'MALLOW Fluff
@@ -1462,7 +1462,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 195 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0462/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** MARSHMALLOW BLUSH, Lamsat Harir - Dubai Chocolate, SHAMS AL EMARAT PINK BLUSH
+**Sugestão mais próxima / similares:** Yum Boujee Marshmallow | 81, Mallow Maddnes, MARSHMALLOW BLUSH
 *Fontes: fragrantica*
 
 ## Safari Breeze
@@ -1474,8 +1474,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 799 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1101/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Hawas Sapphire, Arabia Hamad, Luminous Vivid
-**Perfil oposto:** RAA'D, 2000 - The Roots
+**Sugestão mais próxima / similares:** Tales from Zanzibar, Hawas Sapphire, Limonata
+**Perfil oposto:** Angham, Eclaire
 *Fontes: fragrantica*
 
 ## Saffron Elixir
@@ -1487,8 +1487,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 57 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0877/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Ombre d’Or, Ganymede, Mystic Leather
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Crystal Saffron, Ombre d’Or, Ganymede
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Sagittarius
@@ -1500,8 +1500,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 154 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0844/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Flower by Kenzo, Sweet Paradise, Irisss
-**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Comète, Flower by Kenzo, Météorites Le Parfum
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Scorpio
@@ -1513,7 +1513,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 110 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2545/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Olfactory Music Fest, Fan Your Flames X, Mark & Victor Eau De Spice
+**Sugestão mais próxima / similares:** Jazz Club, Jazz Club 2025 Holiday Limited Edition, Olfactory Music Fest
 *Fontes: fragrantica*
 
 ## Solitaire
@@ -1525,7 +1525,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 116 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1121/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Vibrant Vetiver Delight, Bal d'Afrique, Floral Rose
+**Sugestão mais próxima / similares:** A Kiss Of Bliss, Mystique Forest, Angel Schlesser Femme
 *Fontes: fragrantica*
 
 ## Spectre
@@ -1537,8 +1537,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 269 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9368/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Mystic Leather, Interlude Man, Saffron Elixir
-**Perfil oposto:** Solo Pour Homme Blue, Boss Bottled Unlimited
+**Sugestão mais próxima / similares:** Falcon Leather, Niche Emarati Khalid, Mystic Leather
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Spectre Ghost
@@ -1550,7 +1550,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 3205 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2337/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Ani, Revolt Uprising, Imperium Absolu
+**Sugestão mais próxima / similares:** Ani, Ani X, Nasheet
 *Fontes: fragrantica*
 
 ## Spectre Wraith
@@ -1562,8 +1562,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 1095 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8237/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** PHANTOM MY HERO, Vulcan Sable, Irish Coffee
-**Perfil oposto:** Of Course, A Chaos In The Ocean
+**Sugestão mais próxima / similares:** Black Phantom, PHANTOM MY HERO, Vulcan Sable
+**Perfil oposto:** Qaed Al Fursan, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Spicy Amber
@@ -1575,8 +1575,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 115 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4174/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Encens Suave, Incense Alchemy, Tribute Blue
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Encens Suave, Incense Alchemy, Bohemian Oud
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Spirito Ignite
@@ -1588,8 +1588,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Iris Prima, Fugazzi Parfum 3 Rest@Home, Iris Patchouli
-**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
+**Sugestão mais próxima / similares:** Gardez, La Fin Du Monde, Coral Ray
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Spirito Mystic
@@ -1601,7 +1601,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 23 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1739/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Guidance 46, Oud Noir Intense Parfum, Dunya
+**Sugestão mais próxima / similares:** Prodigy, Guidance 46, Noble Blush
 *Fontes: fragrantica*
 
 ## Sultan The Conqueror
@@ -1613,8 +1613,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 29 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2759/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Halfeti Leather, Halfeti, Carlisle
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Black Incense Malaki, Oud Malaki, Halfeti Leather
+**Perfil oposto:** Club de Nuit Precieux IV, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Sultan The Founder
@@ -1626,8 +1626,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 65 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1231/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Hawas Fire, Lutfah The Seventh Heaven, KHAIR
-**Perfil oposto:** ODYSSEY BA HA MAS, Fresh
+**Sugestão mais próxima / similares:** Imperial Valley, Hawas Fire, Lutfah The Seventh Heaven
+**Perfil oposto:** Red Ruby, Desirable Addiction
 *Fontes: fragrantica*
 
 ## Sultry Woods
@@ -1639,7 +1639,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 120 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Ignite Oud, Nudiflorum, African Leather
+**Sugestão mais próxima / similares:** Shem, Ignite Oud, Rose & Cuir
 *Fontes: fragrantica*
 
 ## Sweet Paradise
@@ -1651,7 +1651,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 195 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9333/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Scarlet Poppy Intense, Poppy Pulse, Sagittarius
+**Sugestão mais próxima / similares:** Scarlet Poppy Intense, Scarlet Poppy Cologne Intense, Poppy Pulse
 *Fontes: fragrantica*
 
 ## Taurus
@@ -1663,8 +1663,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 62 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7742/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** The Library Collection Opus VII, Aariz, CK Be
-**Perfil oposto:** Amazonas Solstice, Oud Madness
+**Sugestão mais próxima / similares:** Bleecker Street, Musk, Girl
+**Perfil oposto:** Angham, Khamrah Qahwa
 *Fontes: fragrantica*
 
 ## Thunder Extrait
@@ -1676,7 +1676,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 258 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2442/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Dior Homme Parfum, Kayaan Classic, Intense Orris
+**Sugestão mais próxima / similares:** The Omniscient Mr Thompson, Dior Homme Intense 2011, Dior Homme Parfum
 *Fontes: fragrantica*
 
 ## Tobacco D'Feu
@@ -1688,7 +1688,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 63 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9683/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Vibrant Spicy Tobacco, Rhinoceros, Leather and Oud
+**Sugestão mais próxima / similares:** Tobacco Mandarin, Vibrant Spicy Tobacco, Plum Tobacco Blossom Tonca Bean
 *Fontes: fragrantica*
 
 ## Tropical Kiss
@@ -1700,7 +1700,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 424 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7665/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Qamarain For Her, HILM, Sceptre Malachite
+**Sugestão mais próxima / similares:** Soleil de Jeddah - Mango Kiss, Ajayeb Dubai Portrait, Qamarain For Her
 *Fontes: fragrantica*
 
 ## Velvet Mood
@@ -1712,7 +1712,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 7 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Red Passion, Aurum, Souvenir Desert Rose
+**Sugestão mais próxima / similares:** Erba Pura Magica, Erb Pura, Azalee
 *Fontes: fragrantica*
 
 ## Veneno
@@ -1724,7 +1724,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 675 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1778/5
 **Sensação e ocasiões (leitura editorial):** mistério defumado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Tabac, 1 Million Privé, Spicebomb Dark Leather
+**Sugestão mais próxima / similares:** Smoking Hot, Mashrabya, Apple Brandy on the Rocks
 *Fontes: fragrantica*
 
 ## Veneno Bianco
@@ -1736,7 +1736,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 491 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7128/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Soleil Blanc, Terracotta, Lynked Forever
+**Sugestão mais próxima / similares:** Sunkissed Goddess, Soleil Blanc, Monoi de Tahiti
 *Fontes: fragrantica*
 
 ## Veneno Black
@@ -1751,7 +1751,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 348 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7845/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Sceptre Desert, Toscano Leather, Vulcan Baie
+**Sugestão mais próxima / similares:** Venom Incarnat, Sceptre Desert, Toscano Leather
 *Fontes: fragrantica*
 
 ## Venus de Milo
@@ -1763,7 +1763,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 182 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0385/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Nafais Sharq, Shahoor Elixir, Brûlée
+**Sugestão mais próxima / similares:** Gharam, Nafais Sharq, Baciami
 *Fontes: fragrantica*
 
 ## Virgo
@@ -1775,7 +1775,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 48 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Azzure Oud, Passionfroudh, God of Fire
+**Sugestão mais próxima / similares:** Oud Maracujá, Azzure Oud, Passionfroudh
 *Fontes: fragrantica*
 
 ## Vulcan Baie
@@ -1787,7 +1787,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 711 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7665/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Victoria Flower, Liyali Al Hilmiya, Blush Noir
+**Sugestão mais próxima / similares:** Pink Boa, Victoria Flower, Ice Twist
 *Fontes: fragrantica*
 
 ## Vulcan Black Friday
@@ -1799,8 +1799,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 716 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9246/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Clio Ambre Dark Leather, Tobacco Oud, Midnight Oud
-**Perfil oposto:** His Highness Victory, Arabia Heroes
+**Sugestão mais próxima / similares:** Deified Tony Iommi Parfum, Deified Tony Iommi Signed Edition, Eye of Seven Hills
+**Perfil oposto:** Qaed Al Fursan, Club De Nuit Lionheart Man
 *Fontes: fragrantica*
 
 ## Vulcan Feu
@@ -1812,7 +1812,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 7114 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3535/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** God of Fire, Sceptre Malachite, Ophidian Mango Bliss
+**Sugestão mais próxima / similares:** God of Fire, Opulent Dubai, Sceptre Malachite
 *Fontes: fragrantica*
 
 ## Vulcan Sable
@@ -1824,7 +1824,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 856 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9428/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Spectre Wraith, Amber Empire, Bitter Peach
+**Sugestão mais próxima / similares:** Sand Dance, Bentley for Men Intense, Spectre Wraith
 *Fontes: fragrantica*
 
 ## Western Shisha
@@ -1836,8 +1836,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 48 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7708/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Veneno, Ambrosia Imperiale, Inej
-**Perfil oposto:** Venti Sublime, Basil & Neroli
+**Sugestão mais próxima / similares:** Mashrabya, Smoking Hot, Veneno
+**Perfil oposto:** Craze Bleu, Niche Royal Vert
 *Fontes: fragrantica*
 
 ## Zenith Blue
@@ -1873,7 +1873,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 75 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1333/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Tribute Blue, SHK I, Mysterious Amber
+**Sugestão mais próxima / similares:** Black Meisterstuck, Tribute Blue, Fahrenheit Absolute
 *Fontes: fragrantica*
 
 ## Zenith Santal
@@ -1885,7 +1885,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 404 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4579/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Your Touch Santal, Proud of You Sandalo, LIBRAE
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Sandalwood, Your Touch Santal, Proud of You Sandalo
 *Fontes: fragrantica*
 
 ## Zenith Tobacco
@@ -1897,8 +1897,8 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 127 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1654/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Tabac, Emir Frenetic Tobacco Honey, Spectre Wraith
-**Perfil oposto:** Cotton Candy Musk, Absolute Chill
+**Sugestão mais próxima / similares:** Tobacolor, Tabac, Emir Frenetic Tobacco Honey
+**Perfil oposto:** Craze Bleu, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Zenith Vanilla
@@ -1910,7 +1910,7 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 166 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9157/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Vanille Drama, Cherry Cola, Emporio Armani Stronger With You Absolutely
+**Sugestão mais próxima / similares:** Vanilla Diorama, Vanille Drama, Tonka Cola
 *Fontes: fragrantica*
 
 ## Éclair Affair
@@ -1922,6 +1922,6 @@ French Avenue é linha premium da Maison Alhambra. Atlantis Extrait (Wavechild),
 **Desempenho (comunidade, 328 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1159/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Bianco Latte, Cream Velvet, Tiramisu Caramel
-**Perfil oposto:** Nicocello, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Eclaire, Bianco Latte, Cream Velvet
+**Perfil oposto:** Checkmate Queen, Derby Club House Blanche
 *Fontes: fragrantica*

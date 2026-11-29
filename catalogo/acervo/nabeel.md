@@ -18,8 +18,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 2 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** PASSION OF VENICE, Lelas Bordo, Redriguez for Her Pink
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Intense Emotion, Fetish: Toro, Nouvel Élan Body Mist
+**Perfil oposto:** Miss Armaf Chic, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Acqua di Nabeel
@@ -31,7 +31,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 141 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5319/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Lamasat, Acqua di Nabeel Absolute, Hayati
+**Sugestão mais próxima / similares:** Lamasat, Santal Blanc, Oud Absolute
 *Fontes: fragrantica*
 
 ## Acqua di Nabeel Absolute
@@ -43,7 +43,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Maghateer, Irth, Acqua di Nabeel
+**Sugestão mais próxima / similares:** Yuzuyakuza, Maghateer, Turath
 *Fontes: fragrantica*
 
 ## Afdak
@@ -56,7 +56,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Tuscan Leather, Arab Tradition, Macho Man
-**Perfil oposto:** Venti Sublime, Basil & Neroli
+**Perfil oposto:** Craze Bleu, Niche Royal Vert
 *Fontes: fragrantica*
 
 ## Ahubbak Maut
@@ -68,7 +68,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Raboob, Touch Maroon, Entice Him
+**Sugestão mais próxima / similares:** 07 Intesa, Steel Spur, Rhythm
 *Fontes: fragrantica*
 
 ## Ajoob
@@ -80,7 +80,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 9 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** One Night in Arabia, Lovely Latte, Nader
+**Sugestão mais próxima / similares:** D&G Anthology L'Imperatrice 3, Délire Rouge, Cheeky Biquíni
 *Fontes: fragrantica*
 
 ## Al Amakin
@@ -92,7 +92,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8571/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Nudiflorum, ZAMAN AL ULA, Wood White
+**Sugestão mais próxima / similares:** Solitaire, Soleil de Jeddah, Night Oud
 *Fontes: fragrantica*
 
 ## Al Bashiq
@@ -104,7 +104,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 211 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1564/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Maghateer, Dahn Al Oud Hindi, Overdose Killer Oud
+**Sugestão mais próxima / similares:** Meydan, Black Incense Malaki, Al Areeq Silver
 *Fontes: fragrantica*
 
 ## Al Bashiq Sama
@@ -116,8 +116,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 18 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8889/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Dahn Al Oud Hindi, Nasaem, Cocoa Wood
-**Perfil oposto:** Wood Sage & Sea Salt, Khetaam
+**Sugestão mais próxima / similares:** Dahn Al Oud Hindi, Eterniris, Oudh of Dubai
+**Perfil oposto:** Niche Royal Vert, Enigma
 *Fontes: fragrantica*
 
 ## Al Ghadeer
@@ -129,7 +129,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 72 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1528/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Sabaya, Balkis, Roohy Tehbak
+**Sugestão mais próxima / similares:** Sabaya, Roses Elixir, Balkis
 *Fontes: fragrantica*
 
 ## Al Hajes
@@ -149,8 +149,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Notas de topo:** Laranja, Pinheiro
 **Notas de coração:** Rosa, Violeta, Flor de Laranjeira, Anis
 **Notas de fundo:** Baunilha, Fava Tonka, Madeira de Cedro, Sândalo, Oud
-**Sugestão mais próxima / similares:** Niswah, Liyali Al Hilmiya, Nader
-**Perfil oposto:** Morning Chess, Riflesso
+**Sugestão mais próxima / similares:** Peau Song Eau de Ambroxide, Pantera, Gold 24K
+**Perfil oposto:** Riflesso, Eau d'Hadrien
 *Fontes: scento*
 
 ## Ala Baali
@@ -162,7 +162,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 20 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.85/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Call Me, Ustad, Hunter Intense
+**Sugestão mais próxima / similares:** Drakkar Noir, Call Me, Black Shadow
 *Fontes: fragrantica*
 
 ## Alya
@@ -174,7 +174,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 1 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Hayati, Raboob, Khaltat Al Shyookh
+**Sugestão mais próxima / similares:** Nabeel by Nabeel, Liyali Al Hilmiya, Acqua di Nabeel Absolute
 *Fontes: fragrantica*
 
 ## Amirat Al Gharam
@@ -186,8 +186,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Maliha, Chivalry, Azhaar
-**Perfil oposto:** Date Caramel, Veteran Oud
+**Sugestão mais próxima / similares:** Enthousiasme 1, Capricci, Farah
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Anar
@@ -199,8 +199,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 4 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Shaghaf Oud Azraq, MOHRA, Cuir Infrarouge
-**Perfil oposto:** Absolute Chill, Sceptre Bronzite
+**Sugestão mais próxima / similares:** Shaghaf Oud Azraq, Peccato Nobile, MOHRA
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Antar
@@ -212,8 +212,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 59 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9322/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Tuscan Leather, Royal Oud, Ocean
-**Perfil oposto:** Solo Pour Homme Blue, Surf
+**Sugestão mais próxima / similares:** Invictus Aqua, Tuscan Leather, Royal Oud
+**Perfil oposto:** Odyssey Aqua, Le Gemme Gyan
 *Fontes: fragrantica*
 
 ## Arab Tradition
@@ -237,7 +237,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Rare Carbon, Daisy, Lamsa
+**Sugestão mais próxima / similares:** Mercurial Cashmere, Clint Absolut, Intense Cats
 *Fontes: fragrantica*
 
 ## Asateer
@@ -249,7 +249,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 45 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Crown of Emirates, Black, Zariya
+**Sugestão mais próxima / similares:** Roeya, Crown of Emirates, Fougere Furieuse
 *Fontes: fragrantica*
 
 ## Asateer Ruaa
@@ -261,8 +261,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 6 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Noir de Noir, Incense Rori, Al Sharquiah
-**Perfil oposto:** Daring Blue For Life, Rehab
+**Sugestão mais próxima / similares:** Noir de Noir, Incense Rori, Hikma
+**Perfil oposto:** Art Du’ Parfum Abstracto, Tres Nuit Lyric
 *Fontes: fragrantica*
 
 ## Aseer Al Shawq Bronze
@@ -274,7 +274,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Layali Al Hub, Nasaem, Oud Cafu
+**Sugestão mais próxima / similares:** Excellent Men, Musc Ravageur, Oud 1001
 *Fontes: fragrantica*
 
 ## Aseer Al Shawq Silver
@@ -286,7 +286,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 1 votos):** projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Aventus, Art Du’ Parfum Abstracto, Excellency Black Pour Homme
+**Sugestão mais próxima / similares:** Aventus, Gallus, #Attitude
 *Fontes: fragrantica*
 
 ## Ashjan
@@ -298,7 +298,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Acqua di Nabeel Absolute, Opus 1870, Al Bashiq
+**Sugestão mais próxima / similares:** Alexandria Anniversary, Wealth & Builders, Liberta
 *Fontes: fragrantica*
 
 ## Attar Full
@@ -308,7 +308,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1538/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Full, King Of Jasmine, Tuberóza
+**Sugestão mais próxima / similares:** Full, King Of Jasmine, Alba
 *Fontes: fragrantica*
 
 ## Baheej
@@ -320,7 +320,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Dan Dana, Dominer, Blue de Chance
+**Sugestão mais próxima / similares:** Kamar Sahara, Khon Kaen, Naram's Savage Elixir
 *Fontes: fragrantica*
 
 ## Bahi
@@ -332,7 +332,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 35 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3714/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Althaïr, Bianco Latte, Viva La Juicy
+**Sugestão mais próxima / similares:** Althaïr, This is Not Caffeine, Bianco Latte
 *Fontes: fragrantica*
 
 ## Bankam
@@ -344,7 +344,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 18 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9444/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Oud for Greatness, Irth
+**Sugestão mais próxima / similares:** Bade'e Al Oud Oud for Glory, Baccarat Rouge 540, Oud for Greatness
 *Fontes: fragrantica*
 
 ## Bergamot
@@ -356,7 +356,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.2/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Genius, The Black 92, Thé Noir 29
+**Sugestão mais próxima / similares:** Brut, U1 For Men, Gosh DNA 1 For Men
 *Fontes: fragrantica*
 
 ## Birwaz
@@ -368,8 +368,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 2 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Mosaic Topaz Malaky, Floral Profumo, Le Parfum Absolu
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Tubéreuse Astrale, Soul of Dubai, Oil Fiction
+**Perfil oposto:** Miss Armaf Chic, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Birwaz Fidhi
@@ -380,8 +380,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Acordes:** âmbar (100), amadeirado (66), baunilha (53), floral (50), balsâmico (49), especiado quente (48), defumado (46), atalcado (45)
 **Desempenho (comunidade, 0 votos):** fixação muito longa · projecção forte
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Così Blu, Youth Dew, 2050 - The Beyond
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Turn The Page, Drowning in Miss Congeniality‘s Aphrodisiac, Christos
+**Perfil oposto:** So Candid, Vision
 *Fontes: fragrantica*
 
 ## Black O Man
@@ -393,8 +393,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 15 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Blue de Chance, Blue by Ahmed, Romantic
-**Perfil oposto:** 1 Million, La Nuit de L'Homme
+**Sugestão mais próxima / similares:** S.T. Dupont pour Femme, At The Barber's, Moliere Act II
+**Perfil oposto:** Qaed Al Fursan, 9PM
 *Fontes: fragrantica*
 
 ## Bois
@@ -406,7 +406,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** You Doux, Irisss, Caballo Pour Homme
+**Sugestão mais próxima / similares:** Bois Impérial, Bohemia Ice Queen, Versailles Shotgun
 *Fontes: fragrantica*
 
 ## Bold Woman
@@ -416,8 +416,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 20 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Tajebni, Let's Move Salsa, Oody Woody
-**Perfil oposto:** Morning Chess, Absolute Chill
+**Sugestão mais próxima / similares:** Tajebni, Sunflowers, L'eau The One
+**Perfil oposto:** KenzoKi Ginger Flower (Euphoric), Yujin Ectasy
 *Fontes: fragrantica*
 
 ## Call Me
@@ -429,7 +429,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 18 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6111/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Paris, Ala Baali, Ustad
+**Sugestão mais próxima / similares:** G, Wings, Red Door
 *Fontes: fragrantica*
 
 ## Christina
@@ -441,8 +441,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 78 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0641/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** The One, Oud Cafu, Roses Greedy
-**Perfil oposto:** Patchouli, Signature Brown
+**Sugestão mais próxima / similares:** Yara, Kenzo Amour, Pure eVe
+**Perfil oposto:** Afro Leather, Dublin Leather
 *Fontes: fragrantica*
 
 ## Cinderella
@@ -454,7 +454,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.2222/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Encore, Amorous Intense, Valero
+**Sugestão mais próxima / similares:** Main Character, Tweety™, Encore
 *Fontes: fragrantica*
 
 ## Crown Of Emirates Rouge
@@ -466,7 +466,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9412/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Haltane, Qasamat Bareeq, An Equestrian Series Haydan
+**Sugestão mais próxima / similares:** Haltane, Qasamat Bareeq, Drunk Flowers
 *Fontes: fragrantica*
 
 ## Crown of Emirates
@@ -478,7 +478,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 33 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0909/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Asateer, Axis, Patchouli Immortals
+**Sugestão mais próxima / similares:** Roeya, Asateer, Axis
 *Fontes: fragrantica, scento*
 
 ## Dahn Al Oud Amiri
@@ -502,7 +502,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6923/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Al Bashiq, Liyali Al Hilmiya, Alya
+**Sugestão mais próxima / similares:** Oud, Haibah, Al Oud
 *Fontes: fragrantica*
 
 ## Dahn al Oud
@@ -510,8 +510,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Notas de topo:** Bergamota, Ládano, Cravo-da-Índia
 **Notas de coração:** Rosa, Jasmim, Ylang-Ylang
 **Notas de fundo:** Patchouli, Oud, Oud, Sândalo, Benjoim, Almíscar
-**Sugestão mais próxima / similares:** Maghateer, Ocean, Niswah
-**Perfil oposto:** Morning Chess, Buongiorno
+**Sugestão mais próxima / similares:** Ocean
+**Perfil oposto:** L'Heure Bleue, Viking
 *Fontes: scento*
 
 ## Dan Dana
@@ -523,7 +523,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** SILKY SAFFRON EAU DE PARFUM, Acqua di Nabeel Absolute, Nomad
+**Sugestão mais próxima / similares:** SILKY SAFFRON EAU DE PARFUM, Saqral Waha, Voyage
 *Fontes: fragrantica*
 
 ## Desert Leather
@@ -536,7 +536,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Avaliação da comunidade:** 3.9643/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** La Yuqawam Homme, Tuscan Leather, Suède et Safran
-**Perfil oposto:** John Gustav Homme Amaze, Chichi
+**Perfil oposto:** Club De Nuit Lionheart Man, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Dibaj
@@ -548,8 +548,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 2 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Guidance, Bayn Al Asrar, Khumar Zahra
-**Perfil oposto:** HADI, Fresh
+**Sugestão mais próxima / similares:** Guidance, Bayn Al Asrar, Taygeta
+**Perfil oposto:** Love Spark, So Candid
 *Fontes: fragrantica*
 
 ## Empress
@@ -561,7 +561,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 55 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.6182/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Euphoria, Coco Mademoiselle, Touch Maroon
+**Sugestão mais próxima / similares:** Euphoria, Coco Mademoiselle, Love Notes
 *Fontes: fragrantica*
 
 ## Etisalbi
@@ -573,7 +573,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Walhan Alaik Arabs, Mon Guerlain Intense, Derby Club House Intense
+**Sugestão mais próxima / similares:** Chantilly, Azizi, Fauvisme
 *Fontes: fragrantica*
 
 ## Fazza Al Ghram
@@ -585,8 +585,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** 1 Million Privé, Oud Cafu, Mais
-**Perfil oposto:** Fresh, Pacific Blue
+**Sugestão mais próxima / similares:** 1 Million Privé, Oud Cafu, Sugar Rush
+**Perfil oposto:** Miss Armaf Chic, Pacific Blue
 *Fontes: fragrantica*
 
 ## Fudge
@@ -598,8 +598,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8261/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Dolce Passione, ODYSSEY DUBAI CHOCOLAT, Magnificent Jardin
-**Perfil oposto:** Absolute Chill, Venti Sublime
+**Sugestão mais próxima / similares:** Dolce Passione, Byzantium, Velvet Chocolate
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Fulad
@@ -611,7 +611,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 63 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9841/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Nader, Mamnoon, Lines
+**Sugestão mais próxima / similares:** Colognise, Green Tea, Nader
 *Fontes: fragrantica*
 
 ## Fulad Azm
@@ -623,7 +623,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 32 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3125/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Quercia, Midnight Oud, Kingdom
+**Sugestão mais próxima / similares:** XJ 1861 Naxos, Cigar, Gres Monsieur
 *Fontes: fragrantica*
 
 ## Ghershoob
@@ -635,8 +635,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Al Bashiq, Maghateer, Youth Dew
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Lyric Woman, 1970, Youth Dew
+**Perfil oposto:** Opera Rouge, So Candid
 *Fontes: fragrantica*
 
 ## Gold 24K
@@ -648,7 +648,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5789/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** This is Her!, Draco, Safanad
+**Sugestão mais próxima / similares:** This is Her!, Lionora, Rock Symphonies Woman
 *Fontes: fragrantica, scento*
 
 ## Habibi Lil Abad Ruby
@@ -660,8 +660,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Arabia Inter Rouge, Worodi, Arabia Pour Homme
-**Perfil oposto:** Royal Oak II, Fierte Luna
+**Sugestão mais próxima / similares:** New York Musk, Whatever It Takes Lucy Liu, Blueberry Musk
+**Perfil oposto:** Fakhar Black, Haya
 *Fontes: fragrantica*
 
 ## Hadeel
@@ -673,7 +673,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 41 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.122/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Tajebni, Al Bashiq, Halfeti
+**Sugestão mais próxima / similares:** Fragrance №20, Tajebni, Ashjan
 *Fontes: fragrantica*
 
 ## Haifa
@@ -684,7 +684,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Avaliação da comunidade:** 3.9643/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Kalimat, Black Afgano, Telaal
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Perfil oposto:** Opera Rouge, Optus VII
 *Fontes: fragrantica*
 
 ## Hanuna
@@ -696,8 +696,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 45 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Shaikhah, Oud Cafu, Watani Intense
-**Perfil oposto:** Absolute Chill, Sceptre Bronzite
+**Sugestão mais próxima / similares:** Safeena Al Arab, Shaikhah, Red Door
+**Perfil oposto:** Jean Lowe Immortal, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## Hawaas
@@ -721,7 +721,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 1 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Soleil D'Ombre, Pyramid, Nijood
+**Sugestão mais próxima / similares:** Kajo, Soleil D'Ombre, Oody Woody
 *Fontes: fragrantica*
 
 ## Hayati
@@ -733,7 +733,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 24 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0833/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Alya, Raboob, Khaltat Al Shyookh
+**Sugestão mais próxima / similares:** Arctic Elegance, Acqua di Nabeel, Intimacy Velvet
 *Fontes: fragrantica*
 
 ## Heritage Man
@@ -745,8 +745,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5556/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Maghateer, Mastermind Noir, Acqua di Nabeel Absolute
-**Perfil oposto:** Kick, Acqua di Giò
+**Sugestão mais próxima / similares:** Antaeus, Durra, Mastermind Noir
+**Perfil oposto:** Odyssey Aqua, Danger
 *Fontes: fragrantica*
 
 ## Heritage Woman
@@ -758,7 +758,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Sumu Woman, Hawaas Al Ghalb, Nijood
+**Sugestão mais próxima / similares:** Envy, Gucci Envy Eau de Parfum, Pluie de Soleil
 *Fontes: fragrantica*
 
 ## Illusion
@@ -770,8 +770,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 81 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1975/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Sharina, Telaal, Sumu Woman
-**Perfil oposto:** Saaq Al Oud, Fresh
+**Sugestão mais próxima / similares:** Raghba, 24 Gold, Sharina
+**Perfil oposto:** Craze Bleu, Optus VII
 *Fontes: fragrantica*
 
 ## Insaaf
@@ -783,7 +783,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud Cafu, Pulse of the Gulf, Dahn Al Oud Hindi
+**Sugestão mais próxima / similares:** Montri, Nomad, Citric Mumbai
 *Fontes: fragrantica*
 
 ## Insijam
@@ -793,7 +793,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Raindrops, Fouad, Deux Cent Douze Men
+**Sugestão mais próxima / similares:** Raindrops, Eau de Cologne Cuoio di Russia, Liquid Crystal
 *Fontes: fragrantica*
 
 ## Irth
@@ -805,8 +805,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 201 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3184/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Annone, Acqua di Nabeel Absolute, Maghateer
-**Perfil oposto:** Fierte Luna, Fresh
+**Sugestão mais próxima / similares:** Turath, Annone, Amber Aoud
+**Perfil oposto:** Tres Altin, Pacific Blue
 *Fontes: fragrantica*
 
 ## Irth Fairooz
@@ -830,8 +830,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2308/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** In Perfect Harmony, Rose on Fire, Saaq Al Oud
-**Perfil oposto:** Khashab Al Oud, Patchouli
+**Sugestão mais próxima / similares:** Hibiscus Mahajád, In Perfect Harmony, Dominat
+**Perfil oposto:** Angham, Derby Club House Belmont
 *Fontes: fragrantica*
 
 ## Jannet El Baqui
@@ -843,7 +843,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Jannet El Baqui Original, Aseer Al Shawq Bronze, L'Air du Temps
+**Sugestão mais próxima / similares:** Jannet El Baqui Original, Rafia Gold, Black Glam
 *Fontes: fragrantica*
 
 ## Jannet El Baqui Original
@@ -863,7 +863,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Notas de topo:** Limão, Bergamota, Frésia
 **Notas de coração:** Jasmim, Rosa, Íris, Violeta
 **Notas de fundo:** Baunilha, Fava Tonka, Vetiver, Sândalo, Almíscar
-**Sugestão mais próxima / similares:** Quelques Fleurs L'Original, Cheap & Chic, Aseer Al Shawq Bronze
+**Sugestão mais próxima / similares:** Acqua di Nabeel, Aseer Al Shawq Bronze, Shamsi
 *Fontes: scento*
 
 ## Jarrah
@@ -875,8 +875,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Divin Vert, Oud for Greatness, Arabia Explorer
-**Perfil oposto:** Absolute Chill, Fresh
+**Sugestão mais próxima / similares:** Divin Vert, Oud for Greatness, Лiсова Казка - Forest Fairytale
+**Perfil oposto:** Checkmate Queen, Craze Bleu
 *Fontes: fragrantica*
 
 ## Jassar
@@ -888,8 +888,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Pearls Attar, Rihla, Eshal Vanilla
-**Perfil oposto:** Fresh, Peppers Body Oud
+**Sugestão mais próxima / similares:** Junoon Romance, Pearls Attar, Sunset
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Jaziyah
@@ -901,8 +901,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Lilia, Haya, Al Fareed
-**Perfil oposto:** Shalki Yellow, Gharam
+**Sugestão mais próxima / similares:** Berceau de Ma Joie, Moon Dance, Pink Blossom
+**Perfil oposto:** Hope Women, Meliora
 *Fontes: fragrantica*
 
 ## Khaltat Al Jabriya
@@ -914,7 +914,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Black Aoud, Shaghaf Oud, Maghateer
+**Sugestão mais próxima / similares:** Black Aoud, Oud Bouquet Eau de Parfum, Shaghaf Oud
 *Fontes: fragrantica*
 
 ## Khaltat Al Shyookh
@@ -938,7 +938,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 28 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1071/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Full, Mosaic Topaz Malaky, Attar Full
+**Sugestão mais próxima / similares:** Les Fleurs Jasmin, Full, Amarige
 *Fontes: fragrantica*
 
 ## King Of Oudh
@@ -948,7 +948,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 26 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8462/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Sugestão mais próxima / similares:** Musk Aoud
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## King Of Rose
@@ -958,7 +959,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.4/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Perfil oposto:** Khashab Al Oud, Jade
+**Perfil oposto:** Angham, Asad Elixir
 *Fontes: fragrantica*
 
 ## King Of Sandal
@@ -968,7 +969,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 33 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Santal 33, Ashjan, Bankam
+**Sugestão mais próxima / similares:** Red Promisia, Santal 33, S4ND4LW00D
 *Fontes: fragrantica*
 
 ## Lailet Umoor
@@ -980,7 +981,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Amethyst, Amytise, Myst
+**Sugestão mais próxima / similares:** Ylang Ylang Nosy Be Extrait, Amethyst, Skye pour Femme Woman
 **Perfil oposto:** Aqua, Artistic Perfumery GJ-02
 *Fontes: fragrantica*
 
@@ -993,7 +994,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 8 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Acqua di Nabeel, Lumière Elle, Jean Lowe Azure
+**Sugestão mais próxima / similares:** Acqua di Nabeel, Capri, Mousse d’Eté
 *Fontes: fragrantica*
 
 ## Lamya
@@ -1005,7 +1006,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 76 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.4474/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Aseel, Telaal, Raboob
+**Sugestão mais próxima / similares:** Al Buraq, Oudi, Aseel
 *Fontes: fragrantica*
 
 ## Layali Al Hub
@@ -1017,7 +1018,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Aseer Al Shawq Bronze, Nasaem, Alya
+**Sugestão mais próxima / similares:** London, Sabooha, Parfum de FĂT FRUMOS (Prince Charming)
 *Fontes: fragrantica*
 
 ## Liyali Al Hilmiya
@@ -1029,7 +1030,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Dahn Al Oud Hindi, Acqua di Nabeel Absolute, Hayati
+**Sugestão mais próxima / similares:** Tabac Original, Suger Intense, Alya
 *Fontes: fragrantica*
 
 ## Ma 'Alaina
@@ -1041,7 +1042,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 55 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Alya, Eternity, Bellodgia
+**Sugestão mais próxima / similares:** You Are Gorgeous, L'Air du Temps by Olivia Putman, Bellodgia
 *Fontes: fragrantica*
 
 ## Maamul Nabeel
@@ -1053,7 +1054,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Maliha, Eau de Minthe, FOUR Smooth Suede
+**Sugestão mais próxima / similares:** Marbert Man Personality, Maliha, Majestic Rose
 *Fontes: fragrantica*
 
 ## Macho Man
@@ -1066,7 +1067,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Avaliação da comunidade:** 4.3191/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tuscan Leather, Arab Tradition, La Yuqawam Homme
-**Perfil oposto:** Orient, Epic Adventure
+**Perfil oposto:** Odyssey Aqua, Beau de Jour
 *Fontes: fragrantica*
 
 ## Madhawi
@@ -1078,8 +1079,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 15 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Calèche, White Linen, CK One
-**Perfil oposto:** Amazonas Solstice, 2000 - The Roots
+**Sugestão mais próxima / similares:** Giorgio Beverly Hills Blue, Giorgio Blue, Colonia Intensa Oud Eau de Cologne Concentree
+**Perfil oposto:** Khamrah Qahwa, Lovely Chèrie
 *Fontes: fragrantica*
 
 ## Maghateer
@@ -1091,7 +1092,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 151 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1656/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Acqua di Nabeel Absolute, Al Bashiq, Khaltat Al Jabriya
+**Sugestão mais próxima / similares:** Fakhama, Rimal, Acqua di Nabeel Absolute
 *Fontes: fragrantica*
 
 ## Maghateer Kilsa
@@ -1113,8 +1114,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 8 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, Safari, Oud Cafu
-**Perfil oposto:** Star Magnolia, Studio Fiesta
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, Fazza Al Ghram, Dolce Mio
+**Perfil oposto:** Honour Woman, Star Magnolia
 *Fontes: fragrantica*
 
 ## Maliha
@@ -1124,7 +1125,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Lyric Woman, Aseer Al Shawq Bronze, Saif
+**Sugestão mais próxima / similares:** Lyric Woman, Distinguished Gentlemen, Fendi
 *Fontes: fragrantica*
 
 ## Mamnoon
@@ -1136,7 +1137,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Fulad, Hawas Kobra, Lines
+**Sugestão mais próxima / similares:** Fulad, Pride Edition Man, La Cologne Du Parfumeur
 *Fontes: fragrantica*
 
 ## Marble
@@ -1148,7 +1149,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Supremacy Silver, Genius Event, The Official Club Intense
+**Sugestão mais próxima / similares:** Oud Eau de Parfum, Attila, Episode 23
 *Fontes: fragrantica*
 
 ## Mastermind Noir
@@ -1160,8 +1161,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 34 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1765/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Black Afgano, Equest Canter, Heritage Man
-**Perfil oposto:** Fresh, iS Intense
+**Sugestão mais próxima / similares:** Black Afgano, Fortis, Blockade
+**Perfil oposto:** Miss Armaf Chic, Pacific Blue
 *Fontes: fragrantica*
 
 ## Mastermind Rouge
@@ -1173,7 +1174,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5833/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Alien, Midnight Love, Never Forget Me
+**Sugestão mais próxima / similares:** Splendid Bronze (Into The Gourmand), Alien, Velvet Stiletto
 *Fontes: fragrantica*
 
 ## Mijaas
@@ -1185,7 +1186,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud Silsila, Liyali Al Hilmiya, Salvatore Ferragamo Pour Femme
+**Sugestão mais próxima / similares:** Roberto Cavalli Acqua, Oud Silsila, Armani Code Summer pour Femme
 *Fontes: fragrantica*
 
 ## Modern
@@ -1197,8 +1198,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 22 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8182/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oud for Greatness, Fleur Narcotique, English Pear & Freesia
-**Perfil oposto:** Craze Noir, Allure Homme Sport
+**Sugestão mais próxima / similares:** Oud for Greatness, Emeer, Bade'e Al Oud Oud for Glory
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Mughram Feek
@@ -1216,8 +1217,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Irth, Al Bashiq, Heritage Man
-**Perfil oposto:** Fierte Luna, Amber Sogara
+**Sugestão mais próxima / similares:** Nomad, Oud Abramad, No 3
+**Perfil oposto:** Tres Altin, Desirable Addiction
 *Fontes: fragrantica*
 
 ## Musk Al Arab
@@ -1227,8 +1228,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 39 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7692/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Narciso, Rahaf, Wisal
-**Perfil oposto:** Fresh, Green Tea
+**Sugestão mais próxima / similares:** Narciso, Black Prestigium, Shillin 6 Perfume
+**Perfil oposto:** Versencia Oro, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Nabeel by Nabeel
@@ -1252,8 +1253,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 48 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9583/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Erba Pura, Kirke, Fulad
-**Perfil oposto:** Saaq Al Oud, Fresh
+**Sugestão mais próxima / similares:** Erba Pura, Pax, Kirke
+**Perfil oposto:** Optus VII, Spectrum
 *Fontes: fragrantica*
 
 ## Nader Juri
@@ -1265,8 +1266,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 23 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2609/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Delina, Delina Exclusif, Club de Nuit White Imperiale
-**Perfil oposto:** Veteran Oud, Hawas Love
+**Sugestão mais próxima / similares:** Delina, Delina Exclusif, Neon Rose
+**Perfil oposto:** Amber & Leather, Glacier Bold
 *Fontes: fragrantica*
 
 ## Nasaem
@@ -1278,7 +1279,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 126 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9762/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Nabeel by Nabeel, Aseel, Aseer Al Shawq Bronze
+**Sugestão mais próxima / similares:** Sultan, Nabeel by Nabeel, Aseel
 *Fontes: fragrantica*
 
 ## Nijood
@@ -1288,7 +1289,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Hawaas Al Ghalb, Antar, Liyali Al Hilmiya
+**Sugestão mais próxima / similares:** La Vie Est Belle Intensément, Nomad, Confidence
 *Fontes: fragrantica*
 
 ## Ocean
@@ -1300,7 +1301,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 100 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.06/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Megamare, Tajebni, Nomad
+**Sugestão mais próxima / similares:** Bahar, Megamare, Tajebni
 *Fontes: fragrantica*
 
 ## Ocean Blue
@@ -1312,7 +1313,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 29 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0345/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Sauvage Elixir, Artistic Perfumery OR, Lord Blue
+**Sugestão mais próxima / similares:** Sauvage Elixir, Lord Blue, Oriental Bergamot
 *Fontes: fragrantica*
 
 ## Oody Woody
@@ -1325,7 +1326,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Avaliação da comunidade:** 4.037/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Tagarid, La Vie Est Belle, Inara White
-**Perfil oposto:** Fresh, Rider Blue
+**Perfil oposto:** Jean Lowe Immortal, Optus VII
 *Fontes: fragrantica*
 
 ## Oud Cafu
@@ -1337,7 +1338,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 71 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7746/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Nomad, Ocean, Antar
+**Sugestão mais próxima / similares:** Baz, Arabians, Nomad
 **Perfil oposto:** Femme Sport, Rimin Modern
 *Fontes: fragrantica*
 
@@ -1348,7 +1349,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Notas de fundo:** Patchouli, Agarwood (Oud), Couro, Almíscar, Baunilha, Âmbar
 **Acordes:** cítrico (100), fresco (99), floral branco (96), frutado (91), floral (82), atalcado (79), doce (62), aquático (62)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** One Night in Arabia, Mijaas, J'adore
+**Sugestão mais próxima / similares:** One Night in Arabia, Águas Frescas Flora, J´Aime
 *Fontes: fragrantica*
 
 ## Oud Turath
@@ -1356,8 +1357,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Notas de topo:** Bergamota, Rosa, Magnólia
 **Notas de coração:** Açafrão, Patchouli, Gerânio
 **Notas de fundo:** Oud, Âmbar, Almíscar
-**Sugestão mais próxima / similares:** Sehr Aleuyun Sawdaa, African Leather, Oud Cafu
-**Perfil oposto:** Morning Chess, Buongiorno
+**Sugestão mais próxima / similares:** My Immortal, Sehr Aleuyun Sawdaa, Professor
+**Perfil oposto:** L'Heure Bleue, Luna Rossa Carbon
 *Fontes: scento*
 
 ## Pulse of the Gulf
@@ -1366,8 +1367,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Acordes:** atalcado (100), oud (91), amadeirado (65), almiscarado (61), âmbar (61), floral branco (30), violeta (30), floral (30)
 **Desempenho (comunidade, 0 votos):** projecção íntima
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Insaaf, Haifa, Anoud Blend
-**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
+**Sugestão mais próxima / similares:** Pristine, Miss Solena, Etleé Vanilla & Musk
+**Perfil oposto:** Optus VII, Proud of You
 *Fontes: fragrantica*
 
 ## Pyramid
@@ -1377,8 +1378,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Hawaas Al Ghalb, Layali Al Hub, Nijood
-**Perfil oposto:** Oud Luxuria, Fresh
+**Sugestão mais próxima / similares:** Secret Wish, Hawaas Al Ghalb, Plitvice Eau de Parfum
+**Perfil oposto:** Jean Lowe Immortal, Lynked Freedom
 *Fontes: fragrantica*
 
 ## Qasaed
@@ -1388,8 +1389,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 1 votos):** fixação muito fraca · projecção íntima
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Nabeel by Nabeel, Ma 'Alaina, Liyali Al Hilmiya
-**Perfil oposto:** Anamaria Prodan, Miraj Exclusif
+**Sugestão mais próxima / similares:** JD Sous Bois, Bal à Versailles Eau de Cologne, Le Jardin
+**Perfil oposto:** Fakhar Rose, Yara Tous
 *Fontes: fragrantica*
 
 ## Qawafi
@@ -1399,7 +1400,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** A Chaos In The Ocean, Le Male Elixir Absolu, Dan Dana
+**Sugestão mais próxima / similares:** A Chaos In The Ocean, Le Male Elixir Absolu, Individuel
 *Fontes: fragrantica*
 
 ## Qisaty
@@ -1411,8 +1412,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Nasaem, Royal Amber Oud pour Homme, Aseer Al Shawq Bronze
-**Perfil oposto:** Anhaar Valley, Wood Sage & Sea Salt
+**Sugestão mais próxima / similares:** Essencial Oud, Mukhallath Seufi, Nasaem
+**Perfil oposto:** Fakhar Black, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Raboob
@@ -1436,7 +1437,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7857/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Hayati, Wahaj, Royal Amber Oud pour Homme
+**Sugestão mais próxima / similares:** Skye pour Femme Woman, Louis XV 1722 Rosé, Hayati
 *Fontes: fragrantica*
 
 ## Sa'ada
@@ -1448,8 +1449,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Touch Maroon, Majestic, Maisam
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Touch Maroon, Santal Extreme, Desire Bronze
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## Sabooha
@@ -1461,7 +1462,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 2 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Alya, Layali Al Hub, Liyali Al Hilmiya
+**Sugestão mais próxima / similares:** La Rose de Rosine, Alya, Le Jardin Anais Anais
 *Fontes: fragrantica*
 
 ## Shahrezad
@@ -1471,8 +1472,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.7692/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Acqua di Nabeel Absolute, VIP Black, Cuban Incense
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Huka, Shambala, Oud Alif
+**Perfil oposto:** Miss Armaf Chic, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Shamsi
@@ -1484,7 +1485,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 43 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1628/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Delina Exclusif, Acqua di Nabeel, Nomad
+**Sugestão mais próxima / similares:** Ajwad Pink to Pink, Delina Exclusif, Acqua di Nabeel
 *Fontes: fragrantica*
 
 ## Sumu Man
@@ -1496,7 +1497,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.5714/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Wadeema, Al Hajes, Hadeel
+**Sugestão mais próxima / similares:** Al Hajes, Parched Oud By Sam Wari, Treewitch Appalachia
 *Fontes: fragrantica*
 
 ## Sumu Woman
@@ -1508,7 +1509,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Illusion, Heritage Woman, Hawaas Al Ghalb
+**Sugestão mais próxima / similares:** Illusion, Heritage Woman, Aramis
 *Fontes: fragrantica*
 
 ## Tafaseel
@@ -1520,8 +1521,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 6 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Roadster Intense, Dark As Wood, Inimitable
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:**  Chasing the Dragon Hypnotic, Temple Twilight, Trend Lui
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Tagarid
@@ -1545,7 +1546,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 120 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9167/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Bold Woman, Ocean, Hadeel
+**Sugestão mais próxima / similares:** Bold Woman, Ocean, Marjan
 *Fontes: fragrantica*
 
 ## Teef
@@ -1557,7 +1558,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Aatifa, Ambre Pimente, Dan Dana
+**Sugestão mais próxima / similares:** Aatifa, Fars, Ambre Pimente
 *Fontes: fragrantica*
 
 ## Telaal
@@ -1567,8 +1568,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 118 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2797/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Sharina, Kalemat, Haifa
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Sharina, Bouquet Ideale, Kalemat
+**Perfil oposto:** Miss Armaf Chic, Pacific Blue
 *Fontes: fragrantica*
 
 ## Torfa
@@ -1580,8 +1581,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Musc, Qamarain For Her, My Way Ylang
-**Perfil oposto:** Wicked Noir, Saaq Al Oud
+**Sugestão mais próxima / similares:** Musc, Ajwad Pink to Pink, Miami Sunset
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Touch Maroon
@@ -1592,7 +1593,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Acordes:** amadeirado (100), atalcado (90), baunilha (83), almiscarado (60), rosa (54), especiado quente (52), patchouli (48), balsâmico (41)
 **Desempenho (comunidade, 0 votos):** fixação muito longa · projecção enorme
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Starry Nights, Pink Coral, Al Ghadeer
+**Sugestão mais próxima / similares:** Kimono Kihin, Pink Coral, Courageous
 *Fontes: fragrantica, scento*
 
 ## Touch Me
@@ -1604,7 +1605,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 58 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9483/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Nabeel by Nabeel, Ruh Al Teeb, Erba Pura
+**Sugestão mais próxima / similares:** Nabeel by Nabeel, Iconic Oud, Ruh Al Teeb
 *Fontes: fragrantica*
 
 ## Ustad
@@ -1616,7 +1617,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 20 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.55/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Dakar, Ala Baali, Epic Adventure
+**Sugestão mais próxima / similares:** Drakkar Noir, Dakar, Elvis
 *Fontes: fragrantica*
 
 ## Wadeema
@@ -1640,7 +1641,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 4 votos):** fixação muito longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Nasaem, Aseer Al Shawq Bronze, Royal Amber Oud pour Homme
+**Sugestão mais próxima / similares:** Nasaem, Eterniris, Royal Amber Oud pour Homme
 *Fontes: fragrantica*
 
 ## Walhan Alaik Arabs
@@ -1652,7 +1653,7 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Classic, Rouge Lights, Eilish
+**Sugestão mais próxima / similares:** Halloween Blue Drop, Raheeq, Majestic Amber
 *Fontes: fragrantica*
 
 ## Worodi
@@ -1664,8 +1665,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Choco Cult, Daarej Passione for Her, Acqua di Nabeel Absolute
-**Perfil oposto:** Fresh, Green Tea
+**Sugestão mais próxima / similares:** Michael, Velvet Vanilla, ART Jūrmala 4
+**Perfil oposto:** Fakhar Black, Scandal
 *Fontes: fragrantica*
 
 ## Ya Ghali
@@ -1673,8 +1674,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Notas de topo:** Rosa, Rosa Turca, Açafrão
 **Notas de coração:** Oud, Baunilha, Cypriol, Patchouli, Sândalo
 **Notas de fundo:** Caramelo, Benjoim, Castóreo
-**Sugestão mais próxima / similares:** Acqua di Nabeel Absolute, Maghateer, Niswah
-**Perfil oposto:** Morning Chess, Buongiorno
+**Sugestão mais próxima / similares:** Tonka Tabacco, Oud à l’Amour, Raa'ed
+**Perfil oposto:** Mitsouko, Carnal Flower
 *Fontes: scento*
 
 ## Zabad Roll On Oil
@@ -1684,8 +1685,8 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Notas de fundo:** Sândalo, Patchouli, Baunilha, Âmbar
 **Acordes:** amadeirado (100), floral (55), floral branco (45), baunilha (45), patchouli (45), oud (45), amendoado (45), especiado fresco (45)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Guidance Hair Perfume, Miraj Absolu, Mareer
-**Perfil oposto:** ODYSSEY BA HA MAS, Millésime Impérial
+**Sugestão mais próxima / similares:** Cuir Seduction, Mystiq Days, Chinese Oud
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Zahir
@@ -1697,6 +1698,6 @@ Gulf fragrance house with a catalogue of oud, amber, rose and sweet vanilla perf
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 4.2308/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Alien Goddess, DAI'M, Gelato Mango Tango
-**Perfil oposto:** Oud Luxuria, Saaq Al Oud
+**Sugestão mais próxima / similares:** Yara Tous, Alien Goddess, Atheeri
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*

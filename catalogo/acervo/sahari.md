@@ -19,7 +19,7 @@ Sahari é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.7333/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Olivia, Poême, Kings & Queens Phenomena
+**Sugestão mais próxima / similares:** Olympéa, A Wish, Olivia
 *Fontes: fragrantica*
 
 ## Al Qanas
@@ -31,7 +31,7 @@ Sahari é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.625/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Eros, Versencia Oro, Des Tentations
+**Sugestão mais próxima / similares:** Eros, Homem Sagaz, Greatness
 *Fontes: fragrantica*
 
 ## Ikhtiyari
@@ -43,8 +43,8 @@ Sahari é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 66 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5455/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kismet Magic, Obsidian, Royal Blend Nero
-**Perfil oposto:** Absolute Chill, Venti Sublime
+**Sugestão mais próxima / similares:** Angels' Share, Kismet Magic, Obsidian
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## LULU AL ABIYEDH
@@ -59,7 +59,7 @@ Sahari é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 36 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.7222/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Sara, KHAIR FUSION, Rouge Orchard
+**Sugestão mais próxima / similares:** Sara, KHAIR FUSION, Eden Sparkling Lychee | 39 Eau de Parfum
 *Fontes: fragrantica*
 
 ## Ramz Al Emarat Khususi
@@ -71,7 +71,7 @@ Sahari é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4762/5
 **Sensação e ocasiões (leitura editorial):** frescor clássico e sereno — Melhor no Verão; Para a noite
-**Sugestão mais próxima / similares:** Tool Box Silver, Jicky, Mon Guerlain Intense
+**Sugestão mais próxima / similares:** Lafayette Street, Plus Plus Masculine, Game of Spades Wildcard
 *Fontes: fragrantica*
 
 ## Sahr Al Kalimat
@@ -83,5 +83,5 @@ Sahari é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 67 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3881/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Prada Paradoxe, My Way, Raneen
+**Sugestão mais próxima / similares:** Prada Paradoxe, Nexa Musée, Petal Parade
 *Fontes: fragrantica*

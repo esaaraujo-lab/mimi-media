@@ -19,8 +19,8 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Desempenho (comunidade, 41 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.878/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Club de Nuit Untold, Tuscan Leather
-**Perfil oposto:** Cotton Candy Musk, Dirham
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Spirito Fiorentino, Amber Oud Rouge
+**Perfil oposto:** Derby Club House Blanche, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## CROWN EAU DE PARFUM
@@ -32,7 +32,7 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Desempenho (comunidade, 53 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0566/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Excellus Men, Verde, Highness III
+**Sugestão mais próxima / similares:** Iceberg Twice Gold, Armani Prive Vert Malachite, No Limit$
 *Fontes: fragrantica*
 
 ## El Dorado
@@ -44,8 +44,8 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4375/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Guidance, Mahab, Cotton Candy
-**Perfil oposto:** CLEOPATRA, Artistic Perfumery GJ-02
+**Sugestão mais próxima / similares:** Guidance, Eau de Grey Vetiver, Mahab
+**Perfil oposto:** Antique Aged Aoud, Touch Oud
 *Fontes: fragrantica*
 
 ## Illusion
@@ -82,7 +82,7 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Delina, Delina Exclusif, Souvenir Floral Bouquet
-**Perfil oposto:** Valentino Donna Born in Roma Intense, Miraj Exclusif
+**Perfil oposto:** Hawas Pink for Her, Valentino Donna Born in Roma Intense
 *Fontes: fragrantica*
 
 ## LIMITLESS EAU DE PARFUM
@@ -94,7 +94,7 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Desempenho (comunidade, 71 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2676/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** K by Dolce&Gabbana, Alien Man, Riche & Royale Intense
+**Sugestão mais próxima / similares:** K by Dolce&Gabbana, Alien Man, Ra'ed Luxe
 *Fontes: fragrantica*
 
 ## MIRAL EAU DE PARFUM
@@ -106,7 +106,7 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Desempenho (comunidade, 67 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1343/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Libre Le Parfum, Libre Eau de Toilette, Darling Point
+**Sugestão mais próxima / similares:** Libre Intense, Libre Le Parfum, Libre Eau de Toilette
 *Fontes: fragrantica*
 
 ## RAA'D
@@ -118,8 +118,8 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4545/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Moonlit Night, Lumière Garçon, Cloud
-**Perfil oposto:** Enigma Trois, Fresh
+**Sugestão mais próxima / similares:** Moonlit Night, The One Luminous Night, Lumière Garçon
+**Perfil oposto:** Derby Club House Blanche, Dublin Leather
 *Fontes: fragrantica*
 
 ## SANTORINI EAU DE PARFUM
@@ -131,7 +131,7 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Desempenho (comunidade, 189 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3439/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Salvatore Ferragamo Pour Homme, Omniya, Gray
+**Sugestão mais próxima / similares:** Loewe 7 Natural, Memoires de Mustique, Salvatore Ferragamo Pour Homme
 *Fontes: fragrantica*
 
 ## SILKY SAFFRON EAU DE PARFUM
@@ -143,7 +143,7 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Desempenho (comunidade, 66 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.803/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Black Saffron, Tuscan Leather, London
+**Sugestão mais próxima / similares:** Black Saffron, Tuscan Leather, One Night Only
 *Fontes: fragrantica*
 
 ## Shahama
@@ -155,7 +155,7 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Desempenho (comunidade, 59 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1186/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Cuir Infrarouge, Dahn Al Oud Hindi, Ego The Falcon
+**Sugestão mais próxima / similares:** Boss Bottled Oud Saffron, Cuir Infrarouge, CH Insignia Men
 *Fontes: fragrantica*
 
 ## WILD & SPICY EAU DE PARFUM
@@ -167,5 +167,5 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Desempenho (comunidade, 52 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1346/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Layton, Masa, Musc Noir Rose for Her
+**Sugestão mais próxima / similares:** Layton Eau de Parfum, L'Homme Idéal L'Intense, Masa
 *Fontes: fragrantica*

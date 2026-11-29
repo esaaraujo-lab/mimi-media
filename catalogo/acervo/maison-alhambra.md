@@ -19,8 +19,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 159 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5094/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Wujood, Babycat, Raees Twilight Aura
-**Perfil oposto:** Ameer Al Arab, Fresh
+**Sugestão mais próxima / similares:** Rosendo Mateu Nº 5 Floral, Amber, Sensual Musk, Ishq Al Shuyukh Gold, Ameer
+**Perfil oposto:** Optus VII, Pure White Cologne
 *Fontes: fragrantica*
 
 ## AFTERGLOW PETAL RUSH
@@ -56,7 +56,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 128 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9375/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** L'Eau d'Issey Pour Homme, Aquilo, Bavaria Pour Homme
+**Sugestão mais próxima / similares:** Aqva Pour Homme, Aqva Pour Homme Marine, L'Eau d'Issey Pour Homme
 *Fontes: fragrantica*
 
 ## ASEEL
@@ -86,7 +86,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 110 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2818/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Angel Nova, Very Good Girl, La Charmante Eclatant
+**Sugestão mais próxima / similares:** Angel Nova, Mayar, Very Good Girl
 *Fontes: fragrantica*
 
 ## Alive Now | Body Mist
@@ -113,8 +113,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 869 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0495/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Ombré Leather, Rare Carbon, Toscano Leather
-**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Ombré Leather, Rare Carbon, Velvet Oud
+**Perfil oposto:** Club de Nuit Milestone, Club de Nuit White Imperiale
 *Fontes: fragrantica*
 
 ## Amberley Ombre Blue
@@ -126,8 +126,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 47 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6596/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Bavaria Onyx, Private Key To My Dreams, Patchouli Majestic
-**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Patchouli Ardent, Essence de Patchouli, Genji
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## Amberley Pur Oud
@@ -139,8 +139,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 56 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Midnight Amber, Jean Lowe Ombre, Honor
-**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** L’Heure Dorée 2026, L’Heure Dorée, Opulent Oud
+**Perfil oposto:** Club de Nuit Milestone, Club de Nuit Precieux IV
 *Fontes: fragrantica*
 
 ## Amberly Amoroso
@@ -152,8 +152,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 25 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.52/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Dark Door Intense, Amber 01, Crown Bleu
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Musc Shamal, Glamour, Altesse Mysore
+**Perfil oposto:** Miss Armaf Chic, Pacific Blue
 *Fontes: fragrantica*
 
 ## Anarch
@@ -177,7 +177,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 105 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0952/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Black Origami, Black Oudh, Redriguez Azure Pour Homme
+**Sugestão mais próxima / similares:** Encre Noire, Sycomore Eau de Parfum, Black Touch
 *Fontes: fragrantica*
 
 ## Aoud Prestigium
@@ -189,8 +189,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.1429/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Dublin Leather, Riqqa Dhahab, Raghba
-**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
+**Sugestão mais próxima / similares:** Oudmazing, Black Prestigium, Dublin Leather
+**Perfil oposto:** Checkmate Queen, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Aquilo
@@ -202,7 +202,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 128 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9375/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** L'Eau d'Issey Pour Homme, AQUILO POUR HOMME, Bavaria Pour Homme
+**Sugestão mais próxima / similares:** Aqva Pour Homme, Aqva Pour Homme Marine, L'Eau d'Issey Pour Homme
 *Fontes: fragrantica*
 
 ## Aromatic Rouge
@@ -214,7 +214,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 75 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0533/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** CK One, Jasmin Rouge, Crystal Noir
+**Sugestão mais próxima / similares:** In Red, Inoui, Pret a Porter
 *Fontes: fragrantica*
 
 ## Athena
@@ -226,7 +226,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 827 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4861/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Goddess, Club De Nuit Lionheart Woman, Hirfah
+**Sugestão mais próxima / similares:** Goddess, Angham, Rare
 *Fontes: fragrantica*
 
 ## Athena | Body Cream
@@ -241,8 +241,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 89 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.764/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Acqua Fiorentina, Versencia Crystal, Rose Seduction Secret Obsession
-**Perfil oposto:** Shalki Yellow, Miraj Exclusif
+**Sugestão mais próxima / similares:** Eclat d’Arpège, Acqua Fiorentina, Versencia Crystal
+**Perfil oposto:** Sugar Me Dulce de Leche, Vogue Night
 *Fontes: fragrantica*
 
 ## Avant
@@ -254,7 +254,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 222 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.0901/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Aventus, Club de Nuit Intense Man, Explorer
+**Sugestão mais próxima / similares:** Aventus, Al Dur Al Maknoon Silver, Club de Nuit Intense Man
 *Fontes: fragrantica*
 
 ## Avant Deso Body Spray 200ml
@@ -281,7 +281,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 102 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5294/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Queen of Silk, Kiaana Crush, Oud Noir Intense Parfum
+**Sugestão mais próxima / similares:** Queen of Silk, Areebah, Ameera
 *Fontes: fragrantica*
 
 ## Avant | 30ml
@@ -296,7 +296,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 140 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3214/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Good Girl, Bint Hooran, Classy Chic Girl
+**Sugestão mais próxima / similares:** Good Girl, Bint Hooran, Miss Dream
 *Fontes: fragrantica*
 
 ## B.A.D Homme | 30ml
@@ -311,7 +311,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 140 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3214/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Good Girl, Bint Hooran, Classy Chic Girl
+**Sugestão mais próxima / similares:** Good Girl, Bint Hooran, Miss Dream
 *Fontes: fragrantica*
 
 ## B.A.D. Homme
@@ -323,7 +323,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 142 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2183/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Bad Boy, Bad Lad Pour Homme, B.a.d Homme
+**Sugestão mais próxima / similares:** Bad Boy, Bad Lad Pour Homme, Dark Temptation
 *Fontes: fragrantica*
 
 ## B.a.d Homme
@@ -335,7 +335,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 142 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2183/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Bad Boy, Bad Lad Pour Homme, B.A.D. Homme
+**Sugestão mais próxima / similares:** Bad Boy, Bad Lad Pour Homme, Dark Temptation
 *Fontes: fragrantica*
 
 ## Bad Femme
@@ -350,8 +350,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 320 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8719/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Club de Nuit Untold, Baroque Rouge Extrait
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Ana Abiyedh Rouge, Club de Nuit Untold
+**Perfil oposto:** Miss Armaf Chic, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Baroque Rouge Extrait
@@ -363,8 +363,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 221 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0045/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Philos Rosso, Barakkat Rouge 540 Extrait de Parfum
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Baccarat Rouge 540 Extrait de Parfum, Baccarat Rouge 540, Philos Rosso
+**Perfil oposto:** Club de Nuit Precieux IV, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Baroque Satin Oud
@@ -376,8 +376,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 419 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2697/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud Satin Mood, Oud Satin, Impulse Oud
-**Perfil oposto:** ODYSSEY BA HA MAS, Lelas Chilly Chill
+**Sugestão mais próxima / similares:** Oud Satin Mood, Oud Satin Mood Extrait de Parfum, Oud Satin
+**Perfil oposto:** Ana Abiyedh, Yara
 *Fontes: fragrantica*
 
 ## Berlinetta
@@ -389,8 +389,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 408 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9559/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Bibliothèque, Feather Bloom, Rasasi
-**Perfil oposto:** Eau Debonaire, Venti Sublime
+**Sugestão mais próxima / similares:** Bibliothèque, Rogue, Bottega Veneta
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Better Rouge
@@ -405,8 +405,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 319 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1536/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Black Orchid, Oud 24 Hours, La Yuqawam Femme
-**Perfil oposto:** Fresh, Zamurrod
+**Sugestão mais próxima / similares:** Black Orchid, Oud 24 Hours, Orchid Noir
+**Perfil oposto:** Spectrum, TONIC ICE
 *Fontes: fragrantica*
 
 ## Blue de Chance
@@ -442,7 +442,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 1510 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.7291/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Bitter Peach, Coral Blush, Intense Peach
+**Sugestão mais próxima / similares:** Bitter Peach, Coral Blush, Peach Honey
 *Fontes: fragrantica*
 
 ## Bronze for Man
@@ -454,7 +454,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 33 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1515/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Base Orange, Blue Jeans, Perfume for Generation 02
+**Sugestão mais próxima / similares:** Base Orange, Legend of Perfume XVII, Blue Jeans
 *Fontes: fragrantica*
 
 ## Brûlant Oud
@@ -466,7 +466,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 38 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Gold Man, Overdose Killer Oud, Oud Romancea
+**Sugestão mais próxima / similares:** Gold Man, Awraq Al Oud, Overdose Killer Oud
 *Fontes: fragrantica*
 
 ## By Saffron
@@ -478,7 +478,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 96 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9792/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Black Saffron, Tuscan Leather, Vibrant Sensual Saffron
+**Sugestão mais próxima / similares:** Black Saffron, Safran Noir, Tuscan Leather
 *Fontes: fragrantica*
 
 ## Candid
@@ -490,7 +490,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 95 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3579/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Scandal, Candid Tonight, Historic Doria
+**Sugestão mais próxima / similares:** Scandal, Candid Tonight, Belle Rouge
 *Fontes: fragrantica*
 
 ## Candid Tonight
@@ -502,7 +502,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 134 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.306/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Candid, Scandal, Passion Of New York
+**Sugestão mais próxima / similares:** Scandal By Night, Candid, Scandal
 *Fontes: fragrantica*
 
 ## Cassius
@@ -514,8 +514,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 444 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.259/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Carlisle, Red Tobacco, Exclusif Tabac
-**Perfil oposto:** Amber Sogara, Rawaa
+**Sugestão mais próxima / similares:** Carlisle, Red Tobacco, Bottled Absolu
+**Perfil oposto:** Fakhar Black, Avant Ruby
 *Fontes: fragrantica*
 
 ## Cerulean Blue
@@ -527,8 +527,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 80 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Blu, Kaaf, Spring Flower
-**Perfil oposto:** Expose Unisexe, Patchouli
+**Sugestão mais próxima / similares:** Blu, Fierce, Kaaf
+**Perfil oposto:** Angham, Asad Elixir
 *Fontes: fragrantica*
 
 ## Chants
@@ -543,8 +543,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 440 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1864/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Chance Eau Tendre, Daisy, Mera Silver
-**Perfil oposto:** Qasr Al Oud, Veteran Oud
+**Sugestão mais próxima / similares:** Chance Eau Tendre, Daisy, Glow
+**Perfil oposto:** Angham, Fakhar Black
 **Na loja MAISON de MiMi:** código 250 · R$ 250 · sob encomenda
 *Fontes: fragrantica*
 
@@ -563,7 +563,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 25 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.04/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Rose Seduction Secret Amor, Chants Tenderina, Individuel
+**Sugestão mais próxima / similares:** Love Eau de Parfum, Daisy Black Edition, Rose Seduction Secret Amor
 *Fontes: fragrantica*
 
 ## Chic Velvet Vert Secret
@@ -575,8 +575,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 22 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7727/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Chance Eau Tendre, Chants Tenderina, Daisy
-**Perfil oposto:** Shalki Yellow, Anamaria Prodan
+**Sugestão mais próxima / similares:** First Love, Chance Eau Tendre, Chants Tenderina
+**Perfil oposto:** Fakhar Rose, Yara Tous
 *Fontes: fragrantica*
 
 ## Club Exquisite
@@ -588,7 +588,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 100 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Gentleman Society, Sui Generis, Genuine Man Giovany Society
+**Sugestão mais próxima / similares:** Gentleman Society, Sui Generis, Gentleman Society Eau de Parfum Extrême
 *Fontes: fragrantica*
 
 ## Coastal Pour Femme
@@ -600,7 +600,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 114 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.307/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Instincts, Pink Fame, Poppy Pulse
+**Sugestão mais próxima / similares:** Lacoste Pour Femme, You, If You Musk
 **Perfil oposto:** Jenan Purple, Cake Temptations
 *Fontes: fragrantica*
 
@@ -625,7 +625,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 233 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5794/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Bright Peach, Bitter Peach, Peachy Peach
+**Sugestão mais próxima / similares:** Bright Peach, Bitter Peach, Peach Honey
 *Fontes: fragrantica*
 
 ## Cotton Blush
@@ -640,7 +640,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 190 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9947/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Million Gold For Her, Gaultier Divine, Midnight Love
+**Sugestão mais próxima / similares:** Million Gold For Her, Vénus, Gaultier Divine
 *Fontes: fragrantica*
 
 ## DESO AMEERAT AL ARAB VERMELHO (200ml)
@@ -656,7 +656,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2218/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** La Uno Forever Blue, Feroce Pour Homme, Daring Blue For Life Pour Homme
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Perfil oposto:** Angham, Fakhar Black
 *Fontes: fragrantica*
 
 ## Daring Blue For Life Pour Homme
@@ -669,7 +669,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2218/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** La Uno Forever Blue, Feroce Pour Homme, Daring Blue For Life
-**Perfil oposto:** Ilham al Oud, ASQ Intense for Men
+**Perfil oposto:** Asad, Qaed Al Fursan
 *Fontes: fragrantica*
 
 ## Dark Aoud
@@ -681,7 +681,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 282 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0213/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Oud Wood, Woody Oud, Oud Wonder
+**Sugestão mais próxima / similares:** Oud Wood, Woody Oud, Versace Pour Homme Oud Noir
 *Fontes: fragrantica*
 
 ## Dark Door Intense
@@ -693,8 +693,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 548 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3668/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kayaan Classic, Gentleman Réserve Privée, Dior Homme Original
-**Perfil oposto:** Taraf Black, Le Gemme Tygar
+**Sugestão mais próxima / similares:** Dior Homme Intense 2011, Kayaan Classic, Gentleman Réserve Privée
+**Perfil oposto:** Hawas for Him, Elixir
 *Fontes: fragrantica*
 
 ## Dark Door Sport
@@ -706,7 +706,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 594 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0943/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** D'hommes Sport, Dior Homme Sport, Blue Homme
+**Sugestão mais próxima / similares:** Dior Homme 2020, Dior Homme Sport 2021, L’Eau d’Issey pour Homme Vetiver
 *Fontes: fragrantica*
 
 ## Decadent Dream
@@ -719,7 +719,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Guidance, Bayn Al Asrar, Guidance 46
-**Perfil oposto:** Fresh, Royal Water
+**Perfil oposto:** Royal Water, Lys 41
 *Fontes: fragrantica*
 
 ## Decadent Wonder
@@ -731,7 +731,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 239 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1674/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Love Delight, Your Touch Tobacco, Rose Light Pink
+**Sugestão mais próxima / similares:** Love Delight, Sunset in Dubai, Girls Can Say Anything
 *Fontes: fragrantica*
 
 ## Decandent Wonder
@@ -746,8 +746,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 1537 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9974/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Delina, FATIMA PINK, Delina Exclusif
-**Perfil oposto:** Oud Greatest, Veteran Oud
+**Sugestão mais próxima / similares:** Delina, FATIMA PINK, Covered In Roses
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## Delilah Blanc
@@ -759,7 +759,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 628 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1099/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Valaya, Mystique Bouquet, An Equestrian Series Olena
+**Sugestão mais próxima / similares:** Valaya, Mystique Bouquet, Valaya Exclusif
 *Fontes: fragrantica*
 
 ## Delilah Viola
@@ -789,7 +789,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 114 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5439/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Devotion, Devotion Intense, ., ALLURE COUTURE
+**Sugestão mais próxima / similares:** Devotion, Victoria, Devotion Intense, .
 *Fontes: fragrantica*
 
 ## Desirable Addiction | Body Mist
@@ -804,7 +804,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 91 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Irish Leather, Royal Leather, Daar Al Shabaab Royal
+**Sugestão mais próxima / similares:** Irish Leather, Ana Abiyedh Leather, Royal Leather
 *Fontes: fragrantica*
 
 ## Eclat De Lune
@@ -816,7 +816,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 142 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Le Parfum in White, L'Intrude, JAMEELA EAU DE PARFUM
+**Sugestão mais próxima / similares:** Fakhar Rose, Woman by Ralph Lauren, Le Parfum in White
 *Fontes: fragrantica*
 
 ## Eminent Royal
@@ -828,7 +828,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Le Parfum Royal, Hawa Oil, Ambre Premier
+**Sugestão mais próxima / similares:** Mazaaji, Le Parfum Royal, Galaxy
 *Fontes: fragrantica*
 
 ## Encode
@@ -840,7 +840,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 57 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Explorer, Aventus, Club de Nuit Intense Man
+**Sugestão mais próxima / similares:** Explorer, Aventus, Black Creek
 *Fontes: fragrantica*
 
 ## Encode Blue
@@ -852,7 +852,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 31 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.1613/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Explorer Ultra Blue, Al Sheik Platinum Edition, Trussardi Black Extreme
+**Sugestão mais próxima / similares:** Explorer Ultra Blue, Black Essential Hot, Apollo
 *Fontes: fragrantica*
 
 ## Eternal Touch
@@ -864,8 +864,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 353 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0793/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Tobacco Vanille, Tobacco Touch, Charuto Tobacco Vanille
-**Perfil oposto:** Fresh, Royal Water
+**Sugestão mais próxima / similares:** Tobacco Vanille, Tobacco Touch, Amber Oud Tobacco Edition
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Ethnic Oud
@@ -889,8 +889,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 22 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3182/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Euphoria, Daala Al Banat Anaqa, Bubbly Gal
-**Perfil oposto:** Fresh, Peppers Body Oud
+**Sugestão mais próxima / similares:** Euphoria, Euphoria Men Intense, Euphoria Crystal Edition
+**Perfil oposto:** Optus VII, Spectrum
 *Fontes: fragrantica*
 
 ## Exclusif Oud
@@ -902,7 +902,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 75 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1067/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Naseej Al Zafaran, Ethnic Oud, Halfeti
+**Sugestão mais próxima / similares:** Oud Couture, True Oud, Arabian Desert
 *Fontes: fragrantica*
 
 ## Exclusif Rose
@@ -914,7 +914,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 155 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0774/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Delina Exclusif, Delina La Rosée, Melina
+**Sugestão mais próxima / similares:** Burning Rose, Rose d'Isparta, Chopard Rose Malaki
 *Fontes: fragrantica*
 
 ## Exclusif Saffron
@@ -926,8 +926,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 197 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2335/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Infini Elixir, Side Effect, Montera Instant Love
-**Perfil oposto:** HADI, Eau Debonaire
+**Sugestão mais próxima / similares:** Saffron Lazuli, Infini Elixir, Side Effect
+**Perfil oposto:** Fakhar Black, Haya
 *Fontes: fragrantica*
 
 ## Exclusif Tabac
@@ -939,7 +939,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 431 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4385/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Red Tobacco, Carlisle, Charuto Mysterious Tobacco
+**Sugestão mais próxima / similares:** Mystery Tobacco, Red Tobacco, Carlisle
 *Fontes: fragrantica*
 
 ## Expose Blanc
@@ -951,7 +951,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 58 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2586/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Ultra Male, Legend Spirit, Glacier Ultra
+**Sugestão mais próxima / similares:** Ultra Male, Legend Spirit, Ramz Lattafa Silver
 *Fontes: fragrantica*
 
 ## Expose Intense
@@ -963,7 +963,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 83 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2169/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Le Male Le Parfum, Legend Night, Derby Club House Gold Men
+**Sugestão mais próxima / similares:** Legend Intense, Kokorico, Le Male Le Parfum
 *Fontes: fragrantica*
 
 ## Exquisite Pour Homme
@@ -978,7 +978,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 138 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.529/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Gentleman Réserve Privée, INEKAS LUNA, Hayaz Pearl
+**Sugestão mais próxima / similares:** Gentleman Réserve Privée, Dior Homme Intense 2011, INEKAS LUNA
 *Fontes: fragrantica*
 
 ## Extra Woods
@@ -990,7 +990,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7692/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Hayaz Pistachio, Alpine Homme Sport, Versencia Essence
+**Sugestão mais próxima / similares:** Bvlgari Man Wood Essence, Hayaz Pistachio, Noa Noa
 *Fontes: fragrantica*
 
 ## Extravagant Lover
@@ -1002,7 +1002,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 120 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9333/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** MYSLF Eau de Parfum, Boss Bottled, Pinnace Noir
+**Sugestão mais próxima / similares:** Valentino Uomo Born in Roma Green Stravaganza, MYSLF Eau de Parfum, Boss Bottled
 *Fontes: fragrantica*
 
 ## Fabulo Intense
@@ -1014,7 +1014,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 1064 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0573/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Fabulous, Fusion Intense, Fabulous Life
+**Sugestão mais próxima / similares:** Fabulous, Fusion Intense, Fig Extasy
 *Fontes: fragrantica*
 
 ## Flame Pure Woods
@@ -1026,8 +1026,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Velvet Desert Oud, Lueur d’Espoir Noche, Tribute Blue
-**Perfil oposto:** Infinite Pour Homme, Kick
+**Sugestão mais próxima / similares:** Velvet Desert Oud, Lueur d’Espoir Noche, Bois de Oud
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Flaming Elixir
@@ -1039,8 +1039,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 32 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0625/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Chaos, Pinkling, Faryal
-**Perfil oposto:** ODYSSEY BA HA MAS, HADI
+**Sugestão mais próxima / similares:** Cherry Smoke, La Collection d'antiquités 1505, Chaos
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Floral Ambrosia
@@ -1052,7 +1052,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 43 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2558/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Chic, Wind Flowers, Spring Rose
+**Sugestão mais próxima / similares:** Gucci Bloom Ambrosia di Fiori, Gucci Bloom, MYSLF L’Absolu
 *Fontes: fragrantica*
 
 ## Floral Bloom
@@ -1064,8 +1064,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 36 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0278/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Floral Profumo, Gucci Bloom Acqua di Fiori, Attar Al Boruzz Jazeebiyat Musk Tabriz
-**Perfil oposto:** Oud Luxuria, Caramel Bash
+**Sugestão mais próxima / similares:** Gucci Bloom, Mysterious Girl, Floral Profumo
+**Perfil oposto:** Angham, Bade’e Al Oud Amethyst
 *Fontes: fragrantica*
 
 ## Floral Profumo
@@ -1077,8 +1077,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 66 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.303/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Floral Bloom, Birwaz, Mosaic Topaz Malaky
-**Perfil oposto:** Caramel Bash, Fresh
+**Sugestão mais próxima / similares:** Gucci Bloom Profumo Di Fiori, Gucci Bloom, Blooming Fire
+**Perfil oposto:** Optus VII, Supremacy in Oud
 *Fontes: fragrantica*
 
 ## Florence
@@ -1090,7 +1090,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 118 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1441/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Florenza, Disney Princess Jasmine, Reyna
+**Sugestão mais próxima / similares:** Madame in Love, Flora by Gucci Eau de Toilette, Florenza
 *Fontes: fragrantica*
 
 ## Florenza
@@ -1102,8 +1102,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 35 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Florence, Flora by Flora, Gold
-**Perfil oposto:** Valentino Donna Born in Roma Intense, Miraj Exclusif
+**Sugestão mais próxima / similares:** Gucci Flora by Gucci Anniversary Edition, Florence, Flora by Gucci Eau de Toilette
+**Perfil oposto:** Hawas Pink for Her, Valentino Donna Born in Roma Intense
 *Fontes: fragrantica*
 
 ## Flower Addiction
@@ -1115,8 +1115,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1818/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Fleur Narcotique, Narcotic Flower, Narcotic Flower Edition Rouge
-**Perfil oposto:** Oud Madness, Veteran Oud
+**Sugestão mais próxima / similares:** Fleur Narcotique, Narcotic Flower, Azora
+**Perfil oposto:** Optus VII, Hawas Elixir
 *Fontes: fragrantica*
 
 ## Forbidden Love
@@ -1128,8 +1128,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 81 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Lost Cherry, Lovely Chèrie, Cherry Bouquet
-**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
+**Sugestão mais próxima / similares:** Lost Cherry, Lovely Chèrie, Lovefest Burning Cherry | 48 Eau de Parfum
+**Perfil oposto:** Beau Acute, Craze Bleu
 *Fontes: fragrantica*
 
 ## Fortnight
@@ -1141,7 +1141,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 203 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9704/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Fahrenheit Parfum, Renheit, Fahrenheit
+**Sugestão mais próxima / similares:** Fahrenheit Parfum, Hitfire, Renheit
 *Fontes: fragrantica*
 
 ## Fusion Intense
@@ -1153,7 +1153,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 312 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0929/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Fabulous, Fabulo Intense, Fabulous Life
+**Sugestão mais próxima / similares:** Fabulous, Fabulo Intense, King Fabulous
 *Fontes: fragrantica*
 
 ## Galactic Elixir
@@ -1165,7 +1165,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 59 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4915/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Star Men Nebula, Galactic Men Intense, Posh Malt
+**Sugestão mais próxima / similares:** A*Men Pure Malt, Star Men Nebula, Galactic Men Intense
 *Fontes: fragrantica*
 
 ## Galactic Men Intense
@@ -1177,8 +1177,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 236 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1059/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Star Men Nebula, Virtus, Emir When Soul Gets High
-**Perfil oposto:** Infinite Pour Homme, Solo Pour Homme Blue
+**Sugestão mais próxima / similares:** A*Men Pure Havane, Star Men Nebula, A*Men Pure Malt
+**Perfil oposto:** Odyssey Aqua, Danger
 *Fontes: fragrantica*
 
 ## Galatea
@@ -1225,7 +1225,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 55 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.7273/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Le Male Elixir, RAYHAAN ELIXIR, Club De Nuit Lionheart Man
+**Sugestão mais próxima / similares:** Le Male Elixir, RAYHAAN ELIXIR, The Kingdom For Men
 *Fontes: fragrantica*
 
 ## Glacier Gold | 30ml
@@ -1238,7 +1238,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 600 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0567/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Le Male Le Parfum, Le Male, John Gustav Homme Le Parfum
+**Sugestão mais próxima / similares:** Le Male Le Parfum, Le Male, Grandeur Le Nuit
 *Fontes: fragrantica*
 
 ## Glacier Noir
@@ -1253,7 +1253,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 215 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2047/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Le Male, Luna Rossa Sport, Darley
+**Sugestão mais próxima / similares:** Le Male, Cuba Gold, Luna Rossa Sport
 *Fontes: fragrantica*
 
 ## Glacier Pour Homme | 30ml
@@ -1268,7 +1268,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 191 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2094/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Ultra Male, 9PM, Odyssey Spectra
+**Sugestão mais próxima / similares:** Ultra Male, 9PM, Ramz Lattafa Silver
 *Fontes: fragrantica*
 
 ## Glacier Ultra | 30ml
@@ -1283,8 +1283,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 81 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5062/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Burberry Her, Now Women, Shiyaaka Rose Gold
-**Perfil oposto:** Ragheeb, Luzane
+**Sugestão mais próxima / similares:** Burberry Her, Burberry Her Elixir de Parfum, Now Women
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Grise
@@ -1296,7 +1296,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 127 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1339/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Evoke, Luxor, Gharami
+**Sugestão mais próxima / similares:** Gris Dior, Evoke, Gris Dior Esprit De Parfum
 *Fontes: fragrantica*
 
 ## Gusta
@@ -1308,7 +1308,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 58 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2069/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Silver Mountain Water, Club de Nuit Sillage, Wild Fruits
+**Sugestão mais próxima / similares:** Gumin, Silver Mountain Water, Club de Nuit Sillage
 *Fontes: fragrantica*
 
 ## Hercules
@@ -1320,8 +1320,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 1099 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Herod, Radical Brown Man, Ighwa By Night
-**Perfil oposto:** Fresh, Pacific Blue
+**Sugestão mais próxima / similares:** Herod, Divine Vanille, Radical Brown Man
+**Perfil oposto:** Miss Armaf Chic, Pacific Blue
 *Fontes: fragrantica*
 
 ## III L’Impressio
@@ -1333,7 +1333,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 159 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3522/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** 3 L'Emperesse, Zuhur Al Ward, L'Eau d'Issey
+**Sugestão mais próxima / similares:** D&G Anthology L'Imperatrice 3, L'Imperatrice Limited Edition, Tamima
 *Fontes: fragrantica*
 
 ## INFINI OUD JOYOUS
@@ -1348,7 +1348,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Imperium, Imperium Absolu, Pride
+**Sugestão mais próxima / similares:** Elysium Pour Homme Parfum Cologne, Zion, Imperium
 *Fontes: fragrantica*
 
 ## Imperuim
@@ -1363,8 +1363,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 28 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0357/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Delina, Irth Gold, Hibiscus Magic Artisan Perfumery
-**Perfil oposto:** Patchouli, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Hibiscus Mahajád, Delina, Irth Gold
+**Perfil oposto:** Art Du’ Parfum Abstracto, Afro Leather
 *Fontes: fragrantica*
 
 ## Incense Ebony
@@ -1389,7 +1389,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2623/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Side Effect, After Effect, Farah
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## Infini Intoxicanting Cherry
@@ -1416,7 +1416,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 153 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0915/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oud for Greatness, Supremacy in Oud, Oud Is Great
+**Sugestão mais próxima / similares:** Oud for Greatness, Bade'e Al Oud Oud for Glory, Supremacy in Oud
 *Fontes: fragrantica*
 
 ## Infini Rose
@@ -1446,7 +1446,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 113 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2301/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** J'adore, Ador, Passion Of New York
+**Sugestão mais próxima / similares:** J'adore, J'Adore Voile de Parfum, J'Adore L'Or
 *Fontes: fragrantica*
 
 ## Jardin de Reve
@@ -1464,7 +1464,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 1274 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2912/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** North Stag Expressions IV QUATRE, Pinnace Oryn, ODYSSEY LIMONI FRESH
+**Sugestão mais próxima / similares:** Afternoon Swim, North Stag Expressions IV QUATRE, Pisa
 *Fontes: fragrantica*
 
 ## Jean Lowe Fantasme
@@ -1476,8 +1476,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 251 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5697/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Marwa, Jacques Yves Imaginari, Hawas Kobra
-**Perfil oposto:** Khashab Al Oud, Cosmic Giardino
+**Sugestão mais próxima / similares:** Marwa, Jacques Yves Imaginari, Amber Oud Aqua Dubai
+**Perfil oposto:** Art Du’ Parfum Abstracto, Beau Acute
 *Fontes: fragrantica*
 
 ## Jean Lowe Fraîche
@@ -1492,7 +1492,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 3438 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3028/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Turathi Blue, Khumar L'Immensite, Jacques Yves L'infinite
+**Sugestão mais próxima / similares:** L’Immensité, Turathi Blue, L'Impression
 *Fontes: fragrantica*
 
 ## Jean Lowe Immortal 30ml
@@ -1510,8 +1510,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 198 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8232/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Club de Nuit Intense, Jean Lowe Nouveau, Imperial Unus
-**Perfil oposto:** Andira, Black Cherish
+**Sugestão mais próxima / similares:** Club de Nuit Intense, Matière Noire, Elliur
+**Perfil oposto:** My Way, SHAMS AL EMARAT PINK BLUSH
 *Fontes: fragrantica*
 
 ## Jean Lowe Noir
@@ -1523,8 +1523,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 698 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0716/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Jean Lowe Ombre, Lueur d'Espoir Arena, Honor
-**Perfil oposto:** Hawas Dreams, Fierte Luna
+**Sugestão mais próxima / similares:** Jean Lowe Ombre, Al Qiam Gold, Royal Night
+**Perfil oposto:** Ego Exotic, Katarina Light Blue
 *Fontes: fragrantica*
 
 ## Jean Lowe Noir | 30ml
@@ -1539,8 +1539,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 185 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5189/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Jean Lowe Matière, Jean Lowe Noir, Oud Nectar
-**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
+**Sugestão mais próxima / similares:** Yahya Sadeeq, Elliur, Jean Lowe Matière
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Jean Lowe Ombre
@@ -1552,8 +1552,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 300 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0633/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Jean Lowe Noir, Oud Noir, Lueur D’Espoir Ambre
-**Perfil oposto:** Hawas Dreams, Fierte Luna
+**Sugestão mais próxima / similares:** Jean Lowe Noir, Al Qiam Gold, Oud Noir
+**Perfil oposto:** Ego Exotic, Katarina Light Blue
 *Fontes: fragrantica*
 
 ## Jean Lowe Summer Vibes
@@ -1565,8 +1565,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 135 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0296/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Neroli Portofino, Porto Neroli, Buongiorno Al Bacio
-**Perfil oposto:** Amazonas Solstice, Boulevard of New York
+**Sugestão mais próxima / similares:** Neroli Portofino, Porto Neroli, Rise & Shine
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## Jean Lowe Verde Aura
@@ -1590,7 +1590,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 1155 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.271/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Rare Reef, Pinnace, Pacific Aura
+**Sugestão mais próxima / similares:** Pacific Chill, Rare Reef, Pinnace
 *Fontes: fragrantica*
 
 ## Jorge di Profondo
@@ -1602,8 +1602,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 292 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0171/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Acqua Di Giò Profondo, Tres Nuit Lyric, Raees
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Sugestão mais próxima / similares:** Acqua Di Giò Profondo, Liam Blue Shine, Tres Nuit Lyric
+**Perfil oposto:** Eclaire, Khamrah Qahwa
 *Fontes: fragrantica*
 
 ## Jorge di Profumo
@@ -1615,7 +1615,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 656 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.186/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Acqua di Giò Profumo, Acqua di Gio Parfum, Jazzab Silver
+**Sugestão mais próxima / similares:** Acqua di Giò Profumo, Acqua di Gio Parfum, Suqraat
 *Fontes: fragrantica*
 
 ## Jorge di Profumo Aqua
@@ -1627,8 +1627,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 173 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2775/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Blue Homme, Aqua de Classic Profumo, Acqua di Giò Eau de Toilette
-**Perfil oposto:** Amazonas Solstice, 2000 - The Roots
+**Sugestão mais próxima / similares:** Acqua di Gio Essenza, Le Monde Sur Mesure, Blue Homme
+**Perfil oposto:** Khamrah Qahwa, Amber & Leather
 *Fontes: fragrantica*
 
 ## Jorge di Profumo Blue | 30ml
@@ -1664,8 +1664,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 107 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3178/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Aventus, Club de Nuit Intense Man, Oath for Him
-**Perfil oposto:** Ilham al Oud, ASQ Intense for Men
+**Sugestão mais próxima / similares:** Eros Energy, Aventus, Club de Nuit Intense Man
+**Perfil oposto:** Asad, Elixir
 *Fontes: fragrantica*
 
 ## Just Married
@@ -1677,7 +1677,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8571/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** RUA Radiant Roses, Vanity Femme Essence Woman, Odyssey Pink Pop
+**Sugestão mais próxima / similares:** Marry Me, ELSE NOTHING Love Nuance, Narciso Eau de Parfum Cristal
 *Fontes: fragrantica*
 
 ## Kalos
@@ -1701,7 +1701,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 167 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1377/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Kirke, Erba Pura, Anarch
+**Sugestão mais próxima / similares:** Kirke, Confidential Private Gold, Ana Abiyedh
 *Fontes: fragrantica*
 
 ## Kingsman
@@ -1713,7 +1713,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 141 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9574/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** K by Dolce&Gabbana, Riche & Royale, SULTAN AL LAIL
+**Sugestão mais próxima / similares:** K by Dolce&Gabbana, Ra'ed Luxe, Riche & Royale
 *Fontes: fragrantica*
 
 ## Kingsman | 30ml
@@ -1728,8 +1728,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 1763 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3874/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kismet Magic, Oajan, Cocktail Intense
-**Perfil oposto:** Absolute Chill, Venti Sublime
+**Sugestão mais próxima / similares:** Angels' Share, Kismet Magic, Sand Desert At Sunset
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Kismet For Women | 30ml
@@ -1743,7 +1743,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 39 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1538/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Mawj Moscow Mule, Kismet Moscow
+**Sugestão mais próxima / similares:** Blue Moon Ginger Dash, Mawj Moscow Mule, Nautica Voyage
 *Fontes: fragrantica*
 
 ## Kismet Magic
@@ -1755,7 +1755,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 1865 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3909/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kismet Angel, Royal Blend, Cocktail Intense
+**Sugestão mais próxima / similares:** Angels' Share, Kismet Angel, Royal Blend
 *Fontes: fragrantica*
 
 ## Kismet Moscow
@@ -1767,7 +1767,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 82 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6585/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Chrome, Venetian Man, Kismet Lunar Magic
+**Sugestão mais próxima / similares:** Vodka on the Rocks, Carioca, Chrome
 *Fontes: fragrantica*
 
 ## Kismet for Men
@@ -1780,7 +1780,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2497/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Tuxedo, The Tux, Turathi Brown Homme
-**Perfil oposto:** A Chaos In The Ocean, Club De Nuit Intense Man Perfume Oil
+**Perfil oposto:** Qaed Al Fursan, Miss Armaf Mystique
 *Fontes: fragrantica*
 
 ## Kismet for Women
@@ -1792,8 +1792,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 655 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8443/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Aristocrat Coral, Blue Lady, Aroma Senora I
-**Perfil oposto:** Love Strings, Dareen
+**Sugestão mais próxima / similares:** Good Girl Gone Bad, The Queen of Sheba, Good Girl Gone Bad Extreme
+**Perfil oposto:** The Pride Of Armaf Pour Femme Rouge, Memoir Woman
 *Fontes: fragrantica*
 
 ## L'Intrude
@@ -1805,7 +1805,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 111 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.2613/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** L’Intense Rouge Addiction, Al Ibdaa Gold, L’Intrude
+**Sugestão mais próxima / similares:** L'Interdit Hair Mist, Fakhar Rose, L’Intense Rouge Addiction
 *Fontes: fragrantica*
 
 ## LUXE BOLD
@@ -1817,8 +1817,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 32 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6563/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Princess Verte, Sailor Silver, Reverie Petals
-**Perfil oposto:** Oud Madness, Qasr Al Oud
+**Sugestão mais próxima / similares:** New York Musk, Bleecker Street, Purple Label
+**Perfil oposto:** Angham, Bade’e Al Oud Amethyst
 *Fontes: fragrantica*
 
 ## LUXE EMERALD
@@ -1828,8 +1828,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 43 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0698/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Mystique Bouquet, My Burberry, Salvatore Ferragamo Pour Femme
-**Perfil oposto:** Jade, Hyrax
+**Sugestão mais próxima / similares:** Greenwich Village, Game of Spades Win, Florican
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## LUXE GOLD
@@ -1841,8 +1841,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 24 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.375/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Shaghaf Oud Elixir, Shadow Of Rose, Musc Noir Rose for Her
-**Perfil oposto:** Cotton Candy Musk, Ameer Al Arab
+**Sugestão mais próxima / similares:** Bond No. 9 Perfume, Black Cashmere, Game of Spades Yellow Sapphire
+**Perfil oposto:** Derby Club House Blanche, Afro Leather
 *Fontes: fragrantica*
 
 ## LUXE NIGHTLIFE
@@ -1854,8 +1854,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 52 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9808/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Nights of New York, A*Men, Star Men
-**Perfil oposto:** Absolute Chill, Sceptre Bronzite
+**Sugestão mais próxima / similares:** New York Nights, Game of Spades Moon, Casmir
+**Perfil oposto:** Jean Lowe Immortal, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## La Charmante
@@ -1879,7 +1879,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 224 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0045/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Angel Nova, Very Good Girl, Hypnotic Passion
+**Sugestão mais próxima / similares:** Angel Nova, Mayar, Lychee Rose
 *Fontes: fragrantica*
 
 ## La Rouge Baroque
@@ -1903,7 +1903,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 72 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9444/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** La Vie Est Belle, Le Parfum, An Equestrian Series Haydan
+**Sugestão mais próxima / similares:** Valentino Donna, La Vie Est Belle, Valencia Donna
 *Fontes: fragrantica*
 
 ## La Vita Bella
@@ -1915,7 +1915,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** La Vie Est Belle, My Party, Infamy
+**Sugestão mais próxima / similares:** La Vie Est Belle, Merazur Red, Mon Paris
 *Fontes: fragrantica*
 
 ## La Vita Bella Intensa
@@ -1927,8 +1927,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 62 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1129/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** La Vie Est Belle Intensément, La Vie Est Belle, Fannan Wardi
-**Perfil oposto:** Patchouli, Cotton Candy Musk
+**Sugestão mais próxima / similares:** La Vie Est Belle Intensément, La Vie Est Belle, La Vie Est Belle L'Eau de Parfum Intense
+**Perfil oposto:** Craze Bleu, Tres Nuit Lyric
 *Fontes: fragrantica*
 
 ## La Vivacite Intensa
@@ -1952,8 +1952,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 68 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9559/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** La Vie Est Belle, Hawas for Her, The Only One EDP
-**Perfil oposto:** Oud Luxuria, Eau Debonaire
+**Sugestão mais próxima / similares:** La Vie Est Belle, Hawas for Her, Red Vanilla
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## La Voie
@@ -1965,7 +1965,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 186 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2473/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** My Way, Sophia, My Way Intense
+**Sugestão mais próxima / similares:** My Way,  Her Choice, Emaan
 *Fontes: fragrantica*
 
 ## La Voie | 30ml
@@ -1986,7 +1986,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 109 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4037/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Percival, Legend Blue, Valero
+**Sugestão mais próxima / similares:** Percival, Legend Blue, Egoiste Platinum
 *Fontes: fragrantica*
 
 ## Leoni
@@ -2004,7 +2004,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 70 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Layton, Royal Paragon, Azure Velvet
+**Sugestão mais próxima / similares:** Layton Eau de Parfum, Détour Noir, Royal Paragon
 *Fontes: fragrantica*
 
 ## Libbra
@@ -2016,7 +2016,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 112 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1875/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Léonie, Libre Le Parfum, Libre Eau de Toilette
+**Sugestão mais próxima / similares:** Léonie, Tharwah Gold, Libre Le Parfum
 *Fontes: fragrantica*
 
 ## Love Spark
@@ -2028,7 +2028,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 76 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8947/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Cherry Buzz, Irida, Lovely Chèrie
+**Sugestão mais próxima / similares:** Electric Cherry, Cherry Buzz, Irida
 *Fontes: fragrantica*
 
 ## Love Spark | Perfume Mist
@@ -2043,8 +2043,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 2 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Expedition, LUXE NIGHTLIFE, Zeyna
-**Perfil oposto:** Andira, Aqua
+**Sugestão mais próxima / similares:** Candy Land Marshmellow, LUXE NIGHTLIFE, Arabica
+**Perfil oposto:** Kismet for Women, Narissa For Her
 *Fontes: fragrantica*
 
 ## Lovely Chèrie
@@ -2056,8 +2056,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 1376 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1337/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Lost Cherry, Lush Cherry, Cherry Bouquet
-**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
+**Sugestão mais próxima / similares:** Lost Cherry, Lovefest Burning Cherry | 48 Eau de Parfum, Lush Cherry
+**Perfil oposto:** Beau Acute, Craze Bleu
 *Fontes: fragrantica*
 
 ## Luminous Sahara
@@ -2081,7 +2081,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 106 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1321/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Perseus, An Equestrian Series Pierce, Toro Pour Homme Glace
+**Sugestão mais próxima / similares:** Perseus, Art Of Wood, An Equestrian Series Pierce
 *Fontes: fragrantica*
 
 ## Luxe Blanc
@@ -2093,8 +2093,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 52 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7692/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Ishraq Gold, Hawas Private Dulce
-**Perfil oposto:** Saaq Al Oud, Fresh
+**Sugestão mais próxima / similares:** TriBeCa, Game of Spades Royale, Baccarat Rouge 540
+**Perfil oposto:** Checkmate Queen, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Luxe Chic
@@ -2106,8 +2106,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 30 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1333/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** La Fleur Bouquet, III L’Impressio, Jean Lowe Vibe
-**Perfil oposto:** Shalki Yellow, CLEOPATRA
+**Sugestão mais próxima / similares:** Nolita, Game of Spades Queen, La Fleur Bouquet
+**Perfil oposto:** Sugar Me Dulce de Leche, Vogue Night
 *Fontes: fragrantica*
 
 ## Luxe Journey
@@ -2119,8 +2119,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.625/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Miss Edge, Supremacy Pink, Melissa Wildflower Kiss
-**Perfil oposto:** Bahiya Ruby, Expose Unisexe
+**Sugestão mais próxima / similares:** NoMad, Greenwich Village, Rose & Dates
+**Perfil oposto:** Ana Abiyedh, Asad Elixir
 *Fontes: fragrantica*
 
 ## Luxe Street
@@ -2132,7 +2132,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 123 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2439/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Wood and Spices, Dawn, Streets of New York
+**Sugestão mais próxima / similares:** Lafayette Street, Game of Spades Wildcard, Onyx
 *Fontes: fragrantica*
 
 ## Léonie
@@ -2144,7 +2144,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 381 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2756/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Libbra, Léonie Intense, Libre Berry Crush
+**Sugestão mais próxima / similares:** Libbra, Léonie Intense, Libre Intense
 *Fontes: fragrantica*
 
 ## Léonie Intense
@@ -2156,7 +2156,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 224 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1652/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Léonie, Libbra, Le Parfait Opus
+**Sugestão mais próxima / similares:** Libre Intense, Léonie, Tharwah Gold
 *Fontes: fragrantica*
 
 ## Léonine | Body Cream
@@ -2183,7 +2183,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 111 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.2613/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** L’Intense Rouge Addiction, Al Ibdaa Gold, L'Intrude
+**Sugestão mais próxima / similares:** L'Interdit Hair Mist, Fakhar Rose, L’Intense Rouge Addiction
 *Fontes: fragrantica*
 
 ## L’Oudh
@@ -2195,8 +2195,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 101 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8416/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Burj Dubai Pure Oud, Al Mukhtalif Signature, Absolute Oud Magnificent 7
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Oud Ispahan, Oudh 36 Nuit, Oud Touch
+**Perfil oposto:** Club de Nuit Precieux IV, Craze Bleu
 *Fontes: fragrantica*
 
 ## MAISON ALHAMBRA COEUR LIV EDP 100ML
@@ -2232,7 +2232,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 69 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9855/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Legend Eau de Parfum, Percival, Mousuf Azure
+**Sugestão mais próxima / similares:** Bentley For Men Black Edition, Legend Eau de Parfum, Fierce
 *Fontes: fragrantica*
 
 ## Maître de Blue
@@ -2256,7 +2256,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 390 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1282/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Megamare, Aqua Pura, Marina
+**Sugestão mais próxima / similares:** Megamare, Atlas, Aqua Pura
 *Fontes: fragrantica*
 
 ## Mia Dolcezza
@@ -2268,8 +2268,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 201 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1045/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Valentino Donna Born in Roma Intense, Hawas Diva, Valentino Donna Born in Roma
-**Perfil oposto:** Absolute Chill, Saaq Al Oud
+**Sugestão mais próxima / similares:** Valentino Donna Born in Roma Intense, Hawas Diva, Born in Roma Extradose Donna
+**Perfil oposto:** Checkmate Queen, Craze Bleu
 *Fontes: fragrantica*
 
 ## Mia Dolcezza Verde
@@ -2281,7 +2281,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 43 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3721/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Extravagant Lover, High End Queen of Fire, Mia Dolcezza
+**Sugestão mais próxima / similares:** Valentino Donna Born in Roma Green Stravaganza, Gala Premiere, Extravagant Lover
 *Fontes: fragrantica*
 
 ## Mia Dolcezza | Perfume Mist
@@ -2296,7 +2296,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 149 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3758/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** MYSLF Eau de Parfum, Itqan Noir, Dubai Nights Midnight
+**Sugestão mais próxima / similares:** MYSLF Eau de Parfum, Itqan Noir, MYSLF Le Parfum
 *Fontes: fragrantica*
 
 ## Minerva
@@ -2308,7 +2308,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 214 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.972/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Marfa, Marjan, Habanera White
+**Sugestão mais próxima / similares:** Marfa, Marjan, Yaqeen Asdaaf
 *Fontes: fragrantica*
 
 ## Minérale
@@ -2320,7 +2320,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 148 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4392/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Ganymede, Celestial, Marina Deep & Dark
+**Sugestão mais próxima / similares:** Ganymede, Masa, Celestial
 *Fontes: fragrantica*
 
 ## Minérale Gold
@@ -2335,8 +2335,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 60 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8833/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Soir de Lune, Paineira Wood, Grise
-**Perfil oposto:** Ameer Al Arab, Qasr Al Oud
+**Sugestão mais próxima / similares:** Morning Muscs, Roses Elixir, Miss Dior Cherie 2007
+**Perfil oposto:** Angham, Fakhar Black
 *Fontes: fragrantica*
 
 ## Monocline 01
@@ -2346,8 +2346,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 146 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0822/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Another 13, Orange Crush, Amberly Amoroso
-**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
+**Sugestão mais próxima / similares:** Molecule 01, Escentric 01, Molecule 01 Limited Edition 15 Years
+**Perfil oposto:** Checkmate Queen, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Monocline 02
@@ -2357,8 +2357,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 176 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Escentric 02, Starwalker, Monopoly 002
-**Perfil oposto:** Khashab Al Oud, Cosmic Giardino
+**Sugestão mais próxima / similares:** Escentric 02, Molecule 02, Starwalker
+**Perfil oposto:** Art Du’ Parfum Abstracto, Checkmate Queen
 *Fontes: fragrantica*
 
 ## Monocline 05
@@ -2368,8 +2368,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 109 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1101/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Oud Wonder, Narissa Ambre, SHAMS AL EMARAT KHUSUSI ICED PETAL
-**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
+**Sugestão mais próxima / similares:** Escentric 05, Molecule 05, Kashan
+**Perfil oposto:** Checkmate Queen, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Montaigne Coco
@@ -2381,8 +2381,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 405 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0642/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Coco Vanille, Veneno Bianco, My Way Ylang
-**Perfil oposto:** Ragheeb, Luzane
+**Sugestão mais próxima / similares:** Coco Vanille, Holidays, Coconut Vanille
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Montaigne Vanille
@@ -2394,7 +2394,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 140 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8786/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Roses Vanille, Emir Vanilla and Roses, Montera Vanilla Petals
+**Sugestão mais próxima / similares:** Roses Vanille, Rose Gourmand For Her, Ajwad
 *Fontes: fragrantica*
 
 ## Musk Vanille
@@ -2418,7 +2418,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 72 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9722/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Rayhaan Divine, Chic, L'Intrude
+**Sugestão mais próxima / similares:** Mon Paris, Miss Dior Cherie, Rayhaan Divine
 *Fontes: fragrantica*
 
 ## Mysterious Amber
@@ -2430,8 +2430,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 114 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8158/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Myrrhe Mystère, Incense Ebony, Zenith Noire
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Reserve Collection: Amber Absolute, Amber Absolute, Myrrhe Mystère
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## NARRISA ROSE MUSC
@@ -2457,7 +2457,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 42 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0952/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Narcotic Flower, Fleur Narcotique, Flower Addiction
+**Sugestão mais próxima / similares:** Narcotic Flower, Fleur Narcotique Blossom, Fleur Narcotique
 *Fontes: fragrantica*
 
 ## Narissa Ambre
@@ -2469,8 +2469,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 113 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0796/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** La Nuit de L'Amour, Torfa, My Way Ylang
-**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
+**Sugestão mais próxima / similares:** Narciso Eau de Parfum Ambrée, Shahd, Love Story Eau Sensuelle
+**Perfil oposto:** Optus VII, Proud of You
 *Fontes: fragrantica*
 
 ## Narissa Et Moi
@@ -2482,8 +2482,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 14 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.3571/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** all of me, Bonbon, Viva La Juicy
-**Perfil oposto:** Absolute Chill, Fresh
+**Sugestão mais próxima / similares:** all of me, Cashmere Bouquet, Bonbon
+**Perfil oposto:** Optus VII, Oud Is Great
 *Fontes: fragrantica*
 
 ## Narissa For Her
@@ -2495,8 +2495,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 89 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6404/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Oud Malaki, Aventos For Her, Musc Noir Rose for Her
-**Perfil oposto:** Love Strings, Miraj Exclusif
+**Sugestão mais próxima / similares:** Lovely, Uma Tarde na Toscana, Una Artisan
+**Perfil oposto:** Fakhar Rose, Yara Tous
 *Fontes: fragrantica*
 
 ## Narissa Peach
@@ -2509,7 +2509,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.8667/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Narciso Poudree, Narissa Poudrée, Redriguez Poudré
-**Perfil oposto:** Gharam, Artistic Perfumery GIS-02
+**Perfil oposto:** Red Roses, Olene
 *Fontes: fragrantica*
 
 ## Narissa Poudrée
@@ -2521,7 +2521,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 138 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0072/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Narciso Poudree, Narissa Peach, Redriguez Poudré
+**Sugestão mais próxima / similares:** Narciso Poudree, Narciso Grace, Narissa Peach
 *Fontes: fragrantica*
 
 ## Narissa Rose Musc For Her
@@ -2533,8 +2533,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 64 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Musc Noir Rose for Her, Philos Rosso, La Fede Opera Rose L'Or
-**Perfil oposto:** Mera Gold, Noora Onyx
+**Sugestão mais próxima / similares:** Musc Noir Rose for Her, Cheirosa '40, Philos Rosso
+**Perfil oposto:** Hope Women, Miss Dior
 *Fontes: fragrantica*
 
 ## Narissa Rouge
@@ -2546,7 +2546,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 83 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9277/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Narciso Rouge, Redriguez Rouge, Narciso Poudree
+**Sugestão mais próxima / similares:** Narciso Rouge, Redriguez Rouge, Velvet Musk
 *Fontes: fragrantica*
 
 ## Nebula I
@@ -2558,8 +2558,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 51 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.4706/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Nafais Sharq, Hawas Reina, Illicit
-**Perfil oposto:** Patchouli, Lelas Chilly Chill
+**Sugestão mais próxima / similares:** Jasmin Des Anges, Boudoir, Esprit d’Oscar
+**Perfil oposto:** Italiano Nero, Afro Leather
 *Fontes: fragrantica*
 
 ## Nebula II
@@ -2571,8 +2571,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 67 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.791/5
 **Sensação e ocasiões (leitura editorial):** doçura macia e cremosa — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Shaghaf Oud Tonka, Aariz L’Absolu, Forbidden Love
-**Perfil oposto:** Daring Blue For Life, Enigma Trois
+**Sugestão mais próxima / similares:** Shaghaf Oud Tonka, Velvet Tonka, Almond Harmony
+**Perfil oposto:** Craze Bleu, Tres Nuit Lyric
 *Fontes: fragrantica*
 
 ## Nebula III
@@ -2582,7 +2582,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0714/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Ateeq, Fierte Luna, Le Male Elixir
+**Sugestão mais próxima / similares:** XJ 1861 Naxos, Ateeq, Fierte Luna
 *Fontes: fragrantica*
 
 ## Niche Royal Rouge
@@ -2594,7 +2594,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 67 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9254/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** The Aurum Luxura, Mosaic Topaz Malaky, Dorsaf
+**Sugestão mais próxima / similares:** Armani Prive Rouge Malachite, Alien Fusion, Red Mineral
 *Fontes: fragrantica*
 
 ## Niche Royal Vert
@@ -2606,8 +2606,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 55 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0364/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Reflection Woman, AMEERATI, Persian
-**Perfil oposto:** Expose Unisexe, Patchouli
+**Sugestão mais próxima / similares:** Armani Prive Vert Malachite, Luxury Vert, Simply For Her
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## No. 2 Men
@@ -2619,7 +2619,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 136 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Deux Cent Douze Men, Dark Door Sport, Sunday Cologne
+**Sugestão mais próxima / similares:** Deux Cent Douze Men, Cèdre Vert, Intense Man
 *Fontes: fragrantica*
 
 ## OPULENCE LEATHER
@@ -2634,7 +2634,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 135 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7926/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Ornament Pour Femme, Somow Al Rasasi Ma’ali, Illusion
+**Sugestão mais próxima / similares:** Olympéa, In Flames, Olympéa Intense
 *Fontes: fragrantica*
 
 ## Olivia Blossom
@@ -2646,8 +2646,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 48 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7708/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Harmony, Si Passione, Purple Heart Diamond
-**Perfil oposto:** Star Magnolia, D'light
+**Sugestão mais próxima / similares:** Olympea Blossom, 4711 Acqua Colonia Intense Pure Breeze Of Himalaya, Aspire Impress
+**Perfil oposto:** Honour Woman, The Revenge of Lady Blanche
 *Fontes: fragrantica*
 
 ## Olivia | 30ml
@@ -2662,8 +2662,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 180 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Passion Woman, Le Parfait Mon Amour, Safari La Femme
-**Perfil oposto:** Fresh, Royal Water
+**Sugestão mais próxima / similares:** Black Opium, Black Opium Floral Shock, Passion Woman
+**Perfil oposto:** Fakhar Black, Jean Lowe Immortal
 *Fontes: fragrantica*
 
 ## Opera Noir | Body Mist
@@ -2678,7 +2678,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 157 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3822/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Opio Noir Red Dose, Cherry Gossip, Hasaa
+**Sugestão mais próxima / similares:** Black Opium Over Red, Opio Noir Red Dose, Cherry Gossip
 *Fontes: fragrantica*
 
 ## Opera Rouge Deso Body Spray
@@ -2694,7 +2694,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** The Library Collection Opus V, Opus V – Woods Symphony, Civet
-**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Optus VII
@@ -2718,8 +2718,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 362 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0773/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Neroli Portofino, Porto Neroli, Jean Lowe Verde Aura
-**Perfil oposto:** Hyrax, Amazonas Solstice
+**Sugestão mais próxima / similares:** Neroli Portofino, Porto Neroli, 4711 Original Eau de Cologne
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## Pacific Blue | 30ml
@@ -2734,7 +2734,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 118 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0508/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Phantom Parfum, Fawah, Panther Pour Homme
+**Sugestão mais próxima / similares:** Hayaati Al Maleky, Phantom Parfum, Fawah
 *Fontes: fragrantica*
 
 ## Panther Pour Homme
@@ -2746,7 +2746,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 118 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0508/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Phantom Parfum, Fawah, Panther
+**Sugestão mais próxima / similares:** Hayaati Al Maleky, Phantom Parfum, Fawah
 *Fontes: fragrantica*
 
 ## Panther | 30ml
@@ -2761,7 +2761,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 20 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.35/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** La Bomba, Fayora Oshino, Papillon des Vents
+**Sugestão mais próxima / similares:** La Bomba, Jouri, Fayora Oshino
 *Fontes: fragrantica*
 
 ## Papillon Dor Pour Femme
@@ -2788,8 +2788,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 184 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0326/5
 **Sensação e ocasiões (leitura editorial):** doçura macia e cremosa — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Perseus, Pegasus, Bodacious
-**Perfil oposto:** Eau Debonaire, Venti Sublime
+**Sugestão mais próxima / similares:** Pegasus Exclusif, Detour Noir Intense, Perseus
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Perseus Exclusif | 30ml
@@ -2804,7 +2804,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 199 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9397/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Rabab Gems, VOUX VIOLETTE, Lelas Joya
+**Sugestão mais próxima / similares:** Accento, Rabab Gems, Amber Fusion For Her
 *Fontes: fragrantica*
 
 ## Philos Massenger
@@ -2819,8 +2819,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 192 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3125/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Turathi Blue, Habanera Black, Aariz
-**Perfil oposto:** Amazonas Solstice, Oud Madness
+**Sugestão mais próxima / similares:** Vibrato, Tygar, Turathi Blue
+**Perfil oposto:** Khamrah Qahwa, Lovely Chèrie
 *Fontes: fragrantica*
 
 ## Philos Opus Noir
@@ -2832,8 +2832,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 299 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9967/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Suede Intense, Emir Cosmopolitan London, Fahrenheit Parfum
-**Perfil oposto:** Shaikhah, Amber Sogara
+**Sugestão mais próxima / similares:** Opera, Opera, Opera Grande
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Philos Pura
@@ -2845,7 +2845,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 429 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2611/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Erba Pura, Kings & Queens Pure Aruba, MUSK ABIYEDH
+**Sugestão mais próxima / similares:** Erba Pura, Amber Oud Gold Edition, Ana Abiyedh
 *Fontes: fragrantica*
 
 ## Philos Rosso
@@ -2857,8 +2857,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 126 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9127/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Baroque Rouge Extrait, Baroque Rouge 540
-**Perfil oposto:** Patchouli, Signature Brown
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Baroque Rouge Extrait, Ana Abiyedh Rouge
+**Perfil oposto:** Afro Leather, Dublin Leather
 *Fontes: fragrantica*
 
 ## Philos Rosso | 30ml
@@ -2876,7 +2876,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 223 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4395/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Prada Paradoxe, Raneen, Optimystic Paradox
+**Sugestão mais próxima / similares:** Prada Paradoxe, Prada Paradoxe Intense, Nexa Musée
 *Fontes: fragrantica*
 
 ## Pink Eclipse Deso Body Spray
@@ -2894,7 +2894,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 158 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9177/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Incanto Shine, Rose Seduction Secret, Zeleny
+**Sugestão mais próxima / similares:** Bombshell, Incanto Shine, Rose Seduction Secret
 *Fontes: fragrantica*
 
 ## Pink Shimmer Secret Intense
@@ -2906,7 +2906,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 103 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8738/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Rose Seduction Secret Essence, Vogue Party, I Want Choo Forever
+**Sugestão mais próxima / similares:** Bombshell Intense, Rose Seduction Secret Essence, Cereja e Avelã
 *Fontes: fragrantica*
 
 ## Pink Shimmer Secret Oud
@@ -2918,7 +2918,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0952/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Rose Seduction Secret Oud, Fahrenheit, Fruiteek
+**Sugestão mais próxima / similares:** Bombshell Oud, Muna, Fabio Verso Entusiasmo
 *Fontes: fragrantica*
 
 ## Pink Velvet
@@ -2930,8 +2930,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 72 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.625/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Rose Petals, Rose Prick, Picky Rose
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Rose Petals, Rose Prick, Fruit de La Créativité
+**Perfil oposto:** Ana Abiyedh, Yara
 *Fontes: fragrantica*
 
 ## Platinum Blend
@@ -2943,7 +2943,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Le Male Le Parfum, Legesi Pour Homme, Ighra'a
+**Sugestão mais próxima / similares:** Le Male Le Parfum, The Man Intense, Egoiste Platinum
 *Fontes: fragrantica*
 
 ## Porto Neroli
@@ -2955,8 +2955,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 1849 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0346/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Neroli Portofino, Pacific Blue, Neroli Portofino Parfum
-**Perfil oposto:** Hyrax, Amazonas Solstice
+**Sugestão mais próxima / similares:** Neroli Portofino, 4711 Original Eau de Cologne, Pacific Blue
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## Precious Gold
@@ -2968,8 +2968,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 126 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Perfect Intense, Perfect, Precious Pink
-**Perfil oposto:** Oud Madness, Oud for Greatness
+**Sugestão mais próxima / similares:** Perfect Intense, Yara Moi, Sunflowers Sunrise
+**Perfil oposto:** Angham, Glacier Bella
 *Fontes: fragrantica*
 
 ## Precious Pink
@@ -2981,7 +2981,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 45 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Perfect, Philos Rosso, Perfect Intense
+**Sugestão mais próxima / similares:** Perfect, Cool Your Body For Her, Bonheur
 *Fontes: fragrantica*
 
 ## Prîde
@@ -2993,7 +2993,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 23 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0435/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Idôle, Instance, Ishq Al Ward
+**Sugestão mais próxima / similares:** Idôle, Mercedes Benz L'Eau, Icon
 *Fontes: fragrantica*
 
 ## Purple Wood
@@ -3005,7 +3005,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oud Wood, Grise, Oud Pure Oud Jumeirah
+**Sugestão mais próxima / similares:** Purple Oud, Oud Wood, Grise
 *Fontes: fragrantica*
 
 ## Queenstown Intense
@@ -3017,8 +3017,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Q by Dolce & Gabbana, Riche & Royale Femme, Bodacious
-**Perfil oposto:** Believe For Her, Studio Fiesta
+**Sugestão mais próxima / similares:** Q by Dolce & Gabbana, Q by Dolce & Gabbana Eau de Parfum Intense, Riche & Royale Femme
+**Perfil oposto:** Red Roses, J'adore Parfum d'eau
 *Fontes: fragrantica*
 
 ## Queenstown Pour Femme
@@ -3033,7 +3033,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 177 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2542/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Tilia, Jasmere, Magnificent Satin
+**Sugestão mais próxima / similares:** Tilia, Jasmere, Floral
 *Fontes: fragrantica*
 
 ## Reyna
@@ -3045,7 +3045,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 757 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9775/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Oriana, An Equestrian Series Olena, Burj Dubai Arina
+**Sugestão mais próxima / similares:** Oriana, Ansaam Gold, Love Don't Be Shy
 *Fontes: fragrantica*
 
 ## Roman Leather
@@ -3057,7 +3057,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 110 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0909/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Italian Leather, Junoon Velvet Pour Homme, Oud Royal
+**Sugestão mais próxima / similares:** Italian Leather, Junoon Velvet Pour Homme, Shaari
 *Fontes: fragrantica*
 
 ## Rose Origami
@@ -3069,7 +3069,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 112 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0089/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Galactic Men Intense, Casamorati 1888, Silver Style
+**Sugestão mais próxima / similares:** Água de Peônia, Mystic Rose, Galactic Men Intense
 *Fontes: fragrantica*
 
 ## Rose Oud
@@ -3081,8 +3081,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0909/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** L’Oudh, The Serpent, Cashmere Warm Oud
-**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
+**Sugestão mais próxima / similares:** Oud Ispahan, Oud Mood, Rouat Al Oud
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## Rose Petals
@@ -3094,8 +3094,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 495 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7818/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Rose Prick, Pink Velvet, Picky Rose
-**Perfil oposto:** Absolute Chill, Sceptre Bronzite
+**Sugestão mais próxima / similares:** Rose Prick, Pink Velvet, On A Date
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Rose Seduction Vip Femme
@@ -3107,8 +3107,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 36 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8611/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** 212 VIP Rose, 212 Sexy, Rose Seduction Vip Pour Femme
-**Perfil oposto:** Femme Sport, Touch Oud
+**Sugestão mais próxima / similares:** 212 VIP Rose, Ikigai, 212 Sexy
+**Perfil oposto:** Touch Oud, Femme Sport
 *Fontes: fragrantica*
 
 ## Rose Seduction Vip Pour Femme
@@ -3120,8 +3120,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 36 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8611/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** 212 VIP Rose, 212 Sexy, Rose Seduction Vip Femme
-**Perfil oposto:** Femme Sport, Touch Oud
+**Sugestão mais próxima / similares:** 212 VIP Rose, Ikigai, 212 Sexy
+**Perfil oposto:** Touch Oud, Femme Sport
 *Fontes: fragrantica*
 
 ## Russe Leather
@@ -3133,7 +3133,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 196 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1684/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Polo, Rare Carbon, Suspenso Intense
+**Sugestão mais próxima / similares:** Russian Leather, Polo, Apex
 *Fontes: fragrantica*
 
 ## SUMMIT ELIXIR
@@ -3160,8 +3160,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 407 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2064/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Sauvage Elixir, Just Aswad, Enigma Une
-**Perfil oposto:** Infinite Pour Homme, Kick
+**Sugestão mais próxima / similares:** Sauvage Elixir, Asad, Just Aswad
+**Perfil oposto:** Odyssey Aqua, Le Gemme Gyan
 *Fontes: fragrantica*
 
 ## Salvo Intense
@@ -3191,8 +3191,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 168 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8631/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Nashwa Noir, The Serpent, Emir Cosmopolitan Dubai
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Falkar, Musamam, Nashwa Noir
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Sceptre Bronzite
@@ -3204,7 +3204,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 643 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4215/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Turathi Blue, Island Dreams, North Stag Expressions I Un
+**Sugestão mais próxima / similares:** Tygar, Turathi Blue, Vibrato
 *Fontes: fragrantica*
 
 ## Sceptre Desert
@@ -3216,8 +3216,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 82 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2073/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Veneno Scarlet, Pinkling, Cuir Infrarouge
-**Perfil oposto:** Eau Debonaire, Venti Sublime
+**Sugestão mais próxima / similares:** Venom Incarnat, Veneno Scarlet, Pinkling
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Sceptre Malachite
@@ -3229,7 +3229,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 2114 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.43/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** God of Fire, Vulcan Feu, Ophidian Mango Bliss
+**Sugestão mais próxima / similares:** God of Fire, Vulcan Feu, Opulent Dubai
 *Fontes: fragrantica*
 
 ## Sceptre Oceana
@@ -3241,8 +3241,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 284 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2077/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oud Save The King, Oud Al Shams, Cocoa Morado
-**Perfil oposto:** Macaque, Long Island Sunset
+**Sugestão mais próxima / similares:** Le Gemme Orom, Vanilla Oud, Oud Save The King
+**Perfil oposto:** Miss Armaf Chic, Precious Gold
 *Fontes: fragrantica*
 
 ## Sensual Vanilla
@@ -3254,8 +3254,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 257 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6148/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Sexy Vanilla, Sensual Vanilla, REHAM VANILLA MOOD
-**Perfil oposto:** Oud Luxuria, Eau Debonaire
+**Sugestão mais próxima / similares:** Vanilla, Sehr, Sexy Vanilla
+**Perfil oposto:** Jean Lowe Immortal, Optus VII
 *Fontes: fragrantica*
 
 ## Shahd | Body Splash
@@ -3270,8 +3270,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 43 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2326/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Suede Intense, Oud Nuclear, Tobacco Rush
-**Perfil oposto:** Ameer Al Arab, Fresh
+**Sugestão mais próxima / similares:** Cuir Intense, Qaa'ed Al Shabaab, Suede Intense
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Signatures No II
@@ -3284,7 +3284,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.4512/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Red Tobacco, Carlisle, Exclusif Tabac
-**Perfil oposto:** Anhaar Valley, Amber Sogara
+**Perfil oposto:** Miss Armaf Chic, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Signatures No III
@@ -3296,7 +3296,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 32 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1875/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Now, 9 PM Rebel, Club De Nuit Urban Man Elixir
+**Sugestão mais próxima / similares:** Qaed Al Fursan, Now, 9 PM Rebel
 *Fontes: fragrantica*
 
 ## Signatures No. IV
@@ -3308,8 +3308,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 23 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0435/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Oud Satin Mood, Baroque Satin Oud, Mahyouba
-**Perfil oposto:** Amazonas Solstice, Date Caramel
+**Sugestão mais próxima / similares:** Oud Satin Mood, Oud Satin Mood Extrait de Parfum, Baroque Satin Oud
+**Perfil oposto:** Khamrah Qahwa, Amber & Leather
 *Fontes: fragrantica*
 
 ## Smoked Oud & Vanilla
@@ -3321,8 +3321,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 54 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2037/5
 **Sensação e ocasiões (leitura editorial):** calor resinoso e profundo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Factory Edition: Camp Fire, Ace, Sawalif Helwa
-**Perfil oposto:** ODYSSEY BA HA MAS, HADI
+**Sugestão mais próxima / similares:** By the Fireplace, Ameer Al Oudh Intense Oud, Factory Edition: Camp Fire
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## So Candid
@@ -3334,7 +3334,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 206 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1796/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** My Way, Melted Sugar, Farah
+**Sugestão mais próxima / similares:** So Scandal!, My Way,  Her Choice
 *Fontes: fragrantica*
 
 ## So Candid Pour Femme
@@ -3380,8 +3380,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 46 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3696/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Imperium, Divin Asylum, Spectrum
-**Perfil oposto:** Kayaan Classic, Jade
+**Sugestão mais próxima / similares:** Elysium Pour Homme Parfum Cologne, Imperium, Divin Asylum
+**Perfil oposto:** Asad Elixir, Eclaire
 *Fontes: fragrantica*
 
 ## Suede Intense
@@ -3393,8 +3393,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 28 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1786/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Signatures No I, Emir Cosmopolitan London, Blue Oud
-**Perfil oposto:** Eau Debonaire, Wicked Noir
+**Sugestão mais próxima / similares:** L’Heure Dorée 2026, Qaa'ed Al Shabaab, Cuir Intense
+**Perfil oposto:** Decadent Wonder, Jean Lowe Immortal
 *Fontes: fragrantica*
 
 ## Sugar Me Candy Floss
@@ -3406,7 +3406,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 77 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7662/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Sweet Like Candy, Royale, Gelato Cotton Candy Craze
+**Sugestão mais próxima / similares:** Sweet Like Candy, Cotton Candy, Cotton Candy
 *Fontes: fragrantica*
 
 ## Sugar Me Carrot Cake
@@ -3418,8 +3418,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 158 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9747/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Tiramisu Speculoos, Sugar Me Dulce de Leche, Perseus Exclusif
-**Perfil oposto:** Star Magnolia, Artistic Perfumery GIS-02
+**Sugestão mais próxima / similares:** Tiramisu Speculoos, Sugar Me Dulce de Leche, Rabbit
+**Perfil oposto:** Honour Woman, Star Magnolia
 *Fontes: fragrantica*
 
 ## Sugar Me Crème Brulée
@@ -3431,8 +3431,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 75 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1733/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Falak, Matcha Latte, Tempt Me Not
-**Perfil oposto:** White Jasmine & Mint, Asaateer
+**Sugestão mais próxima / similares:** Escapade Gourmande, Falak, Matcha Latte
+**Perfil oposto:** Hope Women, Omnia Coral
 *Fontes: fragrantica*
 
 ## Sugar Me Dulce de Leche
@@ -3444,8 +3444,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 70 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6571/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Sugar Me Carrot Cake, Molten Caramel, Caffe Latte
-**Perfil oposto:** Ruh Al Ward, Alia
+**Sugestão mais próxima / similares:** Sugar Me Carrot Cake, Cheirosa '71, Molten Caramel
+**Perfil oposto:** Narissa For Her, Egra Women
 *Fontes: fragrantica*
 
 ## Sugar Me Marshmallow Dream
@@ -3457,7 +3457,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 45 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Elysia Marshmallow, MARSHMALLOW BLUSH, Aurum
+**Sugestão mais próxima / similares:** Yum Boujee Marshmallow | 81, Yara Elixir, Yara Candy
 *Fontes: fragrantica*
 
 ## Sugar Me Pistachio Chocolate
@@ -3469,8 +3469,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 29 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9655/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** ODYSSEY DUBAI CHOCOLAT, Kunafa Chocolate, La Fede Brown Choco
-**Perfil oposto:** Absolute Chill, Venti Sublime
+**Sugestão mais próxima / similares:** Choco Pista Macaron, Pistachio Kunafa, Dubai Chocolate Perfume
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Summer Forever
@@ -3482,8 +3482,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 65 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9538/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Joud, Acqua di Nabeel Absolute, 8th Wonder
-**Perfil oposto:** Ruh Al Ward, FATIMA PINK
+**Sugestão mais próxima / similares:** Muse, Muse, Black XS for Her
+**Perfil oposto:** Narissa For Her, The Revenge of Lady Blanche
 *Fontes: fragrantica*
 
 ## Summer Forever | 30ml
@@ -3498,8 +3498,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 75 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Platinum Edition, Jour, Acqua Di Giò Profondo
-**Perfil oposto:** Kayaan Classic, Amazonas Solstice
+**Sugestão mais próxima / similares:** GNTONIC, Invictus, Invictus Aqua
+**Perfil oposto:** Angham, Asad Elixir
 *Fontes: fragrantica*
 
 ## TONIC MALT
@@ -3523,8 +3523,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 553 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3092/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Zenith Tobacco, Emir Frenetic Tobacco Honey, Veneno
-**Perfil oposto:** Daring Blue For Life, Enigma Trois
+**Sugestão mais próxima / similares:** Tobacolor, Zenith Tobacco, Emir Frenetic Tobacco Honey
+**Perfil oposto:** Craze Bleu, Pink Coral
 *Fontes: fragrantica*
 
 ## Terra
@@ -3536,7 +3536,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 206 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.199/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Terroni, Terro Pura, Hawas Viper
+**Sugestão mais próxima / similares:** Terroni, Maahir Black Edition, Terro Pura
 *Fontes: fragrantica*
 
 ## The Artist No. 2
@@ -3548,8 +3548,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 195 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9128/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Strictly Oud, Identity Oud Crescent, Shams Al Doha
-**Perfil oposto:** ODYSSEY BA HA MAS, Millésime Impérial
+**Sugestão mais próxima / similares:** The Night, The Moon, Strictly Oud
+**Perfil oposto:** Red Ruby, Desirable Addiction
 *Fontes: fragrantica*
 
 ## The Artist No.1
@@ -3561,8 +3561,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 156 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2564/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** French Portrait, Identity Unique Portrait, Porpora
-**Perfil oposto:** Mihrimah Sultan Elixir, Sweet Paradise
+**Sugestão mais próxima / similares:** Portrait of a Lady, French Portrait, Identity Unique Portrait
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## The Aurum Luxura
@@ -3574,7 +3574,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.7727/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Italia, Fierte Luna, Voux Elegante
+**Sugestão mais próxima / similares:** XJ 1861 Naxos, Italia, Fierte Luna
 *Fontes: fragrantica*
 
 ## The Chant
@@ -3586,8 +3586,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 177 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8023/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** La Nuit de L'Amour, Tropical Kiss, My Way Ylang
-**Perfil oposto:** Khashab Al Oud, Patchouli
+**Sugestão mais próxima / similares:** A Chant for the Nymph, La Dompteuse Encagée, La Nuit de L'Amour
+**Perfil oposto:** Italiano Nero, Odyssey Aoud
 *Fontes: fragrantica*
 
 ## The Myth
@@ -3599,7 +3599,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 85 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0824/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Oud 01, Supreme Musk, Montaigne Vanille
+**Sugestão mais próxima / similares:** A Song For The Rose Eau de Parfum, Villa Primerose, Mysterious Rose
 *Fontes: fragrantica*
 
 ## The Official Club Intense
@@ -3611,7 +3611,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.875/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Club de Nuit Intense Man, Aventus, Iquna
+**Sugestão mais próxima / similares:** Club de Nuit Intense Man, Aventus, Office For Men
 *Fontes: fragrantica*
 
 ## The Serpent
@@ -3623,8 +3623,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 175 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1314/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** The Haunting Blend, Jean Lowe Noir, Rose Oud
-**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** The Voice Of The Snake, Musamam, The Haunting Blend
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## The Trail
@@ -3636,7 +3636,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 139 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1295/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Portrayal Man, Incense Ebony, Memoir Man
+**Sugestão mais próxima / similares:** A Midnight Stroll, Maahir Black Edition, Gaiac 10 Tokyo
 *Fontes: fragrantica*
 
 ## The Tux
@@ -3647,7 +3647,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.3718/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tuxedo, Kismet for Men, Suits
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Perfil oposto:** Love Spark, So Candid
 *Fontes: fragrantica*
 
 ## The White Cloud
@@ -3659,8 +3659,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 123 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.252/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Bianco Latte, Tiramisu Caramel, Sensual Vanilla
-**Perfil oposto:** Absolute Chill, Ameer Al Arab
+**Sugestão mais próxima / similares:** Bianco Latte, Eclaire, Noor
+**Perfil oposto:** Optus VII, Oud Is Great
 *Fontes: fragrantica*
 
 ## Tobacco Touch
@@ -3672,8 +3672,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 1614 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1419/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Tobacco Vanille, Eternal Touch, Charuto Tobacco Vanille
-**Perfil oposto:** Eau Debonaire, Venti Sublime
+**Sugestão mais próxima / similares:** Tobacco Vanille, Amber Oud Tobacco Edition, Eternal Touch
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Toro Pour Homme
@@ -3685,7 +3685,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 638 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1207/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Terre d'Hermès, Fattan, Three Dimensions
+**Sugestão mais próxima / similares:** Terre d'Hermès, Fattan, Red Vetiver
 *Fontes: fragrantica*
 
 ## Toro Pour Homme Glace
@@ -3697,8 +3697,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 179 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2682/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Toro Pour Homme, Terre d'Hermès, RAVINE ICE
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Terre d'Hermès Eau Givree, Toro Pour Homme, Terre d'Hermès
+**Perfil oposto:** Asad, Gentleman
 *Fontes: fragrantica*
 
 ## Toscano Leather
@@ -3711,7 +3711,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0505/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tuscan Leather, La Yuqawam Homme, Godolphin
-**Perfil oposto:** Venti Sublime, Basil & Neroli
+**Perfil oposto:** Craze Bleu, Niche Royal Vert
 *Fontes: fragrantica*
 
 ## True Word
@@ -3735,7 +3735,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Twilly d'Hermès, Lost Cherry, Maliha
+**Sugestão mais próxima / similares:** Twilly d'Hermès, Lost Cherry, Loy
 *Fontes: fragrantica*
 
 ## Unknown N Deep
@@ -3750,7 +3750,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Santal 33, Anchor Black, Yeah!
+**Sugestão mais próxima / similares:** Santal 33, Anchor Black, Heaven Santal & Fig
 *Fontes: fragrantica*
 
 ## Velvet Pink Secret Chic
@@ -3765,8 +3765,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 74 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7703/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Bright Crystal, Bright Crystal Absolu, Aura D'Eclat
-**Perfil oposto:** Funoon Beauty, Valentino Donna Born in Roma Intense
+**Sugestão mais próxima / similares:** Bright Crystal, Guess for Women, Bright Crystal Absolu
+**Perfil oposto:** Hawas Pink for Her, Flower of Immortality
 *Fontes: fragrantica*
 
 ## Versencia Essence
@@ -3778,8 +3778,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 108 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0556/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Versense, Wulong Cha, Habanera Black
-**Perfil oposto:** Oud Madness, Veteran Oud
+**Sugestão mais próxima / similares:** Versense, Green Tea, Green Tea Revitalize
+**Perfil oposto:** Miss Armaf Attitude, Amber & Leather
 *Fontes: fragrantica*
 
 ## Versencia Noir
@@ -3803,7 +3803,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 197 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0711/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Eros, Eros Parfum, Al Qanas
+**Sugestão mais próxima / similares:** Eros, Imperial Blue, Eros Parfum
 *Fontes: fragrantica*
 
 ## Versencia Rouge
@@ -3815,7 +3815,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Eros Flame, Des Tentations Flame, The Pride of Armaf Pour Homme
+**Sugestão mais próxima / similares:** Eros Flame, Perfect Gentleman, Ottoman's Fortune
 *Fontes: fragrantica*
 
 ## Very Velvet Orchid
@@ -3830,7 +3830,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.2/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Palatine, Romance Reverie, SAHEBAT AL JAMAL
+**Sugestão mais próxima / similares:** Palatine, Mandarine, Lily of the Valley
 *Fontes: fragrantica*
 
 ## Victoria Flower
@@ -3842,8 +3842,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 88 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5227/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Flowerbomb, Victoria Flower Orchid, Vulcan Baie
-**Perfil oposto:** Amazonas Solstice, Veteran Oud
+**Sugestão mais próxima / similares:** Flowerbomb, Victoria Flower Orchid, Flowerbomb Love Me Tight
+**Perfil oposto:** Angham, Khamrah Qahwa
 *Fontes: fragrantica*
 
 ## Victoria Flower Orchid
@@ -3855,7 +3855,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 95 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1684/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Victoria Flower, Vulcan Baie, Nebula I
+**Sugestão mais próxima / similares:** Flowerbomb Ruby Orchid, Victoria Flower, Her Secret Temptation
 *Fontes: fragrantica*
 
 ## Victoria Flower Rosa Lilium
@@ -3867,8 +3867,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 61 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3934/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** My Way Ylang, Virgin Island Water, Aiman
-**Perfil oposto:** Alia, Mukhalat Jumana
+**Sugestão mais próxima / similares:** Flowerbomb Tiger Lily, Jimmy Choo Rose Passion, Hawaiian Beach
+**Perfil oposto:** La Yuqawam Femme, Memoir Woman
 *Fontes: fragrantica*
 
 ## Victorioso
@@ -3880,7 +3880,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 232 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2759/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Hawas for Him, Legend Spirit, Al Sheik Platinum Edition
+**Sugestão mais próxima / similares:** Invictus, Hawas for Him, Legend Spirit
 *Fontes: fragrantica*
 
 ## Victorioso Fearless
@@ -3904,7 +3904,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** frescor clássico e sereno — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Leyden, Black Gold, Tres Nuit
+**Sugestão mais próxima / similares:** Art of Arabia II, Counterattack, Blue Lavender
 *Fontes: fragrantica*
 
 ## Victorioso Legend
@@ -3916,7 +3916,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 321 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2617/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Hawas Atlantis, 9am Dive, Seduction pour Homme
+**Sugestão mais próxima / similares:** Invictus Legend, Hawas Atlantis, Invictus
 *Fontes: fragrantica*
 
 ## Victorioso Nero
@@ -3937,7 +3937,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 407 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3415/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Invictus Victory, Pure XS, Tag Him Uomo Rosso
+**Sugestão mais próxima / similares:** Invictus Victory, Dark Temptation, Pure XS
 *Fontes: fragrantica*
 
 ## Victorioso heroic
@@ -3952,7 +3952,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 34 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1765/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** La Vie Est Belle, The Only One EDP, Shalki Yellow
+**Sugestão mais próxima / similares:** Chant d'Extase, La Vie Est Belle, 212 VIP Party Fever
 *Fontes: fragrantica*
 
 ## Vogue Party
@@ -3964,8 +3964,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 36 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Very Good Girl, I Want Choo Forever, CLUB DE NUIT MALEKA
-**Perfil oposto:** Alia, D'light
+**Sugestão mais próxima / similares:** Very Good Girl Glam, Very Good Girl, I Want Choo Forever
+**Perfil oposto:** La Yuqawam Femme, Memoir Woman
 *Fontes: fragrantica*
 
 ## Vogue Rouge
@@ -3977,7 +3977,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.4375/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Toy 2, Lamsa, Extradose Femme
+**Sugestão mais próxima / similares:** Good Girl Légère, Disney100 Minnie Mouse, Toy 2
 *Fontes: fragrantica*
 
 ## Voices
@@ -3989,7 +3989,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 25 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Voce Viva, Encode Blue, Tool Box Silver
+**Sugestão mais próxima / similares:** Voce Viva, Voce Viva Intensa, Pont d'Or
 *Fontes: fragrantica*
 
 ## Voyage Bleu
@@ -4007,8 +4007,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 1155 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.097/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oud Wood, Dark Aoud, Zaffiro Collection Crafted Oud
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Oud Wood, Versace Pour Homme Oud Noir, Dark Aoud
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Yeah Man
@@ -4023,7 +4023,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 1009 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2745/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Odyssey Mega, Artistic Perfumery SL-01, Terre d'Hermès Eau Intense Vétiver
+**Sugestão mais próxima / similares:** Fakhar Black, Odyssey Mega Man, Yves Saint Laurent Y
 *Fontes: fragrantica*
 
 ## You Touch For Men
@@ -4053,7 +4053,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 107 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2523/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, Your Touch Intense, Odyssey Homme White Edition
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Amber, Emporio Armani Stronger With You Intensely, Your Touch Intense
 *Fontes: fragrantica*
 
 ## Your Touch Extrait
@@ -4068,7 +4068,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 97 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3196/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Emporio Armani Because It's You, Idôle, Italiano Vivo
+**Sugestão mais próxima / similares:** Emporio Armani Because It's You, Idôle, 5th Avenue NYC Vibe
 *Fontes: fragrantica*
 
 ## Your Touch Intense
@@ -4090,7 +4090,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Proud of You Leather, Corium, Babycat
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Leather, Proud of You Leather, Corium
 *Fontes: fragrantica*
 
 ## Your Touch Oud
@@ -4102,7 +4102,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 77 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3117/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Reserved Oud, Feroce, Invictus Victory
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Oud, L'Eau d'Issey Pour Homme Noir Ambré, Stronger With Dua Oud
 *Fontes: fragrantica*
 
 ## Your Touch Santal
@@ -4114,7 +4114,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 120 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4167/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Zenith Santal, Proud of You Sandalo, Emporio Armani Stronger With You Intensely
+**Sugestão mais próxima / similares:** Zenith Santal, Emporio Armani Stronger With You Sandalwood, Proud of You Sandalo
 *Fontes: fragrantica*
 
 ## Your Touch Tobacco
@@ -4126,8 +4126,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 87 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3103/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Proud of You Tobacco, Carlisle, Hunter Killer Man
-**Perfil oposto:** Chichi, A Chaos In The Ocean
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Tobacco, Proud of You Tobacco, Carlisle
+**Perfil oposto:** Qaed Al Fursan, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Zaffiro Collection Crafted Oud
@@ -4139,7 +4139,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 176 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.358/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Oud Wood, Woody Oud, Oud Wonder
+**Sugestão mais próxima / similares:** Carved Oud, Oud Wood, Woody Oud
 *Fontes: fragrantica*
 
 ## Zaffiro Collection Regale
@@ -4151,8 +4151,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 92 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2935/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Ishq, Touch Maroon, Amberly Amoroso
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Regent Leather, Chimaera, Ishq
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## Zeno
@@ -4164,7 +4164,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 128 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1875/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Coco Mademoiselle, Como Moiselle, Zan
+**Sugestão mais próxima / similares:** Zen, Coco Mademoiselle, Como Moiselle
 *Fontes: fragrantica*
 
 ## Ébène
@@ -4176,5 +4176,5 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 217 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2258/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Babycat, Rifaaqat, Fierte
+**Sugestão mais próxima / similares:** Babycat, Rifaaqat, Babycat Raw Bourbon
 *Fontes: fragrantica*

@@ -19,7 +19,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8824/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Eau de Minthe, Valero, Aspiration
+**Sugestão mais próxima / similares:** Maahir Legacy, Eau de Passion Men, Imbolc
 *Fontes: fragrantica*
 
 ## 50/50
@@ -31,8 +31,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Hawas for Him, Raees, Downtown Thunder
-**Perfil oposto:** Stallion, Taraf Black
+**Sugestão mais próxima / similares:** Invictus Aqua, Hawas for Him, Uomo Salvatore Ferragamo Casual Life
+**Perfil oposto:** Asad, Qaed Al Fursan
 *Fontes: fragrantica*
 
 ## 9 to 9
@@ -44,7 +44,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Momento Lace Woman, Europa Naomi, Wind Flowers
+**Sugestão mais próxima / similares:** Christina Aguilera, Aurien Gold, Crystal Quartzo Rosa
 *Fontes: fragrantica*
 
 ## ARABIAN BEAUTY
@@ -65,7 +65,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 31 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9355/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Armani Code, The Lions Club - Valer, His Highness Platinum
+**Sugestão mais próxima / similares:** Armani Code, Armani Code Satin, Guess 1981 Los Angeles Women
 *Fontes: fragrantica*
 
 ## After 9 Silver
@@ -77,8 +77,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 3.4615/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** X for Women, Stature, Lady White Snake
-**Perfil oposto:** Anamaria Prodan, Wahaj
+**Sugestão mais próxima / similares:** Charme, Amazing Grace 20th Birthday Special Edition, Luminata
+**Perfil oposto:** The Artist No.1, Angel Muse
 *Fontes: fragrantica*
 
 ## Al Fares Risalah Symphony of Love
@@ -90,7 +90,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8421/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Devotion, Delicious Bouquet, Arabia Emotion
+**Sugestão mais próxima / similares:** Victoria, Devotion, Delicious Bouquet
 *Fontes: fragrantica*
 
 ## Aristo Signature
@@ -101,7 +101,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** amadeirado (100), especiado quente (46), doce (44), cítrico (44), âmbar (40), terroso (38), aromático (36), rosa (28)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Tool Box Silver, Royal Amber Oud pour Homme, Granada
+**Sugestão mais próxima / similares:** Tonka Tabacco, Vetiver Sacre, Beaute Noire
 *Fontes: fragrantica*
 
 ## Aristo Splendour
@@ -111,7 +111,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Sândalo, Fava Tonka, Patchouli, Âmbar Cinzento, Âmbar
 **Acordes:** amadeirado (100), âmbar (56), aromático (53), doce (37), especiado fresco (33), terroso (33), atalcado (28), cítrico (27)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Masterpiece Safran Mandarin, Iconic Dubai III, Tool Box Silver
+**Sugestão mais próxima / similares:** Masterpiece Safran Mandarin, Rebellè, Bharara Enchanted
 *Fontes: fragrantica*
 
 ## Aroma de Acqua
@@ -123,7 +123,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 8 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Maxima, Ô de Lancôme, Eau de Rochas
+**Sugestão mais próxima / similares:** Donna Felice, Silver Razor Eau De Cologne, Pure Oceanic
 *Fontes: fragrantica*
 
 ## Asrar
@@ -134,7 +134,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** cítrico (100), especiado quente (87), frutado (62), fresco (59), especiado fresco (52), doce (41), amadeirado (34), aromático (34)
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Downtown Eclipse, Qafila Pure Gold, Masa Glow
+**Sugestão mais próxima / similares:** Qafila Pure Gold, Downtown Eclipse, Real King Absolu
 *Fontes: fragrantica*
 
 ## Auriano Pour Femme
@@ -157,7 +157,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** floral branco (100), especiado quente (90), especiado fresco (90), fresco (65), atalcado (57), amadeirado (50), almiscarado (50), floral (50)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Crystal Noir, Versencia Noir, Jubilant Noir
+**Sugestão mais próxima / similares:** Crystal Noir, Versencia Noir, Âmbar
 *Fontes: fragrantica*
 
 ## Back Street of New York
@@ -169,7 +169,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Village Of New York, Coconut Lagoon, Bubble Yum
+**Sugestão mais próxima / similares:** Bleecker Street, Village Of New York, Cherry Intense
 *Fontes: fragrantica*
 
 ## Bandit
@@ -181,7 +181,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8571/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Eros, Bad Boy, Individuel
+**Sugestão mais próxima / similares:** Les Parfums Mythiques - Givenchy III, Eros, Citron
 *Fontes: fragrantica*
 
 ## Boulevard of New York
@@ -193,8 +193,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Boulevard of New York, Hawas London, Mystic Experience
-**Perfil oposto:** Absolute Chill, Venti Sublime
+**Sugestão mais próxima / similares:** Sensual Instinct, Boulevard of New York, Off-Broadway
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## CHIC BLU
@@ -221,8 +221,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 189 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7566/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Urban Woman, Nanshe, Twinkle
-**Perfil oposto:** CLEOPATRA, Artistic Perfumery GJ-02
+**Sugestão mais próxima / similares:** 212, Belara, La Petite Fleur de Paris
+**Perfil oposto:** Sugar Me Dulce de Leche, Antique Aged Aoud
 *Fontes: fragrantica*
 
 ## CHIFON ROSE COUTER
@@ -246,7 +246,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 73 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1781/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Thé Matcha 26, Néroli 36, Artistic Perfumery PM-02
+**Sugestão mais próxima / similares:** Thé Matcha 26, Néroli 36, Liam
 *Fontes: fragrantica*
 
 ## Casabella
@@ -258,8 +258,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0909/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Le Parfum Eau de Parfum Intense, Le Parfum, Shaghaf Oud Tonka Oil
-**Perfil oposto:** Absolute Chill, Sceptre Bronzite
+**Sugestão mais próxima / similares:** Le Parfum Eau de Parfum Intense, Le Parfum, Coco Eau de Parfum
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Castle Blanc 21
@@ -274,7 +274,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Charm of New York, Buds Delicate Essence, Saga
+**Sugestão mais próxima / similares:** Charm of New York, Mangue 99 Prestige, Buds Delicate Essence
 *Fontes: fragrantica*
 
 ## Chic Signature Collection 4X30ml
@@ -289,7 +289,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 8 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** La Vie Est Belle, Lalibela, Twist
+**Sugestão mais próxima / similares:** La Vie Est Belle, Benarés Wood, Zulekha Pink
 *Fontes: fragrantica*
 
 ## Chifon Madame
@@ -312,7 +312,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 3.866/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Intense Cafe, Roses Vanille, Roses Musk
-**Perfil oposto:** Asaateer, Mera Gold
+**Perfil oposto:** MEMORIES POUR FEMME, Asaateer
 *Fontes: fragrantica*
 
 ## Chifon Sharqia
@@ -324,8 +324,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Rose Petals, Pink Velvet, Le Parfum Royal
-**Perfil oposto:** Star Magnolia, Gharam
+**Sugestão mais próxima / similares:** Delox, Kiswa, Rose Petals
+**Perfil oposto:** Honour Woman, The Revenge of Lady Blanche
 *Fontes: fragrantica*
 
 ## Chocolat Parfum
@@ -337,7 +337,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 23 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6957/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** A*Men, Angel, Chocolate Greedy
+**Sugestão mais próxima / similares:** A*Men, Masters Signature, Masters
 *Fontes: fragrantica*
 
 ## Countryside Junction
@@ -347,7 +347,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Baunilha de Madagáscar, Fava Tonka, Almíscar Branco, Patchouli, Ládano
 **Acordes:** cítrico (100), doce (95), floral branco (68), baunilha (58), âmbar (51), almiscarado (47), amadeirado (44), rosa (34)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Hadia, Voyage Coral Waves, Instance
+**Sugestão mais próxima / similares:** Coco Mademoiselle Intense, Hadia, Adornment
 *Fontes: fragrantica*
 
 ## Courage
@@ -359,7 +359,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7778/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Jicky, Phantom Parfum, LEGEND
+**Sugestão mais próxima / similares:** Ungaro pour L'Homme, Tobacco, Jicky
 *Fontes: fragrantica*
 
 ## Crystal Angel
@@ -374,8 +374,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Skye pour Femme Woman, Le Paon, Saga Pink
-**Perfil oposto:** Rimin Modern, Skin Couture Sport
+**Sugestão mais próxima / similares:** Lagerfeld Femme, Skye pour Femme Woman, Saga Pink
+**Perfil oposto:** Rimin Modern, Dior Passage No.4
 *Fontes: fragrantica*
 
 ## Diamond Pour Femme Vivarea
@@ -387,7 +387,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3636/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Yellow Diamond, Aira, Ma 'Alaina
+**Sugestão mais próxima / similares:** Woman by Ralph Lauren, Yellow Diamond, Vida Flor de Lichia
 *Fontes: fragrantica*
 
 ## Diamond Pour Homme Vivarea
@@ -399,8 +399,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Aventus, Ranger Army Edition, Taaj Al Raas
-**Perfil oposto:** Allure Homme Sport, Surf
+**Sugestão mais próxima / similares:** Aventus, L'Aventure, Dkhoon Patchouli
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Downtown Blanc
@@ -412,7 +412,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Legend Spirit, Avenue Blanc, Disclosure White For Men
+**Sugestão mais próxima / similares:** L.12.12 Eau de Parfum Blanc For Him, Legend Spirit, Eau de Lacoste L.12.12. White
 *Fontes: fragrantica*
 
 ## Downtown Eclipse
@@ -424,7 +424,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Asrar, Masa Glow, Qafila Pure Gold
+**Sugestão mais próxima / similares:** Erba Gold, Tender Amber, Asrar
 *Fontes: fragrantica*
 
 ## Downtown Epic
@@ -436,7 +436,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0769/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Iconic Dubai IV, Aura Voice, Aura Silver
+**Sugestão mais próxima / similares:** Torino22, Alpha Desire, Santo Wood
 *Fontes: fragrantica*
 
 ## Downtown Ocean
@@ -448,7 +448,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9231/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Saheb Intense, North Stag Expressions III Trois, INTIMATION
+**Sugestão mais próxima / similares:** Visionary, Saheb Intense, North Stag Expressions III Trois
 *Fontes: fragrantica*
 
 ## Downtown Thunder
@@ -460,8 +460,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5385/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** 50/50, Ibreez Pour Homme, Imperial Ocean
-**Perfil oposto:** Stallion, Taraf Black
+**Sugestão mais próxima / similares:** Armani Code Sport, Torino21, Canto delle Sirene
+**Perfil oposto:** Asad, Club de Nuit Precieux
 *Fontes: fragrantica*
 
 ## EMPER ARISTO SIGNATURE EDP 100ML
@@ -524,7 +524,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Madhawi, Musk Therapy, Orza
+**Sugestão mais próxima / similares:** See By Chloé, In Love Again, Just Wow Flame
 *Fontes: fragrantica*
 
 ## Emperor Cobalt
@@ -536,7 +536,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para a noite
-**Sugestão mais próxima / similares:** Polo 67, INTIMATION, Qafila 40 Miles
+**Sugestão mais próxima / similares:** Bad Boy Cobalt Parfum Electrique, Polo 67, INTIMATION
 *Fontes: fragrantica*
 
 ## Emperor Majestic
@@ -548,8 +548,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Masterpiece Ambre Musc, Crown of Emirates, Safari Extreme
-**Perfil oposto:** Allure Homme Sport, Surf
+**Sugestão mais próxima / similares:** Safran Musc, Masterpiece Ambre Musc, 10 O'Clock
+**Perfil oposto:** Club De Nuit Lionheart Man, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Emperor Supreme
@@ -560,7 +560,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** amadeirado (100), especiado quente (79), almiscarado (63), especiado fresco (49), doce (41), couro (37), floral (34), rosa (31)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Ganymede, INTIMATION, Masterpiece Ambre Musc
-**Perfil oposto:** Dallah Cuba, Kick
+**Perfil oposto:** Odyssey Aqua, Aqva Pour Homme
 *Fontes: fragrantica*
 
 ## Epic Adventure
@@ -572,8 +572,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 120 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.975/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Noora Onyx, Eau de Rochas, Azzaro Pour Homme
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Drakkar Noir, Soul Focus, Lomani pour Homme
+**Perfil oposto:** Asad, Qaed Al Fursan
 *Fontes: fragrantica*
 
 ## Esabella
@@ -585,8 +585,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção enorme
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Bellodgia, Uno Sensuale, Paris
-**Perfil oposto:** Shalki Yellow, CLEOPATRA
+**Sugestão mais próxima / similares:** Romance Élégante, Hanami, Serein B22
+**Perfil oposto:** Sugar Me Dulce de Leche, Vogue Night
 *Fontes: fragrantica*
 
 ## FASIO DREAM DOTS
@@ -601,8 +601,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 56 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8393/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Kirke, A, Cassiopea
-**Perfil oposto:** Deserve Women, Femme Sport
+**Sugestão mais próxima / similares:** Mad About You, Bombshell, Green Tea Strawberry Basil
+**Perfil oposto:** Femme Sport, Deserve Women
 *Fontes: fragrantica*
 
 ## FASIO POUR FEMME
@@ -614,7 +614,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** J'adore Infinissime, Italiano Vivo, Ari
+**Sugestão mais próxima / similares:** Paris Amour, J'adore Lumiere Eau de Toilette, Bombshell
 *Fontes: fragrantica*
 
 ## Fabriquer
@@ -626,8 +626,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Black Gold, Vitesse Carbon, Note Di Colonia I
-**Perfil oposto:** Taraf Black, Le Gemme Tygar
+**Sugestão mais próxima / similares:** Piazza Esedra, Black Gold, April
+**Perfil oposto:** Le Gemme Tygar, GEMINI NOIR
 *Fontes: fragrantica*
 
 ## Falling in Love
@@ -639,8 +639,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 50 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.94/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Le Parfum Eau de Parfum Intense, Delphinus, Muse
-**Perfil oposto:** Nicocello, Patchouli
+**Sugestão mais próxima / similares:** Rolling in Love, Rich in Love by Kristall, Le Parfum Eau de Parfum Intense
+**Perfil oposto:** Derby Club House Blanche, Italiano Nero
 *Fontes: fragrantica*
 
 ## Fame
@@ -652,7 +652,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Fame Parfum, Heart, Mulhim
+**Sugestão mais próxima / similares:** Fame, Fame Parfum, Moonstruck
 **Na loja MAISON de MiMi:** código #365 · R$ 99 · sob encomenda
 *Fontes: fragrantica*
 
@@ -669,7 +669,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Fifth Avenue of New York, Good Girl Blush, Prada Paradoxe
-**Perfil oposto:** Patchouli, Cotton Candy Musk
+**Perfil oposto:** Afro Leather, Dublin Leather
 *Fontes: fragrantica*
 
 ## Floretta Hiba
@@ -681,7 +681,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.375/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Watani Intense, Odyssey Pink Pop, Roses Greedy
+**Sugestão mais próxima / similares:** Idôle Peach ‘N Roses, Watani Intense, Odyssey Pink Pop
 **Perfil oposto:** Mera Gold, Avenue Blanc
 *Fontes: fragrantica*
 
@@ -706,7 +706,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Invictus Victory, Arabia Naser, Victorioso Victory
+**Sugestão mais próxima / similares:** Invictus Victory, Vamos Atelier, Passion Intense
 *Fontes: fragrantica*
 
 ## Genius Blush
@@ -718,7 +718,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Good Girl Blush, Fifth Avenue of New York, Fifth Avenue of New York
+**Sugestão mais próxima / similares:** Good Girl Blush, Miss Dream Pink, Fifth Avenue of New York
 *Fontes: fragrantica*
 
 ## Genius Event
@@ -730,7 +730,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Aventus, Supremacy Silver, Venti
+**Sugestão mais próxima / similares:** Absolu Aventus 2023, Aventus, Supremacy Silver
 *Fontes: fragrantica*
 
 ## Genius Vesper
@@ -742,7 +742,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação longa
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Sauvage, Saviour Intense
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Ambra Eau de Parfum, Spirit of Romagna
 *Fontes: fragrantica*
 
 ## Giza Queen Nile
@@ -758,7 +758,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Alien, Sacrifice for Her, Aurum
-**Perfil oposto:** Club De Nuit Woman Perfume Oil, Mera Gold
+**Perfil oposto:** Magnifique, Aseel
 *Fontes: fragrantica*
 
 ## Hadia
@@ -769,7 +769,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** cítrico (100), baunilha (57), doce (52), âmbar (49), almiscarado (46), amadeirado (33), floral branco (33), rosa (33)
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Coco Mademoiselle, Countryside Junction, Voyage Coral Waves
+**Sugestão mais próxima / similares:** Coco Mademoiselle Intense, Coco Mademoiselle, Adornment
 *Fontes: fragrantica*
 
 ## High End Delicious Peach
@@ -780,8 +780,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** frutado (100), amadeirado (68), doce (58), especiado quente (53), floral branco (47), âmbar (47), atalcado (44), floral (39)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Marwa, Boulevard of New York, Niswah
-**Perfil oposto:** Morning Chess, Fresh
+**Sugestão mais próxima / similares:** Fleur du Mal, C'est La Vie, Suggestion Eau Cuivree
+**Perfil oposto:** Rose d'Amour 2006, Excellence
 *Fontes: fragrantica*
 
 ## High End Queen of Fire
@@ -793,7 +793,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 2 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Mia Dolcezza Verde, Amor Amor, Miami Shake
+**Sugestão mais próxima / similares:** Valentino Donna Born in Roma Green Stravaganza, Gala Premiere, Mia Dolcezza Verde
 *Fontes: fragrantica*
 
 ## High End Star of Paradise
@@ -805,7 +805,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Bonbon, Viva La Juicy, Viva La Juicy Gold Couture
+**Sugestão mais próxima / similares:** Perfect Absolute, Dirty Figgin' Jasmine, Self Love Absolute
 **Perfil oposto:** Jazebiya, Rose Light Pink
 *Fontes: fragrantica*
 
@@ -816,7 +816,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Madeira de Guaiaco, Sândalo, Âmbar Cinzento, Madeira de Âmbar, Ládano, Vetiver, Incenso, Almíscar
 **Acordes:** amadeirado (100), âmbar (70), aromático (57), cítrico (44), verde (34), especiado fresco (34), especiado quente (33), atalcado (31)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Deux Cent Douze Men, Attitude for Men, Masterpiece Safran Mandarin
+**Sugestão mais próxima / similares:** Deux Cent Douze Men, John, Erolfa
 *Fontes: fragrantica*
 
 ## His Highness Victory
@@ -827,7 +827,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** aromático (100), especiado fresco (81), âmbar (72), almiscarado (58), cítrico (58), herbal (51), baunilha (49), ozónico (46)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Invictus Victory, Solo Pour Homme Blue, Rider Blue
+**Sugestão mais próxima / similares:** Invictus Victory, Another Blue Crater, Another Blue Matrix Of Burlington
 *Fontes: fragrantica*
 
 ## His Highness Victory Elixir
@@ -837,7 +837,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Sândalo, Fava Tonka, Âmbar Cinzento, Baunilha
 **Acordes:** especiado quente (100), âmbar (83), atalcado (72), amadeirado (71), baunilha (59), balsâmico (53), violeta (52), aromático (48)
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Invictus Victory Elixir, Phantom My Hero In Las Vegas, Tres Nuit
+**Sugestão mais próxima / similares:** Invictus Victory Elixir, Chambre Rouge, Teide
 *Fontes: fragrantica*
 
 ## Hunter Bleu
@@ -849,7 +849,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Kings & Queens Blue, Blue de Chance, Eternal Club
+**Sugestão mais próxima / similares:** Blue Dubai, White Dahlia, Les Lions D'Arthes Men
 *Fontes: fragrantica*
 
 ## INTIMATION
@@ -861,7 +861,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6957/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Hawas Kobra, Marwa, MARWA
+**Sugestão mais próxima / similares:** Hawas Kobra, Game of Spades Full House, Marwa
 *Fontes: fragrantica*
 
 ## INVITATION ROUGE 530
@@ -876,8 +876,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 46 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.4565/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Ylang 49, Ophylia Stellar, Champion Black
-**Perfil oposto:** Absolute Chill, Sceptre Bronzite
+**Sugestão mais próxima / similares:** Ylang 49, Jasmin, Paloma Picasso
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Invitation
@@ -889,8 +889,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 36 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.3889/5
 **Sensação e ocasiões (leitura editorial):** frescor clássico e sereno — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Armani Code, Nocturno Elixir, Epic Adventure
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Ferrari Man in Red, Hayaati, Armani Code
+**Perfil oposto:** Qaed Al Fursan, Elixir
 *Fontes: fragrantica*
 
 ## Invitation Blue
@@ -902,7 +902,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Lelas Everlasting, Infusion, Chrome
+**Sugestão mais próxima / similares:** Sinn Pour Homme, Essencia Pour Homme, Citrus Of The Sea
 *Fontes: fragrantica*
 
 ## Just for Love
@@ -914,7 +914,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4375/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Musk Ice, Coco Blend, Hawas Dreams
+**Sugestão mais próxima / similares:** Do It For Love, Angels' Share, Kristina Orbakaite
 *Fontes: fragrantica*
 
 ## KIT | EMPER - Arabia Haya
@@ -950,7 +950,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 158 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8165/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Reflection Man, LEGEND FEMME, Legend Divine
+**Sugestão mais próxima / similares:** Silver Scent Intense, Silver Scent, Lomani Code
 *Fontes: fragrantica*
 
 ## LEGEND ELIXIR
@@ -965,7 +965,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 158 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8165/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Reflection Man, LEGEND, Legend Divine
+**Sugestão mais próxima / similares:** Silver Scent Intense, Silver Scent, Lomani Code
 *Fontes: fragrantica*
 
 ## LEGEND FEMME NIGHT
@@ -989,7 +989,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Miami Shake, Countryside Boulevard, Choco Musk Marshmallow
+**Sugestão mais próxima / similares:** Miami Shake, Candy Land Sorvete de Baunilha, Grape Creamsicle
 *Fontes: fragrantica*
 
 ## La Montara Paris Aura Marshmallow
@@ -1000,7 +1000,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** frutado (100), doce (62), atalcado (62), amadeirado (51), baunilha (46), fresco (45), verde (30), floral branco (27)
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Kirke, Laila, Arcana
+**Sugestão mais próxima / similares:** Kirke, Confidential Private Gold, Laila
 *Fontes: fragrantica*
 
 ## La Montara Paris Mystery Cherry
@@ -1011,7 +1011,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** cítrico (100), amadeirado (70), especiado fresco (48), frutado (41), floral branco (37), doce (37), almiscarado (37), oud (33)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Blue Talisman, Voyage Sea Silk, Blue Magician
+**Sugestão mais próxima / similares:** Blue Talisman, Art Of Universe, Maria Callas
 *Fontes: fragrantica*
 
 ## La Montara Paris Rouge Berry
@@ -1023,7 +1023,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 2.25/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Dubai Milano, Lady Presidente Queen Of Fire, Lamar Noir
+**Sugestão mais próxima / similares:** Oud Maracujá, Mango Darkness, Black Mango
 *Fontes: fragrantica*
 
 ## La Montara Paris Tropical Breeze
@@ -1035,7 +1035,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Velvet Vanilla, Modern, Al Bashiq
+**Sugestão mais próxima / similares:** FUGAZZI by BORNTOSTANDOUT®, Irina, Comme des Garcons Series 6 Synthetic: Skai
 *Fontes: fragrantica*
 
 ## Lady Presidente
@@ -1047,7 +1047,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 97 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6289/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Starry Nights, Wild Fruits, Ghadeer
+**Sugestão mais próxima / similares:** Taj Sunset, Starry Nights, Miami Blossom
 *Fontes: fragrantica*
 
 ## Lady Presidente Queen Of Fire
@@ -1059,7 +1059,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** God of Fire, Ophidian Mango Bliss, Odyssey Go Mango
+**Sugestão mais próxima / similares:** God of Fire, Ophidian Mango Bliss, Rayhan
 *Fontes: fragrantica*
 
 ## Laila
@@ -1071,7 +1071,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** projecção forte
 **Avaliação da comunidade:** 2.6667/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Kirke, La Montara Paris Aura Marshmallow, Kaliber
+**Sugestão mais próxima / similares:** Kirke, La Montara Paris Aura Marshmallow, Eva Pura
 *Fontes: fragrantica*
 
 ## Le Chameau Swano
@@ -1080,7 +1080,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** doce (100), frutado (86), floral (62), verde (57), floral branco (48), rosa (48), almiscarado (48), âmbar (48)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Musk Candy, Al Madar pour Femme, L'Extase
+**Sugestão mais próxima / similares:** Floretta Hiba, Al Madar pour Femme, Rising Wave Light Blue
 *Fontes: fragrantica*
 
 ## Le Paon
@@ -1092,8 +1092,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 44 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3636/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Miss Dior Absolutely Blooming, Si, Swar Al Dahab
-**Perfil oposto:** Club De Nuit Woman Perfume Oil, Mera Gold
+**Sugestão mais próxima / similares:** Miss Dior Absolutely Blooming, Sultane Fairy Rose, Si
+**Perfil oposto:** Magnifique, Oud Crush
 *Fontes: fragrantica*
 
 ## Legacy
@@ -1105,8 +1105,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Night Club Silky, Princess Noir, Leen
-**Perfil oposto:** Mukhallat Antara, Origami
+**Sugestão mais próxima / similares:** Amber Patchouli Nights, Arabian Nights Rubine, Pretty Girls
+**Perfil oposto:** Club De Nuit Lionheart Woman, Jazebiya
 *Fontes: fragrantica*
 
 ## Legend Arabia
@@ -1116,7 +1116,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Patchouli, Ambroxan, Agarwood, Baunilha, Vetiver, Praliné, Oud
 **Acordes:** floral branco (100), doce (71), cítrico (55), amadeirado (50), especiado quente (48), terroso (39), âmbar (39), baunilha (36)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Arabians Tonka, B.A.D Femme, B.A.D. Femme
+**Sugestão mais próxima / similares:** Arabians Tonka, Momento, Samurai Sprit
 *Fontes: fragrantica*
 
 ## Legend Black
@@ -1128,7 +1128,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Galloway, Vicolo Fiori, His Highness Victory
+**Sugestão mais próxima / similares:** Galloway, Bois Blanc Pudique, Nostalgia Note De Luxe EDP
 *Fontes: fragrantica*
 
 ## Legend Divine
@@ -1140,7 +1140,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Ylang 49, LEGEND, LEGEND FEMME
+**Sugestão mais próxima / similares:** Ylang 49, Hero, LEGEND
 *Fontes: fragrantica*
 
 ## Live Couture
@@ -1152,8 +1152,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4615/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** L'Air du Temps, 24, Faubourg, For Her Pure Musc
-**Perfil oposto:** Shalki Yellow, Vogue Night
+**Sugestão mais próxima / similares:** L'Air du Temps, L'Air du Temps Zénith, Madame Rochas
+**Perfil oposto:** Vogue Night, Cerise
 *Fontes: fragrantica*
 
 ## Lola
@@ -1165,7 +1165,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 53 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.717/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Fadeitak, Tasmeem Men, Lyric Woman
+**Sugestão mais próxima / similares:** Casmir, Butterfly – Hanae Mori, Tocade
 *Fontes: fragrantica*
 
 ## Luxe Rouge
@@ -1177,7 +1177,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3125/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Alien, Kings & Queens Blossom, Hiyam
+**Sugestão mais próxima / similares:** Armani Prive Rouge Malachite, Alien, Luxury Rouge
 *Fontes: fragrantica*
 
 ## MASTERMIND POUR HOMME RED
@@ -1192,8 +1192,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 53 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7358/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Olene, Pure Poison, Hugo Woman
-**Perfil oposto:** Al Taef Rose Nakhb Al Arouss, Anamaria Prodan
+**Sugestão mais próxima / similares:** Impossible Bouquet Olene, Olene, Pure Poison
+**Perfil oposto:** Libre Intense, Black Opium
 *Fontes: fragrantica*
 
 ## Madam Moiselle
@@ -1208,8 +1208,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** L'Extase, High End Delicious Peach, Boulevard of New York
-**Perfil oposto:** Blueberry Punch, Libre
+**Sugestão mais próxima / similares:** L'Extase, Mademoiselle Rochas in Paris, Glimmer
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Masterpiece Ambre Musc
@@ -1221,8 +1221,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Ganymede, Emperor Supreme, Khumar Velare
-**Perfil oposto:** Surf, Downtown Thunder
+**Sugestão mais próxima / similares:** Ganymede, Emperor Supreme, Richest Joy U-M16
+**Perfil oposto:** Odyssey Aqua, Aqva Pour Homme
 *Fontes: fragrantica*
 
 ## Masterpiece Safran Mandarin
@@ -1245,7 +1245,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7143/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Aroma de Acqua, Velocity For Him, Ultima
+**Sugestão mais próxima / similares:** Ruthless, Aroma de Acqua, Blu Mare
 *Fontes: fragrantica*
 
 ## Melina
@@ -1257,7 +1257,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9375/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Delina, Delina Exclusif, Delina La Rosée
+**Sugestão mais próxima / similares:** Delina, Madame Rose, Delina Exclusif
 *Fontes: fragrantica*
 
 ## Melina Arina
@@ -1281,7 +1281,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0909/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Cassili, Leylak, Eclat Weekend
+**Sugestão mais próxima / similares:** Cassili, Dreamy Elixir, Amphitrite's Dreamy Elixir
 *Fontes: fragrantica*
 
 ## Memories London
@@ -1293,7 +1293,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9375/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Reflection Man, Tuscan Leather, Explorer Extreme
+**Sugestão mais próxima / similares:** Reflection Man, Tuscan Leather, Cyber Cuir
 *Fontes: fragrantica*
 
 ## Midday Swin
@@ -1317,7 +1317,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8182/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Majestic, Hypnotic Poison, Le Beau Le Parfum
+**Sugestão mais próxima / similares:** Passion Extreme, Pretty Ballerinas Essence Née à Paris, Shalki Blue
 *Fontes: fragrantica*
 
 ## Narcisa For Her Amour
@@ -1332,7 +1332,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Nights Of New York, LUXE NIGHTLIFE, A*Men
+**Sugestão mais próxima / similares:** New York Nights, Nights Of New York, A Night In New York
 *Fontes: fragrantica*
 
 ## Noho of New York
@@ -1344,7 +1344,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Lamar, Noho of New York, Lamar Caviar
+**Sugestão mais próxima / similares:** Lamar, Noho of New York, Dubai Citrine
 *Fontes: fragrantica*
 
 ## Noir De Maxima
@@ -1356,7 +1356,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Presidente, Grey Vetiver, Tag Him Man
+**Sugestão mais próxima / similares:** Moonlight in Chiangmai, 4 Dillo Alla Luna, Lampblack
 *Fontes: fragrantica*
 
 ## OCEAN BREEZE
@@ -1371,7 +1371,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação muito fraca · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura quente e viciante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Scandal, Hawa, Pearls Attar
+**Sugestão mais próxima / similares:** Scandal, Hawa, Madeira Cake
 *Fontes: fragrantica*
 
 ## Oud Glorious
@@ -1383,8 +1383,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Azzure Oud, Oud Madness, Shaheen Oud
-**Perfil oposto:** Eau Debonaire, Venti Sublime
+**Sugestão mais próxima / similares:** Oud Maracujá, Azzure Oud, Oud Madness
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## PARFUM DE INTENSE POUR HOMME
@@ -1399,8 +1399,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 265 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2642/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Spectre Wraith, PHANTOM MY HERO IN NEW YORK, Craft Aura
-**Perfil oposto:** His Highness Victory, Arabia Heroes
+**Sugestão mais próxima / similares:** Black Phantom, Spectre Wraith, PHANTOM MY HERO IN NEW YORK
+**Perfil oposto:** Qaed Al Fursan, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## PHANTOM MY HERO IN NEW YORK
@@ -1412,7 +1412,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** PHANTOM MY HERO, Nabatieh, Craft Aura
+**Sugestão mais próxima / similares:** PHANTOM MY HERO, Black Phantom, Nabatieh
 *Fontes: fragrantica*
 
 ## Passion of New York
@@ -1424,8 +1424,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 1.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Passion Of New York, Ignite Fusion, Mon Amour
-**Perfil oposto:** Amazonas Solstice, Tonquin Giza
+**Sugestão mais próxima / similares:** Nolita, Passion Of New York, With Love
+**Perfil oposto:** Angham, Khamrah Qahwa
 *Fontes: fragrantica*
 
 ## Patchouli Majestic
@@ -1437,8 +1437,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Amberley Ombre Blue, 2025 The Alchemy Lab, Emperor Supreme
-**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
+**Sugestão mais próxima / similares:** Patchouli Magnetik, Amberley Ombre Blue, Hibiscus Mahajád
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Patchouli of New York
@@ -1450,7 +1450,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Patchouli Of New York, Oud Romancea, Bavaria The Gemstone Aryv
+**Sugestão mais próxima / similares:** New York Patchouli, Patchouli Of New York, Josephine
 *Fontes: fragrantica*
 
 ## Phantom My Hero In Las Vegas
@@ -1462,8 +1462,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Invictus Victory Elixir, Tag Him Uomo Rosso, His Highness Victory Elixir
-**Perfil oposto:** Infinite Pour Homme, Al Barari Shore
+**Sugestão mais próxima / similares:** Invictus Elixir, Invictus Victory Elixir, Tag Him Uomo Rosso
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Phantom My Hero In Miami
@@ -1475,7 +1475,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6364/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Black Star Him, Fraiche Intense, Monte Leone Legende Gold
+**Sugestão mais próxima / similares:** Fierce, Moonlight in Heaven, Asad Zanzibar Limited Edition
 *Fontes: fragrantica*
 
 ## Places of New York
@@ -1486,7 +1486,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** cítrico (100), aromático (90), doce (84), herbal (60), especiado quente (52), caramelo (50), balsâmico (40), baunilha (38)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Odyssey Mandarin Sky, Places Of New York, Odyssey Mandarin Sky Body Mist
+**Sugestão mais próxima / similares:** Odyssey Mandarin Sky, Places Of New York, Odyssey Mandarin Sky Elixir
 *Fontes: fragrantica*
 
 ## Presidente
@@ -1498,7 +1498,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 89 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9551/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Eternal Club, Sauville pour Homme, Mr. Burberry
+**Sugestão mais próxima / similares:** Jaguar Classic Black, Nautilus Black Marlin, Stetson
 *Fontes: fragrantica*
 
 ## Presidente Sports
@@ -1510,7 +1510,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Ocean Leather, Brooklyn, Ocean Enigma
+**Sugestão mais próxima / similares:** Champion, Adidas Urban Spice, Águas Naturais Concentração
 *Fontes: fragrantica*
 
 ## Privé Homme Sport
@@ -1522,7 +1522,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 5 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Allure Homme Sport, Tool Box Silver, Viola 3
+**Sugestão mais próxima / similares:** Allure Homme Sport, COCONUT BERGAMOT, Fiorucci Touch
 *Fontes: fragrantica*
 
 ## Qubism
@@ -1534,8 +1534,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 52 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5385/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Poison, Niswah, Verrano De Maxima
-**Perfil oposto:** Rawnaq, Luzane
+**Sugestão mais próxima / similares:** Unforgettable, Badgley Mischka Couture, Black XS for Her
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Ranger
@@ -1547,7 +1547,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.7/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Midnight Oud, Azzaro Pour Homme, Trussardi Uomo
+**Sugestão mais próxima / similares:** Quorum, Moods by Krizia Uomo, Midnight Oud
 *Fontes: fragrantica*
 
 ## Ranger Army Edition
@@ -1559,7 +1559,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Turathi Blue, Hawa Oil, Dar Al Hae
+**Sugestão mais próxima / similares:** Night Of Stars, 1966, Dar Al Hae
 *Fontes: fragrantica*
 
 ## Roamer of New York
@@ -1571,7 +1571,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Roamer of New York, Erba Pura, Niswah
+**Sugestão mais próxima / similares:** NoMad, Roamer of New York, Erba Pura
 *Fontes: fragrantica*
 
 ## Royal
@@ -1583,8 +1583,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Libre Le Parfum, Ser Al Ameera, Hundred Silent Ways
-**Perfil oposto:** Lelas Chilly Chill, Turath Malaki
+**Sugestão mais próxima / similares:** Libre Le Parfum, Egeo On Me, Ser Al Ameera
+**Perfil oposto:** Tres Nuit Lyric, Daring Blue For Life
 *Fontes: fragrantica*
 
 ## SAVE ELIXIR
@@ -1614,7 +1614,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 579 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0656/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Santal 33, Pegasus, Big Ben London Blanc
+**Sugestão mais próxima / similares:** Santal 33, Bravo Monsieur, Amber Noir
 *Fontes: fragrantica*
 
 ## Saga
@@ -1626,7 +1626,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 37 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.4595/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Boss Orange, Prada Candy, Charm Of New York
+**Sugestão mais próxima / similares:** Boss Orange, Prada Candy, Beauty
 *Fontes: fragrantica*
 
 ## Saga Pink
@@ -1638,7 +1638,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 92 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8152/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** YUM YUM, FASIO POUR FEMME, Dare pour Femme
+**Sugestão mais próxima / similares:** Marshmallow, Rose Extase, Today Tomorrow Always Radiance
 **Perfil oposto:** Femme Sport, Rimin Modern
 *Fontes: fragrantica*
 
@@ -1651,7 +1651,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 20 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.45/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Erba Pura, Royal, X for Women
+**Sugestão mais próxima / similares:** Accento, Spirit Night Fever, Olé
 *Fontes: fragrantica*
 
 ## Shines of New York
@@ -1662,8 +1662,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** rosa (100), oud (100), almiscarado (100), atalcado (50), floral (30), especiado fresco (20), animalico (15), doce (10)
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Shines of New York, Al Hajjar Al'Aswad, Dhanal Oudh Ruwah
-**Perfil oposto:** Lelas Chilly Chill, Eternal Meadows
+**Sugestão mais próxima / similares:** Bond No. 9 Perfume, Shines of New York, Oud Al Musk
+**Perfil oposto:** Your Touch, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Sovereign Candy Flora
@@ -1675,7 +1675,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Sweet Candy, Arabia Haya Crush, Cotton Candy
+**Sugestão mais próxima / similares:** Sweet Candy, Envie Morning Cherry, JUST FOR YOU NEVER SAY NEVER
 *Fontes: fragrantica*
 
 ## Sovereign Lady of Wisdom
@@ -1687,8 +1687,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Viva La Juicy Gold Couture, Scandal Le Parfum, Mmmm...
-**Perfil oposto:** Riqqa Pour Femme, Club De Nuit Woman Perfume Oil
+**Sugestão mais próxima / similares:** La Belle Flower Edition, Viva La Juicy Gold Couture, Toi Mon Ange
+**Perfil oposto:** Magnifique, Oud Crush
 *Fontes: fragrantica*
 
 ## Stallion 53 Gift Set 4 in 1
@@ -1706,7 +1706,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Streets Of New York, Luxe Street, Paris Oud
+**Sugestão mais próxima / similares:** Lafayette Street, Streets Of New York, Shadow of Love
 *Fontes: fragrantica*
 
 ## Swano Forever
@@ -1717,7 +1717,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** frutado (100), doce (69), âmbar (55), atalcado (49), especiado quente (47), violeta (44), rosa (42), verde (40)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Good Girl, Potion for Women, In Perfect Harmony
+**Sugestão mais próxima / similares:** Good Girl, Dolce&Gabbana The Only One 2, Potion for Women
 *Fontes: fragrantica*
 
 ## Sweet Candy
@@ -1728,7 +1728,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** doce (100), atalcado (80), amadeirado (67), almiscarado (50), frutado (50), floral branco (33), baunilha (33), cítrico (33)
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Arabia Haya Crush, Sovereign Candy Flora, Cotton Candy
+**Sugestão mais próxima / similares:** Cherry in the Air, Yara Candy, Arabia Haya Crush
 *Fontes: fragrantica*
 
 ## The Black 92
@@ -1740,7 +1740,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 91 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.967/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Thé Noir 29, Tabarome Millésime, Aqua Allegoria Forte Nerolia Vetiver
+**Sugestão mais próxima / similares:** Thé Noir 29, Sandalo, Citrus Tea
 *Fontes: fragrantica*
 
 ## Tool Box
@@ -1752,7 +1752,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5263/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Sauvage, Mirage Man, Odyssey Tyrant Body Mist
+**Sugestão mais próxima / similares:** Sauvage, Mirage Man, Alpha Leggera
 *Fontes: fragrantica*
 
 ## Tool Box Silver
@@ -1764,7 +1764,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Angel, Ramz Al Emarat Khususi, Acqua di Nabeel Absolute
+**Sugestão mais próxima / similares:** Angel, His OG Aspiration, Intoxication
 *Fontes: fragrantica*
 
 ## Tool Box Violet Dreams
@@ -1776,8 +1776,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Safari Elixir, Qubism, Arabian Nights Black
-**Perfil oposto:** Cotton Candy Musk, Dirham
+**Sugestão mais próxima / similares:** Prada Amber Pour Homme (Prada Man), Mirages Some Velvet Morning, Jardin d'Erevan
+**Perfil oposto:** Tres Altin, Dublin Leather
 *Fontes: fragrantica*
 
 ## Traveler
@@ -1789,7 +1789,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.7857/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Patchouli, Al Hajes, Vetiver
+**Sugestão mais próxima / similares:** Parched Oud By Sam Wari, Amore Mio, Gabon
 *Fontes: fragrantica*
 
 ## Twist
@@ -1801,7 +1801,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Bright Crystal, Roses Greedy, Urban Woman
+**Sugestão mais próxima / similares:** Envy Me, Gucci Rush 2, SuperGirl
 *Fontes: fragrantica*
 
 ## Unplugged Pour Homme
@@ -1813,7 +1813,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Aventus, Angel, Classic Moment For Men
+**Sugestão mais próxima / similares:** Aventus, Baccarat Rouge 540 Extrait de Parfum, Valentino Uomo Born In Roma Coral Fantasy
 *Fontes: fragrantica*
 
 ## Urban Man
@@ -1825,8 +1825,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Club de Nuit Intense Man, Epic Adventure, Noora Onyx
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Club de Nuit Intense Man, Epic Adventure, 10 Not for Long
+**Perfil oposto:** Asad, Qaed Al Fursan
 *Fontes: fragrantica*
 
 ## Urban Woman
@@ -1838,8 +1838,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 34 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7647/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Euphoria, CHIFON POUR FEMME, Twinkle
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Sugestão mais próxima / similares:** Euphoria, La Collection In Love Again, CHIFON POUR FEMME
+**Perfil oposto:** Antique Aged Aoud, Abeer Al Sharq
 *Fontes: fragrantica*
 
 ## Vanilla Muse
@@ -1851,7 +1851,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Kismet Angel, Emir Fire Your Desire, Arabia Hubbi
+**Sugestão mais próxima / similares:** Angels' Share, Khamrah, Kismet Angel
 *Fontes: fragrantica*
 
 ## Verrano De Maxima
@@ -1863,8 +1863,8 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Boss Bottled, Tonka Gold, Royal Blend
-**Perfil oposto:** Solo Pour Homme Blue, Surf
+**Sugestão mais próxima / similares:** Masha, Nova Noir, A DUA Christmas: 2024
+**Perfil oposto:** Odyssey Aqua, Le Gemme Gyan
 *Fontes: fragrantica*
 
 ## Village of New York
@@ -1876,7 +1876,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Village Of New York, Opus Grande, Eternity Moment
+**Sugestão mais próxima / similares:** Greenwich Village, Village Of New York, Game of Spades Win
 *Fontes: fragrantica*
 
 ## Voyager
@@ -1888,7 +1888,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Chrome Sport, Acqua di Giò Absolu, Fraiche Intense
+**Sugestão mais próxima / similares:** Valentino Uomo Acqua, Chrome Sport, Quasar Fire
 *Fontes: fragrantica*
 
 ## Whispers of New York
@@ -1900,7 +1900,7 @@ Emper é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Whispers of New York, Aquarius, Aquilo
+**Sugestão mais próxima / similares:** Wall Street, Whispers of New York, Astronomo
 *Fontes: fragrantica*
 
 ## Yellow Diamond

@@ -19,8 +19,8 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Cloud, Baccarat Rouge 540, Aurum Winter
-**Perfil oposto:** Yashita, Club De Nuit Woman Perfume Oil
+**Sugestão mais próxima / similares:** Cloud Pink, Cloud, Baccarat Rouge 540
+**Perfil oposto:** L'Interdit Intense, Magnifique
 *Fontes: fragrantica*
 
 ## Berry Buzz
@@ -32,7 +32,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4545/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Odyssey Marshmallow, Choco Craze, Red Velvet
+**Sugestão mais próxima / similares:** Risala Forever, Choco Craze, Toy 2 Bubble Gum
 *Fontes: fragrantica*
 
 ## Bint Al Amal
@@ -44,8 +44,8 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 28 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** DAI'M, AMNIA, Cotton Malaki
-**Perfil oposto:** Asaateer, Artistic Perfumery GIS-02
+**Sugestão mais próxima / similares:** DAI'M, Good Girl Midnight, AMNIA
+**Perfil oposto:** Magnifique, Tres Jour Pour Femme
 *Fontes: fragrantica*
 
 ## Caramel Rush
@@ -57,8 +57,8 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Molten Caramel, Bianco Latte, Spanish Vanilla Concentrated Perfume Oil
-**Perfil oposto:** Nicocello, Turath Malaki
+**Sugestão mais próxima / similares:** Molten Caramel, Bianco Latte, Eclaire
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Choco Craze
@@ -70,7 +70,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Choco Truffle, Luna Bella Amara, Ifrah
+**Sugestão mais próxima / similares:** Chocolate Ganache, Choco Overdose, Choco Truffle
 *Fontes: fragrantica*
 
 ## Chocolic
@@ -82,7 +82,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** ODYSSEY BLACK FOREST, Brownie Bite, A*Men
+**Sugestão mais próxima / similares:** Sensual Dance, ODYSSEY BLACK FOREST, African Queen
 *Fontes: fragrantica*
 
 ## Dahab
@@ -94,8 +94,8 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2667/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Love Delight, L'Éternité, Romance
-**Perfil oposto:** CLEOPATRA, Artistic Perfumery GJ-02
+**Sugestão mais próxima / similares:** Love Delight, Rosa Nobile Hair Mist, Plauener Spitze
+**Perfil oposto:** Sugar Me Dulce de Leche, CLEOPATRA
 *Fontes: fragrantica*
 
 ## Fruiteek
@@ -105,8 +105,8 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Notas de fundo:** Almíscar, Baunilha, Ambroxan
 **Acordes:** floral branco (100), verde (72), ozónico (48), fresco (38), rosa (26), floral (26), aquático (18), almiscarado (10)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Spring Flower, District of Nolo, Ciel Pour Femme
-**Perfil oposto:** Khashab Al Oud, Bahiya Ruby
+**Sugestão mais próxima / similares:** Tatami, H2Eau Water Lotus, White Page Floral Lace
+**Perfil oposto:** Ana Abiyedh, Asad Elixir
 *Fontes: fragrantica*
 
 ## Ghazal Gold
@@ -118,7 +118,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Hawas Reina, Valentino Donna Born in Roma Intense, La Favorite
+**Sugestão mais próxima / similares:** Hawas Reina, Valentino Donna Born in Roma Intense, Miami Nectar
 *Fontes: fragrantica*
 
 ## Ghazal Silver
@@ -130,7 +130,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Hawa, Aqua Marine, Al Sheik Rich Special Edition
+**Sugestão mais próxima / similares:** Amunae, Sahra, Matcha Latte
 *Fontes: fragrantica*
 
 ## Hasaa
@@ -142,7 +142,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 45 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4889/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Opera Rouge, Opio Noir Red Dose, Modest Pour Femme Deux
+**Sugestão mais próxima / similares:** Black Opium Over Red, Opera Rouge, Opio Noir Red Dose
 *Fontes: fragrantica*
 
 ## Hatim
@@ -154,7 +154,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, Emporio Armani Stronger With You Absolutely, Asrar
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, Emporio Armani Stronger With You Absolutely, Oudh Madera
 *Fontes: fragrantica*
 
 ## Haya
@@ -166,7 +166,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 19 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0526/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Lilia, Aqua Allegoria Florabloom, Jaziyah
+**Sugestão mais próxima / similares:** Vanille Leather, Mallow, I Love Illusion
 *Fontes: fragrantica*
 
 ## Hibaaya
@@ -178,8 +178,8 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7692/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Emir Frenetic Delicieuse, Hypnotic Gold, Bodacious
-**Perfil oposto:** Absolute Chill, Venti Sublime
+**Sugestão mais próxima / similares:** Emir Frenetic Delicieuse, Shah's Oud, Hypnotic Gold
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Hirfah
@@ -191,7 +191,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 54 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Goddess, Athena, Club De Nuit Lionheart Woman
+**Sugestão mais próxima / similares:** Goddess, Angham, Athena
 *Fontes: fragrantica*
 
 ## Hiyam
@@ -204,7 +204,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Avaliação da comunidade:** 4.15/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Valentino Donna Born in Roma Intense, Mia Dolcezza, Hili
-**Perfil oposto:** Gharam, Ragheeb
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Ifrah
@@ -216,8 +216,8 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 48 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2708/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Elysia Sweet Banana, Fanoos, La Fede Soir de Exclusif Curtis
-**Perfil oposto:** Patchouli, Lelas Chilly Chill
+**Sugestão mais próxima / similares:** Maui in a Bottle Sweet Banana | 37 Eau de Parfum, Elysia Sweet Banana, Fanoos
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Layla
@@ -229,8 +229,8 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0588/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Rouge Orchard, Burberry Her, Ria
-**Perfil oposto:** Lelas Chilly Chill, Cotton Candy Musk
+**Sugestão mais próxima / similares:** Rouge Trafalgar, Rouge Orchard, Burberry Her
+**Perfil oposto:** Art Du’ Parfum Abstracto, Dublin Leather
 *Fontes: fragrantica*
 
 ## Maghri
@@ -242,7 +242,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8889/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Burberry Her, Now Women, Odyssey Pink Pop
+**Sugestão mais próxima / similares:** Burberry Her Elixir de Parfum, Burberry Her, Now Women
 *Fontes: fragrantica*
 
 ## Melted Desire
@@ -254,7 +254,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 31 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0645/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Sunshine Woman, Chapter 3, De Lora
+**Sugestão mais próxima / similares:** Osmanthus Nectar, Sunshine Woman, Elan
 *Fontes: fragrantica*
 
 ## Melted Glaze
@@ -266,7 +266,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2632/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** UHUD, Limitless Shopping Via della Spiga, 212 VIP
+**Sugestão mais próxima / similares:** UHUD, Amalia, Princeless Princess' Gourmand Escape
 *Fontes: fragrantica*
 
 ## Melted Spell
@@ -278,8 +278,8 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 28 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8214/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Palatine, Delilah Viola, CLUB DE NUIT MALEKA
-**Perfil oposto:** Hyrax, Almas
+**Sugestão mais próxima / similares:** Palatine, Delilah Viola, Charlote
+**Perfil oposto:** Angham, Asad Elixir
 *Fontes: fragrantica*
 
 ## Melted Sugar
@@ -291,7 +291,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3913/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** L'Interdit Rouge, Intense Addiction, Farah
+**Sugestão mais próxima / similares:** L'Interdit Eau de Parfum Rouge Ultime, L'Interdit Rouge, Fakhar Rose
 *Fontes: fragrantica*
 
 ## Mudiyah
@@ -303,7 +303,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** God Is A Woman, Pear Inc., Massad Royale
+**Sugestão mais próxima / similares:** God Is A Woman, Radiant Nectar, Sweet
 *Fontes: fragrantica*
 
 ## Muhit
@@ -327,8 +327,8 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 21 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8095/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Blessed Baraka, Zukhruf Cherry, Vogue Party
-**Perfil oposto:** Eau Debonaire, Venti Sublime
+**Sugestão mais próxima / similares:** Cherry Smoke, Blessed Baraka, Forbidden Fruit
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Passion Nova
@@ -340,7 +340,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 10 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Gelato Mango Tango, Lamar, MIAMI BLUE
+**Sugestão mais próxima / similares:** Ajayeb Dubai Portrait, Gelato Mango Tango, Soleil de Jeddah - Mango Kiss
 *Fontes: fragrantica*
 
 ## Rania
@@ -352,7 +352,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 40 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.55/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Acqua e Zucchero, Shahla, Prohibit Intense
+**Sugestão mais próxima / similares:** Valentino Donna Born In Roma Pink PP, Dkhoon Rose, Cool Elixir Floral Vanilla
 *Fontes: fragrantica*
 
 ## Rawaha
@@ -364,7 +364,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Island Dreams, Shiyaaka Snow, Ciao Citrus
+**Sugestão mais próxima / similares:** Island Dreams, Shiyaaka Snow, Reflection
 *Fontes: fragrantica*
 
 ## Red Sugar
@@ -376,7 +376,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1905/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** KHAIR CONFECTION, Elysia Vanilla Sugar, Intense Peach
+**Sugestão mais próxima / similares:** KHAIR CONFECTION, Elysia Vanilla Sugar, Vanilla Candy Rock Sugar | 42
 *Fontes: fragrantica*
 
 ## Saher Roses
@@ -388,7 +388,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Delina, Burberry Her, Delilah
+**Sugestão mais próxima / similares:** Fleur Majesty Rose Royale | 31, Delina, Burberry Her
 *Fontes: fragrantica*
 
 ## Sahra
@@ -412,7 +412,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3125/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Flora Gorgeous Gardenia, La Bomba, Blooming Flower Gardenia
+**Sugestão mais próxima / similares:** Flora Gorgeous Gardenia, La Bomba, Flora Gorgeous Gardenia Limited Edition 2018
 *Fontes: fragrantica*
 
 ## Saqar Platinum
@@ -424,7 +424,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 20 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.35/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Silver Mountain Water, Club de Nuit Sillage, Turathi Blue
+**Sugestão mais próxima / similares:** Silver Mountain Water, Club de Nuit Sillage, Mefisto
 *Fontes: fragrantica*
 
 ## Shahoor Elixir
@@ -436,7 +436,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 278 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3561/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Devotion, Delicious Bouquet, Desirable Addiction
+**Sugestão mais próxima / similares:** Devotion, Victoria, Delicious Bouquet
 *Fontes: fragrantica*
 
 ## Shahoor Intense
@@ -449,7 +449,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Avaliação da comunidade:** 4.2095/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Amore Caffè, Tiramisu Coco, Caffe Latte
-**Perfil oposto:** Cotton Candy Musk, Daring Blue For Life
+**Perfil oposto:** Craze Bleu, Tres Nuit Lyric
 *Fontes: fragrantica*
 
 ## Strawbea
@@ -461,7 +461,7 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Jewel Of Kariba, Aurum, Musk Candy
+**Sugestão mais próxima / similares:** Cry Baby, Berry On Top, Strawberry Tres Leches
 *Fontes: fragrantica*
 
 ## Titan Black
@@ -485,8 +485,8 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Hero Parfum, Wild Obsession, Empire Regent
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Hero Parfum, Cuir Oud Padishah, Wild Obsession
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Vanilluxe
@@ -498,6 +498,6 @@ Al Absar é marca árabe emergente. Hasaa (Black Opium Over Red), Shahoor Elixir
 **Desempenho (comunidade, 37 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.1081/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Vanilla Noirè, Chifon Rosé Couture, SHOUQ
-**Perfil oposto:** Nicocello, Patchouli
+**Sugestão mais próxima / similares:** Vanilla Cake, Soft Cuddle, Love's True Bluish Light
+**Perfil oposto:** Derby Club House Blanche, Afro Leather
 *Fontes: fragrantica*

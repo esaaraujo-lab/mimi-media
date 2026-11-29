@@ -35,8 +35,8 @@ Manasik é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Erba Pura
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Sugestão mais próxima / similares:** Erba Pura, Amber Oud Gold Edition, Erba Gold
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Oud Amber Noir
@@ -46,7 +46,7 @@ Manasik é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0667/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oajan, Erba Pura, Mudiyah
+**Sugestão mais próxima / similares:** Khamrah, Club 6 Exclusive, Oajan
 *Fontes: fragrantica*
 
 ## Oud Amber Pink
@@ -61,8 +61,8 @@ Manasik é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 18 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6111/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Club de Nuit Untold, Desert Angel
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Baccarat Rouge 540 Extrait de Parfum, Baccarat Rouge 540, Amber Rouge
+**Perfil oposto:** Miss Armaf Chic, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Safeer Manasik

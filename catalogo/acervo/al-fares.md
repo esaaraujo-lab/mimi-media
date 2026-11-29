@@ -29,7 +29,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Âmbar, Almíscar
 **Acordes:** floral branco (100), doce (100), floral (67), rosa (52), frutado (52), almiscarado (50), âmbar (50), atalcado (48)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Tender Musk, Le Chameau Swano, Odyssey Pink Pop
+**Sugestão mais próxima / similares:** Quartz, Odyssey Pink Pop, Floretta Hiba
 **Perfil oposto:** Mera Gold, Avenue Blanc
 *Fontes: fragrantica*
 
@@ -40,8 +40,8 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Sândalo, Madeira de Cedro, Almíscar, Oud
 **Acordes:** especiado fresco (100), amadeirado (91), especiado quente (73), atalcado (59), floral branco (45), rosa (45), oud (45), almiscarado (45)
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Relentless, Aoud Musk, Attar Sharqia
-**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
+**Sugestão mais próxima / similares:** Estera, Topkapi Palace, Egyptian Seduction
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## Amethyst
@@ -53,7 +53,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, The Most Wanted Eau de Parfum Intense, Your Touch Intense
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, The Most Wanted Eau de Parfum Intense, Vanilla Spice
 *Fontes: fragrantica*
 
 ## Arabian Knight
@@ -63,7 +63,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Baunilha, Âmbar, Almíscar
 **Acordes:** especiado fresco (100), atalcado (87), amadeirado (83), baunilha (83), almiscarado (83), floral (83), cítrico (83), âmbar (83)
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Poudre, Classic, Walhan Alaik Arabs
+**Sugestão mais próxima / similares:** Brazilian Begonia, Poudre, Cupid MV
 *Fontes: fragrantica*
 
 ## Areej Al Musk
@@ -73,8 +73,8 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Almíscar
 **Acordes:** almiscarado (100), floral (100), atalcado (50), animalico (15), doce (10)
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Pure Musk, Lovely, Distance
-**Perfil oposto:** Nicocello, Patchouli
+**Sugestão mais próxima / similares:** Cheese Cake, Musk Essential, Pure Musk
+**Perfil oposto:** Art Du’ Parfum Abstracto, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## BINT AL AKABER
@@ -86,7 +86,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.8/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Delina, Galatea, Godolphin
+**Sugestão mais próxima / similares:** Delina, Nightly Kiss, Kuznetsky Most Le Soir
 *Fontes: fragrantica*
 
 ## BLUE HEAVEN
@@ -98,7 +98,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Jacques Yves Imaginari, INTIMATION, Club de Nuit Man
+**Sugestão mais próxima / similares:** Elysian Fraiche, Valor L1, Trush
 *Fontes: fragrantica*
 
 ## Dalal
@@ -110,8 +110,8 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Black Orchid, Passion Woman, Carlisle
-**Perfil oposto:** Anhaar Valley, Amber Sogara
+**Sugestão mais próxima / similares:** Black Orchid, Sporty Fragrance Black Out, Woody Rum
+**Perfil oposto:** Miss Armaf Chic, Delilah
 *Fontes: fragrantica*
 
 ## Faris
@@ -124,7 +124,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Patchouli, Madeira de Cedro, Ládano, Vetiver, Âmbar, Almíscar
 **Acordes:** amadeirado (100), especiado fresco (85), especiado quente (77), âmbar (77), aromático (65), rosa (58), almiscarado (54), terroso (42)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Royal Amber Oud pour Homme, Club De Nuit Urban Man Elixir, Oud Al Saqr
+**Sugestão mais próxima / similares:** Modena Intense, Gulf Of Emirates, Key of Life
 *Fontes: fragrantica*
 
 ## GHAZALI
@@ -145,7 +145,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Hawas for Him, Hawas Ice, Hawas Atlantis
+**Sugestão mais próxima / similares:** Hawas for Him, Invictus Aqua, Hawas Ice
 *Fontes: fragrantica*
 
 ## Hamsah Al Lail
@@ -155,7 +155,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Notas Doces, Âmbar
 **Acordes:** floral branco (100), doce (100), cítrico (100), âmbar (100), fresco (30), aromático (30), animalico (25), floral (20)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Tuberóza, Tag Her Donna Colorata, Neroli Sauvage
+**Sugestão mais próxima / similares:** Wakely, Rupture Black, Maui Waves
 *Fontes: fragrantica*
 
 ## Heritage Al Emarat
@@ -165,7 +165,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Sândalo, Baunilha, Praliné
 **Acordes:** amadeirado (100), especiado quente (67), doce (67), baunilha (63), canela (37), atalcado (30), âmbar (26), aromático (22)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Emir Fire Your Desire, Arabia Hubbi, Vanilla Muse
+**Sugestão mais próxima / similares:** Angels' Share, Bara, Whiskey Dream
 *Fontes: fragrantica*
 
 ## INTISAR AL HUB
@@ -195,7 +195,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Asalat Al Musk, Philos Pura, Rabab Blue
+**Sugestão mais próxima / similares:** Asalat Al Musk, Khalis Musk (Pure Musk), Ana Abiyedh
 *Fontes: fragrantica*
 
 ## MUSK EFFECT LIMITED EDITION
@@ -210,8 +210,8 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Silver Mountain Water, Brown Orchid Blanc Edition, Lelas Passionate
-**Perfil oposto:** Oud Madness, Veteran Oud
+**Sugestão mais próxima / similares:** Silver Mountain Water, Scottish Mountain Water, Shumookh
+**Perfil oposto:** Angham, Fakhar Black
 *Fontes: fragrantica*
 
 ## Nahr Al Oud
@@ -223,7 +223,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 2.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Angel, Niswah, Passion Of New York
+**Sugestão mais próxima / similares:** Angel, Star, Angel Iced Star Collector
 *Fontes: fragrantica*
 
 ## Oud Al Shahamah
@@ -233,8 +233,8 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Madeira de Caxemira, Sândalo, Baunilha, Almíscar
 **Acordes:** especiado quente (100), atalcado (98), amadeirado (95), almiscarado (73), floral branco (49), violeta (49), baunilha (49), rosa (49)
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Red Secret, Bellodgia, Hayaz Oud
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Arabian Dust, Bellodgia Extrait, Gold
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## Oud Dinar
@@ -246,8 +246,8 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Samar, The True Bold, Almas
-**Perfil oposto:** Absolute Chill, Daring Blue For Life
+**Sugestão mais próxima / similares:** Oud Mood, Queen, Bab Sharif
+**Perfil oposto:** Club de Nuit Milestone, Craze Bleu
 *Fontes: fragrantica*
 
 ## Oud Khususi
@@ -258,7 +258,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** oud (100), cítrico (100), especiado quente (77), floral (72), frutado (67), doce (63), amadeirado (57), especiado fresco (50)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Nomad, Nahr Al Oud, Night Attitude
+**Sugestão mais próxima / similares:** Nomad, Miss Congeniality Dungeon, Rafi
 *Fontes: fragrantica*
 
 ## Oud Wood
@@ -268,7 +268,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Canela, Âmbar, Almíscar
 **Acordes:** âmbar (100), especiado quente (55), oud (50), almiscarado (50), couro (50), frutado (50), cítrico (50), canela (50)
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Soleil D'Ombre, Al Fakher, Espada Prime
+**Sugestão mais próxima / similares:** Soleil D'Ombre, Noir Cashmere, Fakhar Maroc
 *Fontes: fragrantica*
 
 ## Oud Zayed
@@ -280,8 +280,8 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 2 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Alien Man, Amir Two, Pur Classique
-**Perfil oposto:** Infinite Pour Homme, Skin Couture Sport
+**Sugestão mais próxima / similares:** Touch of Oud, Rose Oudh, Ruby N Vanilla Oud
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Oud de Lux
@@ -292,7 +292,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** especiado quente (100), amadeirado (96), frutado (67), especiado fresco (55), canela (55), âmbar (55), atalcado (45), fresco (38)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Wild and Tobacco, Signatures No II, Voyager Black
+**Sugestão mais próxima / similares:** Al Sayyad for Men, Precocious, Voyager Black
 *Fontes: fragrantica*
 
 ## Precious Moments
@@ -304,7 +304,7 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Imperial, Oriental Oud, KHAIR
+**Sugestão mais próxima / similares:** Imperial Valley, Layl, Oud Sapphire
 *Fontes: fragrantica*
 
 ## QALBI BLUE
@@ -322,8 +322,8 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud for Greatness, Khumar, Wameed
-**Perfil oposto:** Hawas Dreams, Ramz
+**Sugestão mais próxima / similares:** Oud for Greatness, Dahab, Tobacco Honey
+**Perfil oposto:** Club de Nuit Milestone, Chants Tenderina
 *Fontes: fragrantica*
 
 ## ROOHI AL SWAD
@@ -346,8 +346,8 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** rosa (100), oud (100), âmbar (100), especiado quente (85), metálico (50), almiscarado (40), couro (40), amadeirado (30)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Jean Lowe Ombre, Jean Lowe Noir, Amber Saffron
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Alioth, Jean Lowe Ombre, Jean Lowe Noir
+**Perfil oposto:** Club de Nuit Precieux IV, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## SER AL AMEERA
@@ -362,8 +362,8 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Le Beau Narcisse, Bold Woman, Mocha Wood
-**Perfil oposto:** Absolute Chill, Fresh
+**Sugestão mais próxima / similares:** Le Beau Narcisse, Mystic Amber, Sabrina Sato Intense
+**Perfil oposto:** Optus VII, Oud Is Great
 *Fontes: fragrantica*
 
 ## Wissam Al Oud
@@ -373,6 +373,6 @@ Al Fares é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Madeira de Âmbar, Benjoim, Açafrão
 **Acordes:** âmbar (100), especiado quente (65), rosa (40), amadeirado (33), oud (33), frutado (33), doce (23), especiado fresco (23)
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Crysta Oud, Virtue, Al Bashiq Sama
-**Perfil oposto:** Wood Sage & Sea Salt, Khetaam
+**Sugestão mais próxima / similares:** Al Bashiq Sama, Flower of life Nomad, BINA 363
+**Perfil oposto:** Niche Royal Vert, Enigma
 *Fontes: fragrantica*

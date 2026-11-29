@@ -19,7 +19,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 5 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Calèche, Liyali Al Hilmiya, Obsession
+**Sugestão mais próxima / similares:** Bal à Versailles Eau de Cologne, Sublime Eau Parfumée pour le Corps, Obsession
 *Fontes: fragrantica*
 
 ## Abeer al Majlis
@@ -31,7 +31,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.7143/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Connoisseur Man, Orchestra Tempo Tune, Pinnace Oryn
+**Sugestão mais próxima / similares:** Lovely, JUST FOR YOU ENJOY THE MOMENT, Amethyste
 *Fontes: fragrantica*
 
 ## Agadir
@@ -43,8 +43,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud Laki, Venetian Amber Edition, Khateer Eau De Parfum
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Oud Laki, 8 Element, Amuro 510
+**Perfil oposto:** Asad, Elixir
 *Fontes: fragrantica*
 
 ## Al Amaken
@@ -56,7 +56,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 98 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.051/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Flowerbomb, La Vie Est Belle, Twinkle
+**Sugestão mais próxima / similares:** Flowerbomb, Sensual Amber, La Vie Est Belle
 *Fontes: fragrantica*
 
 ## Al Ayam
@@ -92,7 +92,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 78 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6923/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Black Aoud, Bushra, Carmina
+**Sugestão mais próxima / similares:** Black Aoud, Bushra, Harrods Amber
 *Fontes: fragrantica*
 
 ## Alchemy
@@ -104,8 +104,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Mosaic Topaz Malaky, J'adore Infinissime, Blue Lady
-**Perfil oposto:** Artistic Perfumery GJ-02, Adventurous
+**Sugestão mais próxima / similares:** Sung, Silent St., Amarige
+**Perfil oposto:** Touch Oud, Artistic Perfumery GJ-02
 *Fontes: fragrantica*
 
 ## Alia
@@ -117,7 +117,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 23 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Shades Wood, Kashkha, Santal Wood
+**Sugestão mais próxima / similares:** Arthes Essential Rose Damascus, Shades Wood, Pour Lui 2
 *Fontes: fragrantica*
 
 ## Alia Edition 2018
@@ -129,7 +129,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Al Basel, Sierra, Al Wisam Evening
+**Sugestão mais próxima / similares:** Al Basel, Eau de Lacoste L.12.12 Eau Fraîche, Bueno
 *Fontes: fragrantica*
 
 ## Amaali
@@ -141,8 +141,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 397 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0554/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Delina, Nader, Amal
-**Perfil oposto:** Libre, Miss Dior
+**Sugestão mais próxima / similares:** Delina, First Kiss Exclusive, Parisienne
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Amaani
@@ -154,7 +154,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 32 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8125/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Hayaam, Hayaa, The Library Collection Opus VII
+**Sugestão mais próxima / similares:** Hayaam, Khulasat Al Oudh, Hayaa
 *Fontes: fragrantica*
 
 ## Amal
@@ -166,8 +166,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 39 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7692/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Bakhour, Rania, Anaïs Anaïs
-**Perfil oposto:** Star Magnolia, Adventurous
+**Sugestão mais próxima / similares:** Velvet Flowers, Bakhour, Rania
+**Perfil oposto:** Honour Woman, Star Magnolia
 *Fontes: fragrantica*
 
 ## Amber 01
@@ -179,8 +179,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 42 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5952/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Hawa, Qasamat Mohraf Oud Moattar, Hawa Oil
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Portrait of a Lady, Oriental Intense, Ambre Nuit
+**Perfil oposto:** Miss Armaf Chic, Pure White Cologne
 *Fontes: fragrantica*
 
 ## Amber 07
@@ -192,8 +192,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 88 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2955/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Grand Soir, Youth Dew, I
-**Perfil oposto:** Absolute Chill, Basil & Neroli
+**Sugestão mais próxima / similares:** Velvet Amber Sun, Amber Intrigue, Grand Soir
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Amber and Apricot
@@ -205,7 +205,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 71 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2113/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Erba Pura, La Yuqawam Jasmine Wisp, Kenzy
+**Sugestão mais próxima / similares:** Erba Pura, Erba Gold, Amber Oud Gold Edition
 *Fontes: fragrantica*
 
 ## Anfas
@@ -217,8 +217,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Orza, Prodigy Noir, Amal
-**Perfil oposto:** Fresh, Pacific Blue
+**Sugestão mais próxima / similares:** Shamokhi, Pumpkins Crave Peaches, Escada Collection
+**Perfil oposto:** Fakhar Black, Pacific Blue
 *Fontes: fragrantica*
 
 ## Ansam
@@ -230,8 +230,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5556/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Prince Of Desert, Macho Man, Qafiya Sport
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Solitaire, Prince Of Desert, Macho Man
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Antalya
@@ -243,7 +243,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Rare Carbon, La Belle Paradise Garden, Daisy
+**Sugestão mais próxima / similares:** CK One Red Edition for Her, Crinoline Violet, Cuir de Russie II
 *Fontes: fragrantica*
 
 ## Aroosa
@@ -255,7 +255,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Anaïs Anaïs, Angel, Alessa in Pink
+**Sugestão mais próxima / similares:** Anaïs Anaïs, Angel, Velvet Flowers
 *Fontes: fragrantica*
 
 ## Attar Ahlam
@@ -267,8 +267,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Colonia Essenza, Ansam, Amber 01
-**Perfil oposto:** Gharam, Butterfly 3
+**Sugestão mais próxima / similares:** Angel Schlesser Oriental Edition II, Sogno Violet, Colonia Essenza
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Attar Al Ghutra
@@ -280,8 +280,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 171 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2632/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Attar Mubakhar, Hayaam, Antar
-**Perfil oposto:** Solo Pour Homme Blue, Boss Bottled Unlimited
+**Sugestão mais próxima / similares:** Attar Mubakhar, Khulasat Al Oudh, Arabi Cana
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Attar Al Sheila
@@ -293,8 +293,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 26 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9615/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Fabulo Intense, Spirito Ignite, Obsidian
-**Perfil oposto:** Shalki Yellow, Aristocrat for Her
+**Sugestão mais próxima / similares:** Alaïa, Versace Pour Femme Oud Oriental, Fabulo Intense
+**Perfil oposto:** Vogue Night, Touch Oud
 *Fontes: fragrantica*
 
 ## Attar Alwan
@@ -306,8 +306,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.5652/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Al Sharquiah, Ohoud, Jawad
-**Perfil oposto:** DUHA, Allure of Love Rouge
+**Sugestão mais próxima / similares:** Al Sharquiah, Rosa Libre, Narcosis
+**Perfil oposto:** Eternal Blossom, DUHA
 *Fontes: fragrantica*
 
 ## Attar Mubakhar
@@ -319,7 +319,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 218 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0092/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Attar Al Ghutra, Mukhalat Barq, Bakhoor
+**Sugestão mais próxima / similares:** Attar Al Ghutra, Mukhalat Barq, Khulasat Al Oudh
 *Fontes: fragrantica*
 
 ## Attitude for Men
@@ -331,8 +331,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Deux Cent Douze Men, His Highness Platinum, Bois Luxura
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Governor, Grenadille d'Afrique, Vetiver Violet
+**Perfil oposto:** 9PM, Elixir
 *Fontes: fragrantica*
 
 ## Attitude for Women
@@ -344,8 +344,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 1 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Love Mimosa, Cuir Leather Parfum, 3 L'Emperesse
-**Perfil oposto:** Anamaria Prodan, MANAAL
+**Sugestão mais próxima / similares:** Souffle Vert, Jasmine, Lotus and Green Tea, Ballroom
+**Perfil oposto:** Club De Nuit Lionheart Woman, The Pride Of Armaf Pour Femme Rouge
 *Fontes: fragrantica*
 
 ## Awtad
@@ -356,7 +356,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Acordes:** aromático (100), especiado fresco (71), cítrico (46), terroso (44), amadeirado (38), especiado quente (32), herbal (26), oud (23)
 **Desempenho (comunidade, 0 votos):** fixação muito fraca
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Noora Onyx, Magnificent Blue, Caliber Declaration
+**Sugestão mais próxima / similares:** Firence Eau de Parfum, Renato Balestra Pour Homme, Noora Onyx
 *Fontes: fragrantica*
 
 ## Azza Silver
@@ -368,7 +368,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2333/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** The Library Collection Opus VII, Midnight Oud, Nawaf
+**Sugestão mais próxima / similares:** The Library Collection Opus VII, Cuir Noir, Ajwa
 *Fontes: fragrantica*
 
 ## Bakhoor Al Arais
@@ -380,8 +380,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 105 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8952/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Bakhour, Quelques Fleurs L'Original, Vanille Absolu :
-**Perfil oposto:** Basil & Neroli, Fresh
+**Sugestão mais próxima / similares:** Badar, Bakhour, Quelques Fleurs L'Original
+**Perfil oposto:** Miss Armaf Chic, Pacific Blue
 *Fontes: fragrantica*
 
 ## Barq
@@ -393,7 +393,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 59 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0847/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Mahbobty, Attar Mubakhar, Sultan
+**Sugestão mais próxima / similares:** Dolcelisir, Mahbobty, Playboy #generation FOR HER
 *Fontes: fragrantica*
 
 ## Bergamot and Cedarwood
@@ -405,7 +405,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 65 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3077/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Emir Frenetic Men, Artistic Perfumery GJ-01, Noora Onyx
+**Sugestão mais próxima / similares:** Drakkar Noir, Lomani pour Homme, Egoiste Platinum
 *Fontes: fragrantica*
 
 ## Bergamot and Patchouli
@@ -427,7 +427,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Hayaati Belle, Jasmine, Cruel Gardénia
+**Sugestão mais próxima / similares:** Tataouine, Miss Princess - Vaniglia, Dolce Far Niente
 *Fontes: fragrantica*
 
 ## Cardamom and Apple
@@ -439,7 +439,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 99 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5657/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Bound For Men, Invictus Victory, Armour Code Uomo
+**Sugestão mais próxima / similares:** Armani Code Profumo, Bound For Men, Invictus Victory
 *Fontes: fragrantica*
 
 ## Casablanca
@@ -451,8 +451,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 2061 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1465/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Qasamat Ebhar, Golden Sand, ESSENCE OF CASABLANCA
-**Perfil oposto:** Saaq Al Oud, Fresh
+**Sugestão mais próxima / similares:** Qasamat Ebhar, Golden Sand, La Danza delle Libellule
+**Perfil oposto:** Optus VII, Pacific Blue
 *Fontes: fragrantica*
 
 ## Class
@@ -464,7 +464,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Le Parfum, Sahret Al Mahabah, Arabian Gems
+**Sugestão mais próxima / similares:** Bouquet Ideale, Le Parfum, Barbados
 *Fontes: fragrantica*
 
 ## Crystal Rose
@@ -476,7 +476,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 124 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0968/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Roses Vanille, Florence, Intense Cafe
+**Sugestão mais próxima / similares:** Roses Vanille, Rose Gourmand For Her, Florence
 *Fontes: fragrantica*
 
 ## Cupid
@@ -488,7 +488,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** La Vie Est Belle, The Only One EDP, BONITA
+**Sugestão mais próxima / similares:** La Vie Est Belle, The Only One EDP, Nancy
 *Fontes: fragrantica*
 
 ## Daeeman
@@ -500,7 +500,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 37 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.4865/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Narciso Poudree, Crown Noir, Rose 31
+**Sugestão mais próxima / similares:** Amira Silver, Awraq Al Oud, Basic Black
 *Fontes: fragrantica*
 
 ## Dark Magic
@@ -512,7 +512,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Black Afgano, Kalimat, Lelas Chilly Chill
+**Sugestão mais próxima / similares:** Black Afgano, Kalimat, Dangerous Romance
 *Fontes: fragrantica*
 
 ## Debonair
@@ -524,8 +524,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Eau de Rochas, Caliber Declaration, Viking Cologne
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Lagerfeld Classic, Eau de Rochas, Myrte Sauvage
+**Perfil oposto:** Asad, Qaed Al Fursan
 *Fontes: fragrantica*
 
 ## Dehn Al Oudh Nibraas
@@ -535,8 +535,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 1 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Silver Musk, Dehn El Oud Сambodi, Dehn el Ood Ghalib
-**Perfil oposto:** Aseel, Anhaar Valley
+**Sugestão mais próxima / similares:** Silver Musk, Dehn el Ood Ghalib, Dehn El Oud Сambodi
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Dehn El Ood Fakham
@@ -548,7 +548,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1538/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Terre d'Hermès Eau Intense Vétiver, Mandarino di Amalfi, Fantasy
+**Sugestão mais próxima / similares:** Encre Noire, Terre d'Hermès Eau Intense Vétiver, Leen
 *Fontes: fragrantica*
 
 ## Dehn El Oud Malaki
@@ -558,8 +558,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 116 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0345/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Sheikh A, Dhan Al Oudh Safwa, Ursa
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Sugestão mais próxima / similares:** Sheikh A, 'Ilm, Dhan Al Oudh Safwa
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Dehn El Oud Mubakhar
@@ -571,7 +571,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.7143/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Perfil oposto:** Shalki Yellow, Sumu Woman
+**Perfil oposto:** Edition One, Italiano Donna
 *Fontes: fragrantica*
 
 ## Dehn El Oud Mubarak
@@ -583,8 +583,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 134 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2612/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Dehn El Oud Сambodi, Dehn el Ood Al Salam, Halfeti Leather
-**Perfil oposto:** Gold II, Amber Sogara
+**Sugestão mais próxima / similares:** 'Ilm, Oud Bakhakh, Dehnal Oudh Amiri
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Dehn El Oud Seufi
@@ -595,7 +595,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Dehn El Oud Seufi Muattaq
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Dehn El Oud Seufi Muattaq
@@ -606,7 +606,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Dehn El Oud Seufi, Gucci Guilty Absolute
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Dehn El Oud Shaheen
@@ -616,8 +616,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0417/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oud Al Rehab, Dehn Al Oud Qadeem, Oud Al Ghutra
-**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Oud Al Rehab, Dehn Al Oud Qadeem, 'Ilm
+**Perfil oposto:** Ana Abiyedh, Fakhar Black
 *Fontes: fragrantica*
 
 ## Dehn El Oud Сambodi
@@ -627,8 +627,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 43 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3488/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Dahn Al Oudh Al Nuwayra, Dehn El Oud Mubarak, Leather Sadah
-**Perfil oposto:** Anhaar Valley, Amber Sogara
+**Sugestão mais próxima / similares:** Playmaker, Dahn Al Oudh Al Nuwayra, Dehn El Oud Mubarak
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Dehn al oud el Qamer
@@ -640,7 +640,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 7 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 4.5714/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Echelon Soleil, Blueberry Musk, Asaateer
+**Sugestão mais próxima / similares:** Thornwood Thicket, Strawberries Crave Sunlit Paths, Song For a Wanderer
 *Fontes: fragrantica*
 
 ## Dehn el Ood Al Salam
@@ -652,8 +652,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Qafiya 4, Dehn El Oud Mubarak, Majestic Gold
-**Perfil oposto:** Fresh, Pacific Blue
+**Sugestão mais próxima / similares:** Oud Salama, Qafiya 4, Majestic Gold
+**Perfil oposto:** Decadent Wonder, Pacific Blue
 *Fontes: fragrantica*
 
 ## Dehn el Ood Biladi
@@ -666,7 +666,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Avaliação da comunidade:** 4.7778/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Dehn el Ood Shurouq, Oud Zayed, Fadeitak
-**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
+**Perfil oposto:** Checkmate Queen, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Dehn el Ood Ghalib
@@ -678,8 +678,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Dehn el Ood Nashwa, Dehn El Oud Mubarak, Dehn El Oud Сambodi
-**Perfil oposto:** Aseel, Amber Sogara
+**Sugestão mais próxima / similares:** Amyaz Shay, Dehn el Ood Nashwa, Fame 15
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Dehn el Ood Nashwa
@@ -691,8 +691,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Dehn el Ood Al Salam, Dehn el Ood Ghalib, Oud Orange Intense
-**Perfil oposto:** Grecia Rosa Extrait, Rawaa
+**Sugestão mais próxima / similares:** Amber and Apricot, Mediterranean Tales, 2
+**Perfil oposto:** Grise, Inflorescence
 *Fontes: fragrantica*
 
 ## Dehn el Ood Shurouq
@@ -704,8 +704,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 2 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oudh al Suifi, Nada, Dehn el Ood Biladi
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Oudh al Suifi, Mukhallath Al Quds, Dehn Al Oud
+**Perfil oposto:** Miss Armaf Chic, Tres Altin
 *Fontes: fragrantica*
 
 ## Dehn el Oudh Salaam
@@ -715,7 +715,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Perfil oposto:** Léonie Intense, Expose Unisexe
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Delight
@@ -727,7 +727,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Delightful, Le Parfum in White, Joop Homme
+**Sugestão mais próxima / similares:** Delightful, Ame Toscane, Notte d'Incanto
 *Fontes: fragrantica*
 
 ## Dharwah
@@ -740,7 +740,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Avaliação da comunidade:** 4.2308/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** La Yuqawam Homme, Godolphin, Macho Man
-**Perfil oposto:** Cotton Candy Musk, Dirham
+**Perfil oposto:** Dublin Leather, Jorge di Profondo
 *Fontes: fragrantica*
 
 ## Dhikra
@@ -752,7 +752,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.625/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Al Ayam, L'Extase, Rosé Bouquet
+**Sugestão mais próxima / similares:** Al Ayam, Paloma Picasso, Mad Madame
 *Fontes: fragrantica*
 
 ## Dorsaf
@@ -764,8 +764,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Velvet Orchid, Dune, 007 Royal Patchouli
-**Perfil oposto:** Gharam, Luzane
+**Sugestão mais próxima / similares:** Kenzo Jungle L'Elephant, Velvet Orchid, Duna
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Dreams Of Romancia
@@ -777,8 +777,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 61 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8197/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Noora, Layali, Layali CPO
-**Perfil oposto:** Morning Chess, Fresh
+**Sugestão mais próxima / similares:** Noora, Giò, Organza
+**Perfil oposto:** MB, Excellence
 *Fontes: fragrantica*
 
 ## ESSENCE OF CASABLANCA
@@ -790,7 +790,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 524 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4866/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Casablanca, Notes Jazz, Qasamat Ebhar
+**Sugestão mais próxima / similares:** Casablanca, Silky Woods, Notes Jazz
 *Fontes: fragrantica*
 
 ## Edge
@@ -802,8 +802,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 85 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8706/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Reflection Woman, Noa, Luxe Chic
-**Perfil oposto:** Shalki Yellow, CLEOPATRA
+**Sugestão mais próxima / similares:** Miracle So Magic!, Musk Mood, Reflection Woman
+**Perfil oposto:** Sugar Me Dulce de Leche, Vogue Night
 *Fontes: fragrantica*
 
 ## Edge Intense
@@ -815,7 +815,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 68 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0882/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Aventus, Intense Pride, Supremacy Silver
+**Sugestão mais próxima / similares:** In New York, Aventus, Intense Pride
 *Fontes: fragrantica*
 
 ## Enigma of Taif
@@ -827,7 +827,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 274 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4818/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Royal Amber Oud pour Homme, Dahn Al Oud Hindi, Blonde Amber
+**Sugestão mais próxima / similares:** Radical Rose Extrait, Oud Satin Mood Extrait de Parfum, Amber Aoud
 *Fontes: fragrantica*
 
 ## Essence De La Vie
@@ -839,7 +839,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Eros, Kings & Queens Ethos, Al Qanas
+**Sugestão mais próxima / similares:** Eros, Kings & Queens Ethos, Oud Noir Intense
 *Fontes: fragrantica*
 
 ## Essence Of Casablanca Oil
@@ -851,8 +851,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.875/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** ESSENCE OF CASABLANCA, Casablanca, Hawas Malibu
-**Perfil oposto:** Cotton Candy Musk, Dirham
+**Sugestão mais próxima / similares:** ESSENCE OF CASABLANCA, Casablanca, Amber and Apricot
+**Perfil oposto:** Dublin Leather, Jorge di Profondo
 *Fontes: fragrantica*
 
 ## Fadeitak
@@ -864,8 +864,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 126 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1984/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Bahjah, Lola, Dehn el Ood Biladi
-**Perfil oposto:** Portrayal Woman, Red Roses
+**Sugestão mais próxima / similares:** Bahjah, Black Oud, Dark Aoud
+**Perfil oposto:** Red Roses, J'adore Parfum d'eau
 *Fontes: fragrantica*
 
 ## Faith
@@ -877,7 +877,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 89 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8989/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Layali Rouge, Aiman, Le Beau Le Parfum
+**Sugestão mais próxima / similares:** Sunset Heat, Escada Rockin' Rio 2011, Tropical Splash Hibiscus
 *Fontes: fragrantica*
 
 ## Faith Bloom
@@ -889,7 +889,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7059/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Le Parfait Adika, My Soulmate, Secret Musk
+**Sugestão mais próxima / similares:** Miss Dior Blooming Bouquet Couture Edition, Cloud Musk, Khayal
 *Fontes: fragrantica*
 
 ## Fantasy
@@ -901,7 +901,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para a noite
-**Sugestão mais próxima / similares:** Dehn El Ood Fakham, Reyna, Amor Amor
+**Sugestão mais próxima / similares:** Divina, Un Air d'Escapade 2014, London The City of Contrast
 *Fontes: fragrantica*
 
 ## Faryal
@@ -925,7 +925,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Waqar, Club de Nuit Man, Desert Night
+**Sugestão mais próxima / similares:** 1 Million, Demi-Lune № 22, Paul Donnant for Him
 *Fontes: fragrantica*
 
 ## Florence
@@ -949,7 +949,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Lady Presidente, Blueberry Punch, Halley
+**Sugestão mais próxima / similares:** Lady Presidente, Déjà Vu White Flower 57, Twilight
 *Fontes: fragrantica*
 
 ## Gharaam
@@ -961,7 +961,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 177 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7458/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Instant Crush, Ghala
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Baccarat Rouge 540 Extrait de Parfum, Red Temptation For Her
 *Fontes: fragrantica*
 
 ## Gharaam Oil
@@ -973,8 +973,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Gharaam, Espada Malaki, Noor Jazz
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Gharaam, Espada Malaki, Bal à Versailles
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Ghazi
@@ -986,8 +986,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Neroli Portofino, Porto Neroli, Beau Acute
-**Perfil oposto:** Hawas Venom, Sheikh A
+**Sugestão mais próxima / similares:** Neroli Portofino, 4711 Original Eau de Cologne, Silver Scent Intense
+**Perfil oposto:** Asad, Qaed Al Fursan
 *Fontes: fragrantica*
 
 ## Ghazi Oud
@@ -999,8 +999,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 29 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0345/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Tuscan Leather, La Yuqawam Homme, Velvet Desert Oud
-**Perfil oposto:** Odyssey Mega Body Spray, Orient
+**Sugestão mais próxima / similares:** Tuscan Leather, La Yuqawam Homme, Velvet Oud
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Habeitak
@@ -1012,7 +1012,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Midnight Oud, Arabian Oud London Blend, Shades Wood
+**Sugestão mais próxima / similares:** Armani Privé Rose d'Arabie, Midnight Oud, Experimentum Crucis
 *Fontes: fragrantica*
 
 ## Habiba
@@ -1024,8 +1024,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 34 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2353/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Bal d'Afrique, Blonde Amber, My Way Ylang
-**Perfil oposto:** Narissa For Her, Morning Chess
+**Sugestão mais próxima / similares:** Bal d'Afrique, Passion, Al Rafa
+**Perfil oposto:** Narissa For Her, MB
 *Fontes: fragrantica*
 
 ## Hamsah
@@ -1049,7 +1049,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Kashkha, Pure Instinct, Erolfa
+**Sugestão mais próxima / similares:** Kashkha, Eternity Air For Women, Shaghaf Amber Infusion
 *Fontes: fragrantica*
 
 ## Hawa
@@ -1061,7 +1061,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 122 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8361/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Hawa Oil, Dune, Tool Box Silver
+**Sugestão mais próxima / similares:** Valiant, Libre Intense, Royal Sapphire
 *Fontes: fragrantica*
 
 ## Hawa Oil
@@ -1073,7 +1073,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Hawa, Obsession, Oud Noir Intense Parfum
+**Sugestão mais próxima / similares:** Hawa, Dar Al Hae, 1966
 *Fontes: fragrantica*
 
 ## Hayaa
@@ -1085,8 +1085,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 39 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2821/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Noir de Noir, Nada, Ostoorah
-**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
+**Sugestão mais próxima / similares:** Sweet Smoke, Oud Saffron, Noir de Noir
+**Perfil oposto:** Checkmate Queen, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Hayaam
@@ -1098,7 +1098,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 79 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.962/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Amaani, Attar Al Ghutra, Soir de Lune
+**Sugestão mais próxima / similares:** Amaani, Attar Al Ghutra, Russian Leather
 *Fontes: fragrantica*
 
 ## Hayfa
@@ -1110,7 +1110,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 83 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3253/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Golden Sand, Casablanca, L'Air du Temps
+**Sugestão mais próxima / similares:** Golden Sand, Casablanca, Taariikh Oil
 *Fontes: fragrantica*
 
 ## Hoor
@@ -1122,7 +1122,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** 212 VIP, Cassiopea, Halley
+**Sugestão mais próxima / similares:** Guess By Marciano, 212 VIP, Page 3
 *Fontes: fragrantica*
 
 ## Imperial
@@ -1146,8 +1146,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 110 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9364/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Shuhrah Pour Homme, Al Bashiq, Pantheon R
-**Perfil oposto:** Cotton Candy Musk, Daring Blue For Life
+**Sugestão mais próxima / similares:** Shuhrah Pour Homme, Soleil de Jeddah, Enigma
+**Perfil oposto:** Craze Bleu, Tres Altin
 *Fontes: fragrantica*
 
 ## Inara
@@ -1159,7 +1159,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 105 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9714/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Joy by Dior, Rose and Patchouli, Wisal Dhahab
+**Sugestão mais próxima / similares:** Allure Eau de Parfum, Joy by Dior, Josephine
 *Fontes: fragrantica*
 
 ## Inara Oud
@@ -1171,8 +1171,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 196 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9286/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Shaghaf Oud, Oud & Lychee, Nadeen
-**Perfil oposto:** Star Magnolia, White Jasmine & Mint
+**Sugestão mais próxima / similares:** Shaghaf Oud, Sheikh Al Shuyukh Luxe Edition, Oud Mood
+**Perfil oposto:** Hope Women, Honour Woman
 *Fontes: fragrantica*
 
 ## Incense 01
@@ -1184,7 +1184,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 863 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3488/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Purpose 50, Musk Pour Amber, Fudge
+**Sugestão mais próxima / similares:** Purpose 50, Gris Charnel Extrait, Gris Charnel
 *Fontes: fragrantica*
 
 ## Intense Pride
@@ -1196,7 +1196,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 81 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Aventus, Club de Nuit Intense Man, Supremacy Silver
+**Sugestão mais próxima / similares:** Aventus, Club de Nuit Intense Man, L'Aventure
 *Fontes: fragrantica*
 
 ## Iris & Berry
@@ -1208,7 +1208,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Iris and Berry, Pink Me Up, Rose Seduction Secret Femme
+**Sugestão mais próxima / similares:** Iris and Berry, Pink Me Up, Life's a Fairytale
 *Fontes: fragrantica*
 
 ## Iris and Berry
@@ -1220,8 +1220,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5882/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Pink Me Up, Iris & Berry, Rose Seduction Secret Femme
-**Perfil oposto:** Star Magnolia, White Jasmine & Mint
+**Sugestão mais próxima / similares:** Pink Me Up, Iris & Berry, Parisienne
+**Perfil oposto:** Hope Women, Honour Woman
 *Fontes: fragrantica*
 
 ## Ishq
@@ -1233,8 +1233,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 67 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0299/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Aoud Queen Roses, Oudh Al Boruzz Rooh Al Assam, Sultry Woods
-**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Cuir de Venise, The One Luminous Night, L'Eau d'Issey Pour Homme Noir Ambré
+**Perfil oposto:** Ana Abiyedh, Yara
 *Fontes: fragrantica*
 
 ## Jamila
@@ -1246,7 +1246,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 243 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0576/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Aiyara Pour Femme, Kirke, Lamar
+**Sugestão mais próxima / similares:** Aiyara Pour Femme, Persephone, Kirke
 *Fontes: fragrantica*
 
 ## Jannet El Firdaus
@@ -1256,7 +1256,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 142 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9789/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Jannet El Firdaus Green, Jannet El Firdaus White, Jannet El Firdaus Black
+**Sugestão mais próxima / similares:** Firdous, Jannatul Firdaus, Naeem
 *Fontes: fragrantica*
 
 ## Jannet El Firdaus Black
@@ -1266,8 +1266,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7826/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Shuhrah Pour Homme, Jannet El Firdaus Green, Jannet El Firdaus
-**Perfil oposto:** Date Caramel, Oud for Greatness
+**Sugestão mais próxima / similares:** Shuhrah Pour Homme, Soleil de Jeddah, Shay
+**Perfil oposto:** Ana Abiyedh, Khamrah Qahwa
 *Fontes: fragrantica*
 
 ## Jannet El Firdaus Green
@@ -1277,7 +1277,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Jannet El Firdaus, Jannet El Firdaus Black, Mukhallat Al Dewan
+**Sugestão mais próxima / similares:** Jannet El Firdaus, Jannet El Firdaus Black, Roja Haute Luxe
 *Fontes: fragrantica*
 
 ## Jannet El Firdaus White
@@ -1289,7 +1289,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 24 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7917/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Jannet El Firdaus, Incense 01, Alluring Sandal
+**Sugestão mais próxima / similares:** Jannet El Firdaus, Incense 01, Batonebi
 *Fontes: fragrantica*
 
 ## Jannet El Naeem
@@ -1301,7 +1301,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Irisss, L'Air du Temps, Pacific Isles
+**Sugestão mais próxima / similares:** Naeem, Fidji Eau de Toilette, Ecusson
 *Fontes: fragrantica*
 
 ## Jasmine
@@ -1313,7 +1313,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Cajole, Tresor In Heart, Aurum
+**Sugestão mais próxima / similares:** Jasminade, Millionairess lovely, Cajole
 *Fontes: fragrantica*
 
 ## Jasmine and Honey
@@ -1337,7 +1337,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 61 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Attar Alwan, Ohoud, Lahadhaat
+**Sugestão mais próxima / similares:** Alien Aqua Chic 2013, Catch...Me, Aurora
 *Fontes: fragrantica*
 
 ## Jewel
@@ -1349,8 +1349,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Manifesto, Bakhour, Rose
-**Perfil oposto:** Artistic Perfumery GIS-02, Rose Light Pink
+**Sugestão mais próxima / similares:** Manifesto, Eau My Secret, Forbidden Lace
+**Perfil oposto:** Rose Light Pink, Artistic Perfumery GIS-02
 *Fontes: fragrantica*
 
 ## Kage
@@ -1362,7 +1362,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.25/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** L'Incontournable Blue 2 for Men, Passion, L'Eau Majeure d'Issey
+**Sugestão mais próxima / similares:** Sekai, Explosea, Silver Marble
 *Fontes: fragrantica*
 
 ## Kalimat
@@ -1386,8 +1386,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Night Attitude, Rouge Lights, Suroor
-**Perfil oposto:** Deserve Women, Femme Sport
+**Sugestão mais próxima / similares:** French Style, Ototemo Deep Blue, La Piel Tâmaras Egípcias
+**Perfil oposto:** Femme Sport, Deserve Women
 *Fontes: fragrantica*
 
 ## Kashkha
@@ -1399,7 +1399,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 245 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8816/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Marwa, Kashkha CPO, Boss Bottled
+**Sugestão mais próxima / similares:** Marwa, Gold Intensive Aoud, Aoud
 *Fontes: fragrantica, scento*
 
 ## Kashkha CPO
@@ -1411,7 +1411,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 67 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2239/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Kashkha, Marwa, Ashaar Pour Homme
+**Sugestão mais próxima / similares:** Varanasi, Swedish Wood, Kashkha
 *Fontes: fragrantica*
 
 ## Kawthar
@@ -1423,8 +1423,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 33 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8485/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Ajwad, Mukhallat Shams, Dahn Al Oudh Moattaq
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Ajwad, Jubilè Rose, Hedonist Rose Absolute
+**Perfil oposto:** Opera Rouge, Optus VII
 *Fontes: fragrantica*
 
 ## Kenzy
@@ -1436,7 +1436,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 235 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0128/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Erba Pura, Kirke, Cassiopea
+**Sugestão mais próxima / similares:** Erba Pura, Kirke, Amber Oud Gold Edition
 *Fontes: fragrantica*
 
 ## Khateer
@@ -1446,8 +1446,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 68 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8971/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Eilish, Qafiya 2, Asaateer
-**Perfil oposto:** His Highness Victory, Arabia Heroes
+**Sugestão mais próxima / similares:** Kim Kardashian, Bvlgari Man In Black, Man
+**Perfil oposto:** Qaed Al Fursan, Club De Nuit Lionheart Man
 *Fontes: fragrantica*
 
 ## Khawla
@@ -1459,8 +1459,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 13 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.5385/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Moshriqa, Annone, Kashaf
-**Perfil oposto:** Femme Sport, Asdaf
+**Sugestão mais próxima / similares:** Sicily, Aryam, Kashmeran
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Layali
@@ -1472,8 +1472,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 399 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7845/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Zahra, Dreams Of Romancia, Layali CPO
-**Perfil oposto:** Morning Chess, Vert Fougère
+**Sugestão mais próxima / similares:** Muse, Zahra, Bushra
+**Perfil oposto:** Eau d'Hadrien, Chrome Extreme
 *Fontes: fragrantica, scento*
 
 ## Layali CPO
@@ -1485,8 +1485,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 200 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Zahra, Ultra Male, Layali
-**Perfil oposto:** Artistic Perfumery GJ-02, Adventurous
+**Sugestão mais próxima / similares:** Zahra, Marina De Bourbon, Ultra Male
+**Perfil oposto:** Senora, Jazebiya
 *Fontes: fragrantica*
 
 ## Layali Rouge
@@ -1498,7 +1498,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 598 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1873/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Faith, Min Yashbahak, Annone
+**Sugestão mais próxima / similares:** Paris Hilton, Live Luxe, Escada Rockin' Rio 2011
 *Fontes: fragrantica*
 
 ## Leather and Oud
@@ -1510,7 +1510,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5714/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud Al Ghutra, Tobacco D'Feu, Happy Oud
+**Sugestão mais próxima / similares:** Soleil de Jeddah, Oud Malaki, Tony Iommi Monkey Special
 *Fontes: fragrantica*
 
 ## Li Ayunik
@@ -1522,7 +1522,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.8182/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Amaali, Orchestra Melody, IV
+**Sugestão mais próxima / similares:** Diamond Flower, Caresse pour Femme, Bohemian Sun
 *Fontes: fragrantica*
 
 ## Mademoiselle
@@ -1534,7 +1534,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Hide And Seek, Artistic Perfumery CL-01, Madonna de Femme
+**Sugestão mais próxima / similares:** Radiant Green, Senora, Mimosa & Patchouli
 *Fontes: fragrantica*
 
 ## Magnus
@@ -1546,7 +1546,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Prime Joyful, Voyager Silver, Catch De Noire
+**Sugestão mais próxima / similares:** Velvet, Citrus Jasmine, Woody Bergamot
 *Fontes: fragrantica*
 
 ## Mahbobty
@@ -1558,7 +1558,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3571/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Barq, Sultan, Joop Homme
+**Sugestão mais próxima / similares:** Barq, Oud Bouquet Eau de Parfum, Florence
 *Fontes: fragrantica*
 
 ## Marhaba Million
@@ -1570,7 +1570,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8182/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Amaris, Waqar, Club de Nuit Urban Man
+**Sugestão mais próxima / similares:** Amaris, Flutter, Musk Abu Dhabi
 *Fontes: fragrantica*
 
 ## Marhaba Saa
@@ -1582,8 +1582,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.625/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Shaghaf Women, Tommy Girl, Ricci Ricci
-**Perfil oposto:** Anamaria Prodan, Tiramisu S’mores
+**Sugestão mais próxima / similares:** Shanghai Butterfly, Ricci Ricci, Ciel d'Opale
+**Perfil oposto:** Prada Candy, Sabah Al Ward Valentine
 *Fontes: fragrantica*
 
 ## Marrakesh
@@ -1593,7 +1593,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Notas de fundo:** Âmbar, Cedro, Almíscar, Musgo de Carvalho, Tabaco
 **Acordes:** aromático (100), amadeirado (61), especiado fresco (60), verde (47), floral branco (32), fresco (30), atalcado (29), tabaco (22)
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Conviction Pour Homme, Platinum, Chrome
+**Sugestão mais próxima / similares:** Tokyo City, Davidoff Cool Water National Geographic Pristine Seas, Conviction Pour Homme
 *Fontes: fragrantica*
 
 ## Marwa
@@ -1605,7 +1605,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Kashkha, Kashkha CPO, Ashaar Pour Homme
+**Sugestão mais próxima / similares:** Kashkha, Nepal Aoud, Ashaar Pour Homme
 *Fontes: fragrantica*
 
 ## Maysoon
@@ -1617,7 +1617,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 58 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9828/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Lust For Sun, Lynked Forever, Soleil Blanc
+**Sugestão mais próxima / similares:** Sunday, Kasanga, For Ever
 *Fontes: fragrantica*
 
 ## Mint and Wood
@@ -1629,7 +1629,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 76 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1184/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Raaqi, Intense For Men, Individuel
+**Sugestão mais próxima / similares:** Un Air de Samsara, Invictus, Martine Pour Homme
 *Fontes: fragrantica*
 
 ## Miss Edge
@@ -1641,8 +1641,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 40 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.85/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** La Tulipe, Luxe Journey, Melissa Wildflower Kiss
-**Perfil oposto:** Shalki Yellow, Anamaria Prodan
+**Sugestão mais próxima / similares:** La Tulipe, Fashion Avenue, Fée de la Poésie
+**Perfil oposto:** The Artist No.1, Coco Noir
 *Fontes: fragrantica*
 
 ## Mr. Edge
@@ -1654,7 +1654,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 41 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0488/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Terre d'Hermès, Club de Nuit Intense Man, Vetiver and Orange
+**Sugestão mais próxima / similares:** Terre d'Hermès, Chique, Calandre
 *Fontes: fragrantica*
 
 ## Mudhila
@@ -1666,8 +1666,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Pegasus, Side Effect, Craze
-**Perfil oposto:** ODYSSEY BA HA MAS, Lelas Chilly Chill
+**Sugestão mais próxima / similares:** Pegasus, Side Effect, Portfolio Royale Stallion
+**Perfil oposto:** Ana Abiyedh, Angham
 *Fontes: fragrantica*
 
 ## Mukhalat Barq
@@ -1691,7 +1691,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 23 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8696/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Verão; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Hayaz Azure, Body Musk, Rare Carbon
+**Sugestão mais próxima / similares:** Aguas de Verao Damas, Green Sandalwood, Muqdisho Xamar
 *Fontes: fragrantica*
 
 ## Mukhalat Malaki
@@ -1701,8 +1701,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 224 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Khaltat Al Khasa, Asrar, Mukhallat Tharwaan
-**Perfil oposto:** Infinite Pour Homme, Allure Homme Sport
+**Sugestão mais próxima / similares:** Oud & Rose, Baghdad, White Aoud
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Mulham
@@ -1714,7 +1714,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Silver Mountain Water, Musk Khususi, Lelas Passionate
+**Sugestão mais próxima / similares:** Silver Mountain Water, Blue Vert, Oro Hubo
 *Fontes: fragrantica*
 
 ## Musk 01
@@ -1726,7 +1726,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 321 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0561/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Neroli Portofino, Aqua Allegoria Forte Nerolia Vetiver, Italiano Donna
+**Sugestão mais próxima / similares:** Neroli Portofino, Néroli Intense, Today Tomorrow Always Gold
 *Fontes: fragrantica*
 
 ## Musk 07
@@ -1738,7 +1738,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 214 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.257/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Imperial, Imperial Arabia, Silver Concentrated Perfume Oil
+**Sugestão mais próxima / similares:** Power Self, Abaq Pomegranate Musk, Imperial
 *Fontes: fragrantica*
 
 ## Musk 74 Poudre
@@ -1750,7 +1750,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 108 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1759/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Caresse, Asala, Mademoiselle
+**Sugestão mais próxima / similares:** Teint de Neige, Junoon, Night Magic Evening Musk
 *Fontes: fragrantica*
 
 ## Musk Malaki
@@ -1762,7 +1762,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 82 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3537/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Not a Perfume, Eternal Musk, Madawi White
+**Sugestão mais próxima / similares:** Musk Kashmir, Hayati, Not a Perfume
 *Fontes: fragrantica*
 
 ## Musk Tahara
@@ -1772,8 +1772,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 108 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.463/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Danhal Oud Khalifa, Eau Plurielle, Lovely
-**Perfil oposto:** Nicocello, Patchouli
+**Sugestão mais próxima / similares:** Khalis Musk (Pure Musk), Skin Musk, Musk Butterfly
+**Perfil oposto:** Bade’e Al Oud Amethyst, Fakhar Black
 *Fontes: fragrantica*
 
 ## Mutamayez
@@ -1785,7 +1785,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 148 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8851/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Touch Oud, Duro, Kashkha
+**Sugestão mais próxima / similares:** M7, Touch Oud, Duro
 *Fontes: fragrantica*
 
 ## Mystique
@@ -1797,7 +1797,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Meillure, Orlina, Friendly Lady
+**Sugestão mais próxima / similares:** Fiori Milionaria, Meillure, Donna
 *Fontes: fragrantica*
 
 ## Nada
@@ -1809,8 +1809,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 20 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.55/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Dehn el Ood Shurouq, Hayaa, Ostoorah
-**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
+**Sugestão mais próxima / similares:** Le Oud, Amber Aoud, Al Hareem
+**Perfil oposto:** Miss Armaf Chic, Pacific Blue
 *Fontes: fragrantica*
 
 ## Nawaal
@@ -1822,8 +1822,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Hawaiian Breeze, Muzarkash, Mahyouba
-**Perfil oposto:** Amazonas Solstice, Tonquin Giza
+**Sugestão mais próxima / similares:** Hawaiian Breeze, Clin d'Oeil Urban Girl, Own It
+**Perfil oposto:** Khamrah Qahwa, Lovely Chèrie
 *Fontes: fragrantica*
 
 ## Nawaf
@@ -1835,8 +1835,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 102 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3824/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Karina Rose, Arabian Prestige Original, Anfas Al Oud
-**Perfil oposto:** Dark Door Intense, Quercus
+**Sugestão mais próxima / similares:** Essence Oud, Tobacco Oud, Trussardi Amber Oud
+**Perfil oposto:** Odyssey Aqua, Dark Door Intense
 *Fontes: fragrantica*
 
 ## Nice and Spice
@@ -1848,8 +1848,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Terre d'Hermès, Vetiver and Orange, Mr. Edge
-**Perfil oposto:** Taraf Black, Le Gemme Tygar
+**Sugestão mais próxima / similares:** Terre d'Hermès, Fragrance №12, Alexandria Anniversary
+**Perfil oposto:** Qaed Al Fursan, Miss Armaf Mystique
 *Fontes: fragrantica*
 
 ## Noon
@@ -1861,7 +1861,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.375/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Colonia Essenza, CK One, Cotton Candy
+**Sugestão mais próxima / similares:** Lazy Sunday Morning, Electrum, Luna Coragem
 *Fontes: fragrantica*
 
 ## Noora
@@ -1885,7 +1885,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 86 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1163/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Noora, Khaliji, Dawn
+**Sugestão mais próxima / similares:** Drakkar Noir, Noora, Khaliji
 *Fontes: fragrantica*
 
 ## Nouf
@@ -1897,7 +1897,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 113 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6106/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Noora, Derby Club House Belmont, Juniper Sling
+**Sugestão mais próxima / similares:** Velvet Flowers, Eau du Soir, Noora
 *Fontes: fragrantica*
 
 ## Nour
@@ -1909,7 +1909,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 43 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.093/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Noora, Valentino Donna Born in Roma, Hypnotic Gold
+**Sugestão mais próxima / similares:** Noora, Atifa Blanche, Jawad Al Layl
 *Fontes: fragrantica*
 
 ## OPULENCE OF DUBAI
@@ -1921,7 +1921,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 167 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2335/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Patchouli 01, Enigma of Taif, Black Knight
+**Sugestão mais próxima / similares:** Lost In Paris, Voyage à Paris, Enigma Pour Homme Parfum Cologne
 *Fontes: fragrantica*
 
 ## Ohoud
@@ -1933,8 +1933,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8571/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Attar Alwan, Jawad, Club de Nuit Intense
-**Perfil oposto:** Chichi, Infinite Pour Homme
+**Sugestão mais próxima / similares:** Signature Rosé, Rouh Aoud, Attar Alwan
+**Perfil oposto:** Qaed Al Fursan, Club de Nuit Intense Man
 *Fontes: fragrantica*
 
 ## Orient Oud
@@ -1946,7 +1946,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2727/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Rhinoceros, Al Kaser, Baniyas
+**Sugestão mais próxima / similares:** Oud Ateeq, Rhinoceros, Amber Oud
 *Fontes: fragrantica*
 
 ## Oud & Lychee
@@ -1958,7 +1958,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 26 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3462/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Oud Essence, Inara Oud, Shaghaf Oud
+**Sugestão mais próxima / similares:** Oud Mood, Armani Privé Rose d'Arabie, Oud Essence
 *Fontes: fragrantica*
 
 ## Oud 01
@@ -1970,7 +1970,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 109 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3303/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Cuir Infrarouge, Mirsaal of Trust, Crescendo de Oud
+**Sugestão mais próxima / similares:** Gold Aoud, Cuir Infrarouge, Aoud Line
 *Fontes: fragrantica*
 
 ## Oud 07
@@ -1982,8 +1982,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 151 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3841/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Resala, Shaghaf Oud, Shaghaf Oud Elixir
-**Perfil oposto:** Absolute Chill, Venti Sublime
+**Sugestão mais próxima / similares:** Resala, Shaghaf Oud, Armani Privé Rose d'Arabie
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Oud 74
@@ -1995,8 +1995,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 63 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Mukhallat Shams, Saffron, Dehn el Ood Biladi
-**Perfil oposto:** Voyage d'Hermès, Long Island Sunset
+**Sugestão mais próxima / similares:** Mukhallat Shams, Saffron, Dhahab
+**Perfil oposto:** Grise, Fig & Lotus Flower
 *Fontes: fragrantica*
 
 ## Oud Al Ghutra
@@ -2008,8 +2008,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 17 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 3.8235/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Leather and Oud, Rhinoceros, Tabarôme
-**Perfil oposto:** Nice Feelings, Kick
+**Sugestão mais próxima / similares:** Leather Oudh, Death, Khulasat Al Oudh
+**Perfil oposto:** Miss Armaf Mystique, Odyssey Aqua
 *Fontes: fragrantica*
 
 ## Oud Laki
@@ -2020,7 +2020,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Acordes:** amadeirado (100), aromático (93), terroso (79), patchouli (71), marinho (71), lavanda (71), cítrico (71), âmbar (71)
 **Desempenho (comunidade, 0 votos):** fixação muito fraca · projecção moderada
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Agadir, Bavaria Pour Homme, Shaghaf Men
+**Sugestão mais próxima / similares:** Amuro 510, Agadir, Dominance
 *Fontes: fragrantica*
 
 ## Oud Maknoon
@@ -2032,8 +2032,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 118 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.322/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Shuhrah Pour Homme, La Yuqawam Tobacco Blaze, Oudi
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Soleil de Jeddah, Shuhrah Pour Homme, La Yuqawam Tobacco Blaze
+**Perfil oposto:** Como Moiselle, L’Intrude
 *Fontes: fragrantica*
 
 ## Oud Malaki
@@ -2045,7 +2045,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Absolutely, Shaghaf Oud Elixir, Cosmic Pepper
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Absolutely, Shaghaf Oud Elixir, Future Mubakhar
 *Fontes: fragrantica*
 
 ## PASSION OF VENICE
@@ -2057,8 +2057,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 95 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2421/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Decadence, Mojave Ghost, Tuxedo
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Mojave Ghost Absolu, Decadence, Mojave Ghost
+**Perfil oposto:** Miss Armaf Chic, Pure White Cologne
 *Fontes: fragrantica*
 
 ## PRIVATE FRANKINCENSE CPO
@@ -2070,7 +2070,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 40 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.725/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Mukhalat Malaki, Al Qurashi Blend, Oudh Al Boruzz Asrar Indonesia
+**Sugestão mais próxima / similares:** Hardkor, Mukhalat Malaki, Al Qurashi Blend
 *Fontes: fragrantica*
 
 ## Pacific Isles
@@ -2082,8 +2082,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** L'Interdit, White Linen, Beautiful
-**Perfil oposto:** Ilham al Oud, Hawas Venom
+**Sugestão mais próxima / similares:** Chanel N°5 Eau Premiere, L'Interdit, Shalimar Eau de Cologne
+**Perfil oposto:** 9PM, Elixir
 *Fontes: fragrantica*
 
 ## Patchouli 01
@@ -2107,7 +2107,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** J'adore, Ador, Passion Of New York
+**Sugestão mais próxima / similares:** J'adore, Yulali, Stella Solaris
 *Fontes: fragrantica*
 
 ## Primal Code
@@ -2119,7 +2119,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 104 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3269/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Ultra Male, Victory, Imperia
+**Sugestão mais próxima / similares:** Ultra Male, Victory, Valentino Uomo Born In Roma Yellow Dream
 *Fontes: fragrantica*
 
 ## Private Musk
@@ -2131,7 +2131,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 93 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Instant Crush, Hayaz Aura
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Whispers of Truth, Instant Crush
 *Fontes: fragrantica*
 
 ## Private Oud
@@ -2143,8 +2143,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 127 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4488/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Shaghaf Oud, Terhaal, Anfas
-**Perfil oposto:** Lelas Chilly Chill, Turath Malaki
+**Sugestão mais próxima / similares:** Caramel Oud, By the Fireplace, Tabac Exquis (2021)
+**Perfil oposto:** Fakhar Black, Craze Bleu
 *Fontes: fragrantica*
 
 ## Puirty
@@ -2156,7 +2156,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 2 votos):** fixação muito fraca · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Luna, Odyssey Pink Pop, Araak
+**Sugestão mais próxima / similares:** 214 Jasmim & Patchouli, Hareem Al Sultan Blue, Savon
 *Fontes: fragrantica*
 
 ## Pure Instinct
@@ -2168,7 +2168,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 186 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3226/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Bleu de Chanel, Imperium, Divin Asylum
+**Sugestão mais próxima / similares:** Eau de Lacoste L.12.12. White, Bleu de Chanel, Yves Saint Laurent Y
 *Fontes: fragrantica*
 
 ## Pure Moments
@@ -2180,7 +2180,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 18 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Blue, Love in White, Purple Amethyst
+**Sugestão mais próxima / similares:** Real, Sunflowers Sunlight Kiss, Tommy Girl Summer 2021
 *Fontes: fragrantica*
 
 ## Queen
@@ -2192,8 +2192,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** La Vie Est Belle, Ode, Black Star Her
-**Perfil oposto:** Ruh Al Ward, Aqua
+**Sugestão mais próxima / similares:** La Vie Est Belle, Etoile de Saba, Pink Sapphire
+**Perfil oposto:** Narissa For Her, Miss Dior
 *Fontes: fragrantica*
 
 ## Raaqi
@@ -2205,7 +2205,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 71 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0423/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Intense For Men, Mint and Wood, Legend Night
+**Sugestão mais próxima / similares:** Invictus, Wanted Freeride, Intense For Men
 *Fontes: fragrantica*
 
 ## Rakaan
@@ -2217,7 +2217,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 167 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.994/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** White Jasmine & Mint, Hatkora Wood, Woody Style
+**Sugestão mais próxima / similares:** White Jasmine & Mint, Hatkora Wood, Eau de Lacoste L.12.12. White
 *Fontes: fragrantica*
 
 ## Rakheem
@@ -2229,7 +2229,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 31 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.7742/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Rawnaq, Romance, Al Ayam
+**Sugestão mais próxima / similares:** Pandora, Chic, Ophelia
 *Fontes: fragrantica*
 
 ## Rasheeqa
@@ -2241,8 +2241,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 195 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8564/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Swiss Musk, White Linen, Catherine
-**Perfil oposto:** Shalki Yellow, Aristocrat for Her
+**Sugestão mais próxima / similares:** Rive Gauche, Twin Flower, Nur
+**Perfil oposto:** Sugar Me Dulce de Leche, Vogue Night
 *Fontes: fragrantica*
 
 ## Rawnaq
@@ -2254,7 +2254,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Al Waseem, Rakheem, Sweet Amber
+**Sugestão mais próxima / similares:** Parfum d'Ete 2002, Live In Love Paris, Promis Jure
 *Fontes: fragrantica*
 
 ## Rimal
@@ -2266,7 +2266,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3846/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Mon Guerlain, Suroor, Red Passion
+**Sugestão mais próxima / similares:** Mon Guerlain, Jacqueline, Feelings
 *Fontes: fragrantica*
 
 ## Risala
@@ -2278,8 +2278,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Original Santal, Individuel, Nocturno Elixir
-**Perfil oposto:** Taraf Black, Ilham al Oud
+**Sugestão mais próxima / similares:** Original Santal, Santal Silk, Individuel
+**Perfil oposto:** Elixir, Y
 *Fontes: fragrantica*
 
 ## Roohi Fedak
@@ -2291,8 +2291,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 30 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Innocence, Kalemat, Niswah
-**Perfil oposto:** Rawnaq, Luzane
+**Sugestão mais próxima / similares:** Innocence, Kalemat, Nomad
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Rose 01
@@ -2305,7 +2305,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Avaliação da comunidade:** 4.3821/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Delina, Delina Exclusif, Souvenir Floral Bouquet
-**Perfil oposto:** Expose Unisexe, Eternal Meadows
+**Perfil oposto:** Asad Elixir, Khamrah
 *Fontes: fragrantica*
 
 ## Rose 01 Oil
@@ -2329,7 +2329,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 47 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3617/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Khallab, Habeitak, Alia
+**Sugestão mais próxima / similares:** Rose de Caroline, Bloody Wood, Rose Anonyme
 *Fontes: fragrantica*
 
 ## Rose and Patchouli
@@ -2366,7 +2366,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Avaliação da comunidade:** 4.5517/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** PRIVATE FRANKINCENSE CPO, Interlude Man, Shaghaf Oud Abyad
-**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
+**Perfil oposto:** Derby Club House Fairmount, Como Moiselle
 *Fontes: fragrantica*
 
 ## SECRET ROSE CPO
@@ -2378,7 +2378,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4375/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Paradox Tribute, Supreme L'homme Extreme, Wanted by Night
+**Sugestão mais próxima / similares:** Tabac Rose, Amira Gold, Oud Mood
 *Fontes: fragrantica*
 
 ## SHAGHAF OUD AHMAR CPO
@@ -2390,7 +2390,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3846/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Attar Mubakhar, Erba Pura, Shaghaf Oud Ahmar
+**Sugestão mais próxima / similares:** Attar Mubakhar, Erba Pura, Tender Amber Intense
 *Fontes: fragrantica*
 
 ## SHAGHAF OUD AZRAQ CPO
@@ -2402,8 +2402,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 26 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** doçura dourada e quente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Shaghaf Oud Azraq, Oajan, Blessed Baraka
-**Perfil oposto:** Cotton Candy Musk, Absolute Chill
+**Sugestão mais próxima / similares:** Shaghaf Oud Azraq, Honey Aoud, Oajan
+**Perfil oposto:** Beau Acute, Club de Nuit Milestone
 *Fontes: fragrantica*
 
 ## SHAGHAF OUD CPO
@@ -2416,7 +2416,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Avaliação da comunidade:** 4.5333/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Shaghaf Oud, Shaghaf Oud Elixir, Oud 07
-**Perfil oposto:** Lelas Chilly Chill, Turath Malaki
+**Perfil oposto:** Fakhar Black, Beau Acute
 *Fontes: fragrantica*
 
 ## SPIRIT OF VALENCIA
@@ -2428,7 +2428,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 117 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2479/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Valencia, Layton, Starry Nights
+**Sugestão mais próxima / similares:** Valencia, Layton Eau de Parfum, Starry Nights
 *Fontes: fragrantica*
 
 ## Sahret Al Arais
@@ -2440,8 +2440,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Gypsy Rose, Superb Purple Pour Femme, Olibanum
-**Perfil oposto:** Absolute Chill, Fresh
+**Sugestão mais próxima / similares:** Eaudemoiselle de Givenchy Absolu d’Oranger, Oud Vanille, Wonderland
+**Perfil oposto:** Checkmate Queen, Craze Bleu
 *Fontes: fragrantica*
 
 ## Sahret Al Mahabah
@@ -2453,7 +2453,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 3 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Class, Arabian Gems, Venice Noir Woman
+**Sugestão mais próxima / similares:** Roberto Cavalli Essenza, Orchid Soleil, Dominus
 *Fontes: fragrantica*
 
 ## Sandal Rose
@@ -2463,7 +2463,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Sandal Rose, Santal Sohar, Sandalwood Flowers
+**Sugestão mais próxima / similares:** Sultan, Sandalwood Flowers, Core
 *Fontes: fragrantica*
 
 ## Sandalia
@@ -2473,7 +2473,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 27 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8519/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Sandal Rose, Faryal, Khashab Al Oud
+**Sugestão mais próxima / similares:** Sacred Wood, Impression Cashmeran Velvet, Pink Pepper Wood
 *Fontes: fragrantica*
 
 ## Sands
@@ -2483,8 +2483,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** profundidade terrosa e natural — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Hugo Iced, Green Tea, Polo Blue
-**Perfil oposto:** Stallion, Taraf Black
+**Sugestão mais próxima / similares:** Discover Eau de Cologne, Azzaro Chrome Intense, Original Citrus + Eucalyptus
+**Perfil oposto:** Asad, Qaed Al Fursan
 *Fontes: fragrantica*
 
 ## Sea Breeze
@@ -2494,7 +2494,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa, como brisa do mar — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Vicolo Fiori, ODYSSEY BA HA MAS, Reaction
+**Sugestão mais próxima / similares:** 11 11 Azure, Ocean di Gioia, Dilis Classic Collection No. 18
 *Fontes: fragrantica*
 
 ## Secret Musk
@@ -2518,8 +2518,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 329 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.383/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** The Bosphorus, Gold Rose Oudh, Black Aoud
-**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Armani Privé Rose d'Arabie, Armani Prive Rose d'Arabie L'Or du Desert, Armani Prive Rose d'Arabie Limited Edition Swarovski
+**Perfil oposto:** Ana Abiyedh, Yara
 *Fontes: fragrantica*
 
 ## Shadha
@@ -2531,7 +2531,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 69 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0725/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Pacific Isles, Mukhalat Jumana, Midnight Oud
+**Sugestão mais próxima / similares:** Yohji Essential, Rosam, New West for Her
 *Fontes: fragrantica*
 
 ## Shaghaf Amber Infusion
@@ -2543,7 +2543,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 138 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3406/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Xenial, Boss Bottled Elixir, Kashkha
+**Sugestão mais próxima / similares:** Amber Intrigue, Tobacolor, Xenial
 *Fontes: fragrantica*
 
 ## Shaghaf Men
@@ -2555,7 +2555,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 497 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8853/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Shawq, Al Basel, Smart Black
+**Sugestão mais próxima / similares:** Shawq, Poseidon The Black, Al Basel
 *Fontes: fragrantica*
 
 ## Shaghaf Nectar Blush
@@ -2567,7 +2567,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 82 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9634/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** La Vie Est Belle, Coco Mademoiselle, Rayhaan Divine
+**Sugestão mais próxima / similares:** La Vie Est Belle, Mon Paris, Coco Mademoiselle
 *Fontes: fragrantica*
 
 ## Shaghaf Oud
@@ -2579,8 +2579,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4023 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0676/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Resala, SHAGHAF OUD CPO, Noor Oud
-**Perfil oposto:** Cotton Candy Musk, Absolute Chill
+**Sugestão mais próxima / similares:** Oud Bouquet Eau de Parfum, Oud Mood, Sheikh Al Shuyukh Luxe Edition
+**Perfil oposto:** Beau Acute, Club de Nuit Milestone
 *Fontes: fragrantica, scento*
 
 ## Shaghaf Oud Abyad
@@ -2604,7 +2604,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 428 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1192/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Erba Pura, Kirke, La Yuqawam Jasmine Wisp
+**Sugestão mais próxima / similares:** Erba Pura, Amber Oud Gold Edition, Kirke
 *Fontes: fragrantica*
 
 ## Shaghaf Oud Aswad
@@ -2616,7 +2616,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 858 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Velvet Tender Oud, Oud Al Mubakhar, Black Aoud
+**Sugestão mais próxima / similares:** Velvet Tender Oud, Intense Black Aoud, Oud Al Mubakhar
 *Fontes: fragrantica*
 
 ## Shaghaf Oud Azraq
@@ -2628,8 +2628,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 1037 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3202/5
 **Sensação e ocasiões (leitura editorial):** doçura dourada e quente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oajan, SHAGHAF OUD AZRAQ CPO, Honeyed Fantasy
-**Perfil oposto:** Cotton Candy Musk, Absolute Chill
+**Sugestão mais próxima / similares:** Honey Aoud, Oajan, Bottled Absolu
+**Perfil oposto:** Beau Acute, Club de Nuit Milestone
 *Fontes: fragrantica*
 
 ## Shaghaf Oud Elixir
@@ -2641,8 +2641,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 336 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.256/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Shaghaf Oud, Resala, Oud Malaki
-**Perfil oposto:** Cotton Candy Musk, Ameer Al Arab
+**Sugestão mais próxima / similares:** Shaghaf Oud, Resala, Oud Bouquet Eau de Parfum
+**Perfil oposto:** Checkmate Queen, Derby Club House Blanche
 *Fontes: fragrantica*
 
 ## Shaghaf Oud Royale
@@ -2654,7 +2654,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 219 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1279/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Haltane, Oud for Greatness, Supremacy in Oud
+**Sugestão mais próxima / similares:** Haltane, Bade'e Al Oud Oud for Glory, Oud for Greatness
 *Fontes: fragrantica*
 
 ## Shaghaf Oud Tonka
@@ -2666,8 +2666,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 1577 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1566/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Nebula II, Aariz L’Absolu, Shaghaf Oud Tonka Oil
-**Perfil oposto:** Daring Blue For Life, Enigma Trois
+**Sugestão mais próxima / similares:** Velvet Tonka, Nebula II, Joop! Le Bain
+**Perfil oposto:** Craze Bleu, Tres Nuit Lyric
 *Fontes: fragrantica*
 
 ## Shaghaf Oud Tonka Oil
@@ -2679,8 +2679,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 23 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.6957/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Shaghaf Oud Tonka, Historic Sahara, Aariz L’Absolu
-**Perfil oposto:** Absolute Chill, Venti Sublime
+**Sugestão mais próxima / similares:** Shaghaf Oud Tonka, Arbolé Arbolé, Tubéreuse Astrale
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Shaghaf Vanilla Toffee
@@ -2692,8 +2692,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 685 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Date Caramel, French Coffee, Odyssey Dubai Chocolat Body Mist
-**Perfil oposto:** Absolute Chill, Venti Sublime
+**Sugestão mais próxima / similares:** Date Caramel, Sticky Dates, Naughty Dates
+**Perfil oposto:** Craze Bleu, Miss Armaf Chic
 *Fontes: fragrantica*
 
 ## Shaghaf Women
@@ -2705,7 +2705,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 311 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7106/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Elie Saab Le Parfum Eau de Toilette, Marhaba Saa, Moscow Mule
+**Sugestão mais próxima / similares:** Vanille Oud, Fantasia, Colette
 *Fontes: fragrantica*
 
 ## Shawq
@@ -2717,7 +2717,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 283 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0318/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Supremacy Not Only Intense, Aventus, Venti
+**Sugestão mais próxima / similares:** Qaed Al Fursan, Supremacy Not Only Intense, Aventus
 *Fontes: fragrantica*
 
 ## Shumoukh Al Ghutra
@@ -2729,7 +2729,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 191 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.445/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Italian Leather, London, Bibliothèque
+**Sugestão mais próxima / similares:** Italian Leather, London, Golden Green
 *Fontes: fragrantica*
 
 ## Soul of Bali
@@ -2741,7 +2741,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 248 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9637/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Line 618, Santal 33, Sareef
+**Sugestão mais próxima / similares:** Line 618, SEIS 8 UNO, Santal 33
 *Fontes: fragrantica*
 
 ## Spanish Sandalwood
@@ -2751,7 +2751,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Sandal Rose, Sandalia, Faryal
+**Sugestão mais próxima / similares:** Impression Cashmeran Velvet, Pink Pepper Wood, Gelsomino A Freddo Ambrosia
 *Fontes: fragrantica*
 
 ## Spirit
@@ -2775,7 +2775,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4783/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Sauvage, Sauvage Eau de Parfum, Zeal
+**Sugestão mais próxima / similares:** Sauvage, Sauvage Eau de Parfum, Poseidon Indómito
 *Fontes: fragrantica*
 
 ## Suroor
@@ -2787,7 +2787,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Rimal, Nomad, Night Attitude
+**Sugestão mais próxima / similares:** Nomad, L pour Elle Nuit Noire, Musc Infidèle
 *Fontes: fragrantica*
 
 ## Swiss Musk
@@ -2799,8 +2799,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.375/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Roses Musk, Rasheeqa, White Linen
-**Perfil oposto:** Veteran Oud, Tonquin Giza
+**Sugestão mais próxima / similares:** Roses Musk, My Pearls, Liaisons Dangereuses
+**Perfil oposto:** Ana Abiyedh, Khamrah Qahwa
 *Fontes: fragrantica*
 
 ## Tangier
@@ -2812,7 +2812,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Club De Nuit Man Perfume Oil, Saaq Al Oud, Dapper
+**Sugestão mais próxima / similares:** 1 Million, Velvet Tonka, Amuro 504
 *Fontes: fragrantica*
 
 ## The Bosphorus
@@ -2824,8 +2824,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6154/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Sehr Al Sheila, Gold Rose Oudh, Oud Noir Intense Parfum
-**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
+**Sugestão mais próxima / similares:** Black Line, Oud Ispahan, Rosaeterna 163
+**Perfil oposto:** Red Ruby, Desirable Addiction
 *Fontes: fragrantica*
 
 ## Tobacco 01
@@ -2837,8 +2837,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 605 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3884/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Side Effect, After Effect, Farah
-**Perfil oposto:** Saaq Al Oud, Fresh
+**Sugestão mais próxima / similares:** Side Effect, After Effect, Tobacolor
+**Perfil oposto:** Decadent Wonder, Pacific Blue
 *Fontes: fragrantica*
 
 ## Turkish Rose
@@ -2847,7 +2847,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Acordes:** rosa (100), floral (30), cítrico (5)
 **Desempenho (comunidade, 0 votos):** fixação fraca · projecção moderada
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Perfil oposto:** Khashab Al Oud, Jade
+**Sugestão mais próxima / similares:** Tell Something, Collithereum, Sorcery
+**Perfil oposto:** Angham, Asad Elixir
 *Fontes: fragrantica*
 
 ## Ultima
@@ -2859,7 +2860,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Acqua di Giò Absolu, Velocity For Him, Al Sheik Platinum Edition
+**Sugestão mais próxima / similares:** Invictus, Invictus Silver Cup Collector's Edition, Acqua di Giò Absolu
 *Fontes: fragrantica*
 
 ## Valencia
@@ -2871,8 +2872,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 148 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8649/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Starry Nights, SPIRIT OF VALENCIA, Paragon
-**Perfil oposto:** Oud for Greatness, Veteran Oud
+**Sugestão mais próxima / similares:** Starry Nights, SPIRIT OF VALENCIA, Erba Pura
+**Perfil oposto:** Monocline 02, Optus VII
 *Fontes: fragrantica*
 
 ## Vanilla 01
@@ -2884,8 +2885,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 431 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0858/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** VANILLA ESPRESSO, Black Opium Le Parfum, Hundred Silent Ways
-**Perfil oposto:** Ragheeb, Luzane
+**Sugestão mais próxima / similares:** VANILLA ESPRESSO, Sahara Noir, Black Opium Le Parfum
+**Perfil oposto:** Miss Dior, Libre
 *Fontes: fragrantica*
 
 ## Vetiver and Orange
@@ -2897,7 +2898,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 48 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4375/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Terre d'Hermès, Legend, Mr. Edge
+**Sugestão mais próxima / similares:** Terre d'Hermès, Infinite Intense, Green Walk
 *Fontes: fragrantica*
 
 ## Vigour
@@ -2909,8 +2910,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Black Orchid, Dune, Black Origami
-**Perfil oposto:** Infinite Pour Homme, Solo Pour Homme Blue
+**Sugestão mais próxima / similares:** Black Orchid, Orchid Blanc, Dune
+**Perfil oposto:** Odyssey Aqua, Aqva Pour Homme
 *Fontes: fragrantica*
 
 ## Wajd
@@ -2922,8 +2923,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 135 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0444/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Lamar, Suroor, Bergamot and Patchouli
-**Perfil oposto:** Fresh, Peppers Body Oud
+**Sugestão mais próxima / similares:** Constantinople, Mon Parfum Cristal, Tohfa
+**Perfil oposto:** Pacific Blue, Porto Neroli
 *Fontes: fragrantica*
 
 ## Walaa
@@ -2935,7 +2936,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 69 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2319/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Percival, Kaaf, Khumar Parcival
+**Sugestão mais próxima / similares:** Percival, Fierce, Kaaf
 *Fontes: fragrantica*
 
 ## Waqar
@@ -2947,7 +2948,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 20 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.95/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Club de Nuit Man, ATTAR AL WESAL GOLD, Fawaz
+**Sugestão mais próxima / similares:** 1 Million, Royal Gold, Plus Plus Masculine
 *Fontes: fragrantica*
 
 ## Warda
@@ -2959,7 +2960,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 76 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9211/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Nadine, Layali, Escape
+**Sugestão mais próxima / similares:** Cabotine, Nadine, Si Fleuri
 *Fontes: fragrantica*
 
 ## Whisper
@@ -2971,7 +2972,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 54 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8148/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Miracle, Super Scent for Women, Chichi Crazy Girl
+**Sugestão mais próxima / similares:** Miracle, Whispers of Abundance, Antonia's Flowers
 *Fontes: fragrantica*
 
 ## White Amber
@@ -2981,8 +2982,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 8 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Angel Dust x Numéro, Orange Crush Body Mist, Fadeitak
-**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
+**Sugestão mais próxima / similares:** Amber, Calaveras de Azucar, Ghost Fire
+**Perfil oposto:** Art Du’ Parfum Abstracto, Checkmate Queen
 *Fontes: fragrantica*
 
 ## White Musk
@@ -2992,8 +2993,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção íntima
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Intense Cafe, Danhal Oud Khalifa, Eau Plurielle
-**Perfil oposto:** Vie Sol, Jacques Yves Imaginari
+**Sugestão mais próxima / similares:** Intense Cafe, Bakhoor Hindi, Juwayriya
+**Perfil oposto:** Qaed Al Fursan, Bois Nuit
 *Fontes: fragrantica*
 
 ## Wild Spirit
@@ -3005,7 +3006,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 91 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.989/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Honour Woman, Intense For Women, Flowerhead
+**Sugestão mais próxima / similares:** Honour Woman, Marc Jacobs, Yara Moi
 *Fontes: fragrantica*
 
 ## Youm Wara Youm
@@ -3017,8 +3018,8 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 25 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.68/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Rouge Lights, Sandra, Karima
-**Perfil oposto:** Fresh, Pacific Blue
+**Sugestão mais próxima / similares:** Ambre Insomniaque, Sensual Amber, Matière Noble
+**Perfil oposto:** Pacific Blue, Porto Neroli
 *Fontes: fragrantica*
 
 ## Yulali
@@ -3030,7 +3031,7 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 218 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.344/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Cinder, X for Women, Persian
+**Sugestão mais próxima / similares:** Giulietta, Eau Florale, Coeur de Soleil
 *Fontes: fragrantica*
 
 ## Zahra
@@ -3040,5 +3041,5 @@ Swiss Arabian combina expertise suíça e ingredientes árabes. Shaghaf Oud, Lay
 **Desempenho (comunidade, 368 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Layali CPO, Layali, Cap Camarat
+**Sugestão mais próxima / similares:** Marina De Bourbon, Layali CPO, Hajj
 *Fontes: fragrantica*
