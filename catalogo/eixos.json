@@ -1,29 +1,29 @@
 {
- "perfumistas": 196,
+ "perfumistas": 2377,
  "eixos": {
   "perfumista": {
-   "hubs": 313,
-   "classified": 1758
+   "hubs": 3022,
+   "classified": 54320
   },
   "segmento": {
    "hubs": 4,
-   "classified": 7158
+   "classified": 127533
   },
   "ocasiao": {
    "hubs": 9,
-   "classified": 15839
+   "classified": 307974
   },
   "familia": {
-   "hubs": 236,
-   "classified": 7120
+   "hubs": 232,
+   "classified": 127256
   },
   "concentracao": {
    "hubs": 12,
-   "classified": 1290
+   "classified": 3524
   },
   "pais": {
-   "hubs": 30,
-   "classified": 6571
+   "hubs": 62,
+   "classified": 26029
   }
  }
 }
