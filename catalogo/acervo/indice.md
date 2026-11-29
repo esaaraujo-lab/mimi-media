@@ -1,0 +1,266 @@
+# Acervo da Biblioteca — MAISON de MiMi
+
+> Conteúdo informativo. Fontes: master MAISON de MiMi; Scento (CC BY 4.0); parfica (CC0); Fragrantica via dataset ledecanteur (CC BY-NC-SA 4.0 — esta ficha, na parte derivada dessa fonte, fica sob a mesma licença). Ocasiões/sensação = leitura editorial derivada dos dados, não dado da fonte.
+
+- [Abdul Samad Al Qurashi](abdul-samad-al-qurashi.md) — 154 perfumes
+- [Abercrombie & Fitch](abercrombie-fitch.md) — 1 perfumes
+- [Acqua di Parma](acqua-di-parma.md) — 32 perfumes
+- [Aesthetics Galleria](aesthetics-galleria.md) — 25 perfumes
+- [Afnan](afnan.md) — 152 perfumes
+- [Ahmed Al Maghribi](ahmed-al-maghribi.md) — 108 perfumes
+- [Ajmal](ajmal.md) — 374 perfumes
+- [Al Absar](al-absar.md) — 40 perfumes
+- [Al Ambra](al-ambra.md) — 41 perfumes
+- [Al Fares](al-fares.md) — 48 perfumes
+- [Al Haramain](al-haramain.md) — 72 perfumes
+- [Al Majed Oud](al-majed-oud.md) — 22 perfumes
+- [Al Rehab](al-rehab.md) — 335 perfumes
+- [Al Wataniah](al-wataniah.md) — 106 perfumes
+- [Alluvi](alluvi.md) — 4 perfumes
+- [Almas](almas.md) — 1 perfumes
+- [Amaran](amaran.md) — 39 perfumes
+- [Ameerati](ameerati.md) — 31 perfumes
+- [Amouage](amouage.md) — 151 perfumes
+- [Anfar](anfar.md) — 1 perfumes
+- [Annick Goutal](annick-goutal.md) — 5 perfumes
+- [Arabian Oud](arabian-oud.md) — 324 perfumes
+- [Arabiyat Prestige](arabiyat-prestige.md) — 2 perfumes
+- [Arabyat Prestige](arabyat-prestige.md) — 129 perfumes
+- [Ard Al Zaafaran](ard-al-zaafaran.md) — 160 perfumes
+- [Arencia](arencia.md) — 1 perfumes
+- [Ariana Grande](ariana-grande.md) — 6 perfumes
+- [Armaf](armaf.md) — 489 perfumes
+- [Aroma Concepts](aroma-concepts.md) — 15 perfumes
+- [Asdaaf](asdaaf.md) — 51 perfumes
+- [Assala](assala.md) — 30 perfumes
+- [Atelier Cologne](atelier-cologne.md) — 2 perfumes
+- [Atelier des Ors](atelier-des-ors.md) — 5 perfumes
+- [Atkinsons](atkinsons.md) — 7 perfumes
+- [Atralia](atralia.md) — 26 perfumes
+- [Aurora Scents](aurora-scents.md) — 120 perfumes
+- [Azzaro](azzaro.md) — 13 perfumes
+- [Balmain](balmain.md) — 4 perfumes
+- [Beauty Of Joseon](beauty-of-joseon.md) — 4 perfumes
+- [Bekim](bekim.md) — 2 perfumes
+- [Bentley](bentley.md) — 3 perfumes
+- [Beyoncé](beyonce.md) — 2 perfumes
+- [Bidaya](bidaya.md) — 12 perfumes
+- [Billie Eilish](billie-eilish.md) — 2 perfumes
+- [Boadicea the Victorious](boadicea-the-victorious.md) — 6 perfumes
+- [Body Care](body-care.md) — 57 perfumes
+- [Boitown (冰希黎)](boitown.md) — 20 perfumes
+- [Bond No. 9](bond-no-9.md) — 1 perfumes
+- [Boucheron](boucheron.md) — 1 perfumes
+- [Britney Spears](britney-spears.md) — 1 perfumes
+- [Burberry](burberry.md) — 17 perfumes
+- [Bvlgari](bvlgari.md) — 13 perfumes
+- [Bvlgari Perfumes](bvlgari-perfumes.md) — 26 perfumes
+- [Byredo](byredo.md) — 31 perfumes
+- [Cacharel](cacharel.md) — 3 perfumes
+- [Calvin Klein](calvin-klein.md) — 16 perfumes
+- [Caneza](caneza.md) — 19 perfumes
+- [Carner Barcelona](carner-barcelona.md) — 2 perfumes
+- [Carolina Herrera](carolina-herrera.md) — 20 perfumes
+- [Caron](caron.md) — 4 perfumes
+- [Cartier](cartier.md) — 5 perfumes
+- [Celimax   K Beauty](celimax-k-beauty.md) — 8 perfumes
+- [Chanel](chanel.md) — 16 perfumes
+- [Chloé](chloe.md) — 6 perfumes
+- [Clinique](clinique.md) — 3 perfumes
+- [Clive Christian](clive-christian.md) — 10 perfumes
+- [Coach](coach.md) — 4 perfumes
+- [Comme des Garçons](comme-des-garcons.md) — 1 perfumes
+- [Creed](creed.md) — 40 perfumes
+- [Davidoff](davidoff.md) — 16 perfumes
+- [Desconhecida](desconhecida.md) — 1 perfumes
+- [Diesel](diesel.md) — 1 perfumes
+- [Dior](dior.md) — 35 perfumes
+- [Diptyque](diptyque.md) — 28 perfumes
+- [Dkhoon](dkhoon.md) — 5 perfumes
+- [Documents (闻献)](documents.md) — 20 perfumes
+- [Dolce & Gabbana](dolce-gabbana.md) — 19 perfumes
+- [Dream Collection](dream-collection.md) — 1 perfumes
+- [Dsquared2](dsquared2.md) — 4 perfumes
+- [Dunhill](dunhill.md) — 3 perfumes
+- [Eisenberg](eisenberg.md) — 1 perfumes
+- [Elie Saab](elie-saab.md) — 41 perfumes
+- [Elizabeth Arden](elizabeth-arden.md) — 1 perfumes
+- [Ellis Brooklyn](ellis-brooklyn.md) — 1 perfumes
+- [Emper](emper.md) — 213 perfumes
+- [Escentric Molecules](escentric-molecules.md) — 2 perfumes
+- [Estée Lauder](estee-lauder.md) — 4 perfumes
+- [Etat Libre d'Orange](etat-libre-d-orange.md) — 6 perfumes
+- [Etro](etro.md) — 5 perfumes
+- [Ex Nihilo](ex-nihilo.md) — 11 perfumes
+- [Floris London](floris-london.md) — 6 perfumes
+- [Fragrance du Bois](fragrance-du-bois.md) — 4 perfumes
+- [Fragrance World](fragrance-world.md) — 468 perfumes
+- [Frédéric Malle](frederic-malle.md) — 16 perfumes
+- [French Avenue](french-avenue.md) — 160 perfumes
+- [Fugazzi](fugazzi.md) — 43 perfumes
+- [Giardini di Toscana](giardini-di-toscana.md) — 1 perfumes
+- [Giorgio Armani](giorgio-armani.md) — 28 perfumes
+- [Gisada](gisada.md) — 2 perfumes
+- [Gissat](gissat.md) — 7 perfumes
+- [Givenchy](givenchy.md) — 13 perfumes
+- [Glossier](glossier.md) — 1 perfumes
+- [Gucci](gucci.md) — 20 perfumes
+- [Guerlain](guerlain.md) — 28 perfumes
+- [Guess](guess.md) — 3 perfumes
+- [Hermès](hermes.md) — 11 perfumes
+- [Hind Al Oud](hind-al-oud.md) — 29 perfumes
+- [Hollister](hollister.md) — 1 perfumes
+- [Honey](honey.md) — 2 perfumes
+- [Houbigant](houbigant.md) — 1 perfumes
+- [Hugo Boss](hugo-boss.md) — 24 perfumes
+- [Ibrahim Al Qurashi](ibrahim-al-qurashi.md) — 8 perfumes
+- [Initio Parfums Prives](initio-parfums-prives.md) — 21 perfumes
+- [Issey Miyake](issey-miyake.md) — 7 perfumes
+- [Jaguar](jaguar.md) — 2 perfumes
+- [James Heeley](james-heeley.md) — 4 perfumes
+- [Jean Patou](jean-patou.md) — 1 perfumes
+- [Jean Paul Gaultier](jean-paul-gaultier.md) — 24 perfumes
+- [Jennifer Lopez](jennifer-lopez.md) — 1 perfumes
+- [Jimmy Choo](jimmy-choo.md) — 8 perfumes
+- [Jo Malone London](jo-malone-london.md) — 36 perfumes
+- [Joop](joop.md) — 1 perfumes
+- [Jovoy Paris](jovoy-paris.md) — 5 perfumes
+- [Juicy Couture](juicy-couture.md) — 2 perfumes
+- [Juliette Has a Gun](juliette-has-a-gun.md) — 19 perfumes
+- [Kajal](kajal.md) — 28 perfumes
+- [Kayali](kayali.md) — 9 perfumes
+- [Kenneth Cole](kenneth-cole.md) — 2 perfumes
+- [Kenzo](kenzo.md) — 9 perfumes
+- [Khadlaj](khadlaj.md) — 124 perfumes
+- [Kilian](kilian.md) — 15 perfumes
+- [Kilian Paris](kilian-paris.md) — 8 perfumes
+- [Lacoste](lacoste.md) — 15 perfumes
+- [Lalique](lalique.md) — 3 perfumes
+- [Lancôme](lancome.md) — 22 perfumes
+- [Lattafa](lattafa.md) — 304 perfumes
+- [Lattafa Pride](lattafa-pride.md) — 2 perfumes
+- [Le Bonheur](le-bonheur.md) — 22 perfumes
+- [Le Chameau](le-chameau.md) — 151 perfumes
+- [Le Falconé](le-falcone.md) — 2 perfumes
+- [Le Labo](le-labo.md) — 19 perfumes
+- [LELAS](lelas.md) — 39 perfumes
+- [Loewe](loewe.md) — 2 perfumes
+- [Louis Vuitton](louis-vuitton.md) — 4 perfumes
+- [Maison Alhambra](maison-alhambra.md) — 429 perfumes
+- [Maison Asrar](maison-asrar.md) — 119 perfumes
+- [Maison Crivelli](maison-crivelli.md) — 2 perfumes
+- [Maison Francis Kurkdjian](maison-francis-kurkdjian.md) — 19 perfumes
+- [Maison Francis Kurkdjian (MFK)](maison-francis-kurkdjian-mfk.md) — 1 perfumes
+- [Maison Margiela](maison-margiela.md) — 5 perfumes
+- [Maison Margiela Fragrances](maison-margiela-fragrances.md) — 18 perfumes
+- [Maison Margiela Replica](maison-margiela-replica.md) — 24 perfumes
+- [Maison Noir](maison-noir.md) — 1 perfumes
+- [Mamlakat Al Oud](mamlakat-al-oud.md) — 19 perfumes
+- [Manasik](manasik.md) — 12 perfumes
+- [Mancera](mancera.md) — 14 perfumes
+- [Marc-Antoine Barrois](marc-antoine-barrois.md) — 2 perfumes
+- [Marc Jacobs](marc-jacobs.md) — 11 perfumes
+- [Matière Première](matiere-premiere.md) — 2 perfumes
+- [Matin Martin](matin-martin.md) — 13 perfumes
+- [Mea](mea.md) — 14 perfumes
+- [Medicube](medicube.md) — 34 perfumes
+- [Memo Paris](memo-paris.md) — 12 perfumes
+- [Mercedes-Benz](mercedes-benz.md) — 2 perfumes
+- [Michael Kors](michael-kors.md) — 4 perfumes
+- [Milestone](milestone.md) — 30 perfumes
+- [Mirada Shield](mirada-shield.md) — 1 perfumes
+- [Miu Miu](miu-miu.md) — 1 perfumes
+- [Molinard](molinard.md) — 1 perfumes
+- [Montale](montale.md) — 24 perfumes
+- [Montblanc](montblanc.md) — 14 perfumes
+- [Moschino](moschino.md) — 8 perfumes
+- [Mpf](mpf.md) — 107 perfumes
+- [Mugler](mugler.md) — 15 perfumes
+- [My Perfumes](my-perfumes.md) — 23 perfumes
+- [My Pet](my-pet.md) — 3 perfumes
+- [Nabeel](nabeel.md) — 142 perfumes
+- [Narciso Rodriguez](narciso-rodriguez.md) — 15 perfumes
+- [Naseem](naseem.md) — 52 perfumes
+- [Nasomatto](nasomatto.md) — 5 perfumes
+- [Nautica](nautica.md) — 1 perfumes
+- [Navitus Parfums](navitus-parfums.md) — 65 perfumes
+- [New Brand](new-brand.md) — 22 perfumes
+- [Niche Avenue](niche-avenue.md) — 17 perfumes
+- [Nicolaï](nicolai.md) — 2 perfumes
+- [Nina Ricci](nina-ricci.md) — 5 perfumes
+- [Nishane](nishane.md) — 27 perfumes
+- [Numbuzin   K Beauty](numbuzin-k-beauty.md) — 2 perfumes
+- [Nusuk](nusuk.md) — 41 perfumes
+- [Ohana Kameala](ohana-kameala.md) — 1 perfumes
+- [Orientica](orientica.md) — 78 perfumes
+- [Ormonde Jayne](ormonde-jayne.md) — 4 perfumes
+- [Orto Parisi](orto-parisi.md) — 6 perfumes
+- [Otoori](otoori.md) — 72 perfumes
+- [Paco Rabanne](paco-rabanne.md) — 9 perfumes
+- [Pantheon Roma](pantheon-roma.md) — 11 perfumes
+- [Parfums de Marly](parfums-de-marly.md) — 36 perfumes
+- [Parfums Dusita](parfums-dusita.md) — 3 perfumes
+- [Paris Corner](paris-corner.md) — 214 perfumes
+- [Pendora Scents](pendora-scents.md) — 50 perfumes
+- [Penhaligon's](penhaligon-s.md) — 32 perfumes
+- [Phlur](phlur.md) — 2 perfumes
+- [Prada](prada.md) — 27 perfumes
+- [Prelitzy](prelitzy.md) — 2 perfumes
+- [Prive Zarah](prive-zarah.md) — 25 perfumes
+- [Profumum Roma](profumum-roma.md) — 5 perfumes
+- [Rabanne](rabanne.md) — 16 perfumes
+- [Ralph Lauren](ralph-lauren.md) — 17 perfumes
+- [Rasasi](rasasi.md) — 427 perfumes
+- [Rave](rave.md) — 16 perfumes
+- [Rayhaan](rayhaan.md) — 53 perfumes
+- [RECLASSIFIED (调香室)](reclassified.md) — 20 perfumes
+- [Rihanna](rihanna.md) — 1 perfumes
+- [Riiffs](riiffs.md) — 4 perfumes
+- [Riifs](riifs.md) — 6 perfumes
+- [Robert Piguet](robert-piguet.md) — 1 perfumes
+- [Roberto Cavalli](roberto-cavalli.md) — 4 perfumes
+- [Rochas](rochas.md) — 1 perfumes
+- [Roja Parfums](roja-parfums.md) — 17 perfumes
+- [Ron Marone](ron-marone.md) — 1 perfumes
+- [Sahari](sahari.md) — 7 perfumes
+- [Salvatore Ferragamo](salvatore-ferragamo.md) — 15 perfumes
+- [Santa Maria Novella](santa-maria-novella.md) — 3 perfumes
+- [Sapil](sapil.md) — 63 perfumes
+- [Scent Library (气味图书馆)](scent-library.md) — 25 perfumes
+- [Serge Lutens](serge-lutens.md) — 3 perfumes
+- [Shiseido](shiseido.md) — 4 perfumes
+- [Sisley](sisley.md) — 2 perfumes
+- [Skin1004](skin1004.md) — 4 perfumes
+- [Skynex Lab](skynex-lab.md) — 1 perfumes
+- [Sol de Janeiro](sol-de-janeiro.md) — 1 perfumes
+- [Sospiro](sospiro.md) — 1 perfumes
+- [Stéphane Humbert Lucas 777](stephane-humbert-lucas-777.md) — 3 perfumes
+- [Sungboon Editor   K Beauty](sungboon-editor-k-beauty.md) — 5 perfumes
+- [Swiss Arabian](swiss-arabian.md) — 249 perfumes
+- [Tauer Perfumes](tauer-perfumes.md) — 4 perfumes
+- [Taylor Swift](taylor-swift.md) — 1 perfumes
+- [The Different Company](the-different-company.md) — 3 perfumes
+- [Tiffany & Co](tiffany-co.md) — 1 perfumes
+- [Tirtir](tirtir.md) — 3 perfumes
+- [Tiziana Terenzi](tiziana-terenzi.md) — 10 perfumes
+- [To Summer (观夏)](to-summer.md) — 20 perfumes
+- [Tom Ford](tom-ford.md) — 37 perfumes
+- [Tommy Hilfiger](tommy-hilfiger.md) — 1 perfumes
+- [Top 100 perfumes-alvo com mais alternativas árabes](top-100-perfumes-alvo-com-mais-alternativas-arabes.md) — 270 perfumes
+- [Tous](tous.md) — 1 perfumes
+- [Trussardi](trussardi.md) — 18 perfumes
+- [Tsubaki](tsubaki.md) — 2 perfumes
+- [Valentino](valentino.md) — 21 perfumes
+- [Van Cleef & Arpels](van-cleef-arpels.md) — 3 perfumes
+- [Versace](versace.md) — 22 perfumes
+- [Viktor&Rolf](viktor-rolf.md) — 7 perfumes
+- [Vilhelm Parfumerie](vilhelm-parfumerie.md) — 3 perfumes
+- [Vt](vt.md) — 1 perfumes
+- [Wadi Al Khaleej](wadi-al-khaleej.md) — 25 perfumes
+- [Widian](widian.md) — 40 perfumes
+- [Xerjoff](xerjoff.md) — 20 perfumes
+- [YSL](ysl.md) — 11 perfumes
+- [Yves Saint Laurent](yves-saint-laurent.md) — 18 perfumes
+- [Zadig & Voltaire](zadig-voltaire.md) — 1 perfumes
+- [Zimaya](zimaya.md) — 118 perfumes
+- [Zoologist Perfumes](zoologist-perfumes.md) — 26 perfumes
