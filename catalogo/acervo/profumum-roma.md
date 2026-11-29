@@ -8,7 +8,7 @@
 Roman niche house whose perfumes evoke Italian ambers, incense, citrus and sweet gourmand notes in concentrated eaux de parfum.
 
 ## Acqua e Zucchero
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2002 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Baunilha (100), Forest Fruits (57), Flor de Laranjeira
 **Acordes:** baunilha (100), frutado (67), floral branco (65), amadeirado (42), doce (39), cítrico (32), atalcado (30), ensaboado (16)
 **Desempenho (comunidade, 1338 votos):** fixação longa · projecção forte
@@ -18,7 +18,7 @@ Roman niche house whose perfumes evoke Italian ambers, incense, citrus and sweet
 *Fontes: fragrantica, scento*
 
 ## Arso
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2010 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Pinheiro (100), Resin (99), Incenso (77), Cedro da Virgínia (56), Couro
 **Acordes:** amadeirado (100), âmbar (83), balsâmico (51), defumado (40), aromático (38), coníferas (25), couro (19), especiado quente (17)
 **Desempenho (comunidade, 1169 votos):** fixação longa · projecção forte
@@ -28,33 +28,33 @@ Roman niche house whose perfumes evoke Italian ambers, incense, citrus and sweet
 *Fontes: fragrantica, scento*
 
 ## Confetto
-**Família:** Frutado (derivada dos acordes)
+**Ano:** 1996 · **Família:** Frutado (derivada dos acordes)
 **Notas:** Candied Almond (100), Anis (62), Baunilha (57), Âmbar (2), Almíscar
 **Acordes:** amêndoa (100), doce (77), anis (77), baunilha (74), especiado suave (65), almiscarado (62), amendoado (60), frutado (50)
 **Desempenho (comunidade, 1456 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0295/5
 **Sensação e ocasiões (leitura editorial):** doçura macia e cremosa — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Hypnotic Poison, Hypnotic Poison Eau de Parfum, Dulzura Vanilla Envie
-**Perfil oposto:** Eternity for Men, Venetian Man
+**Perfil oposto:** Morning Chess, Wild Aoud
 *Fontes: fragrantica, scento*
 
 ## Fumidus
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 1996 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Vetiver (100), Bétula (67), Whiskey
 **Acordes:** amadeirado (100), couro (61), uísque (49), defumado (48), aromático (46), terroso (40), especiado quente (15), verde (13)
 **Desempenho (comunidade, 484 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.688/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Private Label, Gucci Guilty Absolute, Whiskey Intense
+**Sugestão mais próxima / similares:** Private Label, Gucci Guilty Absolute, Hyrax
 *Fontes: fragrantica, scento*
 
 ## Olibanum
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2007 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Incenso (100), Mirra (63), Sândalo (12), Flor de Laranjeira
 **Acordes:** âmbar (100), especiado quente (60), balsâmico (56), defumado (48), amadeirado (44), floral branco (35), doce (26), atalcado (19)
 **Desempenho (comunidade, 620 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0306/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Pantheon R, Vigour, Acqua di Nabeel Absolute
-**Perfil oposto:** Riflesso, Nuit Étoilée
+**Sugestão mais próxima / similares:** Pantheon R, Omniya, Birwaz Fidhi
+**Perfil oposto:** Riflesso, Vert Fougère
 *Fontes: fragrantica, scento*

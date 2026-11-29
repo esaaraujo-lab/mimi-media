@@ -39,7 +39,7 @@
 **Desempenho (comunidade, 96 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9792/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Ilham al Oud, 2000 - The Roots, Jean Lowe Noir
+**Sugestão mais próxima / similares:** Ilham al Oud, 2000 - The Roots, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Nude Coral Diamond
@@ -64,7 +64,7 @@
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Hundred Silent Ways, Prada Paradoxe, AMNIA
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Perfil oposto:** Oud Luxuria, Saaq Al Oud
 *Fontes: fragrantica*
 
 ## Vicuña LTHR
@@ -89,7 +89,7 @@
 **Avaliação da comunidade:** 4.5909/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Royal Blend Sequoia, Sharaf Divine, Lovely Chèrie
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## White Regent Diamond

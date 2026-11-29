@@ -18,7 +18,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 **Avaliação da comunidade:** 4.2359/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Zino Davidoff, Fougère D'Argent, Platinum
-**Perfil oposto:** Elysian, Y
+**Perfil oposto:** Taraf Black, Le Gemme Tygar
 *Fontes: fragrantica*
 
 ## Bitter Peach
@@ -34,7 +34,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 *Fontes: fragrantica, scento*
 
 ## Black Lacquer
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Guillaume Flavigny
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Guillaume Flavigny
 **Notas de topo:** Ink (93), Vinyl (82), Pimenta Preta (57), Rum (38)
 **Notas de coração:** Ebony Wood (100), Elemi (59), Damasco (5), Peónia
 **Notas de fundo:** Olívano (81)
@@ -55,11 +55,11 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 **Avaliação da comunidade:** 3.8828/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Oud 24 Hours, Velvet Orchid, Vigour
-**Perfil oposto:** Chic Velvet Vert Secret, Artistic Perfumery PM-02
+**Perfil oposto:** Femme Sport, Sueño
 *Fontes: fragrantica, scento*
 
 ## Black Orchid Reserve
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Truffle (68), Bergamota
 **Notas de coração:** Ylang-Ylang (78), Black Orchid (53)
 **Notas de fundo:** Patchouli (100), Dark Chocolate (100), Fava Tonka (31), Baunilha (9)
@@ -68,11 +68,11 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 **Avaliação da comunidade:** 3.9609/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Black Orchid, Orchid Noir, Arabia Orchid
-**Perfil oposto:** Nuit Étoilée, Oros the Inventor Black
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Bois Pacifique
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Cardamomo (50), Akigalawood (43), Turmeric (3)
 **Notas de coração:** Incenso (olívano) (100), Carvalho (88), Cedro (74), White Sandalwood (64), Íris (13)
 **Notas de fundo:** Âmbar (34), Baunilha
@@ -90,7 +90,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 **Ano:** 2014 · **Género:** Unissex · **Família:** Amadeirado Aromático · **Faixa de preço de referência:** R$ 1.400-2.300
 
 ## Eau de Soleil Blanc
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Laranja Amarga (54), Neroli (53), Bergamota (36), Cidra (33), Pistachio (21), Petitgrain (18), Cardamomo (13), Pimenta Rosa (6), Caraway
 **Notas de coração:** Tuberosa (64), Tunisian Orange Blossom (44), Ylang-Ylang (41), Jasmim (25), Gálbano (5)
 **Notas de fundo:** Coco (100), Baunilha (31), Fava Tonka (16), Âmbar (10), Benjoim (8)
@@ -126,7 +126,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 *Fontes: fragrantica*
 
 ## Fougère D'Argent
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Linda Song, Olivier Gillotin
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Linda Song, Olivier Gillotin
 **Notas de topo:** Lavanda (100), Gengibre (18), Tangerina
 **Notas de coração:** Akigalawood (74), Ládano (5)
 **Notas de fundo:** Cumarina (64)
@@ -139,11 +139,11 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 
 ## Fucking Fabulous
 **Ano:** 2017 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Amadeirado Aromático Gourmand · **Faixa de preço de referência:** R$ 1.500-2.400
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: scento*
 
 ## Grey Vetiver
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Harry Fremont
+**Ano:** 2009 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Harry Fremont
 **Notas de topo:** Toranja (47), Flor de Laranjeira (13), Sálvia (9)
 **Notas de coração:** Noz-Moscada (9), Raiz de Íris (6), Pimento (2)
 **Notas de fundo:** Vetiver (100), Notas Amadeiradas (41), Musgo de Carvalho (19), Âmbar
@@ -176,7 +176,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 **Avaliação da comunidade:** 4.0547/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Lovely Chèrie, Bodacious, Lush Cherry
-**Perfil oposto:** Cedrus Blanc, Noble Cedar
+**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
 *Fontes: fragrantica, scento*
 
 ## Mandarino di Amalfi
@@ -214,7 +214,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 *Fontes: fragrantica, scento*
 
 ## Neroli Portofino Parfum
-**Concentração:** parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Rodrigo Flores-Roux
+**Ano:** 2024 · **Concentração:** parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Rodrigo Flores-Roux
 **Notas de topo:** Neroli (100), Bergamota (87), Limão (67), Laranja Sanguínea (46)
 **Notas de coração:** Tunisian Neroli (100), Jasmim Sambac (24), Pitosporum (13), Sálvia Esclareia (9)
 **Notas de fundo:** Sylkolide (41), Almíscar (33), Âmbar
@@ -226,7 +226,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 *Fontes: fragrantica, scento*
 
 ## Noir Extreme
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Sonia Constant
+**Ano:** 2015 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Sonia Constant
 **Notas de topo:** Cardamomo (65), Noz-Moscada (44), Açafrão (23), Tangerina (2), Neroli
 **Notas de coração:** Kulfi (93), Rosa (10), Mastic or Lentisque (9), Flor de Laranjeira (6), Jasmim (5)
 **Notas de fundo:** Baunilha (100), Âmbar (53), Notas Amadeiradas (36), Sândalo (30)
@@ -238,7 +238,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 *Fontes: fragrantica, scento*
 
 ## Noir de Noir
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Harry Fremont, Jacques Cavallier Belletrud, Olivier Cresp
+**Ano:** 2007 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Harry Fremont, Jacques Cavallier Belletrud, Olivier Cresp
 **Notas de topo:** Açafrão (30)
 **Notas de coração:** Black Rose (100), Truffle (62), Notas Florais
 **Notas de fundo:** Patchouli (70), Baunilha (47), Agarwood (Oud) (41), Musgo de Carvalho (17)
@@ -247,7 +247,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 **Avaliação da comunidade:** 4.3213/5
 **Sensação e ocasiões (leitura editorial):** profundidade terrosa e natural — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Club de Nuit Intense, Gucci Oud, Gold Rose Oudh
-**Perfil oposto:** Nuit Étoilée, Oros the Inventor Black
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Ombré Leather
@@ -260,7 +260,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 **Avaliação da comunidade:** 4.319/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tuscan Leather, La Yuqawam Homme, Amber & Leather
-**Perfil oposto:** Cedrus Blanc, Moonstone Bleu
+**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
 *Fontes: fragrantica, scento*
 
 ## Oud Minérale
@@ -271,7 +271,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 *Fontes: scento*
 
 ## Oud Voyager
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Gerânio (66), Pimenta Rosa (27), Cítricos (8)
 **Notas de coração:** Red Peony (100), Cardamomo (31), Açafrão (21)
 **Notas de fundo:** Oud (100), Cypriol (35), Patchouli (28), Vetiver (25), Almíscar
@@ -289,7 +289,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 **Desempenho (comunidade, 17665 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2836/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Woody Oud, Oud Noir Intense Parfum, Royal Wood
+**Sugestão mais próxima / similares:** Woody Oud, Oud Noir Intense Parfum, Arabia Al Oud
 *Fontes: fragrantica, scento*
 
 ## Rose Prick
@@ -314,11 +314,11 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 **Avaliação da comunidade:** 4.0933/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Sublime Oudh, Feminite Du Bois, Kashkha
-**Perfil oposto:** So Candid, Melted Sugar
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica, scento*
 
 ## Soleil Blanc
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Natalie Gracia-Cetto
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Natalie Gracia-Cetto
 **Notas de topo:** Pistachio (30), Bergamota (26), Cardamomo (15), Pimenta Rosa
 **Notas de coração:** Tuberosa (68), Ylang-Ylang (61), Jasmim (40)
 **Notas de fundo:** Coco (100), Âmbar (15), Fava Tonka (13), Benjoim (10)
@@ -330,18 +330,18 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 *Fontes: fragrantica, scento*
 
 ## Soleil de Feu
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Givaudan, Shyamala Maisondieu
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Givaudan, Shyamala Maisondieu
 **Notas:** Sândalo (100), Âmbar (43), Benjoim (29), Tuberosa
 **Acordes:** âmbar (100), amadeirado (69), especiado quente (52), atalcado (42), tuberosa (39), floral branco (31), balsâmico (23), animalico (22)
 **Desempenho (comunidade, 911 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0132/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Santal Blush, Black, Mosaic Topaz Malaky
-**Perfil oposto:** Riflesso, Nuit Étoilée
+**Perfil oposto:** Riflesso, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Taormina Orange
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo
 **Notas de topo:** Laranja Sanguínea (99), Green Mandarin (70), Lima (47), Cardamomo
 **Notas de coração:** Laranja Amarga (100), Flor de Laranjeira (70), Notas Florais (14)
 **Notas de fundo:** Almíscar (23), Musgo de Carvalho (20), Patchouli (16)
@@ -362,7 +362,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 **Avaliação da comunidade:** 4.1681/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Tobacco Touch, Eternal Touch, Vanille en Tobacco
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica, scento*
 
 ## Tuscan Leather
@@ -375,7 +375,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 **Avaliação da comunidade:** 4.2541/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** La Yuqawam Homme, Godolphin, Ombré Leather
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica, scento*
 
 ## Vanilla Sex
@@ -383,12 +383,12 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 **Notas de topo:** Amêndoa
 **Notas de coração:** Baunilha, Floral notes
 **Notas de fundo:** Baunilha, Ultravanil, Fava Tonka, Sândalo
-**Sugestão mais próxima / similares:** Poison Girl, Bodacious, Good Girl
-**Perfil oposto:** Riflesso, Morning Chess
+**Sugestão mais próxima / similares:** Good Girl, Poison Girl, Bodacious
+**Perfil oposto:** Morning Chess, Riflesso
 *Fontes: scento*
 
 ## Velvet Orchid
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Antoine Maisondieu, Calice Becker, Shyamala Maisondieu, Yann Vasnier
+**Ano:** 2014 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Antoine Maisondieu, Calice Becker, Shyamala Maisondieu, Yann Vasnier
 **Notas de topo:** Rum (100), Mel (93), Tangerina (6), Bergamota
 **Notas de coração:** Black Orchid (99), Orquídea (99), Jasmim (29), Heliotrópio (25), Jacinto (18), Rose Oil (15), Narciso (13), Magnólia (11), Flor de Laranjeira (10)
 **Notas de fundo:** Baunilha (68), Mirra (62), Camurça (46), Sândalo (36), Bálsamo do Peru (34), Ládano (17)
@@ -397,7 +397,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 **Avaliação da comunidade:** 4.0254/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Black Orchid, Velvet, Defender
-**Perfil oposto:** C Woody Leather, Nuit Étoilée
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## White Suede
@@ -409,7 +409,7 @@ Tom Ford Private Blend é uma das linhas de nicho mais influentes do século XXI
 **Desempenho (comunidade, 4785 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1277/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Noa, Animalique, Attar Al Ghutra
+**Sugestão mais próxima / similares:** Noa, Animalique, Antar
 *Fontes: fragrantica, scento*
 
 ## Ébene Rose

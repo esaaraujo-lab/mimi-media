@@ -7,7 +7,7 @@
 <details> <summary>📖 Detalhes olfativos completos — Carolina Herrera</summary> #### 53. Good Girl (Carolina Herrera) - **Marca:** Carolina Herrera - **Ano de lançamento:** 2016 - **Gênero:** Feminino - **Família Olfativa:** Oriental Floral Gourmand - **Notas de Topo:** Amêndoa, Café, Bergamota, Lima - **Notas de Coração:** Tuberosa, Jasmim Sambac, Flor de Laranjeira, Rosa - **Notas de Fundo:** Feijão Tonka, Cacau, Baunilha, Praline - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Sedução - **Fixação:** 10-12h - **Faixa de preço (BRL):** R$ 500-1.000 - **Descrição:** Café tuberosa baunilha — sensualidade feminina moderna em sapato de salto. #### 54. Good Girl Gone Bad (Carolina Herrera) - **Marca:** Carolina Herrera - **Ano de lançamento:** 2019 - **Gênero:** Feminino - **Família Olfativa:** Floral Branco - **Notas de Topo:** Tuberosa, Jasmim, Rosa - **Notas de Fundo:** Almiscar, Madeira Branca - **Melhor estação:** Primavera, Outono - **Ocasião ideal:** Noite, Eventos, Sedução - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 500-1.000 - **Descrição:** Floral branco sensual feminino — versão ousada do Good Girl. #### 55. 212 VIP (Carolina Herrera) - **Marca:** Carolina Herrera - **Ano de lançamento:** 2010 - **Gênero:** Feminino - **Família Olfativa:** Floral Frutado Gourmand - **Notas de Topo:** Frutas Passionadas, Toranja, Baunilha, Pimenta Rosa - **Notas de Coração:** Rosa, Peônia, Praline - **Notas de Fundo:** Sândalo, Baunilha, Almiscar, Âmbar - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Noite, Festa, Eventos - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 400-800 - **Descrição:** Champanhe frutas vermelhas — festa feminina elegante. #### 56. Bad Boy (Carolina Herrera) - **Marca:** Carolina Herrera - **Ano de lançamento:** 2019 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Aromático - **Notas de Topo:** Bergamota, Pimenta Branca - **Notas de Coração:** Sálvia, Cedro - **Notas de Fundo:** Cacau, Tonka, Madeira de Cacau - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Sedução - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 400-800 - **Descrição:** Bergamota sálvia cacau — masculino moderno ousado. #### 57. Bad Boy Le Parfum (Carolina Herrera) - **Marca:** Carolina Herrera - **Ano de lançamento:** 2021 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Couro - **Notas de Topo:** Pimenta Preta, Bergamota - **Notas de Coração:** Sálvia, Gerânio - **Notas de Fundo:** Couro, Âmbar, Almiscar - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Sedução - **Fixação:** 10-12h - **Faixa de preço (BRL):** R$ 500-1.000 - **Descrição:** Versão parfum do Bad Boy — couro masculino intenso. #### 58. 212 VIP Rose (Carolina Herrera) - **Marca:** Carolina Herrera - **Ano de lançamento:** 2014 - **Gênero:** Feminino - **Família Olfativa:** Floral Frutado Gourmand - **Notas de Topo:** Champanhe, Pimenta Rosa, Flor de Pêssego, Bergamota - **Notas de Coração:** Rosa, Peônia, Praline - **Notas de Fundo:** Queenwood (Sândalo), Baunilha, Almiscar - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Noite, Festa, Eventos - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 400-800 - **Descrição:** Champanhe rosa praline — festa feminina elegante festiva. #### 59. Bad Boy Elixir (Carolina Herrera) - **Marca:** Carolina Herrera - **Gênero:** Unissex - **Família Olfativa:** Ambar Amadeirado Couro - **Notas de Topo:** Salvia, Lavanda - **Notas de Coração:** Couro, Iris - **Notas de Fundo:** Cedro, Olibano (Incenso), Cacau - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Seducao - **Fixação:** 8-10h - **Descrição:** Ambar amadeirado couro de 2022 com salvia, couro e incenso. Ousado, magnetico e intenso, fragrancia masculina profunda e sedutora do bad boy. </details> ---
 
 ## 212 Heroes
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Domitille Michalon Bertier, Juliette Karagueuzoglou
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Domitille Michalon Bertier, Juliette Karagueuzoglou
 **Notas de topo:** Pera (100), cannabis (38), Gengibre (31)
 **Notas de coração:** Gerânio (17), Sálvia (8)
 **Notas de fundo:** Almíscar (7), Couro
@@ -15,11 +15,11 @@
 **Desempenho (comunidade, 1392 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9454/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Hugo, It's Essential, Odyssey Mega
+**Sugestão mais próxima / similares:** It's Essential, Hugo, Dunescape
 *Fontes: fragrantica, scento*
 
 ## 212 Sexy
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Rosendo Mateu
+**Ano:** 2004 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Rosendo Mateu
 **Notas de topo:** Pimenta Rosa (100), Tangerina (15), Bergamota (12)
 **Notas de coração:** Cotton Candy (84), Gardénia (41), Flowers (30), Pelargonium (19), Rosa (1)
 **Notas de fundo:** Baunilha (72), Almíscar (61), Sândalo (19), Caramelo (13), Violeta (1), Patchouli
@@ -45,7 +45,7 @@
 *Fontes: fragrantica, scento*
 
 ## 212 VIP Black
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Anne Flipo, Carlos Benaïm
+**Ano:** 2017 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Anne Flipo, Carlos Benaïm
 **Notas de topo:** Absinthe (95), Anis (30), Fennel
 **Notas de coração:** Lavanda (56)
 **Notas de fundo:** Black Vanilla Husk (100), Almíscar (15)
@@ -58,7 +58,7 @@
 *Fontes: fragrantica, scento*
 
 ## 212 VIP Men
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Emilie Coppermann, Lucas Sieuzac
+**Ano:** 2011 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Emilie Coppermann, Lucas Sieuzac
 **Notas de topo:** Maracujá (91), Lima (52), Pimenta (50), Gengibre (43), Finger Lime
 **Notas de coração:** Vodka (100), Gin (69), Hortelã (61), Especiarias (56)
 **Notas de fundo:** Âmbar (43), Couro (36), Notas Amadeiradas (34)
@@ -66,7 +66,7 @@
 **Desempenho (comunidade, 5718 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.177/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Daring Homme, Paraty Men, Aura Fresh
+**Sugestão mais próxima / similares:** Daring Homme, Paraty Men, God of Fire
 **Na loja MAISON de MiMi:** código #008 · R$ 80 · sob encomenda
 *Fontes: fragrantica, scento*
 
@@ -79,7 +79,7 @@
 **Desempenho (comunidade, 5365 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0568/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Rose Seduction Vip Femme, Rose Seduction Vip Pour Femme, Lust in Paradise
+**Sugestão mais próxima / similares:** Rose Seduction Vip Pour Femme, Rose Seduction Vip Femme, Lust in Paradise
 **Na loja MAISON de MiMi:** código #034 · R$ 75 · sob encomenda
 *Fontes: fragrantica, scento*
 
@@ -92,7 +92,7 @@
 **Desempenho (comunidade, 5317 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7322/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Bad Boy Extreme, Invictus Victory, B.a.d Homme
+**Sugestão mais próxima / similares:** Bad Boy Extreme, Invictus Victory, B.A.D. Homme
 **Na loja MAISON de MiMi:** código #181 · R$ 80 · sob encomenda
 *Fontes: fragrantica*
 
@@ -105,7 +105,7 @@
 *Fontes: scento*
 
 ## Bad Boy Elixir
-**Género:** Unissex · **Família:** Ambar Amadeirado Couro
+**Ano:** 2025 · **Género:** Unissex · **Família:** Ambar Amadeirado Couro
 **Notas de topo:** Sálvia (26), Lavanda (1)
 **Notas de coração:** Couro (100), Íris
 **Notas de fundo:** Cedro (41), Incenso (olívano)
@@ -117,7 +117,7 @@
 *Fontes: fragrantica*
 
 ## Bad Boy Extreme
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Louise Turner, Quentin Bisch, Yann Vasnier
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Louise Turner, Quentin Bisch, Yann Vasnier
 **Notas:** Cacau (100), Fava Tonka (53), Indonesian Patchouli Leaf (48), Incenso (41), Vetiver (35), Ameixa (20), Sálvia Esclareia (19), Olívano (18), Indian Ginger (11), Opoponax (10), Ládano, Davana, Bergamota
 **Acordes:** âmbar (100), especiado quente (97), cacau (77), aromático (67), amadeirado (62), doce (56), balsâmico (54), patchouli (41)
 **Desempenho (comunidade, 2398 votos):** fixação longa · projecção forte
@@ -147,7 +147,7 @@
 *Fontes: scento*
 
 ## Chic
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Alberto Morillas, Jacques Cavallier Belletrud
+**Ano:** 2002 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Alberto Morillas, Jacques Cavallier Belletrud
 **Notas de topo:** Red Freesia (100), Rosa Búlgara (63), Tuberosa (61)
 **Notas de coração:** Frésia (100), Lírio-do-Vale (53), Mandarin Blossom (45), Flor de Laranjeira (43)
 **Notas de fundo:** Almíscar Branco (27), Sândalo (12), Baunilha
@@ -155,7 +155,7 @@
 **Desempenho (comunidade, 1185 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9114/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Flowerhead, Dear Jasmine, Mosaic Topaz Malaky
+**Sugestão mais próxima / similares:** Flowerhead, Mosaic Topaz Malaky, Dear Jasmine
 *Fontes: fragrantica, scento*
 
 ## Good Girl
@@ -167,12 +167,12 @@
 **Desempenho (comunidade, 25832 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9508/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** B.A.D. Femme, B.A.D Femme, Diva Glamorous Girl
-**Perfil oposto:** Narissa For Her, Layali
+**Sugestão mais próxima / similares:** B.A.D Femme, B.A.D. Femme, Diva Glamorous Girl
+**Perfil oposto:** Layali, Narissa For Her
 *Fontes: fragrantica, scento*
 
 ## Good Girl Blush
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Christophe Raynaud, Quentin Bisch, Shyamala Maisondieu
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Christophe Raynaud, Quentin Bisch, Shyamala Maisondieu
 **Notas de topo:** Bergamota (66), Bitter Almond (17)
 **Notas de coração:** Peónia (100), Ylang-Ylang (33)
 **Notas de fundo:** Baunilha (80), Cumarina
@@ -187,7 +187,7 @@
 **Ano:** 2019 · **Género:** Feminino · **Família:** Floral Branco
 
 ## Good Girl Supreme
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Louise Turner
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Louise Turner
 **Notas de topo:** Forest Fruits (76), Egyptian Jasmine (26)
 **Notas de coração:** Fava Tonka (100), Tuberosa (20)
 **Notas de fundo:** Vetiver
@@ -199,7 +199,7 @@
 *Fontes: fragrantica, scento*
 
 ## La Bomba
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Christophe Raynaud, Louise Turner, Quentin Bisch
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Christophe Raynaud, Louise Turner, Quentin Bisch
 **Notas de topo:** Pitahaya (100), Abacaxi (2), Yellow Mandarin
 **Notas de coração:** Frangipani (64), Red Peony (58), Rosyfolia (1), Flor de Laranjeira (1), Jasmim Sambac (1), Pomarose
 **Notas de fundo:** Baunilha (74), Patchouli (39), Ambrofix™ (2), Fava Tonka (1)
@@ -207,11 +207,11 @@
 **Desempenho (comunidade, 3054 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.499/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Fayora Oshino, Ma Cherie Cherry, Feelings
+**Sugestão mais próxima / similares:** Fayora Oshino, Feelings, Ma Cherie Cherry
 *Fontes: fragrantica, scento*
 
 ## Very Good Girl
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Louise Turner, Quentin Bisch, Shyamala Maisondieu
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Louise Turner, Quentin Bisch, Shyamala Maisondieu
 **Notas de topo:** Lichia (100), Red Currant (62)
 **Notas de coração:** Rosa (72)
 **Notas de fundo:** Baunilha (43), Vetiver
@@ -224,7 +224,7 @@
 *Fontes: fragrantica, scento*
 
 ## Very Good Girl Elixir
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
 **Notas de topo:** Black Cherry (100), Bitter Almond (65)
 **Notas de coração:** Rosa (19), Tuberosa
 **Notas de fundo:** Baunilha (37), Cocoa (6)
@@ -233,5 +233,5 @@
 **Avaliação da comunidade:** 4.0233/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Very Good Girl, I Want Choo Forever, Lost Cherry
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: fragrantica, scento*

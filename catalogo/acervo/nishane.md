@@ -9,7 +9,7 @@
 Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas mais forte), Ani (mel baunilha) e B-612 são aclamadas. Conhecida por extratos de altíssima concentração e frascos decorados por artistas turcos.
 
 ## Afrika-Olifant
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jorge Lee
+**Ano:** 2015 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jorge Lee
 **Notas de topo:** Myrhh (22), Âmbar Cinzento (12), Olívano (4), Ládano
 **Notas de coração:** Civeta (100), Castóreo (99), Couro (71), Agarwood (Oud) (50)
 **Notas de fundo:** Synthetic Civet (100), Almíscar (8)
@@ -17,8 +17,8 @@ Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas m
 **Desempenho (comunidade, 792 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Hyrax, Oud Ulya, Anfas Al Oud Noir
-**Perfil oposto:** Eau de Soleil Blanc, L'Eau Kenzo
+**Sugestão mais próxima / similares:** Hyrax, Oud Ulya, Ibdaa
+**Perfil oposto:** Inlé, Aqua Allegoria Herba Fresca
 *Fontes: fragrantica, scento*
 
 ## Ani
@@ -45,7 +45,7 @@ Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas m
 **Desempenho (comunidade, 1479 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.071/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Fougère D'Argent, Original Santal, Dan Dana
+**Sugestão mais próxima / similares:** Fougère D'Argent, Original Santal, Amber Zest
 *Fontes: fragrantica*
 
 ## Ege
@@ -57,7 +57,7 @@ Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas m
 **Desempenho (comunidade, 1938 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8586/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Dubai Nights Umbra, Chrome United, Walking in Porta Venezia
+**Sugestão mais próxima / similares:** Dubai Nights Umbra, Chrome United, Radical Blue Man
 *Fontes: fragrantica, scento*
 
 ## Fan Your Flames
@@ -70,11 +70,11 @@ Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas m
 **Avaliação da comunidade:** 4.0161/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Fan Your Flames X, Sugar Blast, Hawas Addiction
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Ameer Al Arab
 *Fontes: fragrantica, scento*
 
 ## Fan Your Flames X
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Miroslav Petkov
+**Ano:** 2023 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Miroslav Petkov
 **Notas de topo:** Coco (100), Rum (77), Mastic or Lentisque (7)
 **Notas de coração:** Tabaco (68), Fava Tonka (34), Carrot (7), Tomilho
 **Notas de fundo:** Musgo de Carvalho (14), Patchouli (9), Cedro
@@ -105,15 +105,15 @@ Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas m
 **Notas de topo:** Camomila, Hawthorn, Wisteria
 **Notas de coração:** Angelica, Pimenta Rosa, Incenso (olívano)
 **Notas de fundo:** Baunilha, Opoponax, Fava Tonka
-**Sugestão mais próxima / similares:** Angélique Noire, Flower by Kenzo, Spiritueuse Double Vanille
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Flower by Kenzo, Spiritueuse Double Vanille, Angélique Noire
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Hundred Silent Days
 **Ano:** 2019 · **Género:** Unissex · **Família:** Amadeirado Floral · **Faixa de preço de referência:** R$ 1.400-2.100
 
 ## Hundred Silent Ways
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2016 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Tuberosa (61), Pêssego (53), Tangerina (10)
 **Notas de coração:** Gardénia (43), Jasmim (24), Íris (raiz) (14)
 **Notas de fundo:** Baunilha (100), Sândalo (35), Vetiver
@@ -125,7 +125,7 @@ Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas m
 *Fontes: fragrantica, scento*
 
 ## Karagoz
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jorge Lee
+**Ano:** 2017 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jorge Lee
 **Notas de topo:** Grapes (100), Abacaxi (61), Notas Herbais (50)
 **Notas de coração:** Neroli (13), Patchouli (13), Jasmim
 **Notas de fundo:** Vetiver (66), Agarwood (Oud) (25), Âmbar (13)
@@ -133,7 +133,7 @@ Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas m
 **Desempenho (comunidade, 1330 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8489/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Bad Boy Le Parfum, Acqua di Nabeel, Parfum 5 Thirsty
+**Sugestão mais próxima / similares:** Bad Boy Le Parfum, Acqua di Nabeel, Aqua Allegoria Forte Nerolia Vetiver
 *Fontes: fragrantica, scento*
 
 ## Karoo
@@ -146,7 +146,7 @@ Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas m
 **Ano:** 2017 · **Género:** Unissex · **Família:** Floral Amadeirado · **Faixa de preço de referência:** R$ 1.400-2.100
 
 ## Nanshe
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Cécile Zarokian
+**Ano:** 2020 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Cécile Zarokian
 **Notas de topo:** Carrot Seeds (52), Cardamomo (38), Yuzu (4), Bergamota
 **Notas de coração:** Rosa (65), Notas Florais (44), Water Fruit (14), Ylang-Ylang (5), Jasmim Sambac (3)
 **Notas de fundo:** Notas Atalcadas (100), Íris (raiz) (62), Almíscar (31), Sândalo (24), Patchouli (21)
@@ -154,7 +154,7 @@ Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas m
 **Desempenho (comunidade, 928 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7328/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Twinkle, Via Verri, Urban Woman
+**Sugestão mais próxima / similares:** Twinkle, Urban Woman, Via Verri
 *Fontes: fragrantica, scento*
 
 ## Shemkar
@@ -179,7 +179,7 @@ Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas m
 *Fontes: fragrantica, scento*
 
 ## Suède et Safran
-**Concentração:** extrait · **Família:** Couro (derivada dos acordes) · **Perfumista:** Jorge Lee
+**Ano:** 2015 · **Concentração:** extrait · **Família:** Couro (derivada dos acordes) · **Perfumista:** Jorge Lee
 **Notas de topo:** Açafrão (89), Ambrette (32)
 **Notas de coração:** Camurça (100), Gengibre (25)
 **Notas de fundo:** Almíscar (28), Couro
@@ -188,11 +188,11 @@ Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas m
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Tuscan Leather, Ombré Leather, Godolphin
-**Perfil oposto:** Sel Marin, Vetiver Extraordinaire
+**Perfil oposto:** Sel Marin, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Tero
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Carlos Benaïm
+**Ano:** 2022 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Carlos Benaïm
 **Notas de topo:** Caramelo (100), Sichuan Pepper (60), Pimenta Preta (56), Sal (51)
 **Notas de coração:** Patchouli (34), Canela (21)
 **Notas de fundo:** Âmbar (29), Carvalho (23), Vetiver
@@ -200,7 +200,7 @@ Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas m
 **Desempenho (comunidade, 1172 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0538/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Mazaaj, Revolt Uncaged, Changing Constance
+**Sugestão mais próxima / similares:** Mazaaj, Revolt Uncaged, Cheirosa 62
 **Perfil oposto:** Jour d'Hermès, Venetian Girl From Venice With Love
 *Fontes: fragrantica, scento*
 
@@ -208,7 +208,7 @@ Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas m
 **Ano:** 2019 · **Género:** Unissex · **Família:** Verde Amadeirado · **Faixa de preço de referência:** R$ 1.300-1.900
 
 ## Tuberóza
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jorge Lee
+**Ano:** 2014 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jorge Lee
 **Notas de topo:** Ylang-Ylang (38), Flor de Laranjeira (25), Artemísia (17), Sweet Orange (8)
 **Notas de coração:** Tuberosa (100), Gardénia (52), Jasmim (32), Calêndula (19)
 **Notas de fundo:** Vetiver (14), Almíscar (12), Âmbar (11), Sândalo
@@ -228,7 +228,7 @@ Nishane é casa turca de nicho fundada em 2012. Hacivat (similar a Aventus mas m
 **Desempenho (comunidade, 6953 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2464/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Odyssey Mega, Silver Mountain Water, Note Di Colonia Ii
+**Sugestão mais próxima / similares:** Note Di Colonia Ii, Odyssey Mega, Supremacy In Heaven
 *Fontes: fragrantica, scento*
 
 ## Zenne

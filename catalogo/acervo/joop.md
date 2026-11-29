@@ -8,7 +8,7 @@
 German fashion label whose perfumes, led by Joop! Homme, favour warm, sweet and spicy styles.
 
 ## Joop Homme
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Michel Almairac
+**Ano:** 1989 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Michel Almairac
 **Notas de topo:** Flor de Laranjeira (59), Tangerina (22), Bergamota (14), Limão de Amalfi (9)
 **Notas de coração:** Canela (100), Heliotrópio (78), Jasmim (56), Cardamomo (32), Lírio-do-Vale (19)
 **Notas de fundo:** Baunilha (100), Fava Tonka (65), Sândalo (46), Patchouli (31), Mel (17), Tabaco (9), Vetiver

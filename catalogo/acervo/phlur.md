@@ -8,7 +8,7 @@
 American fragrance brand making soft, skin-close perfumes in a modern, gourmand-leaning style.
 
 ## Missing Person
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Constance Georges-Picot
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Constance Georges-Picot
 **Notas de topo:** Almíscar (100), Jasmim (7), Bergamota (5)
 **Notas de coração:** Ciclame (8), Neroli (6), Flor de Laranjeira
 **Notas de fundo:** Almíscar Branco (100), Australian Sandalwood (28), White Wood (22)
@@ -17,11 +17,11 @@ American fragrance brand making soft, skin-close perfumes in a modern, gourmand-
 **Avaliação da comunidade:** 3.7791/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Buongiorno Al Bacio, Pure Poison, Myslf Intense
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Perfil oposto:** Tag Him Uomo Rosso, Evoke Red Edition Him
 *Fontes: fragrantica, scento*
 
 ## Vanilla Skin
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Clement Gavarry
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Clement Gavarry
 **Notas de topo:** Açúcar (64), Pimenta Rosa (47), Maçã (4)
 **Notas de coração:** Madeira de Caxemira (62), Jasmim (4), Lírio
 **Notas de fundo:** Baunilha (100), Sândalo (47), Agarwood (38), Benjoim (32)
@@ -30,5 +30,5 @@ American fragrance brand making soft, skin-close perfumes in a modern, gourmand-
 **Avaliação da comunidade:** 4.1411/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Sawaar Vanille Blanc, This is Her!, Cap Camarat
-**Perfil oposto:** C Woody Leather, Nuit Étoilée
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*

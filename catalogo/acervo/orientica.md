@@ -18,7 +18,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** floral branco (100), tuberosa (56), atalcado (43), baunilha (37), íris (37), amadeirado (26), animalico (19), terroso (15)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Good Girl, Nafaeis Al Shaghaf Pour Femme, Shaghaf Pour Femme
-**Perfil oposto:** My Glamour, Adventurous
+**Perfil oposto:** Believe For Her, Folklory Al Ward Green
 *Fontes: fragrantica*
 
 ## Alessa in Pink
@@ -42,7 +42,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 2 votos):** fixação muito fraca
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Majesty, Pink Jewel, Bussma
+**Sugestão mais próxima / similares:** Majesty, Pink Jewel, Jacob
 *Fontes: fragrantica*
 
 ## Alif Dhahab
@@ -74,7 +74,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de topo:** Jasmim, Laranja
 **Notas de coração:** Açafrão, Praliné
 **Notas de fundo:** Algae, Âmbar, Musgo de Carvalho
-**Sugestão mais próxima / similares:** Violet Bouquet, Strike, Tagarid
+**Sugestão mais próxima / similares:** Violet Bouquet, Strike, Amber Is Great
 *Fontes: scento*
 
 ## Anfas Al Oud Noir
@@ -87,7 +87,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Bakhoor, Afrika-Olifant, Mastermind Noir
-**Perfil oposto:** Skin Couture Sport, Ocean Deep
+**Perfil oposto:** Skin Couture Sport, Allure Homme Sport
 *Fontes: fragrantica*
 
 ## Anfas Oud
@@ -99,8 +99,8 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 2.75/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Muharib, Intense Cedrat Boise, Riqqa Dhahab
-**Perfil oposto:** Ocean Deep, Soryani Pour Homme
+**Sugestão mais próxima / similares:** Muharib, Riqqa Dhahab, Intense Cedrat Boise
+**Perfil oposto:** Solo Pour Homme Blue, Boss Bottled Unlimited
 *Fontes: fragrantica*
 
 ## Ashwaq
@@ -140,7 +140,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Attar Mubakhar, Tyrannosaurus Rex, Anfas Al Oud Noir
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Ameer Al Arab, Fresh
 *Fontes: fragrantica*
 
 ## Best
@@ -189,7 +189,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 2.5714/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** My Burberry, Coco Mademoiselle, J'adore
-**Perfil oposto:** Chic Velvet Vert Secret, Maria
+**Perfil oposto:** Ruh Al Ward, Alia
 *Fontes: fragrantica*
 
 ## Deen
@@ -226,7 +226,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 3.6875/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Idylle, Dawn, Floral Rose
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Perfil oposto:** Fresh, Peppers Body Oud
 *Fontes: fragrantica*
 
 ## Fannan
@@ -250,7 +250,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6923/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** La Vie Est Belle, Immerse, Black Star Her
+**Sugestão mais próxima / similares:** La Vie Est Belle, Immerse, Ode
 **Perfil oposto:** Ragheeb, Luzane
 *Fontes: fragrantica*
 
@@ -264,7 +264,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Mukhallat Al Oudh, Zahrat Hawai, Elegance
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Perfil oposto:** Fresh, Peppers Body Oud
 *Fontes: fragrantica*
 
 ## Golden Musk
@@ -277,7 +277,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.3/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Golden Sand, Casablanca, Hayaati Rose
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Perfil oposto:** Ameer Al Arab, English Leather
 *Fontes: fragrantica*
 
 ## Immerse
@@ -289,8 +289,8 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** La Vie Est Belle, Fannan Wardi, Queen
-**Perfil oposto:** Adventurous, Ragheeb
+**Sugestão mais próxima / similares:** La Vie Est Belle, Fannan Wardi, Ode
+**Perfil oposto:** Ragheeb, Luzane
 *Fontes: fragrantica*
 
 ## Ishraq
@@ -315,7 +315,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.0923/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Good Girl, Bint Hooran, Soir Exclusif
-**Perfil oposto:** Oud Laki, Cinderella
+**Perfil oposto:** Gharam, Venetian Girl Edition Rogue
 *Fontes: fragrantica*
 
 ## Jawahra
@@ -340,7 +340,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 3.625/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Dakar, Imperial, CK One
-**Perfil oposto:** Shaghaf Oud Elixir, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Leaher Oudh
@@ -353,7 +353,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.0755/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tuscan Leather, La Yuqawam Homme, Ombré Leather
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Patchouli, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Maisoon
@@ -365,8 +365,8 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 2.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** First Look, Cursed, Batool
-**Perfil oposto:** Oud Laki, Cinderella
+**Sugestão mais próxima / similares:** First Look, Batool, Cursed
+**Perfil oposto:** Venetian Girl Edition Rogue, Club De Nuit Woman Perfume Oil
 *Fontes: fragrantica*
 
 ## Maisoon Fatin
@@ -402,7 +402,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Walhan Alaik Arabs, Obsession, Celestial iris
+**Sugestão mais próxima / similares:** Walhan Alaik Arabs, Celestial iris, Obsession
 *Fontes: fragrantica*
 
 ## Malik Al Oudh Dhahab
@@ -414,8 +414,8 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Black Afgano, Cairo, Countryside Meadows
-**Perfil oposto:** So Candid, Neroli Portofino
+**Sugestão mais próxima / similares:** Black Afgano, Rifaaqat Adorn, Mukhallat Al Shiyoukh
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Muharib
@@ -428,7 +428,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Anfas Oud, Intense Cedrat Boise, Fame
-**Perfil oposto:** Neroli Portofino, Amber Sogara
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Mukhallath
@@ -440,7 +440,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.25/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Alif Dhahab, Aseer Al Shawq Bronze, Saif
+**Sugestão mais próxima / similares:** Alif Dhahab, Aseer Al Shawq Bronze, Mukhallat Oudh Al Mubakhar
 *Fontes: fragrantica*
 
 ## Mumayaz
@@ -464,7 +464,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 28 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8929/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Hawa, Ana Al Awwal Silver, CLUB DE NUIT INTENSE MAN LIMITED EDITION PARFUM
+**Sugestão mais próxima / similares:** Hawa, CLUB DE NUIT INTENSE MAN LIMITED EDITION PARFUM, Club de Nuit Intense Man Limited Edition Parfum 2024
 *Fontes: fragrantica*
 
 ## Muntasira Dhahab
@@ -596,8 +596,8 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 4 votos):** fixação muito fraca · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Aoud Prestigium, Black Marquina, Crown Bleu
-**Perfil oposto:** Stay Young Forever, Ocean Deep
+**Sugestão mais próxima / similares:** Aoud Prestigium, Crown Bleu, Black Marquina
+**Perfil oposto:** Surf, Officer Concentrated Perfume Oil
 *Fontes: fragrantica*
 
 ## Riqqa Pour Femme
@@ -637,7 +637,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 *Fontes: fragrantica*
 
 ## Royal Amber
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2018 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Canela (100), Laranja (50)
 **Notas de coração:** Gurjan balsam (75), Black Orchid
 **Notas de fundo:** Patchouli (67), Sândalo (67)
@@ -645,7 +645,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 61 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9836/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Tag-Her Prestige, LP No. 9 for Men, Kashkha
+**Sugestão mais próxima / similares:** Tag-Her Prestige, Kashkha, LP No. 9 for Men
 *Fontes: fragrantica, scento*
 
 ## Sapphire
@@ -670,7 +670,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.1053/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Intense Cafe, Roses Vanille, Roses Musk
-**Perfil oposto:** Royale Blue, Hope Women
+**Perfil oposto:** White Jasmine & Mint, Al Andalus
 *Fontes: fragrantica*
 
 ## Sara Bleu
@@ -683,7 +683,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 3.5373/5
 **Sensação e ocasiões (leitura editorial):** cremosidade tropical — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Noa, Turab Al Dhahab, Ifrah
-**Perfil oposto:** Adventurous, Ragheeb
+**Perfil oposto:** Ragheeb, Luzane
 *Fontes: fragrantica*
 
 ## Sehar
@@ -720,7 +720,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 3.8571/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Duro, Sultan Al Oud, Santal Blush
-**Perfil oposto:** So Candid, Inflorescence
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Sweet Amber
@@ -732,7 +732,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Khaltat Al Shyookh, Raboob, Dahn Al Oud Hindi
+**Sugestão mais próxima / similares:** Raboob, Khaltat Al Shyookh, Dahn Al Oud Hindi
 *Fontes: fragrantica*
 
 ## Violet Oud
@@ -745,7 +745,7 @@ Orientica é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.1358/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Hypnôse, Sheikha, Rich & Ruitz Arabian
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Perfil oposto:** Oud Luxuria, Fresh
 *Fontes: fragrantica*
 
 ## Waterfall

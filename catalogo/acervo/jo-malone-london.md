@@ -30,7 +30,7 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Avaliação da comunidade:** 3.9318/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Neroli Portofino, Eternity for Men, VOUX ZINGY
-**Perfil oposto:** Tribute, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica, scento*
 
 ## Black Cedarwood & Juniper
@@ -43,7 +43,7 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Desempenho (comunidade, 7344 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.0876/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Aqua Allegoria Forte Nerolia Vetiver, Rare Reef, Thé Noir 29
+**Sugestão mais próxima / similares:** Aqua Allegoria Forte Nerolia Vetiver, Rare Reef, Salvatore Ferragamo Pour Femme
 *Fontes: fragrantica, scento*
 
 ## Cypress & Grapevine
@@ -66,7 +66,7 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Notas de topo:** Bergamota
 **Notas de coração:** Cucumber
 **Notas de fundo:** Beeswax
-**Sugestão mais próxima / similares:** Red Roses, Adonis Icarus, Pacific Aura
+**Sugestão mais próxima / similares:** Red Roses, North Stag Expressions IV QUATRE, Wulong Cha
 *Fontes: scento*
 
 ## English Pear & Freesia
@@ -78,7 +78,7 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Desempenho (comunidade, 9895 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8198/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Royal Mystery, One Night in Arabia, Purple Blue
+**Sugestão mais próxima / similares:** Royal Mystery, Yearn, Purple Blue
 *Fontes: fragrantica, scento*
 
 ## Fig & Lotus Flower
@@ -90,8 +90,8 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Desempenho (comunidade, 1230 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8431/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Fig Fete, Il Giardino, Portrayal Man
-**Perfil oposto:** Shaghaf Oud Elixir, Musk Al Sabah
+**Sugestão mais próxima / similares:** Fig Fete, Boss Bottled Triumph Elixir, Portrayal Man
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Grapefruit
@@ -129,7 +129,7 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Avaliação da comunidade:** 3.6558/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Eau de Rochas, Grapefruit, Porturo
-**Perfil oposto:** Mayar, Shaghaf Oud Elixir
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Myrrh & Tonka
@@ -141,7 +141,7 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Desempenho (comunidade, 7532 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2035/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Paris Oud, Fabulous, Invicto Victorious Elixir
+**Sugestão mais próxima / similares:** Paris Oud, The Pride of Armaf Admiral, Invicto Victorious Elixir
 *Fontes: fragrantica*
 
 ## Nectarine Blossom & Honey
@@ -163,7 +163,7 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Desempenho (comunidade, 566 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8905/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Nomad, Versense, Club de Nuit Sillage
+**Sugestão mais próxima / similares:** CK One, Club de Nuit Sillage, Nomad
 *Fontes: fragrantica*
 
 ## Oat & Cornflower
@@ -173,7 +173,7 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Desempenho (comunidade, 318 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1101/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Cornflower Delight, Tonight, All You Need Is Passion
+**Sugestão mais próxima / similares:** Cornflower Delight, All You Need Is Passion, Tonight
 *Fontes: fragrantica*
 
 ## Orris & Sandalwood
@@ -183,8 +183,8 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Desempenho (comunidade, 524 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0573/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Athalia, Escentric 02, L'Interdit
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Sugestão mais próxima / similares:** Athalia, L'Interdit, Escentric 02
+**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Oud & Bergamot
@@ -221,8 +221,8 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Desempenho (comunidade, 3787 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.78/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Fugazzi Parfum 1, Royal Amber Oud pour Homme, Nomad
-**Perfil oposto:** Amber Sogara, Niche Royal Vert
+**Sugestão mais próxima / similares:** Fugazzi Parfum 1, Royal Amber Oud pour Homme, Jubilation XXV
+**Perfil oposto:** Amber Sogara, Ascend
 *Fontes: fragrantica*
 
 ## Red Roses
@@ -234,11 +234,11 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Desempenho (comunidade, 2540 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8902/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Roses, Aqua Allegoria Forte Mandarine Basilic, Yuzu
+**Sugestão mais próxima / similares:** Roses, Aqua Allegoria Forte Mandarine Basilic, Scandal
 *Fontes: fragrantica, scento*
 
 ## Scarlet Poppy Intense
-**Família:** Frutado (derivada dos acordes) · **Perfumista:** Mathilde Bijaoui
+**Ano:** 2020 · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Mathilde Bijaoui
 **Notas de topo:** Ambrette (31)
 **Notas de coração:** Íris (raiz) (57), Figo (18), Poppy
 **Notas de fundo:** Fava Tonka (100), Heliotrópio (50), Barley (15)
@@ -247,11 +247,11 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Avaliação da comunidade:** 4.2132/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Sweet Paradise, Poppy Pulse, Hawas Malibu
-**Perfil oposto:** Oud for Greatness Neo, Patchouli on Fire
+**Perfil oposto:** Morning Chess, Viking Cologne
 *Fontes: fragrantica, scento*
 
 ## Sea Salt & Bergamot
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2026 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Bergamota (86), Mineral notes (82)
 **Notas de coração:** Sea Salt (100), Sempre-Viva (29)
 **Notas de fundo:** Driftwood (57), Musgo
@@ -279,7 +279,7 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 
 ## Tangerine Honey
 **Família:** Cítrico (derivada dos acordes)
-**Sugestão mais próxima / similares:** Club de Nuit Intense Man, Forever Wanted Elixir, Venti
+**Sugestão mais próxima / similares:** Club de Nuit Intense Man, Club de Nuit Intense Man Parfum, Venti
 *Fontes: scento*
 
 ## Tuberose Angelica
@@ -296,7 +296,7 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 
 ## Vanilla Scotch
 **Família:** Gourmand (derivada dos acordes)
-**Perfil oposto:** Blanc Kogane, Eternity for Men
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Velvet Rose & Oud
@@ -307,7 +307,7 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Avaliação da comunidade:** 4.2149/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oud Satin Mood, SHAGHAF OUD CPO, Shaghaf Oud
-**Perfil oposto:** Musk Silk Supreme, Ya'E
+**Perfil oposto:** Lelas Chilly Chill, Hawas Dreams
 *Fontes: fragrantica*
 
 ## Vetiver & Golden Vanilla
@@ -330,7 +330,7 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Avaliação da comunidade:** 3.6621/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Beautiful, Eternity for Men, Escape
-**Perfil oposto:** Hawas Diva, Flower of Immortality
+**Perfil oposto:** Anamaria Prodan, Tiramisu S’mores
 *Fontes: fragrantica*
 
 ## Wild Bluebell
@@ -357,6 +357,6 @@ Jo Malone London é casa britânica fundada por Jo Malone em 1994, hoje pertence
 **Desempenho (comunidade, 16108 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.2144/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Desire, Florabellio, Sea Salt & Bergamot
-**Perfil oposto:** Nuit Royale, Tribute
+**Sugestão mais próxima / similares:** Florabellio, Desire, Sea Salt & Bergamot
+**Perfil oposto:** Soir, Almas
 *Fontes: fragrantica, scento*

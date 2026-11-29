@@ -9,21 +9,21 @@ Balmain is a designer fragrance house from France.
 
 ## Blanc Galaxie
 **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Bleu Infini
 **Concentração:** eau-de-parfum · **Família:** Oriental (derivada dos acordes)
-**Perfil oposto:** MYSLF Eau de Parfum, Acqua e Zucchero
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Cuir Elysees
 **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
-**Sugestão mais próxima / similares:** Colony, Ember Blaze, Karima
-**Perfil oposto:** 212 VIP Black, Luna Rossa Sport
+**Sugestão mais próxima / similares:** Ajwaa Turquoise, God of Fire, Black Saffron
+**Perfil oposto:** Invictus Victory, Morning Chess
 *Fontes: scento*
 
 ## Ebene
 **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
-**Perfil oposto:** 212 VIP Black, Riflesso
+**Perfil oposto:** Morning Chess, Forever Wanted Elixir
 *Fontes: scento*

@@ -57,8 +57,8 @@ Al Haramain é uma das casas árabes mais antigas e respeitadas, com mais de 50 
 **Notas de topo:** Bergamota, Green leaves
 **Notas de coração:** Melão, Abacaxi, Gourmand accord, Âmbar
 **Notas de fundo:** Woody notes, Baunilha, Almíscar
-**Sugestão mais próxima / similares:** Antar, Dahn Al Oud Hindi, Habib
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Antar, Habib, Individuel
+**Perfil oposto:** Khashab Al Oud, Patchouli
 *Fontes: scento*
 
 ## Amber Oud Rouge
@@ -212,8 +212,8 @@ Al Haramain é uma das casas árabes mais antigas e respeitadas, com mais de 50 
 **Notas de topo:** Ylang-Ylang, Ládano
 **Notas de coração:** Rosa, Patchouli, Madeira de Cedro
 **Notas de fundo:** Ládano, Âmbar, Benjoim
-**Sugestão mais próxima / similares:** JASMINA, Cap Camarat, Niswah
-**Perfil oposto:** 212 VIP Black, Riflesso
+**Sugestão mais próxima / similares:** Cap Camarat, JASMINA, Dune
+**Perfil oposto:** Morning Chess, Forever Wanted Elixir
 *Fontes: scento*
 
 ## Portfolio Neroli Canvas

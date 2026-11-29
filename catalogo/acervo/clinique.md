@@ -8,7 +8,7 @@
 American skincare and beauty house whose fragrances range from the sunny Happy to the herbal Aromatics Elixir.
 
 ## Aromatics Elixir
-**Concentração:** elixir · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Bernard Chant
+**Ano:** 1971 · **Concentração:** elixir · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Bernard Chant
 **Notas de topo:** Camomila (80), Aldeídos (65), Sálvia Esclareia (40), Coentro (35), Gerânio (31), Lemon Verbena (19), Brazilian Rosewood (15), Bergamota (9)
 **Notas de coração:** Cravo (35), Rosa (32), Ylang-Ylang (17), Raiz de Íris (15), Jasmim (7), Tuberosa (3), Flor de Laranjeira
 **Notas de fundo:** Musgo de Carvalho (100), Patchouli (79), Incenso (50), Vetiver (43), Sândalo (21), Almíscar (14)
@@ -25,7 +25,7 @@ American skincare and beauty house whose fragrances range from the sunny Happy t
 **Notas de coração:** Magnólia, Lírio, Orquídea
 **Notas de fundo:** Madressilva, Lírio-do-Vale
 **Sugestão mais próxima / similares:** AMEERI, Tommy Girl, Excellus Woman
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Happy for Men
@@ -34,5 +34,5 @@ American skincare and beauty house whose fragrances range from the sunny Happy t
 **Notas de coração:** Frésia, Jasmim, Notas Marinhas
 **Notas de fundo:** Cipreste, Almíscar, Madeira de Guaiaco, Madeira de Cedro
 **Sugestão mais próxima / similares:** Jorge di Profumo Aqua, Acqua di Giò Eau de Toilette, Uno Sensuale
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Tag Him Uomo Rosso, Babycat
 *Fontes: scento*

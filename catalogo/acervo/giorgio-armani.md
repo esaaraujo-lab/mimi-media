@@ -7,7 +7,7 @@
 <details> <summary>📖 Detalhes olfativos completos — Giorgio Armani</summary> #### 95. Acqua di Giò (Giorgio Armani) - **Marca:** Giorgio Armani - **Ano de lançamento:** 1996 - **Gênero:** Masculino - **Família Olfativa:** Aquático Aromático - **Notas de Topo:** Limão, Bergamota, Pera, Tangerina, Neroli, Petitgrain - **Notas de Coração:** Jasmim, Rosa, Notas Marinhas, Calone, Ciclamen, Sálvia - **Notas de Fundo:** Cedro, Patchouli, Almiscar Branco, Musgo de Carvalho, Âmbar - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Praia, Casual - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 400-800 - **Descrição:** Aquático masculino marítimo — ícone clássico de verão. #### 96. Acqua di Giò Profumo (Giorgio Armani) - **Marca:** Giorgio Armani - **Ano de lançamento:** 2015 - **Gênero:** Masculino - **Família Olfativa:** Aquático Amadeirado - **Notas de Topo:** Bergamota, Notas Marinhas - **Notas de Coração:** Rosemary, Gerânio, Sálvia - **Notas de Fundo:** Incenso, Patchouli, Almiscar - **Melhor estação:** Primavera, Verão, Outono - **Ocasião ideal:** Dia, Noite, Eventos - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 500-1.000 - **Descrição:** Versão profunda do Acqua di Giò — incenso amadeirado moderno. #### 97. Acqua di Giò Absolu (Giorgio Armani) - **Marca:** Giorgio Armani - **Ano de lançamento:** 2018 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Aquático - **Notas de Topo:** Maçã, Bergamota, Notas Aquáticas, Pera - **Notas de Coração:** Patchouli, Lavanda, Sálvia - **Notas de Fundo:** Tonka, Âmbar, Madeira - **Melhor estação:** Outono, Primavera - **Ocasião ideal:** Dia, Noite, Eventos - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 500-900 - **Descrição:** Versão absoluta — amadeirado aquático moderno. #### 98. Code (Giorgio Armani) - **Marca:** Giorgio Armani - **Ano de lançamento:** 2004 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Oriental - **Notas de Topo:** Bergamota, Limão, Pimenta - **Notas de Coração:** Olive Blossom, Star Anise, Guaiac Wood - **Notas de Fundo:** Tonka, Tabaco, Cedarwood, Almiscar, Gaiac Wood - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Sedução - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 400-800 - **Descrição:** Tabaco couro masculino elegante — código Armani clássico noturno. #### 99. Si (Giorgio Armani) - **Marca:** Giorgio Armani - **Ano de lançamento:** 2013 - **Gênero:** Feminino - **Família Olfativa:** Chypre Frutado - **Notas de Topo:** Cassis, Mandarina, Bergamota - **Notas de Coração:** Rosa, Fresia, Patchouli - **Notas de Fundo:** Baunilha, Almiscar Branco, Madeira, Âmbar, Patchouli - **Melhor estação:** Outono, Primavera - **Ocasião ideal:** Dia, Noite, Eventos - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 500-1.000 - **Descrição:** Cassis patchouli baunilha — chypre feminino moderno elegante. #### 100. Si Passione (Giorgio Armani) - **Marca:** Giorgio Armani - **Ano de lançamento:** 2017 - **Gênero:** Feminino - **Família Olfativa:** Floral Frutado - **Notas de Topo:** Pera, Pimenta Preta, Bergamota, Mandarina - **Notas de Coração:** Rosa, Peônia, Jasmim - **Notas de Fundo:** Baunilha, Cedro, Patchouli, Almiscar - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Noite, Eventos - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 500-1.000 - **Descrição:** Versão passione do Si — floral frutado feminino vibrante. #### 101. My Way (Giorgio Armani) - **Marca:** Giorgio Armani - **Ano de lançamento:** 2020 - **Gênero:** Feminino - **Família Olfativa:** Floral Branco Amadeirado - **Notas de Topo:** Bergamota, Flor de Laranjeira de Calábria - **Notas de Coração:** Tuberosa Indiana, Jasmim Sambac - **Notas de Fundo:** Baunilha de Madagascar, Cedro Branco, Almiscar Branco - **Melhor estação:** Primavera, Outono - **Ocasião ideal:** Dia, Noite, Eventos - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 500-1.000 - **Descrição:** Tuberosa baunilha feminino — Armani moderno internacional. #### 102. Armani Si Passione Intense (Giorgio Armani) - **Marca:** Giorgio Armani - **Ano de lançamento:** 2023 - **Gênero:** Feminino - **Família Olfativa:** Floral Frutado - **Notas de Topo:** Pera, Pimenta Preta, Bergamota - **Notas de Coração:** Rosa, Peônia, Jasmim - **Notas de Fundo:** Baunilha, Cedro, Patchouli, Âmbar - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Sedução - **Fixação:** 10-12h - **Faixa de preço (BRL):** R$ 600-1.200 - **Descrição:** Versão intensa do Si Passione — feminino floral frutado intenso. </details> ---
 
 ## Acqua Di Giò Profondo
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
 **Notas de topo:** Notas Marinhas (100), Aquozone (79), Bergamota (58), Green Mandarin (49)
 **Notas de coração:** Alecrim (30), Lavanda (26), Cipreste (20), Mastic or Lentisque
 **Notas de fundo:** Mineral notes (65), Almíscar (19), Patchouli (14), Âmbar (5)
@@ -16,11 +16,11 @@
 **Avaliação da comunidade:** 4.3291/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Jorge di Profondo, Ocean Rush, Salt
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Fiamma, Porpora
 *Fontes: fragrantica, scento*
 
 ## Acqua di Gio Parfum
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
+**Ano:** 2023 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
 **Notas de topo:** Marine notes (100), Bergamota (55)
 **Notas de coração:** Alecrim (60), Sálvia Esclareia (15), Gerânio
 **Notas de fundo:** Olívano (34), Patchouli (30)
@@ -32,7 +32,7 @@
 *Fontes: fragrantica, scento*
 
 ## Acqua di Gioia
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Dominique Ropion, Loc Dong
+**Ano:** 2010 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Dominique Ropion, Loc Dong
 **Notas de topo:** Limão de Amalfi (100), Hortelã (93)
 **Notas de coração:** Water Jasmine (46)
 **Notas de fundo:** Cedro da Virgínia (21), Brown sugar (4), French labdanum
@@ -40,12 +40,12 @@
 **Desempenho (comunidade, 17378 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9346/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** L'Eau d'Issey Pour Homme, Mint Tonic, Modest Pour Homme Une
+**Sugestão mais próxima / similares:** L'Eau d'Issey Pour Homme, Herbal Aquatica :, 212 VIP Men
 *Fontes: fragrantica, scento*
 
 ## Acqua di Giò
 **Ano:** 1996 · **Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Aquático Aromático
-**Perfil oposto:** Evoke Gold For Him, Your Touch Amber
+**Perfil oposto:** Stallion, Vie Sol
 *Fontes: scento*
 
 ## Acqua di Giò Absolu
@@ -57,7 +57,7 @@
 **Desempenho (comunidade, 4286 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1125/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Hawas for Him, Acqua di Giò Profumo, Odyssey Nexus
+**Sugestão mais próxima / similares:** Hawas for Him, Acqua di Giò Profumo, Acqua di Gio Parfum
 *Fontes: fragrantica*
 
 ## Acqua di Giò Eau de Toilette
@@ -69,7 +69,7 @@
 *Fontes: scento*
 
 ## Acqua di Giò Elixir
-**Concentração:** elixir · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
+**Ano:** 2025 · **Concentração:** elixir · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
 **Notas de topo:** Bergamota (66), Green Mandarin (50), Noz-Moscada (28)
 **Notas de coração:** Folha de Violeta (100), Notas Aquáticas (100)
 **Notas de fundo:** Couro (69), Patchouli (42), Vetiver (30), Ládano
@@ -89,11 +89,11 @@
 **Desempenho (comunidade, 16550 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4264/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Acqua di Gio Parfum, Aqua Oud, Odyssey Nexus
+**Sugestão mais próxima / similares:** Acqua di Gio Parfum, Aqua Oud, Acqua di Giò Absolu
 *Fontes: fragrantica*
 
 ## Armani Code
-**Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes) · **Perfumista:** Antoine Lie
+**Ano:** 2004 · **Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes) · **Perfumista:** Antoine Lie
 **Notas de topo:** Limão (45), Bergamota (28)
 **Notas de coração:** Anis Estrelado (89), Olive Blossom (41), Madeira de Guaiaco
 **Notas de fundo:** Couro (100), Fava Tonka (76), Tabaco (52)
@@ -105,7 +105,7 @@
 *Fontes: fragrantica, scento*
 
 ## Armani Code Absolu
-**Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes) · **Perfumista:** Antoine Maisondieu
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes) · **Perfumista:** Antoine Maisondieu
 **Notas de topo:** Green Mandarin (16), Maçã (14)
 **Notas de coração:** Noz-Moscada (29), Flor de Laranjeira (11), Carrot Seeds
 **Notas de fundo:** Baunilha (100), Fava Tonka (84), Camurça (54), Notas Amadeiradas (22)
@@ -117,7 +117,7 @@
 *Fontes: fragrantica, scento*
 
 ## Armani Code Eau de Toilette
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2023 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Green Mandarin
 **Notas de coração:** Lavanda (46)
 **Notas de fundo:** Fava Tonka (100), Cedro (3)
@@ -129,7 +129,7 @@
 *Fontes: fragrantica, scento*
 
 ## Armani Code Parfum
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Antoine Maisondieu
+**Ano:** 2022 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Antoine Maisondieu
 **Notas de topo:** Bergamota (62), Bergamot Leaf
 **Notas de coração:** Íris (100), Aldeídos (26), Sálvia Esclareia (19), Íris (raiz) (12)
 **Notas de fundo:** Fava Tonka (75), Cedro (27)
@@ -144,7 +144,7 @@
 **Ano:** 2023 · **Género:** Feminino · **Família:** Floral Frutado
 
 ## Blanc Kogane
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Aldeídos (100), Indian Jasmine (56)
 **Notas de coração:** Almíscar Branco (90), Lírio (45)
 **Notas de fundo:** Patchouli (1), Vetiver
@@ -152,15 +152,15 @@
 **Desempenho (comunidade, 479 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.929/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** For Her Pure Musc, Noble Cedar, Atheer Divine
-**Perfil oposto:** 9 PM Elixir, Oros Pure Blooming Maguey
+**Sugestão mais próxima / similares:** For Her Pure Musc, Atheer Divine, Noble Cedar
+**Perfil oposto:** Oros Pure Blooming Maguey, Tag Him Uomo Rosso
 *Fontes: fragrantica, scento*
 
 ## Code
 **Ano:** 2004 · **Género:** Masculino · **Família:** Amadeirado Oriental
 
 ## Emporio Armani Because It's You
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Anne Flipo
+**Ano:** 2017 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Anne Flipo
 **Notas de topo:** Framboesa (100), Limão (14), Neroli (2)
 **Notas de coração:** Rosa (27)
 **Notas de fundo:** Baunilha (52), Almíscar (5), Madeira de Âmbar
@@ -168,11 +168,11 @@
 **Desempenho (comunidade, 3802 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8474/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Your Touch For Women, RUA, Halley
+**Sugestão mais próxima / similares:** Your Touch For Women, RUA, Jazzab Gold
 *Fontes: fragrantica, scento*
 
 ## Emporio Armani She
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Daniela Andrier
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Daniela Andrier
 **Notas de topo:** Cítricos (39), Pera (1)
 **Notas de coração:** Heliotrópio (73), Cardamomo (21), Angelica (9), Jasmim
 **Notas de fundo:** Almíscar Branco (100), Amêndoa (64), Baunilha (30), Cedro (29), Âmbar
@@ -184,7 +184,7 @@
 *Fontes: fragrantica, scento*
 
 ## Emporio Armani Stronger With You Absolutely
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Cecile Matton
+**Ano:** 2021 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Cecile Matton
 **Notas de topo:** Rum (87), Elemi (23), Bergamota (3)
 **Notas de coração:** Lavanda (27), Davana
 **Notas de fundo:** Baunilha de Madagáscar (100), Chestnut (81), Cedro (36), Patchouli (9)
@@ -196,7 +196,7 @@
 *Fontes: fragrantica, scento*
 
 ## Emporio Armani Stronger With You Intensely
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
 **Notas de topo:** Pimenta Rosa (26), Zimbro (3), Violeta (1)
 **Notas de coração:** Toffee (84), Canela (73), Lavanda (13), Sálvia
 **Notas de fundo:** Baunilha (100), Âmbar (49), Fava Tonka (41), Camurça (12)
@@ -208,7 +208,7 @@
 *Fontes: fragrantica, scento*
 
 ## Emporio Armani Stronger With You Parfum
-**Concentração:** parfum · **Família:** Couro (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** parfum · **Família:** Couro (derivada dos acordes)
 **Notas de topo:** Pimenta Rosa (43), Tangerina (10)
 **Notas de coração:** Lavanda (53), Canela (7), Sálvia
 **Notas de fundo:** Chestnut (100), Baunilha (99), Couro (25)
@@ -220,7 +220,7 @@
 *Fontes: fragrantica, scento*
 
 ## I Will
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas, Nathalie Lorson
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas, Nathalie Lorson
 **Notas de topo:** Cardamomo (41), Bergamota (16)
 **Notas de coração:** Lavanda (57), Folha de Violeta (10), Sálvia (4)
 **Notas de fundo:** Baunilha (100), Couro (46), Notas Amadeiradas (27), Patchouli
@@ -244,7 +244,7 @@
 *Fontes: fragrantica*
 
 ## My Way Intense
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Carlos Benaïm
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Carlos Benaïm
 **Notas de topo:** Flor de Laranjeira (42), Laranja Amarga (20)
 **Notas de coração:** Indian Tuberose (100), Tuberosa (100)
 **Notas de fundo:** Baunilha de Madagáscar (32), Sândalo
@@ -256,7 +256,7 @@
 *Fontes: fragrantica, scento*
 
 ## My Way Ylang
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Pascal Gaurin
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Pascal Gaurin
 **Notas de topo:** Manga (100), Coco (61), Flor de Laranjeira (46), Bergamota (20)
 **Notas de coração:** Ylang-Ylang (90), Tuberosa (55)
 **Notas de fundo:** Baunilha (34), Almíscar Branco (20), Madeira de Cedro
@@ -265,7 +265,7 @@
 **Avaliação da comunidade:** 3.9424/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Qamarain For Her, Terracotta, Soleil Blanc
-**Perfil oposto:** Morning Chess, C Woody Leather
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Si
@@ -277,7 +277,7 @@
 **Desempenho (comunidade, 19957 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8364/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Dallah Turkish, Meliora, Si Passione
+**Sugestão mais próxima / similares:** Dallah Turkish, Meliora, iDivo
 **Na loja MAISON de MiMi:** código #063 · R$ 80 · sob encomenda
 *Fontes: fragrantica*
 
@@ -290,7 +290,7 @@
 **Desempenho (comunidade, 7463 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8247/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Harmony, Blue Sky, Amor Amor
+**Sugestão mais próxima / similares:** Blue Sky, Harmony, Amor Amor
 *Fontes: fragrantica, scento*
 
 ## Stronger With You
@@ -306,6 +306,6 @@
 **Notas de topo:** Rum
 **Notas de coração:** Lavanda
 **Notas de fundo:** Madeira de Cedro, Baunilha
-**Sugestão mais próxima / similares:** Dalal, Incense 01, Topaz
-**Perfil oposto:** Riflesso, The Italian Artists of Via Solferino
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Absolutely, Dalal, Incense 01
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: scento*

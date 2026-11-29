@@ -8,7 +8,7 @@
 American leather-goods and fashion house with a fragrance line of easy, wearable perfumes.
 
 ## Coach Blue
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2020 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Lima (100), Absinthe (39)
 **Notas de coração:** Notas Ozónicas (74), Pimenta Preta (10)
 **Notas de fundo:** Cedro (30), Âmbar
@@ -20,7 +20,7 @@ American leather-goods and fashion house with a fragrance line of easy, wearable
 *Fontes: fragrantica, scento*
 
 ## Coach Dreams
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Antoine Maisondieu, Natalie Gracia-Cetto, Olivier Pescheux, Shyamala Maisondieu
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Antoine Maisondieu, Natalie Gracia-Cetto, Olivier Pescheux, Shyamala Maisondieu
 **Notas de topo:** Fruits (25), Pera (24), Laranja Amarga (15)
 **Notas de coração:** Gardénia (100), Cactus Flower (52)
 **Notas de fundo:** Ambroxan (7), Notas Amadeiradas
@@ -32,7 +32,7 @@ American leather-goods and fashion house with a fragrance line of easy, wearable
 *Fontes: fragrantica, scento*
 
 ## Coach For Men
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Bruno Jovanovic
+**Ano:** 2017 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Bruno Jovanovic
 **Notas de topo:** Pera (100), Bergamota (47), Kumquat (43), Lavanda (39), Toranja (19)
 **Notas de coração:** Cardamomo (16), Gerânio (9), Coentro
 **Notas de fundo:** Âmbar Cinzento (63), Camurça (30), Madeira de Âmbar (20), Vetiver do Haiti (14)
@@ -40,11 +40,11 @@ American leather-goods and fashion house with a fragrance line of easy, wearable
 **Desempenho (comunidade, 4605 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1329/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Jimmy Choo Man, Individuel, Dahn Al Oud Hindi
+**Sugestão mais próxima / similares:** Jimmy Choo Man, Individuel, Acqua di Giò Absolu
 *Fontes: fragrantica, scento*
 
 ## Coach Love
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Wild Strawberry (100)
 **Notas de coração:** Red Rose (37)
 **Notas de fundo:** Madeira de Cedro
@@ -52,5 +52,5 @@ American leather-goods and fashion house with a fragrance line of easy, wearable
 **Desempenho (comunidade, 1417 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0903/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Fame in Love, Jewel Of Kimberly, Dark Purple
+**Sugestão mais próxima / similares:** Fame in Love, Jewel Of Kimberly, Club de Nuit Woman
 *Fontes: fragrantica, scento*

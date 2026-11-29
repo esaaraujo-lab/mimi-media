@@ -9,7 +9,7 @@
 London-founded fragrance label centred on isolated aroma-molecules like Iso E Super, offering minimalist scents that sit close to the skin.
 
 ## Escentric 02
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Geza Schoen
+**Ano:** 2008 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Geza Schoen
 **Notas:** Ambroxan (100), Iso E Super (87), Íris (70), Jasmim
 **Acordes:** âmbar (100), almiscarado (81), amadeirado (65), íris (49), atalcado (35), violeta (24), terroso (19), floral branco (19)
 **Desempenho (comunidade, 5093 votos):** fixação moderada · projecção moderada
@@ -19,7 +19,7 @@ London-founded fragrance label centred on isolated aroma-molecules like Iso E Su
 *Fontes: fragrantica, scento*
 
 ## Escentric 03
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Geza Schoen
+**Ano:** 2010 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Geza Schoen
 **Notas de topo:** Lima (96), Pimenta (57), Gengibre (55)
 **Notas de coração:** Chá (40), Íris (21), Jasmim
 **Notas de fundo:** Vetiver (100), Cedro da Virgínia (39), Couro (27), Sândalo (19), Almíscar (14)
@@ -27,5 +27,5 @@ London-founded fragrance label centred on isolated aroma-molecules like Iso E Su
 **Desempenho (comunidade, 1632 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6814/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Erolfa, Voyage Bleu, 212 VIP Men
+**Sugestão mais próxima / similares:** Erolfa, Voyage Bleu, Madhawi
 *Fontes: fragrantica, scento*

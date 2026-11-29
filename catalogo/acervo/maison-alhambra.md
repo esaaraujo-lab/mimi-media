@@ -11,7 +11,7 @@
 Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualidade. Amber Rouge (dupe do BR540), Toscano (dupe do Aventus) e Just Oweder são hits globais.
 
 ## 05 Domino Essence
-**Género:** Unissex · **Família:** Floral Oriental · **Inspiração:** Rosendo Mateu Nº 5 Floral, Amber, Sensual Musk (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Floral Oriental · **Inspiração:** Rosendo Mateu Nº 5 Floral, Amber, Sensual Musk (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Notas Verdes (22), Fruits (3), Cítricos
 **Notas de coração:** Notas Amadeiradas (51), Notas Florais (49)
 **Notas de fundo:** Âmbar (100), Baunilha (95), Almíscar (68)
@@ -20,7 +20,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.5094/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Wujood, Babycat, Raees Twilight Aura
-**Perfil oposto:** Ustad, Ameer Al Arab
+**Perfil oposto:** Ameer Al Arab, Fresh
 *Fontes: fragrantica*
 
 ## AFTERGLOW PETAL RUSH
@@ -48,7 +48,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Masculino · **Família:** Desodorante · **Faixa de preço de referência:** R$70-250
 
 ## AQUILO POUR HOMME
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Tangerina (75), Laranja (56), Petitgrain (50)
 **Notas de coração:** Seaweed (100), Cotton Flower (19), Lavanda (6)
 **Notas de fundo:** Notas Amadeiradas (25), Sálvia Esclareia (19), Virginian Cedar (13), Âmbar (13), Patchouli
@@ -63,7 +63,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Afro Leather
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Memo Paris African Leather (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Memo Paris African Leather (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cardamomo (100), Couro (77), Gerânio (54)
 **Notas de coração:** Patchouli (43), Cominho (41), Vetiver (38)
 **Notas de fundo:** Gerânio (54), Agarwood (20), Almíscar (13), Bergamota
@@ -78,7 +78,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Side Effect - Initio (~85%) · **Faixa de preço de referência:** R$90-160
 
 ## Alive Now
-**Género:** Feminino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Feminino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Framboesa (100), Lychee (81), Folha de Violeta (11)
 **Notas de coração:** Rosa (59), Peónia (15), Jasmim
 **Notas de fundo:** Baunilha (30), Almíscar (19)
@@ -105,7 +105,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Amber & Leather
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Ombré Leather (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Ombré Leather (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cardamomo
 **Notas de coração:** Couro (100), Jasmim Sambac (1)
 **Notas de fundo:** Âmbar (6), Musgo (1), Patchouli (1)
@@ -114,7 +114,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0495/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Ombré Leather, Rare Carbon, Toscano Leather
-**Perfil oposto:** Amber Sogara, Cedrus Blanc
+**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Amberley Ombre Blue
@@ -127,7 +127,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.6596/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Bavaria Onyx, Private Key To My Dreams, Patchouli Majestic
-**Perfil oposto:** Captcha 36, Niche Royal Vert
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Amberley Pur Oud
@@ -139,8 +139,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 56 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Jean Lowe Ombre, Midnight Amber, Fareeha
-**Perfil oposto:** Captcha 36, Niche Royal Vert
+**Sugestão mais próxima / similares:** Midnight Amber, Jean Lowe Ombre, Honor
+**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Amberly Amoroso
@@ -153,11 +153,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.52/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Dark Door Intense, Amber 01, Crown Bleu
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Anarch
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tiziana Terenzi Andromeda (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2021 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tiziana Terenzi Andromeda (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bergamota (82), Grass (73), Ylang-Ylang (55), Jasmim (39)
 **Notas de coração:** Pêssego (100), Lírio (82), Pear Blossom (70), Heliotrópio (64), Violet Leaves (39), Rosa Damascena (30)
 **Notas de fundo:** Madeira de Caxemira (58), Ebony Wood (55), Âmbar (52), Baunilha (48), Fava Tonka (15), Açúcar (15), Coco
@@ -189,12 +189,12 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.1429/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Dublin Leather, Riqqa Dhahab, Baha'a
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Sugestão mais próxima / similares:** Dublin Leather, Riqqa Dhahab, Raghba
+**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Aquilo
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Bvlgari Aqva Pour Homme (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Bvlgari Aqva Pour Homme (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Tangerina (75), Laranja (56), Petitgrain (50)
 **Notas de coração:** Seaweed (100), Cotton Flower (19), Lavanda (6)
 **Notas de fundo:** Notas Amadeiradas (25), Sálvia Esclareia (19), Virginian Cedar (13), Âmbar (13), Patchouli
@@ -214,11 +214,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 75 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0533/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Jasmin Rouge, CK One, Crystal Noir
+**Sugestão mais próxima / similares:** CK One, Jasmin Rouge, Crystal Noir
 *Fontes: fragrantica*
 
 ## Athena
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Burberry Goddess (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Burberry Goddess (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Tangerina (33), Pimenta Rosa (15), Bergamota (11)
 **Notas de coração:** Jasmim Sambac (27), Ylang-Ylang (11), Lírio-do-Vale (7)
 **Notas de fundo:** Baunilha (100), Sândalo (16), Patchouli
@@ -242,11 +242,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.764/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Acqua Fiorentina, Versencia Crystal, Rose Seduction Secret Obsession
-**Perfil oposto:** Miraj Exclusif, Mystique
+**Perfil oposto:** Shalki Yellow, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Avant
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota (100), Limão (89), Notas Verdes (54)
 **Notas de coração:** Pimenta Preta (84), Jasmim (5), Lavanda
 **Notas de fundo:** Vetiver (81), Patchouli (27), Almíscar (8)
@@ -261,7 +261,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Unissex · **Família:** Desodorante · **Faixa de preço de referência:** R$70-250
 
 ## Avant Ruby
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Creed Carmina (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Creed Carmina (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Tangerina (86), Bergamota (71), Sicilian Lemon (57)
 **Notas de coração:** Laranja (100), Rosa (100), Jasmim (86), Canela
 **Notas de fundo:** Almíscar (86), Âmbar (71), Vetiver (14), Patchouli
@@ -273,7 +273,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Avant Silk
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Creed Queen of Silk (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Creed Queen of Silk (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bergamota (36), Limão
 **Notas de coração:** Rosa (45), Jasmim (9)
 **Notas de fundo:** Patchouli (100), Âmbar (82), Almíscar (73)
@@ -288,7 +288,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Unissex · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## B.A.D Femme
-**Género:** Feminino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Feminino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota (93), Amêndoa (71), Café (71), Limão (14)
 **Notas de coração:** Tuberosa (100), Flor de Laranjeira (71), Jasmim Sambac (64), Rosa Búlgara (36), Íris (raiz) (21)
 **Notas de fundo:** Fava Tonka (93), Baunilha (86), Almíscar (79), Cacau (71), Praliné (57), Sândalo (50), Madeira de Caxemira (43), Âmbar (29), Patchouli (21), Cedro (21), Canela
@@ -303,7 +303,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Unissex · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## B.A.D. Femme
-**Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Carolina Herrera Good Girl (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Carolina Herrera Good Girl (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bergamota (93), Amêndoa (71), Café (71), Limão (14)
 **Notas de coração:** Tuberosa (100), Flor de Laranjeira (71), Jasmim Sambac (64), Rosa Búlgara (36), Íris (raiz) (21)
 **Notas de fundo:** Fava Tonka (93), Baunilha (86), Almíscar (79), Cacau (71), Praliné (57), Sândalo (50), Madeira de Caxemira (43), Âmbar (29), Patchouli (21), Cedro (21), Canela
@@ -315,7 +315,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## B.A.D. Homme
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Carolina Herrera Bad Boy (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Carolina Herrera Bad Boy (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Limão (30), White Pepper (11), Pimenta Rosa
 **Notas de coração:** Cedro (26), Sálvia (22)
 **Notas de fundo:** Cocoa (100), Fava Tonka (63)
@@ -327,7 +327,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## B.a.d Homme
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Limão (30), White Pepper (11), Pimenta Rosa
 **Notas de coração:** Cedro (26), Sálvia (22)
 **Notas de fundo:** Cocoa (100), Fava Tonka (63)
@@ -342,7 +342,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Baroque Rouge 540
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Baccarat Rouge 540 - MFK (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2021 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Baccarat Rouge 540 - MFK (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Açafrão (100), Pera (31), Tangerina (5)
 **Notas de coração:** Jasmim (53), Ylang-Ylang (18), Lírio
 **Notas de fundo:** Âmbar (78), Madeira de Caxemira (56), Almíscar (38)
@@ -351,11 +351,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.8719/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Club de Nuit Untold, Baroque Rouge Extrait
-**Perfil oposto:** Fierte Luna, Somow Al Rasasi Lamaan Lavender Oud
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Baroque Rouge Extrait
-**Género:** Unissex · **Concentração:** Extrait de Parfum · **Família:** Oriental Amadeirado · **Inspiração:** Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Concentração:** Extrait de Parfum · **Família:** Oriental Amadeirado · **Inspiração:** Maison Francis Kurkdjian Baccarat Rouge 540 Extrait de Parfum (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Açafrão (100), Amêndoa (64)
 **Notas de coração:** Notas Amadeiradas (61), Cedro (21), Egyptian Jasmine
 **Notas de fundo:** Âmbar Cinzento (75), Notas Amadeiradas (61), Almíscar (43)
@@ -364,11 +364,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0045/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Philos Rosso, Barakkat Rouge 540 Extrait de Parfum
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Baroque Satin Oud
-**Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Maison Francis Kurkdjian Oud Satin Mood (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Maison Francis Kurkdjian Oud Satin Mood (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Açafrão (36), Canela (11), Cardamomo (10), Tangerina
 **Notas de coração:** Rosa (100), Agarwood (Oud) (63), Íris (43), Jasmim (5)
 **Notas de fundo:** Baunilha (47), Âmbar (19), Couro (10), Patchouli (7)
@@ -377,11 +377,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2697/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Oud Satin Mood, Oud Satin, Impulse Oud
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Lelas Chilly Chill
 *Fontes: fragrantica*
 
 ## Berlinetta
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Byredo Bibliothèque (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Byredo Bibliothèque (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Ameixa (94), Pêssego (32)
 **Notas de coração:** Violeta (59), Peónia
 **Notas de fundo:** Couro (100), Patchouli (42), Almíscar (20), Baunilha (11)
@@ -389,15 +389,15 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 408 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9559/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Bibliothèque, Feather Bloom, London
-**Perfil oposto:** Amber Sogara, Lazuli
+**Sugestão mais próxima / similares:** Bibliothèque, Feather Bloom, Rasasi
+**Perfil oposto:** Eau Debonaire, Venti Sublime
 *Fontes: fragrantica*
 
 ## Better Rouge
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Black Origami
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Black Orchid (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Black Orchid (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Truffle (100), Ylang-Ylang (40), Gardénia (38), Jasmim (30), Cassis (26), Tangerina (13), Bergamota (8), Italian Lemon
 **Notas de coração:** Orquídea (89), Notas Especiadas (79), Notas Frutadas (53), Ylang-Ylang (40), Gardénia (38), Jasmim (30), Lótus (28)
 **Notas de fundo:** Chocolate (100), Patchouli (81), Baunilha (60), Incenso (47), Âmbar (45), Sândalo (43), Almíscar Branco (26), Vetiver (26)
@@ -406,7 +406,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.1536/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Black Orchid, Oud 24 Hours, La Yuqawam Femme
-**Perfil oposto:** Zamurrod, Shadow Ice
+**Perfil oposto:** Fresh, Zamurrod
 *Fontes: fragrantica*
 
 ## Blue de Chance
@@ -446,7 +446,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Bronze for Man
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Maçã Vermelha (67), Coentro (42)
 **Notas de coração:** Sichuan Pepper (100), Incenso (100)
 **Notas de fundo:** Baunilha (92), Notas Amadeiradas
@@ -470,7 +470,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## By Saffron
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Byredo Black Saffron (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Byredo Black Saffron (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Açafrão (87), Bagas de Zimbro (73), Pomelo
 **Notas de coração:** Black Violet (100), Rosa (100), Couro (93)
 **Notas de fundo:** Framboesa (93), Vetiver (53), Transparent Woods (40)
@@ -482,7 +482,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Candid
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Scandal Pour Homme (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Scandal Pour Homme (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bergamota (13), Cítricos (7), Abacaxi
 **Notas de coração:** Flor de Laranjeira (73), Jasmim (60), Rosa (13)
 **Notas de fundo:** Patchouli (100), Baunilha (67), Fava Tonka (47)
@@ -494,7 +494,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Candid Tonight
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Scandal By Night (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Scandal By Night (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bergamota (56), Laranja Amarga (56), Pera (44)
 **Notas de coração:** Jasmim (50), Frésia (28), Rosa
 **Notas de fundo:** Baunilha (100), Praliné (78), Sândalo (39)
@@ -506,7 +506,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Cassius
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Carlisle (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Carlisle (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Noz-Moscada (79), Maçã Verde (56)
 **Notas de coração:** Fava Tonka (57), Rosa
 **Notas de fundo:** Patchouli (100), Baunilha (79)
@@ -515,7 +515,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.259/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Carlisle, Red Tobacco, Exclusif Tabac
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Amber Sogara, Rawaa
 *Fontes: fragrantica*
 
 ## Cerulean Blue
@@ -528,14 +528,14 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.1/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Blu, Kaaf, Spring Flower
-**Perfil oposto:** Nuit Royale, Tribute
+**Perfil oposto:** Expose Unisexe, Patchouli
 *Fontes: fragrantica*
 
 ## Chants
 **Género:** Feminino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## Chants Tenderina
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Chance Eau Tendre - Chanel (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Chance Eau Tendre - Chanel (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bergamota (100), Grapefruit blossom (73), Pêssego (67)
 **Notas de coração:** Rosa (53), Jasmim (50), Íris (20)
 **Notas de fundo:** Almíscar Branco (77), Baunilha (7), Vetiver (3), Patchouli
@@ -544,7 +544,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.1864/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Chance Eau Tendre, Daisy, Mera Silver
-**Perfil oposto:** The True Bold, Oud Velvet Mood
+**Perfil oposto:** Qasr Al Oud, Veteran Oud
 **Na loja MAISON de MiMi:** código 250 · R$ 250 · sob encomenda
 *Fontes: fragrantica*
 
@@ -576,7 +576,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.7727/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Chance Eau Tendre, Chants Tenderina, Daisy
-**Perfil oposto:** La Nuit Rose, Fakhar Rose
+**Perfil oposto:** Shalki Yellow, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## Club Exquisite
@@ -601,11 +601,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.307/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Instincts, Pink Fame, Poppy Pulse
-**Perfil oposto:** Cake Temptations, Jenan Purple
+**Perfil oposto:** Jenan Purple, Cake Temptations
 *Fontes: fragrantica*
 
 ## Como Moiselle
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Coco Mademoiselle - Chanel (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Coco Mademoiselle - Chanel (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bergamota (94), Laranja (86), Flor de Laranjeira (60), Tangerina (60)
 **Notas de coração:** Rosa Turca (60), Jasmim (26), Mimosa (14), Ylang-Ylang
 **Notas de fundo:** Patchouli (100), Vetiver (40), Baunilha (37), Almíscar Branco (34), Fava Tonka (20), Opoponax (3)
@@ -617,7 +617,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Coral Blush
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Bitter Peach (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Bitter Peach (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pêssego (100), Folhas Verdes (16), Laranja Sanguínea
 **Notas de coração:** Patchouli (59)
 **Notas de fundo:** Mel (49), Cognac (43)
@@ -647,7 +647,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Floral · **Faixa de preço de referência:** R$70-250
 
 ## Daring Blue For Life
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dolce & Gabbana Light Blue Forever (~75%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2021 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dolce & Gabbana Light Blue Forever (~75%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Toranja (100), Bergamota (54)
 **Notas de coração:** Notas Ozónicas (76), Folha de Violeta (33)
 **Notas de fundo:** Java vetiver oil (19), Almíscar Branco (7), Patchouli
@@ -656,11 +656,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2218/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** La Uno Forever Blue, Feroce Pour Homme, Daring Blue For Life Pour Homme
-**Perfil oposto:** Mayar, Tabac
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Daring Blue For Life Pour Homme
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2021 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Toranja (100), Bergamota (54)
 **Notas de coração:** Notas Ozónicas (76), Folha de Violeta (33)
 **Notas de fundo:** Java vetiver oil (19), Almíscar Branco (7), Patchouli
@@ -669,11 +669,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2218/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** La Uno Forever Blue, Feroce Pour Homme, Daring Blue For Life
-**Perfil oposto:** 9PM, Elysian
+**Perfil oposto:** Ilham al Oud, ASQ Intense for Men
 *Fontes: fragrantica*
 
 ## Dark Aoud
-**Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Tom Ford Oud Wood (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Tom Ford Oud Wood (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cardamomo (100), Pimenta (83), Brazilian Rosewood (55)
 **Notas de coração:** Oud (98), Sândalo (68), Vetiver (35)
 **Notas de fundo:** Baunilha (25), Fava Tonka (23), Âmbar Cinzento
@@ -685,7 +685,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Dark Door Intense
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Dior Homme Intense (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Dior Homme Intense (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Lavanda (37)
 **Notas de coração:** Íris (100), Ambrette (29), Pera (18)
 **Notas de fundo:** Cedro da Virgínia (19), Vetiver
@@ -694,11 +694,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.3668/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Kayaan Classic, Gentleman Réserve Privée, Dior Homme Original
-**Perfil oposto:** Honor, Y
+**Perfil oposto:** Taraf Black, Le Gemme Tygar
 *Fontes: fragrantica*
 
 ## Dark Door Sport
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Dior Homme Sport (2021) (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Dior Homme Sport (2021) (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Limão (100), Toranja (88), Elemi resin (74), Bergamota (50)
 **Notas de coração:** Gengibre (60), Cedro (48), Vetiver (34)
 **Notas de fundo:** Alecrim (38), Lavanda (29), Sândalo
@@ -710,7 +710,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Decadent Dream
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Amouage Guidance (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Amouage Guidance (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Avelã (95), Olívano (89), Pera (89)
 **Notas de coração:** Osmanthus (79), Jasmim Sambac (37), Rosa (16), Açafrão
 **Notas de fundo:** Sândalo (100), Âmbar Cinzento (58), Ládano (53), Baunilha (47)
@@ -719,11 +719,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Guidance, Bayn Al Asrar, Guidance 46
-**Perfil oposto:** PRIVATE KEY TO MY SOUL, Zamurrod
+**Perfil oposto:** Fresh, Royal Water
 *Fontes: fragrantica*
 
 ## Decadent Wonder
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Amouage Love Delight (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Amouage Love Delight (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Gengibre (96), Tangerina (43), Canela (25), Rose Water
 **Notas de coração:** Heliotrópio (100), Jasmim (36), Rosa
 **Notas de fundo:** Baunilha (64), Cocoa (21), Rum (7), Cypriol (4)
@@ -738,7 +738,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Delilah
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Delina - Parfums de Marly (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Delina - Parfums de Marly (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Ruibarbo (42), Lichia (41), Bergamota (6)
 **Notas de coração:** Rosa Turca (100), Peónia (27), Lírio
 **Notas de fundo:** Almíscar Branco (27), Cashmeran (3), Baunilha (2)
@@ -747,11 +747,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.9974/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Delina, FATIMA PINK, Delina Exclusif
-**Perfil oposto:** Marj, Baklava Royale
+**Perfil oposto:** Oud Greatest, Veteran Oud
 *Fontes: fragrantica*
 
 ## Delilah Blanc
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota (85), White Peach (56), Tangerina (39)
 **Notas de coração:** Flor de Laranjeira (46), Vetiver (21)
 **Notas de fundo:** Almíscar (100), Baunilha
@@ -781,7 +781,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Creme Corporal · **Faixa de preço de referência:** R$70-250
 
 ## Desirable Addiction
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dolce & Gabbana Devotion (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dolce & Gabbana Devotion (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Candied Lemon (100)
 **Notas de coração:** Panacotta (41), Flor de Laranjeira (9), Rum
 **Notas de fundo:** Baunilha (36)
@@ -796,7 +796,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Body Mist · **Faixa de preço de referência:** R$70-250
 
 ## Dublin Leather
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Memo Paris Irish Leather (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Memo Paris Irish Leather (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bagas de Zimbro (100), Couro (84)
 **Notas de coração:** Mate (60), Âmbar (16)
 **Notas de fundo:** Fava Tonka
@@ -816,7 +816,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 142 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Le Parfum in White, JAMEELA EAU DE PARFUM, L'Intrude
+**Sugestão mais próxima / similares:** Le Parfum in White, L'Intrude, JAMEELA EAU DE PARFUM
 *Fontes: fragrantica*
 
 ## Eminent Royal
@@ -852,11 +852,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 31 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.1613/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Explorer Ultra Blue, Trussardi Black Extreme, Al Sheik Platinum Edition
+**Sugestão mais próxima / similares:** Explorer Ultra Blue, Al Sheik Platinum Edition, Trussardi Black Extreme
 *Fontes: fragrantica*
 
 ## Eternal Touch
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Tobacco Vanille (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Tobacco Vanille (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Tobacco Leaf (100), Notas Especiadas (91)
 **Notas de coração:** Baunilha (67), Fava Tonka (17), Cocoa (4), Tobacco Blossom (4)
 **Notas de fundo:** Dried Fruits (13), Notas Amadeiradas
@@ -865,11 +865,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0793/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tobacco Vanille, Tobacco Touch, Charuto Tobacco Vanille
-**Perfil oposto:** Amber Sogara, Fresh As Citrus
+**Perfil oposto:** Fresh, Royal Water
 *Fontes: fragrantica*
 
 ## Ethnic Oud
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Amouage Interlude Man (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Amouage Interlude Man (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pimenta (75), Bergamota (25), Oregano (25)
 **Notas de coração:** Âmbar (50), Ládano (25), Opoponax (25), Incenso (olívano)
 **Notas de fundo:** Agarwood (100), Couro (100), Sândalo, Patchouli
@@ -881,7 +881,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Euzonea
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Calvin Klein Euphoria (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Calvin Klein Euphoria (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Grenadine (50)
 **Notas de coração:** Lótus (100), Orquídea (50)
 **Notas de fundo:** Mahogany (50), Violeta (50), Âmbar (50), Almíscar
@@ -889,8 +889,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 22 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3182/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Euphoria, Daala Al Banat Anaqa, In Perfect Harmony
-**Perfil oposto:** Khumar Parfum, Ustad
+**Sugestão mais próxima / similares:** Euphoria, Daala Al Banat Anaqa, Bubbly Gal
+**Perfil oposto:** Fresh, Peppers Body Oud
 *Fontes: fragrantica*
 
 ## Exclusif Oud
@@ -914,11 +914,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 155 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0774/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Delina La Rosée, Delina Exclusif, Melina
+**Sugestão mais próxima / similares:** Delina Exclusif, Delina La Rosée, Melina
 *Fontes: fragrantica*
 
 ## Exclusif Saffron
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Carolina Herrera Saffron Lazuli (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Carolina Herrera Saffron Lazuli (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Açafrão (100), Cassis (50), Fava Tonka (25)
 **Notas de coração:** Rosa (13), Íris (13)
 **Notas de fundo:** Baunilha (38), Couro (13), Madeira de Guaiaco
@@ -926,12 +926,12 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 197 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2335/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Infini Elixir, Side Effect, Aseel
-**Perfil oposto:** So Candid, Neroli Portofino
+**Sugestão mais próxima / similares:** Infini Elixir, Side Effect, Montera Instant Love
+**Perfil oposto:** HADI, Eau Debonaire
 *Fontes: fragrantica*
 
 ## Exclusif Tabac
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Carolina Herrera Mystery Tobacco (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Carolina Herrera Mystery Tobacco (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Osmanthus (7), Cítricos (5), Artemísia, Gengibre
 **Notas de coração:** Tabaco (100), Patchouli (60), Madeira de Guaiaco (36), Vetiver (32)
 **Notas de fundo:** Fava Tonka (56)
@@ -943,7 +943,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Expose Blanc
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Ultra Male (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Ultra Male (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pimenta Rosa (62), Bergamota (38), Toranja (23)
 **Notas de coração:** Lavanda (100), Cardamomo (77), Aquatic notes
 **Notas de fundo:** Almíscar Branco (69), Madeira de Caxemira (54), White Woods (38), Musgo de Carvalho (15)
@@ -970,7 +970,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Exquisite Prive
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Givenchy Gentleman Reserve Privée (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2020 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Givenchy Gentleman Reserve Privée (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Rum (78), Bergamota (13), Laranja (13)
 **Notas de coração:** Íris (100), Violeta (13), Jasmim (4), Rosa
 **Notas de fundo:** Madeira de Cedro (43), Baunilha (43), Musgo de Carvalho (22), Patchouli (7)
@@ -994,7 +994,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Extravagant Lover
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Valentino Uomo Born in Roma Green Stravaganza (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Valentino Uomo Born in Roma Green Stravaganza (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Tangerina (61), Pimenta Rosa (44)
 **Notas de coração:** Flor de Laranjeira (67), Jasmim (33), Rosa
 **Notas de fundo:** Âmbar (100), Baunilha (56)
@@ -1026,8 +1026,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Velvet Desert Oud, Lueur d’Espoir Noche, Pure Desert Oud
-**Perfil oposto:** Panther Pour Homme, Agadir
+**Sugestão mais próxima / similares:** Velvet Desert Oud, Lueur d’Espoir Noche, Tribute Blue
+**Perfil oposto:** Infinite Pour Homme, Kick
 *Fontes: fragrantica*
 
 ## Flaming Elixir
@@ -1039,12 +1039,12 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 32 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0625/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Chaos, Pinkling, Sandal
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Sugestão mais próxima / similares:** Chaos, Pinkling, Faryal
+**Perfil oposto:** ODYSSEY BA HA MAS, HADI
 *Fontes: fragrantica*
 
 ## Floral Ambrosia
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Gucci Bloom Ambrosia di Fiori (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Gucci Bloom Ambrosia di Fiori (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Jasmim (100), Madressilva (64)
 **Notas de coração:** Tuberosa (82)
 **Notas de fundo:** Íris (raiz) (18), Rosa Damascena
@@ -1056,7 +1056,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Floral Bloom
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Gucci Bloom (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Gucci Bloom (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cassis (33), Galbanum Leaf, Bergamota, Limão
 **Notas de coração:** Madressilva (100), Tuberosa (100), Jasmim (100), Lírio-do-Vale (17)
 **Notas de fundo:** Almíscar (50), Sândalo (33), Frésia (17)
@@ -1065,11 +1065,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0278/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Floral Profumo, Gucci Bloom Acqua di Fiori, Attar Al Boruzz Jazeebiyat Musk Tabriz
-**Perfil oposto:** The True Bold, Ocean Breeze
+**Perfil oposto:** Oud Luxuria, Caramel Bash
 *Fontes: fragrantica*
 
 ## Floral Profumo
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Gucci Bloom Profumo Di Fiori (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Gucci Bloom Profumo Di Fiori (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Jasmim Sambac (100), Rangoon Creeper (43)
 **Notas de coração:** Jasmim (100), Tuberosa (82), Ylang-Ylang (50)
 **Notas de fundo:** Benjoim (25), Almíscar (14), Íris (11), Sândalo
@@ -1078,11 +1078,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.303/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Floral Bloom, Birwaz, Mosaic Topaz Malaky
-**Perfil oposto:** NAJME, Oud Is Great
+**Perfil oposto:** Caramel Bash, Fresh
 *Fontes: fragrantica*
 
 ## Florence
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Gucci Flora Eau de Parfum (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Gucci Flora Eau de Parfum (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pêssego (100), Bergamota (90), Frutas Vermelhas (20)
 **Notas de coração:** Lírio (90), Jasmim (50), Rosa (20)
 **Notas de fundo:** Baunilha (80), Almíscar (60), Patchouli
@@ -1090,11 +1090,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 118 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1441/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Florenza, Reyna, Disney Princess Jasmine
+**Sugestão mais próxima / similares:** Florenza, Disney Princess Jasmine, Reyna
 *Fontes: fragrantica*
 
 ## Florenza
-**Género:** Feminino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cítricos (78), Peónia (78), Tangerina (56)
 **Notas de coração:** Rosa (100), Osmanthus (89)
 **Notas de fundo:** Pimenta Rosa (67), Sândalo (11), Patchouli
@@ -1103,7 +1103,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Florence, Flora by Flora, Gold
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Perfil oposto:** Valentino Donna Born in Roma Intense, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Flower Addiction
@@ -1116,11 +1116,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.1818/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Fleur Narcotique, Narcotic Flower, Narcotic Flower Edition Rouge
-**Perfil oposto:** The True Bold, TONIC MALT
+**Perfil oposto:** Oud Madness, Veteran Oud
 *Fontes: fragrantica*
 
 ## Forbidden Love
-**Género:** Unissex · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
+**Ano:** 2020 · **Género:** Unissex · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cereja (100), Black Cherry (86), Bitter Almond (52)
 **Notas de coração:** Cereja (100), Ameixa (24), Rosa Turca (19), Jasmim (5)
 **Notas de fundo:** Baunilha (52), Fava Tonka (29), Canela (19), Benjoim (10), Cravo-da-Índia (10), Sândalo (5), Patchouli (5), Vetiver (5), Cedro
@@ -1129,11 +1129,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Lost Cherry, Lovely Chèrie, Cherry Bouquet
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
 *Fontes: fragrantica*
 
 ## Fortnight
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Dior Fahrenheit (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Dior Fahrenheit (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Nutmeg Flower (56), Tangerina (37), Camomila (34), Lavanda (27), Cedro (27), Limão (24), Hawthorn (17), Bergamota (15)
 **Notas de coração:** Violet Leaves (90), Noz-Moscada (56), Cedro (27), Cravo-da-Índia (22), Sândalo (20), Madressilva (17), Jasmim (5), Lírio-do-Vale
 **Notas de fundo:** Couro (100), Vetiver (39), Patchouli (17), Almíscar (12), Âmbar (12), Fava Tonka (5)
@@ -1145,7 +1145,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Fusion Intense
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford F*cking Fabulous (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford F*cking Fabulous (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Lavanda (66), Sálvia Esclareia (58)
 **Notas de coração:** Bitter Almond (100), Couro (98), Baunilha (25), Íris (23)
 **Notas de fundo:** Couro (98), White Woods (58), Fava Tonka (40), Cashmeran (26), Âmbar
@@ -1169,7 +1169,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Galactic Men Intense
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Mugler A*Men Pure Malt (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Mugler A*Men Pure Malt (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Tabaco (100), Mel (78)
 **Notas de coração:** Cocoa (66), Patchouli (56), Baunilha (56)
 **Notas de fundo:** Âmbar (46), Sândalo (20), Estoraque
@@ -1178,11 +1178,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.1059/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Star Men Nebula, Virtus, Emir When Soul Gets High
-**Perfil oposto:** Soryani Pour Homme, Kick
+**Perfil oposto:** Infinite Pour Homme, Solo Pour Homme Blue
 *Fontes: fragrantica*
 
 ## Galatea
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Godolphin (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Godolphin (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Fruits (44), Mate (34), Notas Verdes (28), Cipreste (11), Tomilho (4)
 **Notas de coração:** Rosa (27), Íris (raiz) (7), Jasmim
 **Notas de fundo:** Couro (100), Cedro da Virgínia (20), Vetiver (18), Baunilha (17), Âmbar (16)
@@ -1194,7 +1194,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Glacier Bella
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier La Belle (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier La Belle (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas:** Green Pear (100), Vanilla Pod (96), Bergamota
 **Acordes:** baunilha (100), atalcado (33), cítrico (32), doce (20), especiado fresco (16), balsâmico (15), especiado suave (10), aromático (9)
 **Desempenho (comunidade, 345 votos):** fixação moderada · projecção moderada
@@ -1207,7 +1207,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Desodorante · **Faixa de preço de referência:** R$70-250
 
 ## Glacier Bold
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Le Beau Le Parfum (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Le Beau Le Parfum (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas:** Coco (100), Fava Tonka (73), Bergamota
 **Acordes:** coco (100), baunilha (93), doce (76), cítrico (61), aromático (45), âmbar (45), lactónico (35), especiado fresco (30)
 **Desempenho (comunidade, 587 votos):** fixação moderada · projecção moderada
@@ -1217,7 +1217,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Glacier Gold
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Hortelã (9), Bergamota, Lavanda, Cardamomo
 **Notas de coração:** Canela (36), Flor de Laranjeira (9), Cominho (9)
 **Notas de fundo:** Baunilha (100), Âmbar (82), Fava Tonka (27), Sândalo (9)
@@ -1232,7 +1232,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Masculino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## Glacier Le Noir
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Le Male Le Parfum (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Le Male Le Parfum (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas:** Cardamomo (100), Baunilha (61), Lavanda (35), Íris
 **Acordes:** especiado quente (100), baunilha (87), aromático (82), lavanda (79), íris (68), atalcado (67), violeta (34), terroso (27)
 **Desempenho (comunidade, 600 votos):** fixação moderada · projecção moderada
@@ -1245,7 +1245,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Unissex · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## Glacier Pour Homme
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Le Male (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2023 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Le Male (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Lavanda (100), Hortelã (73), Cardamomo (16), Bergamota (13)
 **Notas de coração:** Flor de Laranjeira (29), Canela (17), Caraway
 **Notas de fundo:** Baunilha (67), Fava Tonka (39), Âmbar (17), Sândalo (16)
@@ -1260,7 +1260,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Masculino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## Glacier Ultra
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Ultra Male (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2023 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Ultra Male (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Canela (54), Pimenta (39), Limão (18)
 **Notas de coração:** Lavanda (68), Sálvia Esclareia (18), Patchouli (14)
 **Notas de fundo:** Baunilha (100), Âmbar (57), Madeira de Cedro
@@ -1288,7 +1288,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Grise
-**Género:** Unissex · **Família:** Floral Branco · **Inspiração:** Dior Jadore (L'Or J'Adore) (~80%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Floral Branco · **Inspiração:** Dior Jadore (L'Or J'Adore) (~80%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Rosa (100), Bergamota (16)
 **Notas de coração:** Patchouli (100), Cedro (32)
 **Notas de fundo:** Musgo de Carvalho (79), Sândalo (16), Âmbar
@@ -1296,7 +1296,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 127 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1339/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Evoke, Luxor, Modern Musk
+**Sugestão mais próxima / similares:** Evoke, Luxor, Gharami
 *Fontes: fragrantica*
 
 ## Gusta
@@ -1312,7 +1312,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Hercules
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Herod (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Herod (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Canela (66), Pimenta (28)
 **Notas de coração:** Tobacco Leaf (100), Incenso (36), Ládano (13), Osmanthus (7)
 **Notas de fundo:** Baunilha (91), Iso E Super (16), Cedro (13), Almíscar (10), Vetiver
@@ -1321,11 +1321,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Herod, Radical Brown Man, Ighwa By Night
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## III L’Impressio
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dolce & Gabbana 3 L’Impératrice (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dolce & Gabbana 3 L’Impératrice (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Melancia (100), Morango (63)
 **Notas de coração:** Pink Peony (40), Rosa Damascena (27), Magnólia (23), Ciclame (10)
 **Notas de fundo:** Almíscar (13), Notas Amadeiradas (10), Sândalo (3), Fumaça
@@ -1364,11 +1364,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0357/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Delina, Irth Gold, Hibiscus Magic Artisan Perfumery
-**Perfil oposto:** Moonstone Bleu, Ocean Blue
+**Perfil oposto:** Patchouli, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Incense Ebony
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Ébène Fumé (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Ébène Fumé (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Incenso (100), Palo Santo (88), Pimenta Preta (52), Folha de Violeta (24)
 **Notas de coração:** Cade oil (42), Couro (42), Ládano (39), Papyrus (24), Rosa
 **Notas de fundo:** Ebony (88), Resinas (76), Madeira de Guaiaco (55)
@@ -1380,7 +1380,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Infini Elixir
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Initio Parfums Privés Side Effect (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Initio Parfums Privés Side Effect (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Canela (100), Noz-Moscada (31)
 **Notas de coração:** Oud (38), Sândalo (15)
 **Notas de fundo:** Baunilha (85), Couro (8), Âmbar
@@ -1389,14 +1389,14 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2623/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Side Effect, After Effect, Farah
-**Perfil oposto:** So Candid, Amber Sogara
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Infini Intoxicanting Cherry
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Infini Musk
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota (71), Aquatic notes (68), Tangerina (36), Notas Verdes (12)
 **Notas de coração:** Almíscar (100), Violeta (29), Lírio-do-Vale (27), Rosa
 **Notas de fundo:** Almíscar Branco (100), Âmbar (36), Sândalo (20), Baunilha (9)
@@ -1408,7 +1408,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Infini Oud
-**Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Oud for Greatness - Initio (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Oud for Greatness - Initio (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Noz-Moscada (42), Lavanda
 **Notas de coração:** Agarwood (100), Patchouli (42)
 **Notas de fundo:** Agarwood (100), Patchouli (42), Almíscar (23)
@@ -1420,7 +1420,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Infini Rose
-**Género:** Unissex · **Família:** Floral Oriental · **Inspiração:** Atomic Rose - Initio (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2023 · **Género:** Unissex · **Família:** Floral Oriental · **Inspiração:** Atomic Rose - Initio (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pimenta Rosa (39), Bergamota (26), Hedione (6)
 **Notas de coração:** Rosa Búlgara (100), Rosa Turca (100), Egyptian Jasmine
 **Notas de fundo:** Âmbar (36), Baunilha de Madagáscar (28)
@@ -1438,7 +1438,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Body Mist · **Faixa de preço de referência:** R$70-250
 
 ## Jardin de Paris
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dior J’adore (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dior J’adore (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Magnólia (85), Pera (67), Pêssego (56), Bergamota (41), Tangerina (22)
 **Notas de coração:** Jasmim (100), Tuberosa (70), Lírio-do-Vale (56), Frésia (56), Orquídea (26), Rosa (19), Violeta (19), Ameixa (15)
 **Notas de fundo:** Almíscar (48), Baunilha (26), Cedro (26), Amora
@@ -1456,7 +1456,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## Jean Lowe Azure
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Louis Vuitton Afternoon Swim (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Louis Vuitton Afternoon Swim (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Tangerina (100), Bergamota (61)
 **Notas de coração:** Laranja (93)
 **Notas de fundo:** Gengibre (46), Âmbar Cinzento
@@ -1468,7 +1468,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Jean Lowe Fantasme
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cocoa (10), Oud
 **Notas de coração:** Patchouli (75), Rosa (4), Caramelo (1), Açafrão
 **Notas de fundo:** Incenso (olívano) (100), Cassis (69), Couro (8)
@@ -1477,14 +1477,14 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.5697/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Marwa, Jacques Yves Imaginari, Hawas Kobra
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Khashab Al Oud, Cosmic Giardino
 *Fontes: fragrantica*
 
 ## Jean Lowe Fraîche
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Jean Lowe Immortal
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Louis Vuitton L’Immensité (~75%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Louis Vuitton L’Immensité (~75%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Gengibre (100), Toranja (82), Bergamota (48)
 **Notas de coração:** Alecrim (41), Notas Aquáticas (34), Sálvia (16), Gerânio (7)
 **Notas de fundo:** Ambroxan (53), Âmbar (27), Ládano
@@ -1511,7 +1511,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.8232/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Club de Nuit Intense, Jean Lowe Nouveau, Imperial Unus
-**Perfil oposto:** Rania, Prohibit Intense
+**Perfil oposto:** Andira, Black Cherish
 *Fontes: fragrantica*
 
 ## Jean Lowe Noir
@@ -1523,8 +1523,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 698 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0716/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Jean Lowe Ombre, Lueur d'Espoir Arena, Fareeha
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Jean Lowe Ombre, Lueur d'Espoir Arena, Honor
+**Perfil oposto:** Hawas Dreams, Fierte Luna
 *Fontes: fragrantica*
 
 ## Jean Lowe Noir | 30ml
@@ -1540,11 +1540,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.5189/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Jean Lowe Matière, Jean Lowe Noir, Oud Nectar
-**Perfil oposto:** Ocean Deep, Lion
+**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
 *Fontes: fragrantica*
 
 ## Jean Lowe Ombre
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Louis Vuitton Ombre Nomade (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Louis Vuitton Ombre Nomade (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Oud (100), Incenso (60)
 **Notas de coração:** Rosa (42), Framboesa (39), Açafrão (38), Bétula (3)
 **Notas de fundo:** Âmbar (21), Benjoim (6), Gerânio
@@ -1553,11 +1553,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0633/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Jean Lowe Noir, Oud Noir, Lueur D’Espoir Ambre
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Hawas Dreams, Fierte Luna
 *Fontes: fragrantica*
 
 ## Jean Lowe Summer Vibes
-**Género:** Unissex · **Família:** Perfume · **Inspiração:** Louis Vuitton Sun Song · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Inspiração:** Louis Vuitton Sun Song · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Limão (100), Petitgrain
 **Notas de coração:** Flor de Laranjeira, Neroli
 **Notas de fundo:** Almíscar
@@ -1566,11 +1566,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0296/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Neroli Portofino, Porto Neroli, Buongiorno Al Bacio
-**Perfil oposto:** Nuit Royale, Mayar
+**Perfil oposto:** Amazonas Solstice, Boulevard of New York
 *Fontes: fragrantica*
 
 ## Jean Lowe Verde Aura
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cassis (100), Coentro (78), Hortelã (41), Limão (26), Cidra (25), Laranja (9)
 **Notas de coração:** Carrot (84), Rosa (64), Manjericão (30), Damasco
 **Notas de fundo:** Figo (94), Tâmaras (91), Ambrette (82)
@@ -1594,7 +1594,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Jorge di Profondo
-**Género:** Unissex · **Família:** Aquático Amadeirado · **Inspiração:** Giorgio Armani Acqua di Giò Profondo (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Aquático Amadeirado · **Inspiração:** Giorgio Armani Acqua di Giò Profondo (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Aquozone (100), Notas Marinhas (96), Bergamota (85), Green Mandarin (56)
 **Notas de coração:** Alecrim (44), Lavanda (37), Cipreste (26), Mastic or Lentisque (11)
 **Notas de fundo:** Mineral notes (67), Almíscar (30), Âmbar (4), Patchouli
@@ -1603,11 +1603,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0171/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Acqua Di Giò Profondo, Tres Nuit Lyric, Raees
-**Perfil oposto:** Mayar, Shaghaf Oud Elixir
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Jorge di Profumo
-**Género:** Unissex · **Família:** Aquático Amadeirado · **Inspiração:** Giorgio Armani Acqua di Giò Profumo (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Aquático Amadeirado · **Inspiração:** Giorgio Armani Acqua di Giò Profumo (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bergamota (100), Pimenta Preta (56), Sicilian Lemon (37)
 **Notas de coração:** Lavanda (98), Tabaco (46), Gerânio (2)
 **Notas de fundo:** Vetiver (15), Sândalo (12), Almíscar
@@ -1619,7 +1619,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Jorge di Profumo Aqua
-**Género:** Unissex · **Família:** Aquático Amadeirado · **Inspiração:** Giorgio Armani Acqua di Giò (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Aquático Amadeirado · **Inspiração:** Giorgio Armani Acqua di Giò (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Neroli (100), Lima (96), Limão (71), Laranja (63), Tangerina (50), Bergamota (33), Jasmim (33)
 **Notas de coração:** Marine notes (96), Calone (92), Reseda (63), Violeta (54), Alecrim (50), Ciclame (46), Frésia (38), Coentro (33), Jasmim (33), Rosa (25), Jacinto (21), Noz-Moscada (21), Pêssego
 **Notas de fundo:** Almíscar Branco (83), Âmbar (38), Cedro (33), Patchouli (29), Musgo de Carvalho (25)
@@ -1628,7 +1628,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2775/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Blue Homme, Aqua de Classic Profumo, Acqua di Giò Eau de Toilette
-**Perfil oposto:** Tabac, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, 2000 - The Roots
 *Fontes: fragrantica*
 
 ## Jorge di Profumo Blue | 30ml
@@ -1641,7 +1641,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Masculino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## Jubilant Noir
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Crystal Noir - Versace (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Crystal Noir - Versace (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cardamomo (100), Pimenta (85), Gengibre (31)
 **Notas de coração:** Coco (85), Gardénia (69), Flor de Laranjeira (8), Peónia
 **Notas de fundo:** Sândalo (46), Almíscar (38), Âmbar (8)
@@ -1656,7 +1656,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## Jubilant Vitality
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Versace Eros Energy (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Versace Eros Energy (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Laranja Sanguínea (100), Toranja (87), Limão (80), Tangerina (73), Lima (73), Sicilian Bergamot (60)
 **Notas de coração:** Cassis (27), Pimenta Rosa (27), White Amber
 **Notas de fundo:** Musgo de Carvalho (40), Almíscar (40), Patchouli (20)
@@ -1665,7 +1665,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.3178/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Aventus, Club de Nuit Intense Man, Oath for Him
-**Perfil oposto:** Immortal, 1 Million
+**Perfil oposto:** Ilham al Oud, ASQ Intense for Men
 *Fontes: fragrantica*
 
 ## Just Married
@@ -1677,11 +1677,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8571/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** RUA Radiant Roses, Vanity Femme Essence Woman, Beau Elegant Woman
+**Sugestão mais próxima / similares:** RUA Radiant Roses, Vanity Femme Essence Woman, Odyssey Pink Pop
 *Fontes: fragrantica*
 
 ## Kalos
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Kalan (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Kalan (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Laranja Sanguínea (100), Pimenta Preta (100), Especiarias (89)
 **Notas de coração:** Lavanda (74), Flor de Laranjeira (32)
 **Notas de fundo:** Fava Tonka (68), Âmbar (68), Almíscar (42), Sândalo (21), Notas Amadeiradas
@@ -1693,7 +1693,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Karat
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tiziana Terenzi Kirké (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tiziana Terenzi Kirké (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pêssego (100), Maracujá (61), Framboesa (42), Pera (36), Cassis (22), Notas Herbais (17), Earthy Notes (8)
 **Notas de coração:** Lírio-do-Vale (8)
 **Notas de fundo:** Almíscar (64), Baunilha (44), Heliotrópio (17), Sândalo (6), Patchouli
@@ -1705,7 +1705,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Kingsman
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dolce & Gabbana K (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dolce & Gabbana K (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bagas de Zimbro (100), Laranja Sanguínea (92), Cítricos (46), Sicilian Lemon (46)
 **Notas de coração:** Sálvia (100), Lavanda (46), Pimenta Preta (31), Gerânio (31)
 **Notas de fundo:** Cedro (15), Vetiver, Patchouli
@@ -1720,7 +1720,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Masculino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## Kismet Angel
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Kilian Angels’ Share (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2020 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Kilian Angels’ Share (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Baunilha (49), Honeycomb (42), Âmbar (15)
 **Notas de coração:** Cognac (100), Canela (86), Caramelo (26), Fava Tonka
 **Notas de fundo:** Dark Chocolate
@@ -1729,14 +1729,14 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.3874/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Kismet Magic, Oajan, Cocktail Intense
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: fragrantica*
 
 ## Kismet For Women | 30ml
 **Género:** Feminino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## Kismet Lunar Magic
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Notas Amadeiradas (50), Cognac (25)
 **Notas de coração:** Carvalho (75), Canela (50), Fava Tonka (50)
 **Notas de fundo:** Sândalo (100), Baunilha (50), Praliné
@@ -1747,7 +1747,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Kismet Magic
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Kilian Angels’ Share (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Kilian Angels’ Share (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cognac (100)
 **Notas de coração:** Canela (87), Fava Tonka (17), Carvalho (3)
 **Notas de fundo:** Baunilha (46), Praliné (35), Sândalo
@@ -1780,7 +1780,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2497/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Tuxedo, The Tux, Turathi Brown Homme
-**Perfil oposto:** Stay Young Forever, Kick
+**Perfil oposto:** A Chaos In The Ocean, Club De Nuit Intense Man Perfume Oil
 *Fontes: fragrantica*
 
 ## Kismet for Women
@@ -1793,11 +1793,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.8443/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Aristocrat Coral, Blue Lady, Aroma Senora I
-**Perfil oposto:** Memoir Woman, Libre Intense
+**Perfil oposto:** Love Strings, Dareen
 *Fontes: fragrantica*
 
 ## L'Intrude
-**Género:** Feminino · **Família:** Floral · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Feminino · **Família:** Floral · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pera (100), Bergamota
 **Notas de coração:** Tuberosa (100), Flor de Laranjeira (44), Jasmim Sambac (33)
 **Notas de fundo:** Patchouli (56), Ambroxan (22), Baunilha, Vetiver
@@ -1809,7 +1809,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## LUXE BOLD
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cassis (100), Grapefruit blossom (75)
 **Notas de coração:** Green Lily (42), Osmanthus, Noz-Moscada
 **Notas de fundo:** Almíscar (83), Vetiver (67), Sândalo (33), Patchouli (25)
@@ -1817,23 +1817,23 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 32 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6563/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Princess Verte, Sailor Silver, Hirfah
-**Perfil oposto:** The True Bold, Oud Velvet Mood
+**Sugestão mais próxima / similares:** Princess Verte, Sailor Silver, Reverie Petals
+**Perfil oposto:** Oud Madness, Qasr Al Oud
 *Fontes: fragrantica*
 
 ## LUXE EMERALD
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas:** Peónia (100), Toranja (33), Maçã Verde, Magnólia
 **Acordes:** floral (100), fresco (71), cítrico (56), rosa (36), frutado (27), especiado fresco (18), verde (13), aromático (9)
 **Desempenho (comunidade, 43 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0698/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Mystique Bouquet, My Burberry, Very Irresistible
-**Perfil oposto:** Prodigy Noir, Baroque Rouge 540
+**Sugestão mais próxima / similares:** Mystique Bouquet, My Burberry, Salvatore Ferragamo Pour Femme
+**Perfil oposto:** Jade, Hyrax
 *Fontes: fragrantica*
 
 ## LUXE GOLD
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Rosa (80)
 **Notas de coração:** Oud (33)
 **Notas de fundo:** Almíscar (100), Fava Tonka
@@ -1841,12 +1841,12 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 24 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.375/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Shaghaf Oud Elixir, Shadow Of Rose, Imperial Belle
-**Perfil oposto:** Moonstone Bleu, Ocean Blue
+**Sugestão mais próxima / similares:** Shaghaf Oud Elixir, Shadow Of Rose, Musc Noir Rose for Her
+**Perfil oposto:** Cotton Candy Musk, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## LUXE NIGHTLIFE
-**Género:** Unissex · **Família:** Floral · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Floral · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Jasmim (31), Gardénia (15), Cravo (8)
 **Notas de coração:** Patchouli (62), Flowers (46), Sândalo (8), Notas Marinhas
 **Notas de fundo:** Caramelo (100), Café (62)
@@ -1855,11 +1855,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.9808/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Nights of New York, A*Men, Star Men
-**Perfil oposto:** Fresh As Citrus, PRIVATE KEY TO MY SOUL
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## La Charmante
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pimenta Rosa (56), Bergamota (37), Tangerina (26)
 **Notas de coração:** Peónia (44), Flor de Laranjeira (11), Lírio-do-Vale (4)
 **Notas de fundo:** Almíscar (100), Sândalo (81), Baunilha (52), Ambroxan (30), Patchouli
@@ -1871,7 +1871,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## La Charmante Eclatant
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Framboesa (100), Cassis (31)
 **Notas de coração:** Rosa (93), Peónia (24)
 **Notas de fundo:** Almíscar (34), Baunilha
@@ -1895,7 +1895,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Unissex · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## La Vita
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Valentino Donna (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Valentino Donna (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Toranja (70), Bergamota (20)
 **Notas de coração:** Praliné (40), Rosa Búlgara (30), Íris
 **Notas de fundo:** Patchouli (100), Couro (20), Baunilha
@@ -1915,11 +1915,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** La Vie Est Belle, Infamy, My Party
+**Sugestão mais próxima / similares:** La Vie Est Belle, My Party, Infamy
 *Fontes: fragrantica*
 
 ## La Vita Bella Intensa
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Lancôme La Vie Est Belle Intensément (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Lancôme La Vie Est Belle Intensément (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pera (67), Cassis (33)
 **Notas de coração:** Íris (50), Jasmim, Flor de Laranjeira
 **Notas de fundo:** Praliné (100), Baunilha (50), Fava Tonka (50)
@@ -1928,7 +1928,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.1129/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** La Vie Est Belle Intensément, La Vie Est Belle, Fannan Wardi
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Patchouli, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## La Vivacite Intensa
@@ -1944,7 +1944,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
 
 ## La Vivacité
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Lancôme La Vie Est Belle (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Lancôme La Vie Est Belle (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cassis (53), Pera (13)
 **Notas de coração:** Íris (67), Flor de Laranjeira (13), Jasmim
 **Notas de fundo:** Patchouli (100), Fava Tonka (73), Praliné (73), Baunilha (67)
@@ -1953,11 +1953,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.9559/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** La Vie Est Belle, Hawas for Her, The Only One EDP
-**Perfil oposto:** Amber Sogara, Lazuli
+**Perfil oposto:** Oud Luxuria, Eau Debonaire
 *Fontes: fragrantica*
 
 ## La Voie
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Giorgio Armani My Way (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Giorgio Armani My Way (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Flor de Laranjeira (59), Bergamota (23)
 **Notas de coração:** Tuberosa (100), Indian Jasmine (36)
 **Notas de fundo:** Baunilha de Madagáscar (51), Almíscar Branco (31), Cedro da Virgínia
@@ -1965,7 +1965,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 186 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2473/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** My Way, Sophia, Mignon Red Woman
+**Sugestão mais próxima / similares:** My Way, Sophia, My Way Intense
 *Fontes: fragrantica*
 
 ## La Voie | 30ml
@@ -1978,7 +1978,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Body Mist · **Faixa de preço de referência:** R$70-250
 
 ## Lava
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2020 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lavanda (100), Spearmint (44)
 **Notas de coração:** Gerânio (89), Madeira de Cedro (44)
 **Notas de fundo:** Estoraque (11), Musgo de Carvalho
@@ -1996,7 +1996,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Floral · **Faixa de preço de referência:** R$70-250
 
 ## Leyden
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Layton (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Layton (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Maçã (100), Lavanda (60), Tangerina (16), Bergamota
 **Notas de coração:** Gerânio (40), Violeta (24), Jasmim (16)
 **Notas de fundo:** Âmbar (76), Cardamomo (56), Madeira de Guaiaco (44), Sândalo (44), Pimenta (36), Patchouli
@@ -2004,11 +2004,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 70 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Layton Eau de Parfum, Royal Paragon, Azure Velvet
+**Sugestão mais próxima / similares:** Layton, Royal Paragon, Azure Velvet
 *Fontes: fragrantica*
 
 ## Libbra
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Libre (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Libre (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Lavanda (53), Tangerina (27), Petitgrain (13), Cassis
 **Notas de coração:** Jasmim (100), Lavanda (53), Laranja (20)
 **Notas de fundo:** Baunilha (67), Almíscar (33), Âmbar Cinzento (27), Cedro (13)
@@ -2020,7 +2020,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Love Spark
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Electric Cherry (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Electric Cherry (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cereja (100), Gengibre (38)
 **Notas de coração:** Jasmim Sambac
 **Notas de fundo:** Almíscar (75), Pimenta Rosa (44), Ambrettolide
@@ -2043,8 +2043,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 2 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Jewel of Bogota, Alf Lail o Lail, Areej Al Shouk
-**Perfil oposto:** Rania, Farah
+**Sugestão mais próxima / similares:** Expedition, LUXE NIGHTLIFE, Zeyna
+**Perfil oposto:** Andira, Aqua
 *Fontes: fragrantica*
 
 ## Lovely Chèrie
@@ -2057,7 +2057,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.1337/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Lost Cherry, Lush Cherry, Cherry Bouquet
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
 *Fontes: fragrantica*
 
 ## Luminous Sahara
@@ -2073,7 +2073,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Luminous Vivid
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Perseus (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Perseus (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Toranja (100), Cassis (32), Bergamota (32)
 **Notas de coração:** Green Mandarin (86), Vetiver (64)
 **Notas de fundo:** Dry Wood (64), Madeira de Caxemira (14), Âmbar
@@ -2085,7 +2085,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Luxe Blanc
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Bond No 9 TriBeCa (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Bond No 9 TriBeCa (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Avelã (100), Cocoa (50)
 **Notas de coração:** Jasmim Sambac (50), Cedro
 **Notas de fundo:** Caramelo (50), Ambroxan (25), Almíscar (25)
@@ -2094,7 +2094,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.7692/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Ishraq Gold, Hawas Private Dulce
-**Perfil oposto:** Melted Spell, PRIVATE KEY TO MY SOUL
+**Perfil oposto:** Saaq Al Oud, Fresh
 *Fontes: fragrantica*
 
 ## Luxe Chic
@@ -2107,7 +2107,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.1333/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** La Fleur Bouquet, III L’Impressio, Jean Lowe Vibe
-**Perfil oposto:** CLEOPATRA, Aqamaar
+**Perfil oposto:** Shalki Yellow, CLEOPATRA
 *Fontes: fragrantica*
 
 ## Luxe Journey
@@ -2120,7 +2120,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.625/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Miss Edge, Supremacy Pink, Melissa Wildflower Kiss
-**Perfil oposto:** Lelas Chilly Chill, Amber Oud Gold Edition
+**Perfil oposto:** Bahiya Ruby, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Luxe Street
@@ -2136,7 +2136,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Léonie
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Libre (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Libre (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Lavanda (100), Tangerina (51), Petitgrain (22), Cassis
 **Notas de coração:** Lavanda (100), Flor de Laranjeira (87), Jasmim (60)
 **Notas de fundo:** Almíscar (60), Baunilha (47), Cedro (24), Âmbar Cinzento (20)
@@ -2148,7 +2148,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Léonie Intense
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Libre Intense (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Libre Intense (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Lavanda (84), Tangerina (42), Cassis (19), Petitgrain
 **Notas de coração:** Lavanda (84), Jasmim (71), Flor de Laranjeira (48)
 **Notas de fundo:** Baunilha de Madagáscar (100), Âmbar (58), Almíscar (26), Cedro (19)
@@ -2163,7 +2163,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Creme Corporal · **Faixa de preço de referência:** R$70-250
 
 ## L’Intense Rouge Addiction
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Givenchy L’Interdit Eau de Parfum Rouge (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Givenchy L’Interdit Eau de Parfum Rouge (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Laranja Sanguínea (40), Gengibre (40)
 **Notas de coração:** Tuberosa (100), Jasmim (40), Pimento Leaf (10)
 **Notas de fundo:** Sândalo (60), Patchouli (30), Vetiver
@@ -2175,7 +2175,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## L’Intrude
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Givenchy L’Interdit (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Givenchy L’Interdit (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pera (100), Bergamota
 **Notas de coração:** Tuberosa (100), Flor de Laranjeira (44), Jasmim Sambac (33)
 **Notas de fundo:** Patchouli (56), Ambroxan (22), Baunilha, Vetiver
@@ -2187,7 +2187,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## L’Oudh
-**Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Dior Oud Ispahan (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Dior Oud Ispahan (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Ládano (32)
 **Notas de coração:** Rosa (88), Patchouli (52), Açafrão (8)
 **Notas de fundo:** Oud (100), Sândalo (12), Cedro
@@ -2196,7 +2196,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.8416/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Burj Dubai Pure Oud, Al Mukhtalif Signature, Absolute Oud Magnificent 7
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## MAISON ALHAMBRA COEUR LIV EDP 100ML
@@ -2224,7 +2224,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Masculino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## Man Black Edition
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Montblanc Legend (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Montblanc Legend (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Laranja (100), Violeta (94), Pimenta Rosa (28), Noz-Moscada (28)
 **Notas de coração:** Notas Doces (44), Jasmim (39), Earthy Notes (33), Patchouli (22), Papyrus (17)
 **Notas de fundo:** Almíscar (67), Cedro (61), Fava Tonka (33), Incenso (28), Tabaco
@@ -2236,7 +2236,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Maître de Blue
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Chanel Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Chanel Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Toranja (100), Aldeídos (87), Limão (80), Hortelã (73), Bergamota (67), Pimenta Rosa (30)
 **Notas de coração:** Gengibre (90), Jasmim (40), Noz-Moscada (13), Melão
 **Notas de fundo:** Âmbar (67), Patchouli (57), Ládano (53), Sândalo (47), Incenso (43), Agarwood (37)
@@ -2248,7 +2248,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Megara
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Orto Parisi Megamare (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Orto Parisi Megamare (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bergamota (37), Limão (24)
 **Notas de coração:** Algae (100), Calone (65), Hedione (16)
 **Notas de fundo:** Ambroxan (88), Almíscar (27), Cedro
@@ -2260,7 +2260,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Mia Dolcezza
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Valentino Donna Born In Roma Intense (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Valentino Donna Born In Roma Intense (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cassis (59), Bergamota (26), Pimenta Rosa
 **Notas de coração:** Tuberosa (100), Jasmim (90), Ylang-Ylang (64), Flor de Laranjeira (41)
 **Notas de fundo:** Baunilha (74), Madeira de Caxemira (56), Âmbar (38), Madeira de Guaiaco (8)
@@ -2269,11 +2269,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.1045/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Valentino Donna Born in Roma Intense, Hawas Diva, Valentino Donna Born in Roma
-**Perfil oposto:** Amber Sogara, Melted Spell
+**Perfil oposto:** Absolute Chill, Saaq Al Oud
 *Fontes: fragrantica*
 
 ## Mia Dolcezza Verde
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota (100), Cassis (13), Pimenta Rosa
 **Notas de coração:** Jasmim (75), Ylang-Ylang (50), Tuberosa (38), Flor de Laranjeira (13)
 **Notas de fundo:** Madeira de Caxemira (75), Baunilha (75), Âmbar (63), Madeira de Guaiaco (38)
@@ -2288,7 +2288,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Body Mist · **Faixa de preço de referência:** R$70-250
 
 ## Mindset
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL MYSLF Eau de Parfum (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL MYSLF Eau de Parfum (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bergamota da Calábria (100), Bergamota (100)
 **Notas de coração:** Flor de Laranjeira (100)
 **Notas de fundo:** Ambrofix™ (9), Patchouli
@@ -2312,7 +2312,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Minérale
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Marc-Antoine Barrois Ganymede (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Marc-Antoine Barrois Ganymede (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Açafrão (45), Italian Mandarin (20)
 **Notas de coração:** Osmanthus (23), Folha de Violeta (15), Sempre-Viva
 **Notas de fundo:** Mineral notes (100), Camurça (55), Akigalawood (18), Almíscar (13), Cedro (5), Patchouli (3)
@@ -2335,41 +2335,41 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 60 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8833/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Soir de Lune, Paineira Wood, Ahla Awqat
-**Perfil oposto:** Mayar, Tabac
+**Sugestão mais próxima / similares:** Soir de Lune, Paineira Wood, Grise
+**Perfil oposto:** Ameer Al Arab, Qasr Al Oud
 *Fontes: fragrantica*
 
 ## Monocline 01
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Escentric Molecules Molecule 01 (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Escentric Molecules Molecule 01 (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas:** Iso E Super
 **Acordes:** amadeirado (100), almiscarado (80), âmbar (70), animalico (20), atalcado (10)
 **Desempenho (comunidade, 146 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0822/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Another 13, Queenstown Intense, 05 Domino Essence
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Sugestão mais próxima / similares:** Another 13, Orange Crush, Amberly Amoroso
+**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Monocline 02
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Escentric Molecules Escentric 02 (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Escentric Molecules Escentric 02 (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas:** Ambroxan
 **Acordes:** âmbar (100), almiscarado (60)
 **Desempenho (comunidade, 176 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Escentric 02, Starwalker, Monopoly 002
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** Khashab Al Oud, Cosmic Giardino
 *Fontes: fragrantica*
 
 ## Monocline 05
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Escentric Molecules Escentric 05 (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Escentric Molecules Escentric 05 (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas:** Cashmeran
 **Acordes:** amadeirado (100), almiscarado (88), atalcado (75), âmbar (50)
 **Desempenho (comunidade, 109 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1101/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Oud Wonder, Sugar Blast, Athalia
-**Perfil oposto:** So Candid, Neroli Portofino
+**Sugestão mais próxima / similares:** Oud Wonder, Narissa Ambre, SHAMS AL EMARAT KHUSUSI ICED PETAL
+**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Montaigne Coco
@@ -2382,11 +2382,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0642/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Coco Vanille, Veneno Bianco, My Way Ylang
-**Perfil oposto:** Adventurous, Ragheeb
+**Perfil oposto:** Ragheeb, Luzane
 *Fontes: fragrantica*
 
 ## Montaigne Vanille
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Mancera Roses Vanille (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Mancera Roses Vanille (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Limão (7)
 **Notas de coração:** Rosa Turca (100)
 **Notas de fundo:** Baunilha (67), Almíscar Branco (26), Cedro
@@ -2410,7 +2410,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## My Party
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Mon Paris (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Mon Paris (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Morango (100), Framboesa (83), Laranja (33), Pera (33), Tangerina (17), Bergamota
 **Notas de coração:** Jasmim (92), Jasmim Sambac (92), Flor de Laranjeira (33), Datura (33)
 **Notas de fundo:** Patchouli Leaf (58), Baunilha (33), Cedro (8), Musgo (8)
@@ -2422,7 +2422,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Mysterious Amber
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Amber Absolute (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Amber Absolute (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Incenso (100)
 **Notas de coração:** Âmbar (71), Notas Amadeiradas (26)
 **Notas de fundo:** Ládano (45), Baunilha
@@ -2431,7 +2431,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.8158/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Myrrhe Mystère, Incense Ebony, Zenith Noire
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## NARRISA ROSE MUSC
@@ -2441,7 +2441,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Narcotic Flower
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Ex Nihilo Fleur Narcotique (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Ex Nihilo Fleur Narcotique (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Lychee (75), Pêssego (54), Bergamota (53)
 **Notas de coração:** Flor de Laranjeira (100), Peónia (91)
 **Notas de fundo:** Musgo (23), Notas Amadeiradas
@@ -2453,7 +2453,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Narcotic Flower Edition Rouge
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Ex Nihilo Fleur Narcotique Blossom (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Ex Nihilo Fleur Narcotique Blossom (~85%) · **Faixa de preço de referência:** R$90-160
 **Desempenho (comunidade, 42 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0952/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia
@@ -2461,7 +2461,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Narissa Ambre
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Narciso Rodriguez Narciso Eau de Parfum Ambrée (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Narciso Rodriguez Narciso Eau de Parfum Ambrée (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Frangipani (100), Ylang-Ylang (69), Flores Brancas (38)
 **Notas de coração:** Almíscar (100), Âmbar (19)
 **Notas de fundo:** Cashmeran (31), Baunilha (13), Cedro
@@ -2470,11 +2470,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0796/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** La Nuit de L'Amour, Torfa, My Way Ylang
-**Perfil oposto:** Khateer Eau De Parfum, ATTAR AL WESAL
+**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
 *Fontes: fragrantica*
 
 ## Narissa Et Moi
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cassis (20), Pêssego (20)
 **Notas de coração:** Tiare (80), Magnólia (60), Tuberosa (40), Jasmim (40), Rosa (40), Gerânio
 **Notas de fundo:** Leite (100), Cashmeran (100), Caramelo (80), Âmbar (80), Coco (20), Cedro
@@ -2483,11 +2483,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.3571/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** all of me, Bonbon, Viva La Juicy
-**Perfil oposto:** Ala Baali, Oud Is Great
+**Perfil oposto:** Absolute Chill, Fresh
 *Fontes: fragrantica*
 
 ## Narissa For Her
-**Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Narciso Rodriguez For Her (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Narciso Rodriguez For Her (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pimenta Rosa (63), Pêssego (5), Pera
 **Notas de coração:** Rosa (32), Tuberosa (21), Jasmim
 **Notas de fundo:** Almíscar (100), Cedro (21), Sândalo (11), Baunilha
@@ -2496,7 +2496,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.6404/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Oud Malaki, Aventos For Her, Musc Noir Rose for Her
-**Perfil oposto:** Miraj Exclusif, Fakhar Rose
+**Perfil oposto:** Love Strings, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Narissa Peach
@@ -2509,7 +2509,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.8667/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Narciso Poudree, Narissa Poudrée, Redriguez Poudré
-**Perfil oposto:** Farah, Maria
+**Perfil oposto:** Gharam, Artistic Perfumery GIS-02
 *Fontes: fragrantica*
 
 ## Narissa Poudrée
@@ -2534,11 +2534,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Musc Noir Rose for Her, Philos Rosso, La Fede Opera Rose L'Or
-**Perfil oposto:** Oud Laki, Noora Onyx
+**Perfil oposto:** Mera Gold, Noora Onyx
 *Fontes: fragrantica*
 
 ## Narissa Rouge
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Narciso Rodriguez Narciso Rouge (~75%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Narciso Rodriguez Narciso Rouge (~75%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Íris (75), Rosa Búlgara (63)
 **Notas de coração:** Almíscar (100), Tuberosa (50), Flor de Laranjeira
 **Notas de fundo:** Fava Tonka (88), Cedro (63), Vetiver (50), Sândalo (13), Baunilha (13)
@@ -2550,7 +2550,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Nebula I
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dior Jasmin Des Anges (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dior Jasmin Des Anges (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bergamota
 **Notas de coração:** Jasmim (100), Osmanthus (46), Pêssego (8), Damasco
 **Notas de fundo:** Almíscar Branco (77), Baunilha (15)
@@ -2558,8 +2558,8 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 51 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.4706/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Nafais Sharq, Illicit, Hawas Reina
-**Perfil oposto:** Moonstone Bleu, Fresh As Citrus
+**Sugestão mais próxima / similares:** Nafais Sharq, Hawas Reina, Illicit
+**Perfil oposto:** Patchouli, Lelas Chilly Chill
 *Fontes: fragrantica*
 
 ## Nebula II
@@ -2572,7 +2572,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.791/5
 **Sensação e ocasiões (leitura editorial):** doçura macia e cremosa — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Shaghaf Oud Tonka, Aariz L’Absolu, Forbidden Love
-**Perfil oposto:** Amber Sogara, Cedrus Blanc
+**Perfil oposto:** Daring Blue For Life, Enigma Trois
 *Fontes: fragrantica*
 
 ## Nebula III
@@ -2598,7 +2598,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Niche Royal Vert
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Giorgio Armani Privé Vert Malachite (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Giorgio Armani Privé Vert Malachite (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Sicilian Lemon, Bergamota, Tangerina, Notas Verdes
 **Notas de coração:** Lírio-do-Vale (100), Jasmim (100), Rosa, Violeta
 **Notas de fundo:** Almíscar (20), Cedro, Sândalo, Âmbar
@@ -2607,11 +2607,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0364/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Reflection Woman, AMEERATI, Persian
-**Perfil oposto:** Nuit Royale, Tribute
+**Perfil oposto:** Expose Unisexe, Patchouli
 *Fontes: fragrantica*
 
 ## No. 2 Men
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Carolina Herrera 212 Men (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Carolina Herrera 212 Men (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bergamota (100), Lavanda (94)
 **Notas de coração:** Gengibre (75), Cardamomo
 **Notas de fundo:** Vetiver (44), Incenso (31), Almíscar (19), Sândalo (13), Ládano (6), Madeira de Guaiaco
@@ -2626,7 +2626,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Masculino · **Família:** Couro · **Faixa de preço de referência:** R$70-250
 
 ## Olivia
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Rabanne Olympéa (~75%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Rabanne Olympéa (~75%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Jasmim (50), Tangerina (28), Gengibre (6), Lírio
 **Notas de coração:** Sal (100), Baunilha (61)
 **Notas de fundo:** Âmbar Cinzento (61), Sândalo (17)
@@ -2647,14 +2647,14 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.7708/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Harmony, Si Passione, Purple Heart Diamond
-**Perfil oposto:** Butterfly 3, Eternity
+**Perfil oposto:** Star Magnolia, D'light
 *Fontes: fragrantica*
 
 ## Olivia | 30ml
 **Género:** Feminino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## Opera Noir
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Black Opium (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Black Opium (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pera (34), Pimenta Rosa (21)
 **Notas de coração:** Jasmim (97), Café (79), Pimenta Rosa (21)
 **Notas de fundo:** Baunilha (100), Cedro (7), Patchouli
@@ -2663,14 +2663,14 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.1/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Passion Woman, Le Parfait Mon Amour, Safari La Femme
-**Perfil oposto:** Amber Sogara, Fresh As Citrus
+**Perfil oposto:** Fresh, Royal Water
 *Fontes: fragrantica*
 
 ## Opera Noir | Body Mist
 **Género:** Feminino · **Família:** Body Mist · **Faixa de preço de referência:** R$70-250
 
 ## Opera Rouge
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Black Opium Over Red (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Black Opium Over Red (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cereja (100), Tangerina
 **Notas de coração:** Jasmine Tea (25), Flor de Laranjeira (20)
 **Notas de fundo:** Baunilha (65), Café (55), Patchouli (10)
@@ -2694,11 +2694,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** The Library Collection Opus V, Opus V – Woods Symphony, Civet
-**Perfil oposto:** Neroli Portofino, Lazuli
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Optus VII
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Amouage The Library Collection Opus VII (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Amouage The Library Collection Opus VII (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Especiarias (100), Tomilho (70), Tarragon (10), Pimenta Rosa
 **Notas de coração:** Costus (100), Gálbano (10)
 **Notas de fundo:** Couro (50), Patchouli (20)
@@ -2710,7 +2710,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Pacific Blue
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Neroli Portofino (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Neroli Portofino (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Limão (77), Tangerina (42), Bergamota (36), Laranja Amarga (27), Alecrim (12), Myrtle (12), Lavanda (11)
 **Notas de coração:** Neroli (100), Flor de Laranjeira (55), Jasmim (44)
 **Notas de fundo:** Angelica (11), Âmbar (8), Ambrette
@@ -2719,14 +2719,14 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0773/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Neroli Portofino, Porto Neroli, Jean Lowe Verde Aura
-**Perfil oposto:** Tribute, Prodigy Noir
+**Perfil oposto:** Hyrax, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Pacific Blue | 30ml
 **Género:** Unissex · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## Panther
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lemon Zest (88), Lavanda (76), Limão de Amalfi (64)
 **Notas de coração:** Lavanda (76), Maçã (40), Patchouli (12), Fumaça (8), Earthy Notes
 **Notas de fundo:** Baunilha (100), Lavanda (76), Vetiver (20)
@@ -2738,7 +2738,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Panther Pour Homme
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Rabanne Phantom (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Rabanne Phantom (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Lemon Zest (88), Lavanda (76), Limão de Amalfi (64)
 **Notas de coração:** Lavanda (76), Maçã (40), Patchouli (12), Fumaça (8), Earthy Notes
 **Notas de fundo:** Baunilha (100), Lavanda (76), Vetiver (20)
@@ -2768,7 +2768,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Perseus
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Pegasus (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Pegasus (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Heliotrópio (35), Cominho (3), Bergamota
 **Notas de coração:** Amêndoa (100), Lavanda (37), Jasmim (6)
 **Notas de fundo:** Baunilha (89), Âmbar (16), Sândalo (12)
@@ -2780,7 +2780,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Perseus Exclusif
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Pegasus Exclusif (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Pegasus Exclusif (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cardamomo (40), Heliotrópio (19), Red Pepper (12), Bergamota
 **Notas de coração:** Amêndoa (100), Lavanda (16), Jasmim (3), Gerânio
 **Notas de fundo:** Baunilha (55), Madeira de Guaiaco (48), Sândalo (36), Âmbar Cinzento (9)
@@ -2789,14 +2789,14 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0326/5
 **Sensação e ocasiões (leitura editorial):** doçura macia e cremosa — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Perseus, Pegasus, Bodacious
-**Perfil oposto:** Amber Sogara, Lazuli
+**Perfil oposto:** Eau Debonaire, Venti Sublime
 *Fontes: fragrantica*
 
 ## Perseus Exclusif | 30ml
 **Género:** Masculino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## Philos Centro
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Xerjoff Accento (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Xerjoff Accento (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Jacinto (68), Abacaxi (50)
 **Notas de coração:** Íris (63), Jasmim (21), Pimenta Rosa (18)
 **Notas de fundo:** Almíscar (100), Âmbar (39), Baunilha (13), Patchouli (11), Vetiver
@@ -2820,11 +2820,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.3125/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Turathi Blue, Habanera Black, Aariz
-**Perfil oposto:** Amber Oud Gold Edition, NAIF
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Philos Opus Noir
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Xerjoff Opera (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Xerjoff Opera (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Fruits (58), Rosa Turca (11)
 **Notas de coração:** Ylang-Ylang (100), Couro (86), Noz-Moscada (58), Âmbar (30)
 **Notas de fundo:** Patchouli (35), Vetiver (18), Baunilha (16), Almíscar (11), Cedro
@@ -2833,11 +2833,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.9967/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Suede Intense, Emir Cosmopolitan London, Fahrenheit Parfum
-**Perfil oposto:** Amber Sogara, Existence
+**Perfil oposto:** Shaikhah, Amber Sogara
 *Fontes: fragrantica*
 
 ## Philos Pura
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Xerjoff Erba Pura (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Xerjoff Erba Pura (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Laranja (15), Bergamota (2), Limão
 **Notas de coração:** Fruits (100)
 **Notas de fundo:** Almíscar Branco (38), Baunilha de Madagáscar (36), Âmbar (15)
@@ -2849,7 +2849,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Philos Rosso
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Maison Francis Kurkdjian Baccarat Rouge 540 (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Maison Francis Kurkdjian Baccarat Rouge 540 (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Framboesa (100), Sicilian Lemon
 **Notas de coração:** Jasmim (53), Rosa (47)
 **Notas de fundo:** Âmbar (63), Baunilha (58), Almíscar (26)
@@ -2858,7 +2858,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.9127/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Baroque Rouge Extrait, Baroque Rouge 540
-**Perfil oposto:** Moonstone Bleu, Ocean Blue
+**Perfil oposto:** Patchouli, Signature Brown
 *Fontes: fragrantica*
 
 ## Philos Rosso | 30ml
@@ -2868,7 +2868,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Pink Eclipse
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Paradoxe - Prada (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Paradoxe - Prada (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pera (70), Bergamota (35), Tangerina (22)
 **Notas de coração:** Flor de Laranjeira (100), Jasmim (48), Neroli (39)
 **Notas de fundo:** Baunilha (61), Almíscar (39), Âmbar (4), Benjoim
@@ -2886,7 +2886,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Pink Shimmer Secret
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Bombshell - Victoria's Secret (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Bombshell - Victoria's Secret (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Toranja (100), Abacaxi (83), Morango
 **Notas de coração:** Peónia (74), Frutas Vermelhas (39), Lírio (35), Orquídea (26), Jasmim (22)
 **Notas de fundo:** Musgo de Carvalho (70), Notas Amadeiradas (61), Almíscar (35)
@@ -2898,7 +2898,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Pink Shimmer Secret Intense
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Victoria’s Secret Bombshell Intense (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Victoria’s Secret Bombshell Intense (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cereja (17)
 **Notas de coração:** Red Peony (100)
 **Notas de fundo:** Baunilha
@@ -2918,11 +2918,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0952/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Rose Seduction Secret Oud, Versencia Crystal, Fahrenheit
+**Sugestão mais próxima / similares:** Rose Seduction Secret Oud, Fahrenheit, Fruiteek
 *Fontes: fragrantica*
 
 ## Pink Velvet
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Rose Prick (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Rose Prick (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Rosa Búlgara (100), May Rose (100)
 **Notas de coração:** Rosa Turca (100), Açafrão (38)
 **Notas de fundo:** Patchouli (90), Fava Tonka, Baunilha
@@ -2931,7 +2931,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.625/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Rose Petals, Rose Prick, Picky Rose
-**Perfil oposto:** So Candid, Musk Silk Supreme
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Platinum Blend
@@ -2956,11 +2956,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0346/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Neroli Portofino, Pacific Blue, Neroli Portofino Parfum
-**Perfil oposto:** Tribute, Prodigy Noir
+**Perfil oposto:** Hyrax, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Precious Gold
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Marc Jacobs Perfect Intense (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Marc Jacobs Perfect Intense (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Narciso (100), Jasmim (81)
 **Notas de coração:** Amêndoa (75)
 **Notas de fundo:** Sândalo
@@ -2969,11 +2969,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Perfect Intense, Perfect, Precious Pink
-**Perfil oposto:** Shaghaf Oud Elixir, Musk Al Sabah
+**Perfil oposto:** Oud Madness, Oud for Greatness
 *Fontes: fragrantica*
 
 ## Precious Pink
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Marc Jacobs Perfect (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Marc Jacobs Perfect (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Ruibarbo (100), Narciso (43)
 **Notas de coração:** Almond Milk (29)
 **Notas de fundo:** Cashmeran (14), Cedro
@@ -2985,7 +2985,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Prîde
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Lancôme Idôle (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Lancôme Idôle (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pera (43), Bergamota (29), Pimenta Rosa (14)
 **Notas de coração:** Rosa (100), Jasmim (43)
 **Notas de fundo:** Almíscar Branco (43), Cedro (14), Patchouli, Baunilha
@@ -3018,14 +3018,14 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Q by Dolce & Gabbana, Riche & Royale Femme, Bodacious
-**Perfil oposto:** Nagham, My Glamour
+**Perfil oposto:** Believe For Her, Studio Fiesta
 *Fontes: fragrantica*
 
 ## Queenstown Pour Femme
 **Género:** Feminino · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
 
 ## Renée Carmine
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Marc-Antoine Barrois Tilia (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Marc-Antoine Barrois Tilia (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Jasmim Sambac (100)
 **Notas de coração:** Flor de Laranjeira (60), Heliotrópio (5), Vetiver
 **Notas de fundo:** Ambroxan (47), Georgywood (9)
@@ -3033,11 +3033,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 177 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2542/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Tilia, Jasmere, Sugar Me Marshmallow Dream
+**Sugestão mais próxima / similares:** Tilia, Jasmere, Magnificent Satin
 *Fontes: fragrantica*
 
 ## Reyna
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Oriana (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Oriana (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Tangerina (39), Bergamota (20), Toranja
 **Notas de coração:** Framboesa (90), Flor de Laranjeira (63), Cassis (7)
 **Notas de fundo:** Marshmallow (100), Chantilly (80), Almíscar (17), Ambrette
@@ -3049,7 +3049,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Roman Leather
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Memo Paris Italian Leather (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Memo Paris Italian Leather (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Couro (100), Almíscar
 **Notas de coração:** Mel (71), Vetiver (59)
 **Notas de fundo:** Âmbar (65)
@@ -3061,7 +3061,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Rose Origami
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Rosa Turca (100), Café
 **Notas de coração:** Rosa Búlgara (100), Patchouli (34), Coentro (24), Cardamomo (14), Ylang-Ylang (7)
 **Notas de fundo:** Sândalo (28), Olívano (21)
@@ -3082,7 +3082,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0909/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** L’Oudh, The Serpent, Cashmere Warm Oud
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Rose Petals
@@ -3095,11 +3095,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.7818/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Rose Prick, Pink Velvet, Picky Rose
-**Perfil oposto:** Musk Silk Supreme, Lazuli
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## Rose Seduction Vip Femme
-**Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Carolina Herrera 212 VIP Rosé (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Carolina Herrera 212 VIP Rosé (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pimenta Rosa (33), Champagne Rosé (33)
 **Notas de coração:** Rosa (100), Peach Blossom (50)
 **Notas de fundo:** Notas Amadeiradas (17), Almíscar Branco
@@ -3108,11 +3108,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.8611/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** 212 VIP Rose, 212 Sexy, Rose Seduction Vip Pour Femme
-**Perfil oposto:** Touch Oud, Femme Sport
+**Perfil oposto:** Femme Sport, Touch Oud
 *Fontes: fragrantica*
 
 ## Rose Seduction Vip Pour Femme
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pimenta Rosa (33), Champagne Rosé (33)
 **Notas de coração:** Rosa (100), Peach Blossom (50)
 **Notas de fundo:** Notas Amadeiradas (17), Almíscar Branco
@@ -3121,11 +3121,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.8611/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** 212 VIP Rose, 212 Sexy, Rose Seduction Vip Femme
-**Perfil oposto:** Touch Oud, Femme Sport
+**Perfil oposto:** Femme Sport, Touch Oud
 *Fontes: fragrantica*
 
 ## Russe Leather
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Memo Paris Russian Leather (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Memo Paris Russian Leather (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Siberian Pine (100), Fern (47), Manjericão (40), Madeira de Cedro (24), Coentro
 **Notas de coração:** Lavanda (51), Alecrim (36), Madeira de Guaiaco (18), Hortelã (16), Noz-Moscada
 **Notas de fundo:** Cipreste (56), Couro (51), Patchouli (18), Fava Tonka (13), Sálvia Esclareia (13)
@@ -3140,7 +3140,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Salvo
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Sauvage - Dior (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Sauvage - Dior (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bergamota (100)
 **Notas de coração:** Lavanda (84), Sichuan Pepper (51), Anis Estrelado (14), Noz-Moscada (1)
 **Notas de fundo:** Ambroxan (84), Baunilha
@@ -3152,7 +3152,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Salvo Elixir
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Sauvage Elixir - Dior (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Sauvage Elixir - Dior (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pimenta Preta (100), Tabaco (50), Abacaxi
 **Notas de coração:** Patchouli (14), Íris (11), Café (5)
 **Notas de fundo:** Notas Amadeiradas (70), Âmbar (48), Baunilha (27), Benjoim (14), Ládano (3)
@@ -3161,11 +3161,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2064/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Sauvage Elixir, Just Aswad, Enigma Une
-**Perfil oposto:** Kick, Infinite Pour Homme
+**Perfil oposto:** Infinite Pour Homme, Kick
 *Fontes: fragrantica*
 
 ## Salvo Intense
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Dior Sauvage Eau de Parfum (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Dior Sauvage Eau de Parfum (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bergamota (54)
 **Notas de coração:** Lavanda (87), Sichuan Pepper (59), Anis Estrelado (18), Noz-Moscada
 **Notas de fundo:** Ambroxan (100), Baunilha
@@ -3192,11 +3192,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.8631/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Nashwa Noir, The Serpent, Emir Cosmopolitan Dubai
-**Perfil oposto:** So Candid, Inflorescence
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Sceptre Bronzite
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Bvlgari Tygar (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Bvlgari Tygar (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Toranja (100)
 **Notas de coração:** Indian Ginger
 **Notas de fundo:** Ambroxan (60)
@@ -3208,7 +3208,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Sceptre Desert
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Morango (100), Framboesa (71), Canela
 **Notas de coração:** Caramelo (33), Amora (24), Cedro (24)
 **Notas de fundo:** Couro (95), Baunilha (38), Patchouli (19), Fava Tonka (14)
@@ -3217,11 +3217,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2073/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Veneno Scarlet, Pinkling, Cuir Infrarouge
-**Perfil oposto:** Amber Sogara, Lazuli
+**Perfil oposto:** Eau Debonaire, Venti Sublime
 *Fontes: fragrantica*
 
 ## Sceptre Malachite
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Stéphane Humbert Lucas 777 God of Fire (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Stéphane Humbert Lucas 777 God of Fire (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Green Tangerine (100), Bergamota (72), Cassis (40)
 **Notas de coração:** Aromatic Notes (77), Notas Especiadas (16), Jasmim (15), Lavanda (14), Pimenta Rosa (13)
 **Notas de fundo:** Âmbar (32), Almíscar (21), Notas Amadeiradas (9), Vetiver
@@ -3233,7 +3233,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Sceptre Oceana
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Bvlgari Le Gemme Orom (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Bvlgari Le Gemme Orom (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Baunilha Bourbon
 **Notas de coração:** Siam Benzoin (44)
 **Notas de fundo:** Agarwood (100)
@@ -3241,12 +3241,12 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 284 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2077/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oud Save The King, Cocoa Morado, Oud Al Shams
-**Perfil oposto:** Amber Sogara, Inflorescence
+**Sugestão mais próxima / similares:** Oud Save The King, Oud Al Shams, Cocoa Morado
+**Perfil oposto:** Macaque, Long Island Sunset
 *Fontes: fragrantica*
 
 ## Sensual Vanilla
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Vanilla Sex (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Vanilla Sex (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Bitter Almond (86)
 **Notas de coração:** Baunilha (100), Notas Florais
 **Notas de fundo:** Vanilla Absolute (100), Fava Tonka (43), Sândalo (21)
@@ -3255,7 +3255,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.6148/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Sexy Vanilla, Sensual Vanilla, REHAM VANILLA MOOD
-**Perfil oposto:** Existence, Fresh As Citrus
+**Perfil oposto:** Oud Luxuria, Eau Debonaire
 *Fontes: fragrantica*
 
 ## Shahd | Body Splash
@@ -3271,7 +3271,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2326/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Suede Intense, Oud Nuclear, Tobacco Rush
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Ameer Al Arab, Fresh
 *Fontes: fragrantica*
 
 ## Signatures No II
@@ -3284,7 +3284,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.4512/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Red Tobacco, Carlisle, Exclusif Tabac
-**Perfil oposto:** Amber Sogara, Inflorescence
+**Perfil oposto:** Anhaar Valley, Amber Sogara
 *Fontes: fragrantica*
 
 ## Signatures No III
@@ -3309,7 +3309,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0435/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Oud Satin Mood, Baroque Satin Oud, Mahyouba
-**Perfil oposto:** Shaghaf Oud Elixir, Tabac
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Smoked Oud & Vanilla
@@ -3322,11 +3322,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2037/5
 **Sensação e ocasiões (leitura editorial):** calor resinoso e profundo — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Factory Edition: Camp Fire, Ace, Sawalif Helwa
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, HADI
 *Fontes: fragrantica*
 
 ## So Candid
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier So Scandal (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier So Scandal (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Flor de Laranjeira (68)
 **Notas de coração:** Tuberosa (100), Jasmim (13)
 **Notas de fundo:** Leite
@@ -3334,7 +3334,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 206 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1796/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** My Way, Farah, Melted Sugar
+**Sugestão mais próxima / similares:** My Way, Melted Sugar, Farah
 *Fontes: fragrantica*
 
 ## So Candid Pour Femme
@@ -3344,7 +3344,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Feminino · **Família:** Floral · **Faixa de preço de referência:** R$70-250
 
 ## So Candid Pour Homme
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Sálvia Esclareia (80), Tangerina (60)
 **Notas de coração:** Fava Tonka (100), Caramelo (100)
 **Notas de fundo:** Vetiver
@@ -3374,14 +3374,14 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Spectrum
-**Género:** Unissex · **Família:** Cítrico · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Unissex · **Família:** Cítrico · **Faixa de preço de referência:** R$70-250
 **Notas:** Cítricos
 **Acordes:** cítrico (100), fresco (50), especiado fresco (20), aromático (5)
 **Desempenho (comunidade, 46 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3696/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Imperium, Divin Asylum, Spectrum
-**Perfil oposto:** Mayar, Tribute
+**Perfil oposto:** Kayaan Classic, Jade
 *Fontes: fragrantica*
 
 ## Suede Intense
@@ -3394,11 +3394,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.1786/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Signatures No I, Emir Cosmopolitan London, Blue Oud
-**Perfil oposto:** Existence, Fresh As Citrus
+**Perfil oposto:** Eau Debonaire, Wicked Noir
 *Fontes: fragrantica*
 
 ## Sugar Me Candy Floss
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Açúcar (79), Frutas Vermelhas (53), Limão (37)
 **Notas de coração:** Açúcar (79), Baunilha (58)
 **Notas de fundo:** Cotton Candy (100), Almíscar (5), Flor de Laranjeira
@@ -3410,7 +3410,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Sugar Me Carrot Cake
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cake (81), Carrot (51)
 **Notas de coração:** Avelã (100), Amêndoa (89), Cheesecake (64), Canela (55)
 **Notas de fundo:** Baunilha (57), Almíscar (17), Âmbar (11), Sândalo
@@ -3419,11 +3419,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.9747/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Tiramisu Speculoos, Sugar Me Dulce de Leche, Perseus Exclusif
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** Star Magnolia, Artistic Perfumery GIS-02
 *Fontes: fragrantica*
 
 ## Sugar Me Crème Brulée
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Caramelo (100), Baunilha (61)
 **Notas de coração:** Açúcar (86), Milk Cream (57), Fava Tonka (32), Coco (18)
 **Notas de fundo:** Âmbar (32), Almíscar (18), Sândalo
@@ -3432,11 +3432,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.1733/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Falak, Matcha Latte, Tempt Me Not
-**Perfil oposto:** Cinderella, Noora Onyx
+**Perfil oposto:** White Jasmine & Mint, Asaateer
 *Fontes: fragrantica*
 
 ## Sugar Me Dulce de Leche
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Dulce de leche (100), Creamy notes (100), Leite (86), Caramelo (71), Açúcar (43)
 **Notas de coração:** Caramelo (71), Condensed Milk (50), Baunilha (21)
 **Notas de fundo:** Brown sugar (50), Amêndoa (29), Fava Tonka
@@ -3445,11 +3445,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.6571/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Sugar Me Carrot Cake, Molten Caramel, Caffe Latte
-**Perfil oposto:** Chic Velvet Vert Secret, Maria
+**Perfil oposto:** Ruh Al Ward, Alia
 *Fontes: fragrantica*
 
 ## Sugar Me Marshmallow Dream
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Morango (75), Framboesa
 **Notas de coração:** Ambroxan (100), Flor de Laranjeira (75)
 **Notas de fundo:** Almíscar (75), Marshmallow (50)
@@ -3461,7 +3461,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Sugar Me Pistachio Chocolate
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pistachio (100), Caramelo (88)
 **Notas de coração:** Fava Tonka (75), Cardamomo, Sesame
 **Notas de fundo:** Baunilha (88), Âmbar (75), Chocolate (63), Notas Atalcadas (38)
@@ -3470,7 +3470,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.9655/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** ODYSSEY DUBAI CHOCOLAT, Kunafa Chocolate, La Fede Brown Choco
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: fragrantica*
 
 ## Summer Forever
@@ -3482,15 +3482,15 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 65 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9538/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Joud, Acqua di Nabeel Absolute, Niswah
-**Perfil oposto:** Butterfly 3, Luzane
+**Sugestão mais próxima / similares:** Joud, Acqua di Nabeel Absolute, 8th Wonder
+**Perfil oposto:** Ruh Al Ward, FATIMA PINK
 *Fontes: fragrantica*
 
 ## Summer Forever | 30ml
 **Género:** Feminino · **Família:** Miniatura · **Faixa de preço de referência:** R$70-250
 
 ## TONIC ICE
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Marine notes (100), Notas Ozónicas (83), Bergamota (63), Tangerina (58)
 **Notas de coração:** Lírio-do-Vale (29), Lavanda (21), Âmbar (13)
 **Notas de fundo:** Almíscar (29), Patchouli, Musgo de Carvalho
@@ -3499,11 +3499,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Platinum Edition, Jour, Acqua Di Giò Profondo
-**Perfil oposto:** Mayar, Tribute
+**Perfil oposto:** Kayaan Classic, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## TONIC MALT
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lavanda (100), Cardamomo (63), Hortelã (63)
 **Notas de coração:** Flor de Laranjeira (38), Sálvia Esclareia (13), Alecrim
 **Notas de fundo:** Fava Tonka (75), Cocoa (63), Benjoim (25)
@@ -3515,7 +3515,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Tabac
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dior Tobacolor (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dior Tobacolor (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Ameixa (63), Pêssego (42), Bergamota (1), Cítricos
 **Notas de coração:** Mel (100), Fumaça (62), Oriental notes (40)
 **Notas de fundo:** Tobacco Leaf (97), Tabaco (97), Âmbar (50), White Tobacco (38)
@@ -3524,11 +3524,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.3092/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Zenith Tobacco, Emir Frenetic Tobacco Honey, Veneno
-**Perfil oposto:** Amber Sogara, Cedrus Blanc
+**Perfil oposto:** Daring Blue For Life, Enigma Trois
 *Fontes: fragrantica*
 
 ## Terra
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Orto Parisi Terroni (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Orto Parisi Terroni (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cipreste (92), Bergamota
 **Notas de coração:** Cedro (100), Âmbar (85), Ládano (46), Caramelo (15)
 **Notas de fundo:** Vetiver (62), Almíscar (31), Jasmim (15)
@@ -3548,12 +3548,12 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 195 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9128/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Strictly Oud, Identity Oud Crescent, Al Mas
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Strictly Oud, Identity Oud Crescent, Shams Al Doha
+**Perfil oposto:** ODYSSEY BA HA MAS, Millésime Impérial
 *Fontes: fragrantica*
 
 ## The Artist No.1
-**Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Frédéric Malle Portrait of a Lady (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Frédéric Malle Portrait of a Lady (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Rosa (100)
 **Notas de coração:** Cravo-da-Índia (24), Cassis (3), Framboesa
 **Notas de fundo:** Incenso (olívano) (73), Patchouli (64), Sândalo (30)
@@ -3562,7 +3562,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2564/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** French Portrait, Identity Unique Portrait, Porpora
-**Perfil oposto:** Chic Velvet Vert Secret, Persian
+**Perfil oposto:** Mihrimah Sultan Elixir, Sweet Paradise
 *Fontes: fragrantica*
 
 ## The Aurum Luxura
@@ -3578,7 +3578,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## The Chant
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Gucci A Chant for the Nymph (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Gucci A Chant for the Nymph (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Frangipani (100)
 **Notas de coração:** Tiare (63), Ylang-Ylang (59)
 **Notas de fundo:** Baunilha
@@ -3586,12 +3586,12 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 177 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8023/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** La Nuit de L'Amour, My Way Ylang, Hawas Reina
-**Perfil oposto:** Ya'E, Cedrus Blanc
+**Sugestão mais próxima / similares:** La Nuit de L'Amour, Tropical Kiss, My Way Ylang
+**Perfil oposto:** Khashab Al Oud, Patchouli
 *Fontes: fragrantica*
 
 ## The Myth
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Gucci A Song For The Rose (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Gucci A Song For The Rose (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Rosa Búlgara (100)
 **Notas de coração:** Almíscar Branco (80)
 **Notas de fundo:** Notas Amadeiradas
@@ -3624,11 +3624,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.1314/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** The Haunting Blend, Jean Lowe Noir, Rose Oud
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## The Trail
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Gucci A Midnight Stroll (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Gucci A Midnight Stroll (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Incenso (100)
 **Notas de coração:** Cade oil (92)
 **Notas de fundo:** Cipreste
@@ -3636,22 +3636,22 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 139 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1295/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Portrayal Man, Incense Ebony, Fille en Aiguilles
+**Sugestão mais próxima / similares:** Portrayal Man, Incense Ebony, Memoir Man
 *Fontes: fragrantica*
 
 ## The Tux
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Tuxedo (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Tuxedo (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas:** Patchouli (100), Notas Especiadas (43), Baunilha (32), Âmbar (30), Notas Florais
 **Acordes:** patchouli (100), especiado quente (95), amadeirado (60), baunilha (58), âmbar (57), terroso (40), balsâmico (39), floral (38)
 **Desempenho (comunidade, 1186 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3718/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tuxedo, Kismet for Men, Suits
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## The White Cloud
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bitter Almond (52)
 **Notas de coração:** Baunilha (100), Notas Florais
 **Notas de fundo:** Vanilla Absolute (100), Fava Tonka (57), Sândalo (19)
@@ -3660,7 +3660,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.252/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Bianco Latte, Tiramisu Caramel, Sensual Vanilla
-**Perfil oposto:** Zamurrod, Ala Baali
+**Perfil oposto:** Absolute Chill, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Tobacco Touch
@@ -3673,11 +3673,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.1419/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tobacco Vanille, Eternal Touch, Charuto Tobacco Vanille
-**Perfil oposto:** Amber Sogara, Lazuli
+**Perfil oposto:** Eau Debonaire, Venti Sublime
 *Fontes: fragrantica*
 
 ## Toro Pour Homme
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Hermès Terre d’Hermès (~75%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Hermès Terre d’Hermès (~75%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Laranja (87), Toranja (63)
 **Notas de coração:** Pimenta (33), Pelargonium
 **Notas de fundo:** Vetiver (100), Patchouli (33), Cedro (29), Benjoim (3)
@@ -3698,11 +3698,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2682/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Toro Pour Homme, Terre d'Hermès, RAVINE ICE
-**Perfil oposto:** Elysian, Saam
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Toscano Leather
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Tuscan Leather (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Tuscan Leather (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Animal notes (50), Açafrão (19), Tomilho (6)
 **Notas de coração:** Couro (100), Framboesa (42), Incenso (41), Notas Amadeiradas (40), Jasmim
 **Notas de fundo:** Couro (100), Âmbar (17)
@@ -3711,11 +3711,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0505/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tuscan Leather, La Yuqawam Homme, Godolphin
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## True Word
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2020 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cardamomo (27), Abacaxi
 **Notas de coração:** Baunilha (100), Sálvia (73), Incenso (9)
 **Notas de fundo:** Fava Tonka (91), Sândalo (73), Patchouli (73)
@@ -3766,11 +3766,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.7703/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Bright Crystal, Bright Crystal Absolu, Aura D'Eclat
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Perfil oposto:** Funoon Beauty, Valentino Donna Born in Roma Intense
 *Fontes: fragrantica*
 
 ## Versencia Essence
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Versace Versense (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Versace Versense (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cítricos (100), Bergamota (80), Green Mandarin (56), Fruits (28), Pera (20), Figo
 **Notas de coração:** Narciso (24), Lírio (20), Cardamomo (16), Jasmim (12)
 **Notas de fundo:** Cedro da Virgínia (64), Almíscar (56), Olive Tree (16), Sândalo (4)
@@ -3779,11 +3779,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.0556/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Versense, Wulong Cha, Habanera Black
-**Perfil oposto:** Miss Armaf Attitude, Pride
+**Perfil oposto:** Oud Madness, Veteran Oud
 *Fontes: fragrantica*
 
 ## Versencia Noir
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Versace Crystal Noir (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Versace Crystal Noir (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cardamomo (53), Pimenta (32), Gengibre
 **Notas de coração:** Gardénia (100), Peónia (37), Coco (32), Flor de Laranjeira (16)
 **Notas de fundo:** Almíscar (68), Sândalo (32), Âmbar (32)
@@ -3795,7 +3795,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Versencia Oro
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Eros - Versace (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Eros - Versace (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Hortelã (100), Limão (77), Maçã Verde (69)
 **Notas de coração:** Fava Tonka (77), Ambroxan (58), Gerânio (31)
 **Notas de fundo:** Baunilha de Madagáscar (88), Cedro da Virgínia (35), Atlas Cedar (35), Vetiver (12), Musgo de Carvalho
@@ -3834,7 +3834,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Victoria Flower
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Viktor & Rolf Flowerbomb (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Viktor & Rolf Flowerbomb (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Chá (63), Bergamota (11), Osmanthus (11)
 **Notas de coração:** Jasmim (58), Frésia (26), African Orange Flower (21), Orquídea, Rosa
 **Notas de fundo:** Patchouli (100), Almíscar (42), Baunilha
@@ -3843,11 +3843,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 3.5227/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Flowerbomb, Victoria Flower Orchid, Vulcan Baie
-**Perfil oposto:** Amber Oud Gold Edition, Kolada
+**Perfil oposto:** Amazonas Solstice, Veteran Oud
 *Fontes: fragrantica*
 
 ## Victoria Flower Orchid
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Viktor & Rolf Flowerbomb Ruby Orchid (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Viktor & Rolf Flowerbomb Ruby Orchid (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Vine (100), Pêssego
 **Notas de coração:** Orquídea
 **Notas de fundo:** Vanilla Pod (50)
@@ -3859,7 +3859,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Victoria Flower Rosa Lilium
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Coconut Milk (100), Bergamota
 **Notas de coração:** Lírio (70), Jasmim (50), Frésia (30)
 **Notas de fundo:** Manga (50), Benjoim (10)
@@ -3867,12 +3867,12 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 61 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3934/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** My Way Ylang, Virgin Island Water, A
-**Perfil oposto:** Solace, Busaina
+**Sugestão mais próxima / similares:** My Way Ylang, Virgin Island Water, Aiman
+**Perfil oposto:** Alia, Mukhalat Jumana
 *Fontes: fragrantica*
 
 ## Victorioso
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Rabanne Invictus (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Rabanne Invictus (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Marine notes (100), Bergamota (45)
 **Notas de coração:** Bay Leaf (28), Jasmim (3)
 **Notas de fundo:** Âmbar Cinzento (59), Musgo de Carvalho (28), Patchouli (3), Madeira de Guaiaco
@@ -3884,7 +3884,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Victorioso Fearless
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cardamomo, Maçã, Cravo-da-Índia
 **Notas de coração:** Lavanda, Gerânio, Canela
 **Notas de fundo:** Baunilha, Cedro, Âmbar
@@ -3896,7 +3896,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Victorioso Legacy
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lavanda (100), Pimenta Rosa (67), Incenso
 **Notas de coração:** Gerânio (67), Jasmim (67), Violeta (67)
 **Notas de fundo:** Âmbar (100), Madeira de Caxemira (67), Sândalo (67)
@@ -3908,7 +3908,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Victorioso Legend
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Rabanne Invictus Legend (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Rabanne Invictus Legend (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Marine notes (96), Sal (96), Toranja (61)
 **Notas de coração:** Bay Leaf (100), Gerânio (30), Especiarias
 **Notas de fundo:** Madeira de Guaiaco (17), Âmbar (13)
@@ -3929,7 +3929,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Masculino · **Família:** Desodorante · **Faixa de preço de referência:** R$70-250
 
 ## Victorioso Victory
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Rabanne Invictus Victory (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Rabanne Invictus Victory (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Pimenta Rosa (24), Sicilian Lemon
 **Notas de coração:** Olívano (48), Lavanda (14)
 **Notas de fundo:** Fava Tonka (100), Âmbar (83)
@@ -3944,7 +3944,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Vogue Night
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Tangerina (55), Aquatic notes (40), Bergamota
 **Notas de coração:** Caramelo (100), Fava Tonka (55), Patchouli (35), Jasmim (25)
 **Notas de fundo:** Framboesa (70), Baunilha (40), Almíscar (30), Âmbar Cinzento (5)
@@ -3956,7 +3956,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Vogue Party
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cereja (85), Amêndoa (77)
 **Notas de coração:** Rose Water (100), Lírio (46), Ambrette (15)
 **Notas de fundo:** Fava Tonka (69), Baunilha (46), Musgo de Carvalho (8), Vetiver
@@ -3965,11 +3965,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** Very Good Girl, I Want Choo Forever, CLUB DE NUIT MALEKA
-**Perfil oposto:** Chic Velvet Vert Secret, Artistic Perfumery PM-02
+**Perfil oposto:** Alia, D'light
 *Fontes: fragrantica*
 
 ## Vogue Rouge
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Maçã (44), Limão (33)
 **Notas de coração:** Violeta (100), Flor de Laranjeira (44), Jasmim
 **Notas de fundo:** Baunilha (33), Âmbar (22), Almíscar (11)
@@ -3981,7 +3981,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Voices
-**Género:** Feminino · **Família:** Body Mist · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Feminino · **Família:** Body Mist · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Tangerina (50), Bergamota (50), Gengibre (25)
 **Notas de coração:** Flor de Laranjeira (75), Gardénia (25)
 **Notas de fundo:** Baunilha (100), Fava Tonka (50), Sândalo, Musgo de Carvalho
@@ -4008,14 +4008,14 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.097/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oud Wood, Dark Aoud, Zaffiro Collection Crafted Oud
-**Perfil oposto:** Captcha 36, Amber Sogara
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Yeah Man
 **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Yeah!
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Y (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Y (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Maçã (100), Gengibre (61), Bergamota (60)
 **Notas de coração:** Sálvia (35), Bagas de Zimbro (27), Gerânio (10)
 **Notas de fundo:** Madeira de Âmbar (21), Fava Tonka (17), Cedro (15), Vetiver (5), Olívano
@@ -4023,7 +4023,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 1009 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2745/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Odyssey Mega Man, Artistic Perfumery SL-01, Terre d'Hermès Eau Intense Vétiver
+**Sugestão mais próxima / similares:** Odyssey Mega, Artistic Perfumery SL-01, Terre d'Hermès Eau Intense Vétiver
 *Fontes: fragrantica*
 
 ## You Touch For Men
@@ -4033,7 +4033,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Your Touch
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Emporio Armani Stronger With You (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Emporio Armani Stronger With You (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cardamomo (50), Pimenta Rosa (17), Folha de Violeta (14), Hortelã (3)
 **Notas de coração:** Canela (78), Lavanda (64), Sálvia (28), Melancia (8), Abacaxi
 **Notas de fundo:** Chestnut (100), Baunilha (86), Madeira de Âmbar (50), Madeira de Guaiaco (42), Cedro (42)
@@ -4045,7 +4045,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Your Touch Amber
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lavanda
 **Notas de coração:** Âmbar (100)
 **Notas de fundo:** Baunilha (61)
@@ -4060,7 +4060,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Género:** Unissex · **Concentração:** Extrait de Parfum · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Your Touch For Women
-**Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Emporio Armani Because It’s You (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Emporio Armani Because It’s You (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Framboesa (100), Limão (29), Laranja
 **Notas de coração:** Rosa (67)
 **Notas de fundo:** Baunilha (29), Madeira de Âmbar (8), Almíscar
@@ -4102,7 +4102,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Desempenho (comunidade, 77 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3117/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Reserved Oud, Feroce, Paris Oud
+**Sugestão mais próxima / similares:** Reserved Oud, Feroce, Invictus Victory
 *Fontes: fragrantica*
 
 ## Your Touch Santal
@@ -4127,11 +4127,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.3103/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Proud of You Tobacco, Carlisle, Hunter Killer Man
-**Perfil oposto:** Agadir, Ghazi
+**Perfil oposto:** Chichi, A Chaos In The Ocean
 *Fontes: fragrantica*
 
 ## Zaffiro Collection Crafted Oud
-**Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Thameem Carved Oud (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Thameem Carved Oud (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Cypriol Oil (94), Cipreste (50), Cardamomo (39), Pimenta Rosa (11)
 **Notas de coração:** Oud (100), Cedro (67), Íris (28), Patchouli (17)
 **Notas de fundo:** Âmbar (44), Vetiver (39), Sândalo (22), Almíscar (11), Baunilha
@@ -4143,7 +4143,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Zaffiro Collection Regale
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Thameem Regent Leather (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Thameem Regent Leather (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Limão
 **Notas de coração:** Açafrão (67), Rosa (43), Cardamomo (29), Jasmim (14)
 **Notas de fundo:** Animal notes (100), Baunilha (67), Cedro (33), Almíscar (33), Gurjan balsam (29), Patchouli (24), Ládano (5)
@@ -4152,11 +4152,11 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 **Avaliação da comunidade:** 4.2935/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Ishq, Touch Maroon, Amberly Amoroso
-**Perfil oposto:** Neroli Portofino, Lazuli
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Zeno
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Shiseido Zen (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Shiseido Zen (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Toranja (86), Bergamota (64), Abacaxi (57), Laranja (21), Rosa (14)
 **Notas de coração:** Jacinto (57), Lótus (57), Lírio-do-Vale (50), Maçã (43), Frésia (29), Íris (29), Gardénia (14), Violeta
 **Notas de fundo:** Pinheiro (100), Patchouli (50), Almíscar Branco (36), Cedro (36), Âmbar (29), Incenso
@@ -4168,7 +4168,7 @@ Maison Alhambra é a divisão premium da Lattafa com fragrâncias de alta qualid
 *Fontes: fragrantica*
 
 ## Ébène
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Babycat (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Babycat (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Elemi (49), Cravo-da-Índia (47), Artemísia
 **Notas de coração:** Olívano (75), Madeira de Guaiaco (58)
 **Notas de fundo:** Baunilha (100), Benjoim (68), Âmbar (58), Almíscar (15)

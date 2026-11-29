@@ -9,7 +9,7 @@
 Parisian house with a long catalogue of classic French florals and spiced scents.
 
 ## Bellodgia
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ernest Daltroff
+**Ano:** 1927 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ernest Daltroff
 **Notas de topo:** Cravo (100), Rosa (22)
 **Notas de coração:** Jasmim (10), Violeta (10), Lírio-do-Vale
 **Notas de fundo:** Cravo-da-Índia (56), Sândalo (11), Baunilha (9), Almíscar (7)
@@ -32,12 +32,12 @@ Parisian house with a long catalogue of classic French florals and spiced scents
 **Notas de topo:** Daffodil, Flor de Laranjeira
 **Notas de coração:** Laranja, Jasmim
 **Notas de fundo:** Vetiver, Sândalo
-**Sugestão mais próxima / similares:** 24, Faubourg, Charisma Pour Femme, Beau Acute
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Andaleeb Flora, Bonbon, 24, Faubourg
+**Perfil oposto:** Tag Him Uomo Rosso, Babycat
 *Fontes: scento*
 
 ## Tabac Blond
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ernest Daltroff
+**Ano:** 1919 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ernest Daltroff
 **Notas de topo:** Cravo (100), Couro (95), Lime (Linden) Blossom (17)
 **Notas de coração:** Íris (49), Ylang-Ylang (37), Vetyver (12)
 **Notas de fundo:** Baunilha (32), Almíscar (16), Patchouli (5), Cedro da Virgínia
@@ -46,5 +46,5 @@ Parisian house with a long catalogue of classic French florals and spiced scents
 **Avaliação da comunidade:** 4.2844/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Beaver, Moonlight Patchouli, Colony
-**Perfil oposto:** Nuit Étoilée, Musc Ravageur
+**Perfil oposto:** Vert Fougère, Jump Up and Kiss Me Hedonistic
 *Fontes: fragrantica, scento*

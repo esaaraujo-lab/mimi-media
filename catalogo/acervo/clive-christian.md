@@ -13,11 +13,11 @@ British luxury house producing richly composed, high-end perfumes.
 **Notas de topo:** Alecrim, Pimenta, Noz-Moscada, Cítricos
 **Notas de coração:** Frésia, Sálvia Esclareia, Jasmim
 **Notas de fundo:** Madeira de Cedro, Sândalo, Patchouli, Resinas
-**Sugestão mais próxima / similares:** Acqua di Giò Eau de Toilette, Saif, Miracle
+**Sugestão mais próxima / similares:** Acqua di Giò Eau de Toilette, CK One, Miracle
 *Fontes: scento*
 
 ## 1872 for Women
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 1872 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Bergamota (100), Limão de Amalfi (78), Alecrim (49), Tangerina (38), Abacaxi (21), Blueberry (11)
 **Notas de coração:** Lírio-do-Vale (63), Violeta (44), Osmanthus (29), Frésia (28), Jasmim (19), Rosa (19), Orquídea (11)
 **Notas de fundo:** Musgo de Carvalho (63), Cedro da Virgínia (41), Almíscar (37), Sândalo (17), Patchouli (1), Madeira de Guaiaco
@@ -26,11 +26,11 @@ British luxury house producing richly composed, high-end perfumes.
 **Avaliação da comunidade:** 4.0457/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** CK One, Quercus, Royal Water
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Perfil oposto:** Evoke Red Edition Him, Bleu Infini
 *Fontes: fragrantica, scento*
 
 ## 20 Iconic Masculine
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Petitgrain (46), Pimenta Rosa (46), Tangerina (17)
 **Notas de coração:** Yuzu (100), Alecrim
 **Notas de fundo:** Vetiver do Haiti (86), Cedro (11)
@@ -42,7 +42,7 @@ British luxury house producing richly composed, high-end perfumes.
 *Fontes: fragrantica, scento*
 
 ## Blonde Amber
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Vincent Ricord
+**Ano:** 2022 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Vincent Ricord
 **Notas de topo:** Rum (89), Olívano (51), Laranja Amarga (41), Cardamomo (35), Pimenta Rosa (16), Gengibre (8), Bergamota (5), Toranja
 **Notas de coração:** Dried Fruits (100), White Tobacco (71), Sândalo (50), Açafrão (26), Tuberosa (21), Osmanthus (16), Jasmim (11), Íris (raiz) (10)
 **Notas de fundo:** Fava Tonka (84), Baunilha (69), Mirra (58), Ládano (33), Patchouli (25), Cedro (20), Almíscar (20), Vetiver (9)
@@ -58,11 +58,11 @@ British luxury house producing richly composed, high-end perfumes.
 **Notas de topo:** Tangerina
 **Notas de coração:** Tabaco, Açafrão
 **Notas de fundo:** Couro, Tabaco, Oud
-**Sugestão mais próxima / similares:** Ceaser Giovanni Lorenzi, Tribute, Chocola Addict
+**Sugestão mais próxima / similares:** Ceaser Giovanni Lorenzi, Oud Allure, Chocola Addict
 *Fontes: scento*
 
 ## Crab Apple Blossom
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Kamila Lelakova
+**Ano:** 2020 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Kamila Lelakova
 **Notas de topo:** Notas Marinhas (100), Bergamota (50), Apple Blossom (49)
 **Notas de coração:** Mojito (70), Ruibarbo (15)
 **Notas de fundo:** Driftwood (31), Sândalo
@@ -70,7 +70,7 @@ British luxury house producing richly composed, high-end perfumes.
 **Desempenho (comunidade, 1002 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0509/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Explorer Ultra Blue, Hope Women, Acqua Di Giò Profondo
+**Sugestão mais próxima / similares:** Explorer Ultra Blue, Hope Women, Rose Seduction Secret Night
 *Fontes: fragrantica, scento*
 
 ## Jump Up and Kiss Me Hedonistic
@@ -86,11 +86,11 @@ British luxury house producing richly composed, high-end perfumes.
 **Notas de topo:** Noz-Moscada, Tomilho
 **Notas de coração:** Lírio-do-Vale, Pimento, Artemísia, Bergamota, Lima, Tangerina, Cardamomo, Toranja
 **Notas de fundo:** Sândalo, Fava Tonka, Almíscar, Âmbar, Baunilha
-**Sugestão mais próxima / similares:** Factory Edition: Warm Leather, Halfeti, Confident
+**Sugestão mais próxima / similares:** Halfeti, Factory Edition: Warm Leather, Confident
 *Fontes: scento*
 
 ## Rock Rose
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2016 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Bergamota (29), Neroli (15), Pimenta Preta (13)
 **Notas de coração:** Lavanda (100), Sálvia Esclareia (100), Violeta (57), Ládano (29)
 **Notas de fundo:** Cacau (32), Vetiver (29), Âmbar (19), Patchouli
@@ -110,5 +110,5 @@ British luxury house producing richly composed, high-end perfumes.
 **Desempenho (comunidade, 1176 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0357/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Rasha, Sicily, 1872 for Women
+**Sugestão mais próxima / similares:** Rasha, 1872 for Women, Sicily
 *Fontes: fragrantica, scento*

@@ -19,7 +19,7 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 4.012/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Gold I, Oud Imperium, Oudesire
-**Perfil oposto:** So Candid, Inflorescence
+**Perfil oposto:** Rawaa, MUHARIB
 *Fontes: fragrantica*
 
 ## Aswan
@@ -43,7 +43,7 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 191 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0995/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Abadi Opulent, Noora Onyx, Viking Cologne
+**Sugestão mais próxima / similares:** Abadi Opulent, Viking Cologne, Noora Onyx
 *Fontes: fragrantica*
 
 ## Black II
@@ -51,8 +51,8 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Notas de topo:** Ameixa, Tangerina
 **Notas de coração:** Rosa, Sândalo, Almíscar
 **Notas de fundo:** Baunilha, Musgo de Carvalho
-**Sugestão mais próxima / similares:** Uno Sensuale, Al Wisam Day, Pacific Isles
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Uno Sensuale, Andaleeb Flora, Harmony
+**Perfil oposto:** Tag Him Uomo Rosso, Evoke Red Edition Him
 *Fontes: scento*
 
 ## Black II Hair Mist
@@ -88,7 +88,7 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 4.2329/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Al Wasl, Safari La Femme, Emarati Oud
-**Perfil oposto:** Crown Of Emirates Rouge, MUHARIB
+**Perfil oposto:** Crown Of Emirates Rouge, Abraaj Carmine
 *Fontes: fragrantica*
 
 ## Gold II
@@ -136,7 +136,7 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 31 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2581/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** London, London Black Edition, Al Kaser
+**Sugestão mais próxima / similares:** London, London Black Edition, African Leather
 *Fontes: fragrantica*
 
 ## Hili
@@ -149,7 +149,7 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 4.1318/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Tuberóza, Hiyam, Minerva
-**Perfil oposto:** Amber Sogara, Fresh As Citrus
+**Perfil oposto:** Oud Luxuria, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## I
@@ -185,7 +185,7 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 216 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.7176/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Vitesse, Khumar Gio Elixir, Shades Blue
+**Sugestão mais próxima / similares:** Vitesse, Khumar Gio Elixir, Club de Nuit Urban Man
 *Fontes: fragrantica*
 
 ## IV
@@ -197,8 +197,8 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 354 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.048/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** II, Fannan, Illusion
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Sugestão mais próxima / similares:** II, Illusion, Fannan
+**Perfil oposto:** Oud Luxuria, Saaq Al Oud
 *Fontes: fragrantica*
 
 ## Limited 71
@@ -211,7 +211,7 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Limited 71 Extrait de Parfum, Pantheon R, Irish Leather
-**Perfil oposto:** Inflorescence, Fierte Luna
+**Perfil oposto:** ODYSSEY BA HA MAS, Khumar Pistache
 *Fontes: fragrantica*
 
 ## Limited 71 Extrait de Parfum
@@ -274,7 +274,7 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 *Fontes: fragrantica*
 
 ## London
-**Concentração:** extrait · **Família:** Couro (derivada dos acordes)
+**Ano:** 2018 · **Concentração:** extrait · **Família:** Couro (derivada dos acordes)
 **Notas de topo:** Agarwood (Oud) (43), Violeta (23), Cipreste (10)
 **Notas de coração:** Framboesa (87), Lírio-do-Vale
 **Notas de fundo:** Couro (100), Baunilha (29), Âmbar (18), Almíscar (13)
@@ -295,7 +295,7 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** London, Tuscan Leather, Godolphin
-**Perfil oposto:** Fresh As Citrus, Azure Velvet
+**Perfil oposto:** Fresh, iS Intense
 *Fontes: fragrantica*
 
 ## Luban
@@ -311,7 +311,7 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 *Fontes: fragrantica*
 
 ## New York
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2019 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Yellow Mandarin (87), Zimbro (71), Pimenta Rosa (47), Bergamota (42), Lavanda (42), Coentro (11), Limão
 **Notas de coração:** Rosa (100), Caramelo (94), Gerânio (35), Akigalawood (33), Patchouli (31), Jasmim (23), Íris (raiz) (22)
 **Notas de fundo:** Almíscar Branco (67), Fava Tonka (60), White Amber (55), Vetiver do Haiti (40), Tabaco (37), Âmbar Cinzento (27), Olívano (23), Baunilha (18), Óleo de Cypriol (Nagarmotha) (8)
@@ -331,8 +331,8 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Al Layl, Saadaik, L'Extase
-**Perfil oposto:** Moonstone Bleu, Fresh As Citrus
+**Sugestão mais próxima / similares:** Al Layl, L'Extase, Marwa
+**Perfil oposto:** Patchouli, Lelas Chilly Chill
 *Fontes: fragrantica*
 
 ## Rose Arabia Almond
@@ -345,7 +345,7 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 4.0983/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** AMNIA, Hypnotic Poison, Mezmar Women
-**Perfil oposto:** Amber Sogara, Saviour Intense
+**Perfil oposto:** Patchouli, Lelas Chilly Chill
 *Fontes: fragrantica*
 
 ## Rose Arabia Cotton
@@ -369,8 +369,8 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 177 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4915/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** CK One, 1872 for Women, Philos Messenger
-**Perfil oposto:** Amber Oud Gold Edition, Banana Bliss
+**Sugestão mais próxima / similares:** CK One, 1872 for Women, Blue Homme
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Rose Arabia Lily
@@ -394,7 +394,7 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 28 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.6786/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Suave, Club De Nuit Urban Man Elixir, Cosmic Pepper
+**Sugestão mais próxima / similares:** Suave, Cosmic Pepper, Club De Nuit Urban Man Elixir
 *Fontes: fragrantica*
 
 ## Rose Arabia Melogold
@@ -430,7 +430,7 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 141 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0496/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Fleur Enigmatique, Noa, Opulent
+**Sugestão mais próxima / similares:** Fleur Enigmatique, Noa, Ode to Rose Royale
 **Perfil oposto:** Deserve Women, Femme Sport
 *Fontes: fragrantica*
 
@@ -456,7 +456,7 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 3.45/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Black Afgano, Sugar Rush, Oud Dinar
-**Perfil oposto:** Amber Sogara, Ya'E
+**Perfil oposto:** Lelas Chilly Chill, Turath Malaki
 *Fontes: fragrantica*
 
 ## V
@@ -480,8 +480,8 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.4211/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Limited 71, Al Fustan Silver, Santal
-**Perfil oposto:** Inflorescence, Fierte Luna
+**Sugestão mais próxima / similares:** Limited 71, Al Fustan Silver, Oud Special
+**Perfil oposto:** ODYSSEY BA HA MAS, Hawas Love
 *Fontes: fragrantica*
 
 ## Yasat
@@ -493,5 +493,5 @@ Widian is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 181 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2486/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Prodigy Noir, Gladiator's Oath, Sugarcane Vanilla
+**Sugestão mais próxima / similares:** Prodigy Noir, Gladiator's Oath, Sugar Me Pistachio Chocolate
 *Fontes: fragrantica*

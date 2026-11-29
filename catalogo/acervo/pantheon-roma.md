@@ -8,7 +8,7 @@
 Pantheon Roma is a niche fragrance house from Italy.
 
 ## A
-**Família:** Frutado (derivada dos acordes) · **Perfumista:** Arturetto Landi
+**Ano:** 2023 · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Arturetto Landi
 **Notas de topo:** Manga (100), Coco (78), Pimenta Rosa (8)
 **Notas de coração:** Orquídea (14), Íris (6), Jasmim Sambac
 **Notas de fundo:** Baunilha (65), Âmbar (55), Fava Tonka (47), Almíscar (35), Patchouli (10)
@@ -16,8 +16,8 @@ Pantheon Roma is a niche fragrance house from Italy.
 **Desempenho (comunidade, 397 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0353/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** The Pride of Armaf Rose Oud, Banana Rush, Le Beau Le Parfum
-**Perfil oposto:** Oud for Greatness Neo, Patchouli on Fire
+**Sugestão mais próxima / similares:** The Pride of Armaf Rose Oud, Le Beau Le Parfum, Banana Rush
+**Perfil oposto:** Morning Chess, Viking Cologne
 *Fontes: fragrantica, scento*
 
 ## Anniversario
@@ -30,11 +30,11 @@ Pantheon Roma is a niche fragrance house from Italy.
 **Avaliação da comunidade:** 4.193/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Juicy Melange, Madawi, Orza
-**Perfil oposto:** Morning Chess, Nuit Étoilée
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Annone
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Arturetto Landi
+**Ano:** 2018 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Arturetto Landi
 **Notas de topo:** Açafrão (93), Manga (67), Bergamota
 **Notas de coração:** Rosa (57), Íris (5)
 **Notas de fundo:** Agarwood (Oud) (100), Óleo de Cypriol (Nagarmotha) (40), Almíscar (30)
@@ -46,7 +46,7 @@ Pantheon Roma is a niche fragrance house from Italy.
 *Fontes: fragrantica, scento*
 
 ## Auris
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Arturetto Landi
+**Ano:** 2022 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Arturetto Landi
 **Notas de topo:** Yuzu (100), Toranja (83), Lima (77), Lichia (7)
 **Notas de coração:** Myrtle (60), Gengibre (40), Hortelã (36), Zimbro (36)
 **Notas de fundo:** Âmbar Cinzento (96), Cedro (19), Açafrão (3), Fava Tonka
@@ -58,7 +58,7 @@ Pantheon Roma is a niche fragrance house from Italy.
 *Fontes: fragrantica, scento*
 
 ## Così Blu
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Arturetto Landi
+**Ano:** 2017 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Arturetto Landi
 **Notas de topo:** Absinthe (62), Bark (38), Noz-Moscada (33), Morango (12), Canela (11)
 **Notas de coração:** Magnólia (5), Rosa (1), Jasmim, Lírio-do-Vale
 **Notas de fundo:** Incenso (100), Olívano (74), Siam Benzoin (42), Sândalo (24), Cedro (22), Âmbar Cinzento (20), Hay (14), Civeta (13), Baunilha (12), Almíscar Branco (11), Castóreo (10)
@@ -66,32 +66,32 @@ Pantheon Roma is a niche fragrance house from Italy.
 **Desempenho (comunidade, 204 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8235/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Encens Suave, Al Bashiq, Pantheon R
+**Sugestão mais próxima / similares:** Encens Suave, Pantheon R, Al Bashiq
 *Fontes: fragrantica, scento*
 
 ## Dolce Passione
-**Família:** Frutado (derivada dos acordes) · **Perfumista:** Arturetto Landi
+**Ano:** 2016 · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Arturetto Landi
 **Notas:** Dark Chocolate (100), Truffle (56), Baunilha (39), Mel (29), Morango (25), Fava Tonka (22), Ameixa (16), Almíscar Branco (1), Açafrão
 **Acordes:** doce (100), chocolate (64), baunilha (58), especiado quente (56), frutado (53), terroso (46), mel (32), cacau (24)
 **Desempenho (comunidade, 992 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1099/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Chocolate Queen, Lady Million Privé, ODYSSEY FEMME
-**Perfil oposto:** Eternity for Men, CK Be
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: fragrantica, scento*
 
 ## Donna Margherita
-**Família:** Floral (derivada dos acordes) · **Perfumista:** Arturetto Landi
+**Ano:** 2013 · **Família:** Floral (derivada dos acordes) · **Perfumista:** Arturetto Landi
 **Notas:** Tuberosa (100), Jasmim (68), Narciso (45), Âmbar
 **Acordes:** floral branco (100), tuberosa (63), verde (33), floral amarelo (32), animalico (26), âmbar (21), floral (14), aromático (8)
 **Desempenho (comunidade, 195 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1795/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Tuberóza, Aristocrat Coral, Lili Fantasy
+**Sugestão mais próxima / similares:** Tuberóza, Aristocrat Coral, Luxe Rouge
 *Fontes: fragrantica, scento*
 
 ## Il Giardino
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2013 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Ivy (100), Notas Florais (96)
 **Notas de coração:** Maçã (84), Pera (20), Vetiver
 **Notas de fundo:** Couro (27), Almíscar (13), Cedro (9), Benjoim (4)
@@ -107,12 +107,12 @@ Pantheon Roma is a niche fragrance house from Italy.
 **Notas de topo:** Morango, Framboesa, Ameixa, Cassis
 **Notas de coração:** Rosa Turca, Rosa, Íris, Lírio-do-Vale
 **Notas de fundo:** Âmbar Cinzento, Patchouli, Ládano, Pimenta Rosa
-**Sugestão mais próxima / similares:** Nomad, Irth, Royal Amber Oud pour Homme
-**Perfil oposto:** Oud for Greatness Neo, Patchouli on Fire
+**Sugestão mais próxima / similares:** Irth, Nomad, Royal Amber Oud pour Homme
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Pantheon R
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Arturetto Landi
+**Ano:** 2021 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Arturetto Landi
 **Notas de topo:** Morango (79), Canela (66), Ruibarbo (30), Tomilho (8)
 **Notas de coração:** Açafrão (52), Íris (18), Jasmim
 **Notas de fundo:** Incenso (100), Couro (93), Myrhh (87), Bálsamo de Tolu (61), Baunilha (57), Gurjan balsam (52), Sândalo (49), Ládano (44), Agarwood (Oud) (43), Âmbar Cinzento (33), Almíscar (30)
@@ -121,15 +121,15 @@ Pantheon Roma is a niche fragrance house from Italy.
 **Avaliação da comunidade:** 4.3746/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Limited 71, Al Bashiq, Maghateer
-**Perfil oposto:** Nuit Étoilée, Eau d'Hadrien
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Raffaello
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2013 · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Wormwood (100), Teak Wood (69), Couro (44), Fava Tonka (10), Pimenta
 **Acordes:** especiado fresco (100), aromático (95), couro (82), amadeirado (80), animalico (41), baunilha (41), amargo (36), especiado quente (32)
 **Desempenho (comunidade, 256 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1406/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Shuhrah Pour Homme, I Will, Ethnic Oud
+**Sugestão mais próxima / similares:** Shuhrah Pour Homme, I Will, Posh Omega
 *Fontes: fragrantica, scento*

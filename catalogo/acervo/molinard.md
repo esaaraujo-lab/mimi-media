@@ -9,7 +9,7 @@
 Molinard is a heritage fragrance house from France.
 
 ## Habanita
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 1921 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Framboesa (12), Flor de Laranjeira (9), Pêssego (9), Bergamota
 **Notas de coração:** Heliotrópio (49), Raiz de Íris (44), Ylang-Ylang (37), Rosa (17), Jasmim (11), Lilás (11)
 **Notas de fundo:** Couro (100), Benjoim (91), Baunilha (82), Âmbar (63), Musgo de Carvalho (45), Almíscar (31), Cedro (18)
@@ -18,5 +18,5 @@ Molinard is a heritage fragrance house from France.
 **Avaliação da comunidade:** 4.1196/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Cuir Infrarouge, Safari Extreme, London
-**Perfil oposto:** Nuit Étoilée, Oros the Inventor Black
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*

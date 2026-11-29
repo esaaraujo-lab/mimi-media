@@ -19,7 +19,7 @@ Bvlgari é joalheria italiana de luxo fundada em Roma em 1884 por Sotirios Boulg
 **Notas de topo:** Tangerina
 **Notas de coração:** Santolina
 **Notas de fundo:** Sálvia Esclareia
-**Perfil oposto:** Evoke Gold For Him, Your Touch Amber
+**Perfil oposto:** Stallion, Vie Sol
 *Fontes: scento*
 
 ## BLV Notte
@@ -30,8 +30,8 @@ Bvlgari é joalheria italiana de luxo fundada em Roma em 1884 por Sotirios Boulg
 **Notas de topo:** Bergamota, Shiso, Neroli
 **Notas de coração:** Chá, Violeta
 **Notas de fundo:** Íris, Almíscar
-**Sugestão mais próxima / similares:** Madhawi, Quelques Fleurs L'Original, Mouda High End
-**Perfil oposto:** Nuit Royale, Mayar
+**Sugestão mais próxima / similares:** Madhawi, Mouda High End, Quelques Fleurs L'Original
+**Perfil oposto:** Expose Unisexe, Hyrax
 *Fontes: scento*
 
 ## Goldea
@@ -57,7 +57,7 @@ Bvlgari é joalheria italiana de luxo fundada em Roma em 1884 por Sotirios Boulg
 **Notas de topo:** Laranja
 **Notas de coração:** Jasmim Sambac
 **Notas de fundo:** Patchouli
-**Perfil oposto:** Your Touch Amber, Odyssey Homme White Edition
+**Perfil oposto:** Vie Sol, Chronicles
 *Fontes: scento*
 
 ## Le Gemme Iris d'Or
@@ -77,7 +77,7 @@ Bvlgari é joalheria italiana de luxo fundada em Roma em 1884 por Sotirios Boulg
 **Notas de topo:** Toranja
 **Notas de coração:** Gengibre
 **Notas de fundo:** Ambroxan
-**Sugestão mais próxima / similares:** Bavaria The Gemstone Lapurd, Q Uomo Perfume Man, 2050 - The Beyond
+**Sugestão mais próxima / similares:** Optimystic, KENZ AL MALIK, Eternal Club
 *Fontes: scento*
 
 ## Omnia
@@ -91,8 +91,8 @@ Bvlgari é joalheria italiana de luxo fundada em Roma em 1884 por Sotirios Boulg
 **Notas de topo:** Goji berry, Bergamota
 **Notas de coração:** Hibiscus, Nenúfar
 **Notas de fundo:** Pomegranate, Madeira de Cedro
-**Sugestão mais próxima / similares:** Red Carpet, Roses de Chloé, Aventus
-**Perfil oposto:** Miraj Exclusif, Aqua
+**Sugestão mais próxima / similares:** Emotion, Musk Rose, Blue Sky
+**Perfil oposto:** Anamaria Prodan, Valentino Donna Born in Roma Intense
 *Fontes: scento*
 
 ## Omnia Crystalline

@@ -11,7 +11,7 @@
 **Notas de topo:** Folha de Violeta, Vetiver
 **Notas de coração:** Sal, Sálvia
 **Notas de fundo:** Wood, Gengibre
-**Perfil oposto:** Girl of Now, Signature
+**Perfil oposto:** Oros Pure Blooming Maguey, Eilish
 *Fontes: scento*
 
 ## Born in Roma Extradose
@@ -20,7 +20,7 @@
 **Notas de coração:** Rum
 **Notas de fundo:** Baunilha
 **Sugestão mais próxima / similares:** Tabarome Millésime, Golden Honey
-**Perfil oposto:** Blanc Kogane, Eternity for Men
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Born in Roma Purple Melancholia
@@ -28,8 +28,8 @@
 **Notas de topo:** Ameixa
 **Notas de coração:** Osmanthus
 **Notas de fundo:** Baunilha
-**Sugestão mais próxima / similares:** Niswah, Imperial Belle, Lost Cherry
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Niswah, Rose Honey, Guidance
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Donna
@@ -37,12 +37,12 @@
 **Notas de topo:** Bergamota, Açafrão
 **Notas de coração:** Rosa, Íris
 **Notas de fundo:** Couro, Patchouli, Baunilha
-**Sugestão mais próxima / similares:** Nomad, Annone, Heliotrope
+**Sugestão mais próxima / similares:** Nomad, Annone, Evoke Silver Edition Her
 *Fontes: scento*
 
 ## Donna Born in Roma
 **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
-**Perfil oposto:** Riflesso, Sauvage Eau de Parfum
+**Perfil oposto:** Morning Chess, Amber Arabia Oud
 *Fontes: scento*
 
 ## Donna Born in Roma Coral Fantasy
@@ -51,7 +51,7 @@
 **Notas de coração:** Jasmim, Rosa
 **Notas de fundo:** Ambrette, Almíscar
 **Sugestão mais próxima / similares:** By The Shore, NUDO SWEET BERRIES, Avant Ruby
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Ormonde Woman, Fille en Aiguilles
 *Fontes: scento*
 
 ## Donna Born in Roma Green Stravaganza
@@ -59,8 +59,8 @@
 **Notas de topo:** Smoked tea
 **Notas de coração:** Jasmim
 **Notas de fundo:** Baunilha
-**Sugestão mais próxima / similares:** Superb Purple Pour Femme, Club de Nuit Intense Man, Pantheon R
-**Perfil oposto:** Le Male Le Parfum, Sauvage Eau Forte
+**Sugestão mais próxima / similares:** Pantheon R, Club de Nuit Intense Man, Superb Purple Pour Femme
+**Perfil oposto:** Buongiorno, Explorer Extreme
 *Fontes: scento*
 
 ## Donna Born in Roma Intense
@@ -68,8 +68,8 @@
 **Notas de topo:** Baunilha
 **Notas de coração:** Jasmim
 **Notas de fundo:** Benjoim
-**Sugestão mais próxima / similares:** Vanilla Skin, Roses Greedy, Habanita
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Fever, Dune, Esprit d'Amouage
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Donna Born in Roma Yellow Dream
@@ -77,8 +77,8 @@
 **Notas de topo:** Bergamota, Limão, Lychee
 **Notas de coração:** Peónia, Rosa Turca
 **Notas de fundo:** Almíscar, Baunilha, Madeira de Cedro
-**Sugestão mais próxima / similares:** Melina, Aisha, Delina
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Melina, Miss Armaf Chic, Hayaz Rose
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Uomo
@@ -86,7 +86,7 @@
 **Notas de topo:** Bergamota
 **Notas de coração:** Café, Avelã, Chocolate
 **Notas de fundo:** Couro, Madeira de Cedro
-**Sugestão mais próxima / similares:** ODYSSEY DUBAI CHOCOLAT, Odyssey Dubai Chocolat Body Mist, SHAGHAF OUD AHMAR CPO
+**Sugestão mais próxima / similares:** ODYSSEY DUBAI CHOCOLAT, Odyssey Dubai Chocolat Body Mist, B.A.D Femme
 *Fontes: scento*
 
 ## Uomo Born in Roma Coral Fantasy
@@ -94,7 +94,7 @@
 **Notas de topo:** Maçã, Bergamota
 **Notas de coração:** Sálvia, Gerânio, Baunilha
 **Notas de fundo:** Tabaco, Patchouli, Baunilha
-**Sugestão mais próxima / similares:** Shades Men, Sehar, Blue Sky
+**Sugestão mais próxima / similares:** Maisoon Fatin, Blue Sky, Sehar
 *Fontes: scento*
 
 ## Uomo Born in Roma Green Stravaganza
@@ -102,7 +102,7 @@
 **Notas de topo:** Bergamota
 **Notas de coração:** Café
 **Notas de fundo:** Vetiver
-**Sugestão mais próxima / similares:** Sultan Vetiver, Brown Orchid, Vetiver Moloko
+**Sugestão mais próxima / similares:** Mystique Bouquet, Viola 3, Vetiver Moloko
 *Fontes: scento*
 
 ## Uomo Born in Roma Intense
@@ -114,11 +114,11 @@
 **Notas de topo:** Tangerina, Lima, Abacaxi
 **Notas de coração:** Lavanda, Gerânio, Gingerbread
 **Notas de fundo:** Baunilha, Âmbar, Madeira de Cedro
-**Sugestão mais próxima / similares:** Blue Sky, Masterpiece Safran Mandarin, Iconic Dubai III
+**Sugestão mais próxima / similares:** Blue Sky, Iconic Dubai III, Masterpiece Safran Mandarin
 *Fontes: scento*
 
 ## Valentina
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas, Olivier Cresp
+**Ano:** 2011 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas, Olivier Cresp
 **Notas de topo:** Truffle (100), Bergamota (2)
 **Notas de coração:** Morango (78), Jasmim (58), Tuberosa (37), African Orange Flower (20)
 **Notas de fundo:** Baunilha (76), Âmbar (16), Cedro da Virgínia
@@ -139,7 +139,7 @@
 **Avaliação da comunidade:** 4.1486/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Prada Paradoxe, Valentino Donna Born in Roma Intense, Scentique White
-**Perfil oposto:** Skin Couture Sport, Stay Young Forever
+**Perfil oposto:** Morning Chess, Oud Luxuria
 *Fontes: fragrantica*
 
 ## Valentino Donna Born in Roma Intense
@@ -152,7 +152,7 @@
 **Avaliação da comunidade:** 4.1513/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Valentino Donna Born in Roma, Hawas Diva, Mia Dolcezza
-**Perfil oposto:** Cinderella, Royale Blue
+**Perfil oposto:** Gharam, Venetian Girl Edition Rogue
 *Fontes: fragrantica*
 
 ## Valentino Uomo Born in Roma
@@ -165,7 +165,7 @@
 **Avaliação da comunidade:** 4.2731/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Crimson Santal, Now Intense, Solo Pour Homme Blue
-**Perfil oposto:** SUPREMACY COLLECTOR'S EDITION POUR HOMME, 9PM
+**Perfil oposto:** Taraf Black, Le Gemme Tygar
 *Fontes: fragrantica*
 
 ## Valentino Voce Viva Intensa
@@ -173,7 +173,7 @@
 **Notas de topo:** Bergamota, Flor de Laranjeira
 **Notas de coração:** Jasmim Sambac, Flor de Laranjeira
 **Notas de fundo:** Baunilha, Musgo de Carvalho
-**Sugestão mais próxima / similares:** Voce Viva, Quelques Fleurs L'Original, Sahr Al Kalimat
+**Sugestão mais próxima / similares:** Voce Viva, Sahr Al Kalimat, Ignite Rose
 *Fontes: scento*
 
 ## Vendetta Uomo
@@ -181,12 +181,12 @@
 **Notas de topo:** Gengibre
 **Notas de coração:** Canela
 **Notas de fundo:** Patchouli
-**Sugestão mais próxima / similares:** Eyes Closed, Absolu Aventus, Lyric Woman
-**Perfil oposto:** MYSLF Eau de Parfum, Acqua e Zucchero
+**Sugestão mais próxima / similares:** Absolu Aventus, Lyric Woman, Eyes Closed
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Voce Viva
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Amandine Clerc-Marie, Honorine Blanc
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Amandine Clerc-Marie, Honorine Blanc
 **Notas de topo:** Tangerina (61), Bergamota (46), Gengibre (22)
 **Notas de coração:** Flor de Laranjeira (98), Gardénia (41)
 **Notas de fundo:** Baunilha (100), Fava Tonka (44), Almíscar (38), Sândalo (16), Musgo de Carvalho

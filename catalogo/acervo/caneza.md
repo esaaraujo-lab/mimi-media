@@ -20,7 +20,7 @@ Caneza é marca árabe emergente. Oud Essence é dupe aclamado do Oud Maracuja M
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Luna, Diva, Beau Acute
-**Perfil oposto:** Elysian, Immortal
+**Perfil oposto:** Hawas Venom, Odyssey Homme Body Mist
 *Fontes: fragrantica*
 
 ## Elara
@@ -41,8 +41,8 @@ Caneza é marca árabe emergente. Oud Essence é dupe aclamado do Oud Maracuja M
 **Notas de fundo:** Incenso, Almíscar, Nutty Notes
 **Acordes:** frutado (100), doce (52), rosa (27), floral branco (22), almiscarado (22), âmbar (20), defumado (18), amendoado (18)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Elara, L'Extase, Roseate Glow
-**Perfil oposto:** Butterfly 3, Imperial Tiara
+**Sugestão mais próxima / similares:** L'Extase, Elara, Roseate Glow
+**Perfil oposto:** Mera Gold, Avenue Blanc
 *Fontes: fragrantica*
 
 ## Forest Grove
@@ -67,7 +67,7 @@ Caneza é marca árabe emergente. Oud Essence é dupe aclamado do Oud Maracuja M
 **Avaliação da comunidade:** 1.6667/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Florenza, Chapter 3, Signorina
-**Perfil oposto:** Lelas Chilly Chill, Prodigy Noir
+**Perfil oposto:** Expose Unisexe, Hyrax
 *Fontes: fragrantica*
 
 ## Hypnotic
@@ -80,7 +80,7 @@ Caneza é marca árabe emergente. Oud Essence é dupe aclamado do Oud Maracuja M
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Mazaaj Infused, Hawas Kobra, Badria
-**Perfil oposto:** Amber Oud Gold Edition, Tuscan Leather
+**Perfil oposto:** Expose Unisexe, Date Caramel
 *Fontes: fragrantica*
 
 ## Jewel Of Majesty
@@ -90,7 +90,7 @@ Caneza é marca árabe emergente. Oud Essence é dupe aclamado do Oud Maracuja M
 **Notas de fundo:** Akigalawood, Sândalo, Âmbar, Oud
 **Acordes:** amadeirado (100), cítrico (51), oud (49), especiado quente (42), atalcado (27), tropical (26), âmbar (26), especiado suave (21)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Kawkab, Khumar Luban, Rawae'e Noble
+**Sugestão mais próxima / similares:** Khumar Luban, Rawae'e Noble, Kawkab
 *Fontes: fragrantica*
 
 ## Mezmar Men
@@ -114,8 +114,8 @@ Caneza é marca árabe emergente. Oud Essence é dupe aclamado do Oud Maracuja M
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, Odyssey Toffee Coffee, Tiramisu S’mores
-**Perfil oposto:** Agadir, Black Onyx
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, Odyssey Toffee Coffee, French Coffee
+**Perfil oposto:** Orient, Infinite Pour Homme
 *Fontes: fragrantica*
 
 ## Mezmar Women
@@ -128,7 +128,7 @@ Caneza é marca árabe emergente. Oud Essence é dupe aclamado do Oud Maracuja M
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Good Girl, Rose Arabia Almond, AMNIA
-**Perfil oposto:** Solace, Butterfly 3
+**Perfil oposto:** Ruh Al Ward, Aqua
 *Fontes: fragrantica*
 
 ## Mezmar Women Cafe Vanilla
@@ -141,7 +141,7 @@ Caneza é marca árabe emergente. Oud Essence é dupe aclamado do Oud Maracuja M
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura quente e viciante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Bianco Latte, VANILLA VOYAGE, Delicious Bouquet
-**Perfil oposto:** Cinderella, Noora Onyx
+**Perfil oposto:** Alia, Mukhalat Jumana
 *Fontes: fragrantica*
 
 ## Mortal
@@ -156,7 +156,7 @@ Caneza é marca árabe emergente. Oud Essence é dupe aclamado do Oud Maracuja M
 *Fontes: fragrantica*
 
 ## Oud Essence
-**Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Oud Maracuja - Maison Crivelli (~85%) · **Faixa de preço de referência:** R$80-140
+**Ano:** 2025 · **Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Oud Maracuja - Maison Crivelli (~85%) · **Faixa de preço de referência:** R$80-140
 **Notas de topo:** Coentro (50), Lychee (25)
 **Notas de coração:** Benjoim (50), Cítricos (50), Bergamota
 **Notas de fundo:** Skin (100), Baunilha (25), Açafrão (25)
@@ -235,5 +235,5 @@ Caneza é marca árabe emergente. Oud Essence é dupe aclamado do Oud Maracuja M
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.6364/5
 **Sensação e ocasiões (leitura editorial):** frescor clássico e sereno — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Layton Eau de Parfum, Layton, I Will
+**Sugestão mais próxima / similares:** Layton, I Will, The Library Collection Opus II
 *Fontes: fragrantica*

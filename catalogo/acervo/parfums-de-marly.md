@@ -24,7 +24,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 *Fontes: fragrantica*
 
 ## Althaïr Exclusif
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** dsm-firmenich, Hamid Merati-Kashani
+**Ano:** 2026 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** dsm-firmenich, Hamid Merati-Kashani
 **Notas de topo:** Amaretto (98), Açafrão (33), Bergamota (8)
 **Notas de coração:** Praliné (96), Canela (86), Cardamomo (34), Flor de Laranjeira (15)
 **Notas de fundo:** Baunilha Bourbon (100), Madeira de Guaiaco (68), Ambrox Super
@@ -33,11 +33,11 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 **Avaliação da comunidade:** 4.4554/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Althaïr, Oajan, Mutheer
-**Perfil oposto:** Morning Chess, Nuit Étoilée
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Athalia
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Laranja Amarga (4), Incenso (olívano) (3)
 **Notas de coração:** Íris (100), Flor de Laranjeira (6), Cashmeran (4)
 **Notas de fundo:** Almíscar Branco (82), Âmbar (54), Baunilha
@@ -45,11 +45,11 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 **Desempenho (comunidade, 1766 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8182/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Escentric 02, Musc Noir Perfume Enhancer, Pure Musk
+**Sugestão mais próxima / similares:** Musc Noir Perfume Enhancer, Escentric 02, Pure Musk
 *Fontes: fragrantica, scento*
 
 ## Athénaïs
-**Família:** Cítrico (derivada dos acordes)
+**Ano:** 2026 · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Neroli (51), Bergamota (13), Yuzu (10)
 **Notas de coração:** Flor de Laranjeira (100), Jasmim Sambac (35), Mahonial
 **Notas de fundo:** Baunilha (46), Fava Tonka (27), Âmbar (9)
@@ -61,7 +61,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 *Fontes: fragrantica, scento*
 
 ## Carios
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Açafrão (58), Tangerina (45), Pimenta Rosa (26), Bergamota (5)
 **Notas de coração:** Pimenta Preta (63), Gerânio (45), Red Thyme (13)
 **Notas de fundo:** Ambroxan (100), Fava Tonka (66), Vetiver (3), Madeira de Cedro
@@ -82,7 +82,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 **Avaliação da comunidade:** 4.3542/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Red Tobacco, Cassius, Slow Dance
-**Perfil oposto:** Murano, Musk Taher Oud
+**Perfil oposto:** Last Swim, Murano
 *Fontes: fragrantica, scento*
 
 ## Cassili
@@ -98,7 +98,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 *Fontes: fragrantica, scento*
 
 ## Castley
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Bergamota (100), Pimenta Preta (71), Gengibre (66), Toranja (10)
 **Notas de coração:** Pimenta (71), Neroli (48), Petitgrain (37), Timur (34), Rosa (1)
 **Notas de fundo:** Akigalawood (83), Ládano (28), Benjoim (27), Couro
@@ -135,7 +135,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 *Fontes: fragrantica, scento*
 
 ## Delina Exclusif
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas de topo:** Lichia (70), Pera (36), Bergamota (16), Pimenta Rosa (3), Toranja (3)
 **Notas de coração:** Rosa Turca (100), Agarwood (Oud) (30), Incenso (30)
 **Notas de fundo:** Baunilha (67), Âmbar (32), Notas Amadeiradas (25), Almíscar (9), Evernyl, Vetiver
@@ -147,7 +147,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 *Fontes: fragrantica, scento*
 
 ## Delina La Rosée
-**Concentração:** eau-de-parfum · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas de topo:** Lichia (73), Pera (45), Bergamota (27), Pimenta Rosa
 **Notas de coração:** Rosa Turca (100), Peónia (81), Notas Aquáticas (79), Notas Florais (37)
 **Notas de fundo:** Almíscar Branco (44), Notas Amadeiradas (10), Vetiver do Haiti (4)
@@ -159,7 +159,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 *Fontes: fragrantica, scento*
 
 ## Eragon
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Cardamomo (100), Tangerina (41), Bergamota
 **Notas de coração:** Canela (85), Cypriol (33), Davana
 **Notas de fundo:** Vanilla Bean (96), Fava Tonka (81), Couro (63), Patchouli (7)
@@ -167,7 +167,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 **Desempenho (comunidade, 403 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5707/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oajan, Emblem, Le Male Elixir Absolu
+**Sugestão mais próxima / similares:** Oajan, Le Male Elixir Absolu, Emblem
 *Fontes: fragrantica, scento*
 
 ## Galloway
@@ -183,7 +183,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 *Fontes: fragrantica, scento*
 
 ## Godolphin
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Michèle Saramito
+**Ano:** 2010 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Michèle Saramito
 **Notas de topo:** Notas Frutadas (61), Açafrão (45), Mate (19), Tomilho (16), Cipreste (5), Notas Verdes (1)
 **Notas de coração:** Rosa (7), Íris (raiz) (6), Jasmim
 **Notas de fundo:** Couro (100), Âmbar (14), Cedro da Virgínia (9), Vetiver (7), Almíscar (6), Baunilha (3)
@@ -216,7 +216,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 **Avaliação da comunidade:** 4.233/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Absolutio, Jubilation XXV, La Nuit Trésor
-**Perfil oposto:** Amber Sogara, Niche Royal Vert
+**Perfil oposto:** Amber Sogara, Ascend
 *Fontes: fragrantica*
 
 ## Haltane
@@ -240,12 +240,12 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 **Desempenho (comunidade, 10894 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4204/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Hercules, Radical Brown Man, Red Tobacco
-**Perfil oposto:** Kick, Ibreez Pour Homme
+**Sugestão mais próxima / similares:** Hercules, Radical Brown Man, Wanted by Night
+**Perfil oposto:** Infinite Pour Homme, Surf
 *Fontes: fragrantica, scento*
 
 ## Kalan
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Celine Ripert
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Celine Ripert
 **Notas de topo:** Especiarias (100), Laranja Sanguínea (78), Pimenta Preta (67)
 **Notas de coração:** Lavanda (22), Flor de Laranjeira (4)
 **Notas de fundo:** Notas Amadeiradas (44), Musgo (30), White Sandalwood (8), Fava Tonka (5), Âmbar
@@ -289,7 +289,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 **Desempenho (comunidade, 4287 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2379/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Layton Eau de Parfum, Miraj Absolu, Anaqeed
+**Sugestão mais próxima / similares:** Layton, Miraj Absolu, Anaqeed
 *Fontes: fragrantica*
 
 ## Meliora
@@ -313,8 +313,8 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 **Desempenho (comunidade, 7028 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4202/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** 1 Million Privé, Legion, Herod
-**Perfil oposto:** Cedrus Blanc, Noble Cedar
+**Sugestão mais próxima / similares:** 1 Million Privé, Legion, ODYSSEY BLACK FOREST
+**Perfil oposto:** Cotton Candy Musk, Absolute Chill
 *Fontes: fragrantica, scento*
 
 ## Oriana
@@ -330,7 +330,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 *Fontes: fragrantica, scento*
 
 ## Palatine
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Pera (57), Bergamota (26), Tangerina (17), Pêssego
 **Notas de coração:** Violeta (100), Floral bouquet (39), Lavanda (28)
 **Notas de fundo:** Almíscar (76), Sândalo (30), Baunilha (19), Patchouli (5)
@@ -354,7 +354,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 *Fontes: fragrantica, scento*
 
 ## Percival
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Hamid Merati-Kashani
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Hamid Merati-Kashani
 **Notas de topo:** Lavanda (100), Tangerina (74), Bergamota (59), Gerânio (36), Pimenta Rosa (1)
 **Notas de coração:** Hedione (42), Violeta (30), Jasmim (24), Coentro (21), Canela (12), Cardamomo (2)
 **Notas de fundo:** Ambroxan (96), Madeira de Âmbar (61), Almíscar (57), Balsam Fir (43), Clearwood (36), Fava Tonka
@@ -369,7 +369,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 **Ano:** 2017 · **Género:** Unissex · **Família:** Citrico Amadeirado · **Faixa de preço de referência:** R$ 1.500-2.300
 
 ## Perseus
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Nathalie Templer
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Nathalie Templer
 **Notas de topo:** Toranja (100), Bergamota (58), Cassis (21)
 **Notas de coração:** Vetiver (81), Green Mandarin (58), Gerânio (26)
 **Notas de fundo:** Dry Wood (52), Madeira de Caxemira (36), Âmbar Cinzento (32), Cedro (22), Balsam Fir (22), Fava Tonka
@@ -417,7 +417,7 @@ Parfums de Marly é casa francesa inspirada nas fragrâncias da corte de Luís X
 *Fontes: fragrantica, scento*
 
 ## Valero
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Cidra (53), Bergamota (33), Zimbro (26)
 **Notas de coração:** Lavanda (100), Gerânio (84), Noz-Moscada (44), Cipreste (12)
 **Notas de fundo:** Ambrox Super (84), Patchouli (5), Sândalo

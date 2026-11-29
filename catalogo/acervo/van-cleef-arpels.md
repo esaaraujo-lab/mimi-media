@@ -13,12 +13,12 @@ Parisian high jeweller with delicate, floral-leaning fragrances.
 **Notas de topo:** Tangerina, Figo
 **Notas de coração:** Violeta, Sândalo
 **Notas de fundo:** Almíscar, Fava Tonka
-**Sugestão mais próxima / similares:** Inspiration, Palatine, Glorify
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Sugestão mais próxima / similares:** Palatine, Inspiration, Glorify
+**Perfil oposto:** 1872 Masculine, The Other Side of Oud
 *Fontes: scento*
 
 ## Moonlight Patchouli
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Sonia Constant
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Sonia Constant
 **Notas de topo:** Patchouli Leaf (100), Cacau (5), Notas Amadeiradas (2)
 **Notas de coração:** Rosa Búlgara (81), Iris Flower (37)
 **Notas de fundo:** Camurça (53), Couro (27), Notas Frutadas
@@ -26,12 +26,12 @@ Parisian high jeweller with delicate, floral-leaning fragrances.
 **Desempenho (comunidade, 2432 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1924/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Noir de Noir, Tabac Blond, Perles de Lalique
-**Perfil oposto:** Le Beau, Nuit Étoilée
+**Sugestão mais próxima / similares:** Noir de Noir, Tabac Blond, Spectre
+**Perfil oposto:** Le Beau, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Néroli Amara
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas de topo:** Bergamota (49), Tangerina (40), Italian Lemon (39), Pimenta Rosa (7)
 **Notas de coração:** Flor de Laranjeira (62), Cipreste (22), Pera (19), Pimenta Preta
 **Notas de fundo:** Neroli (100), Almíscar Branco (26)
@@ -39,5 +39,5 @@ Parisian high jeweller with delicate, floral-leaning fragrances.
 **Desempenho (comunidade, 2391 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2769/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Fleur Narcotique, L'Eau de Neroli, Chrome
+**Sugestão mais próxima / similares:** Fleur Narcotique, Wulong Cha, L'Eau de Neroli
 *Fontes: fragrantica, scento*

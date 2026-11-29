@@ -14,7 +14,7 @@
 **Acordes:** floral branco (100), cítrico (100), frutado (70), tropical (60), especiado fresco (50), fresco (50), floral (35), aromático (30)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Charm of New York, Miracle, Gharam
-**Perfil oposto:** Gayah, Queenstown Intense
+**Perfil oposto:** Anamaria Prodan, MANAAL
 *Fontes: fragrantica*
 
 ## Burgeon's Dew
@@ -26,7 +26,7 @@
 **Desempenho (comunidade, 8 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Burberry Her, SABAH AL WARD SUGAR, Benzaldehyde Cherry
+**Sugestão mais próxima / similares:** Burberry Her, Benzaldehyde Cherry, SABAH AL WARD SUGAR
 *Fontes: fragrantica*
 
 ## Celestial iris
@@ -36,7 +36,7 @@
 **Notas de fundo:** Fava Tonka, Cocoa, Baunilha, Praliné, Sândalo, Almíscar, Âmbar, Madeira de Caxemira, Canela, Patchouli, Cedro
 **Acordes:** amadeirado (100), especiado quente (84), doce (77), floral branco (76), cítrico (69), atalcado (64), âmbar (54), baunilha (47)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Diva Glamorous Girl, B.A.D. Femme, B.A.D Femme
+**Sugestão mais próxima / similares:** Diva Glamorous Girl, B.A.D Femme, B.A.D. Femme
 *Fontes: fragrantica*
 
 ## Dearest Dream
@@ -44,7 +44,7 @@
 **Notas:** Âmbar, Laranja, Jasmim, Açafrão
 **Acordes:** floral branco (100), cítrico (100), âmbar (100), especiado quente (85), metálico (50), couro (40), tabaco (30), doce (30)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Is It Me, Rehab, Mezyuna
+**Sugestão mais próxima / similares:** Is It Me, Mezyuna, Rehab
 *Fontes: fragrantica*
 
 ## Enigma Twister
@@ -57,7 +57,7 @@
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Rabab Pulp, Faith, Aqua Allegoria Florabloom
-**Perfil oposto:** Touch Oud, Ragheeb
+**Perfil oposto:** Ragheeb, Luzane
 *Fontes: fragrantica*
 
 ## Honey moon
@@ -80,7 +80,7 @@
 **Avaliação da comunidade:** 3.7/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Choco Musk, Just Choco, Choco Cult
-**Perfil oposto:** Oud Laki, Cinderella
+**Perfil oposto:** Star Magnolia, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Mellow Melody
@@ -92,7 +92,7 @@
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5714/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Lamar, Hypnotic Passion, Maya
+**Sugestão mais próxima / similares:** Lamar, Maya, Hypnotic Passion
 *Fontes: fragrantica*
 
 ## Melting caramel
@@ -102,7 +102,7 @@
 **Notas de fundo:** Sândalo, Akigalawood, Âmbar, Almíscar
 **Acordes:** amadeirado (100), doce (67), almiscarado (57), atalcado (50), aromático (48), floral branco (43), frutado (43), cítrico (43)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Q by Dolce & Gabbana, Liyali Al Hilmiya, Exotic
+**Sugestão mais próxima / similares:** Q by Dolce & Gabbana, Exotic, Liyali Al Hilmiya
 *Fontes: fragrantica*
 
 ## Ossom Blossom
@@ -114,7 +114,7 @@
 **Desempenho (comunidade, 6 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** La Fede Lavish Rouge, Passion Of New York, Pleats Please
+**Sugestão mais próxima / similares:** Passion Of New York, La Fede Lavish Rouge, Yearn
 *Fontes: fragrantica*
 
 ## Sunshy Records
@@ -156,5 +156,5 @@
 **Acordes:** tabaco (100), canela (100), especiado quente (80), alcoólico (70), doce (50), uísque (20), frutado (10)
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Safari Tobacco, Spicebomb Extreme, Side Effect
-**Perfil oposto:** Chic Velvet Vert Secret, Maria
+**Perfil oposto:** Ruh Al Ward, Star Magnolia
 *Fontes: fragrantica*

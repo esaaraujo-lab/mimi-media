@@ -7,7 +7,7 @@
 <details> <summary>📖 Detalhes olfativos completos — Moschino</summary> #### 150. Moschino Toy Boy (Moschino) - **Marca:** Moschino - **Ano de lançamento:** 2019 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Floral - **Notas de Topo:** Pera, Bergamota, Pimenta Rosa, Elemi - **Notas de Coração:** Rosa, Peônia, Linha Magnólia, Pruna - **Notas de Fundo:** Tonka, Vetiver, Almiscar Branco, Akigalawood - **Melhor estação:** Outono, Primavera - **Ocasião ideal:** Dia, Noite, Eventos - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 350-700 - **Descrição:** Rosa masculino moderna — Moschino toy boy elegante. </details> ---
 
 ## Cheap & Chic
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 1995 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Yuzu (58), Bergamota (51), Petitgrain (38), Brazilian Rosewood (24)
 **Notas de coração:** Ciclame (70), Nenúfar (33), Rosa (31), Violeta (19), Peónia (17), Jasmim (5)
 **Notas de fundo:** Almíscar (100), Âmbar Cinzento (25), Íris (24), Vetiver (16), Sândalo (10), Orquídea (9), Fava Tonka (5), Baunilha
@@ -19,7 +19,7 @@
 *Fontes: fragrantica, scento*
 
 ## Fresh Couture
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
+**Ano:** 2015 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
 **Notas de topo:** Bergamota (100), Tangerina (84), Ylang-Ylang (21)
 **Notas de coração:** Peónia (78), Framboesa (44), Osmanthus (35)
 **Notas de fundo:** Ambroxan (26), Notas Amadeiradas (12), Patchouli
@@ -27,7 +27,7 @@
 **Desempenho (comunidade, 2619 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4383/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Abyat, Mon Paris Intensément, Sicily
+**Sugestão mais próxima / similares:** Abyat, Mon Paris Intensément, Beyond Romance
 *Fontes: fragrantica, scento*
 
 ## Funny!
@@ -35,15 +35,15 @@
 **Notas de topo:** Pimenta Rosa, Bitter orange, Red currant
 **Notas de coração:** Violeta, Jasmim, Peónia, Chá
 **Notas de fundo:** Âmbar, Madeira de Cedro, Musgo de Carvalho, Almíscar
-**Sugestão mais próxima / similares:** Mouda High End, Paris, CK One
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Sugestão mais próxima / similares:** Mouda High End, CK One, Paris
+**Perfil oposto:** Oros Pure Blooming Maguey, The Most Wanted Eau de Parfum Intense
 *Fontes: scento*
 
 ## Moschino Toy Boy
 **Ano:** 2019 · **Género:** Masculino · **Família:** Amadeirado Floral
 
 ## Toy 2
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Alberto Morillas, Fabrice Pellegrin
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Alberto Morillas, Fabrice Pellegrin
 **Notas de topo:** Maçã (100), Tangerina (42), Magnólia (39)
 **Notas de coração:** White Currant (75), Peónia (32), Jasmim (24)
 **Notas de fundo:** Almíscar (65), Sândalo (3), Madeira de Âmbar
@@ -55,7 +55,7 @@
 *Fontes: fragrantica, scento*
 
 ## Toy 2 Bubble Gum
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Olivier Pescheux
+**Ano:** 2021 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Olivier Pescheux
 **Notas de topo:** Candied Fruits (59), Laranja Amarga (9), Limão (9)
 **Notas de coração:** Bubble Gum (100), Rosa Búlgara (57), Pêssego (20), Blueberry (18), Peach Blossom (12), Canela (6), Gengibre (5)
 **Notas de fundo:** Almíscar (16), Ambroxan (5), Cedro
@@ -67,7 +67,7 @@
 *Fontes: fragrantica, scento*
 
 ## Toy 2 Pearl
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Domitille Michalon Bertier, IFF
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Domitille Michalon Bertier, IFF
 **Notas de topo:** Limão (100), Sorbet (58), Oregano (35)
 **Notas de coração:** Sand (26), Frésia (10), Jasmim
 **Notas de fundo:** Almíscar (41), Cipreste (33), Vetiver (17)
@@ -79,7 +79,7 @@
 *Fontes: fragrantica, scento*
 
 ## Toy Boy
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Yann Vasnier
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Yann Vasnier
 **Notas de topo:** Pimenta Rosa (73), Pera (26), Indonesian Nutmeg (20), Elemi (11), Bergamota (4)
 **Notas de coração:** Rosa (100), Cravo-da-Índia (17), Magnólia (9), Flax
 **Notas de fundo:** Vetiver do Haiti (11), Cashmeran (10), Sândalo (9), Âmbar (4), Sylkolide (4)

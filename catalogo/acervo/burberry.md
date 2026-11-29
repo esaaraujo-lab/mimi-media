@@ -11,7 +11,7 @@
 **Notas de topo:** Pera, Lima, Amêndoa, Lemongrass
 **Notas de coração:** Peónia, Amêndoa
 **Notas de fundo:** Âmbar, Baunilha, Mahogany
-**Sugestão mais próxima / similares:** Emporio Armani She, Girl of Now, Nomad
+**Sugestão mais próxima / similares:** Emporio Armani She, Girl of Now, Perfume Oasis
 *Fontes: scento*
 
 ## Brit Rhythm
@@ -32,7 +32,7 @@
 **Avaliação da comunidade:** 3.8911/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Cloud, Khumar Wardi
-**Perfil oposto:** Kashkha 2, Ragheeb
+**Perfil oposto:** Rawnaq, Ragheeb
 **Na loja MAISON de MiMi:** código #246 · R$ 75 · sob encomenda
 *Fontes: fragrantica*
 
@@ -40,7 +40,7 @@
 **Ano:** 2021 · **Género:** Masculino · **Família:** Amadeirado Aromático
 
 ## Goddess
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Amandine Clerc-Marie
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Amandine Clerc-Marie
 **Notas de topo:** Baunilha (100), Lavanda (47), Cacau (3), Gengibre
 **Notas de coração:** Vanilla Caviar (38)
 **Notas de fundo:** Vanilla Absolute (100)
@@ -64,8 +64,8 @@
 **Notas de topo:** Morango, Amora
 **Notas de coração:** Jasmim
 **Notas de fundo:** Baunilha, Âmbar, Sândalo
-**Sugestão mais próxima / similares:** Burberry Her, Nomad, Odyssey Pink Pop
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Burberry Her, Odyssey Pink Pop, Masa Infinity
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Her Intense
@@ -76,7 +76,7 @@
 *Fontes: scento*
 
 ## Hero Eau de Parfum
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aurélien Guichard
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aurélien Guichard
 **Notas de topo:** Pine needles (38), Olívano (10)
 **Notas de coração:** Benjoim (77), Incenso
 **Notas de fundo:** Atlas Cedar (100), Himalayan Cedar (100), Cedro da Virgínia (100)
@@ -92,12 +92,12 @@
 **Notas de topo:** Bergamota
 **Notas de coração:** Madeira de Cedro
 **Notas de fundo:** Pimenta, Zimbro
-**Sugestão mais próxima / similares:** Gypsy Water, Blue Hawk, Dedication
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Zenith Deep, Dedication, Gypsy Water
+**Perfil oposto:** Black Opium Intense, Fiamma
 *Fontes: scento*
 
 ## Hero Parfum
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Amyris
 **Notas de coração:** Madeira de Cedro (86)
 **Notas de fundo:** Óleo de Cypriol (Nagarmotha) (100)
@@ -109,7 +109,7 @@
 *Fontes: fragrantica, scento*
 
 ## London
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Dominique Ropion, Jean-Marc Chaillan
+**Ano:** 2006 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Dominique Ropion, Jean-Marc Chaillan
 **Notas de topo:** Madressilva (65), Tangerina (46), Rosa (15)
 **Notas de coração:** Jasmim (100), Tiare Flower (38), Peónia (22), Clementine (16)
 **Notas de fundo:** Almíscar (22), Sândalo (6), Patchouli
@@ -133,7 +133,7 @@
 *Fontes: fragrantica, scento*
 
 ## My Burberry
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Francis Kurkdjian
+**Ano:** 2014 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Francis Kurkdjian
 **Notas de topo:** Sweet Pea (100), Bergamota (34), Tangerina (14), Toranja (13), Limão (6)
 **Notas de coração:** Quince (91), Frésia (75), Gerânio (50), Pêssego (18), Notas Verdes (17), Gardénia (11), Maracujá (6)
 **Notas de fundo:** Rosa Damascena (88), Rosa (88), Patchouli (37), Almíscar (20), Couro (12), Violeta
@@ -154,7 +154,7 @@
 **Avaliação da comunidade:** 3.9083/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** My Burberry, Infinity For Men, Hugo
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Evoke Red Edition Him, Odyssey Toffee Coffee
 *Fontes: fragrantica, scento*
 
 ## Touch
@@ -170,5 +170,5 @@
 **Notas de topo:** Mignonette, Tangerina, Sálvia
 **Notas de coração:** Jacinto, Íris, Íris, Rosehip, Peach Blossom, Nectarine
 **Notas de fundo:** Madeira de Cedro, Almíscar, Sândalo
-**Sugestão mais próxima / similares:** Juicy Melange, Dunescape, Berries Weekend Pink Edition
+**Sugestão mais próxima / similares:** Berries Weekend Pink Edition, Dunescape, Juicy Melange
 *Fontes: scento*

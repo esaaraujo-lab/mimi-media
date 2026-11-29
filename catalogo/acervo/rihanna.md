@@ -7,7 +7,7 @@
 The fragrance line launched under Rihanna's name, with a small range of perfumes.
 
 ## Nude
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2012 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Guava (100), Pera (76), Tangerina
 **Notas de coração:** Gardénia (13), Flor de Laranjeira (9), Jasmim Sambac (1)
 **Notas de fundo:** Vanilla Orchid (94), Sândalo (38), Almíscar (30)
@@ -15,5 +15,5 @@ The fragrance line launched under Rihanna's name, with a small range of perfumes
 **Desempenho (comunidade, 2132 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9301/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Eau de Soleil, Caramel Oud, Emotion
+**Sugestão mais próxima / similares:** Eau de Soleil, Emotion, Le Parfum Resort Collection (2017)
 *Fontes: fragrantica, scento*

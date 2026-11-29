@@ -17,8 +17,8 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 65 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8308/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Cuir Ylang, Jimmy Choo Man Blue, Baha'a
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Afdak, Black Saffron
+**Perfil oposto:** Khashab Al Oud, Léonie Intense
 *Fontes: fragrantica*
 
 ## Cuir Bourbon
@@ -29,7 +29,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Avaliação da comunidade:** 4.1058/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** DURRAT AL AROOS LOVE, Babycat, Khaleejiah
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Dirham
 *Fontes: fragrantica*
 
 ## Cuir Patchouli
@@ -39,8 +39,8 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 94 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.2021/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Patchouli Wood, Swar Seduire, Mysterium
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Sugestão mais próxima / similares:** Patchouli Wood, Eragon, Mysterium
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Cuir Ylang
@@ -51,7 +51,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Avaliação da comunidade:** 4.1324/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Nuit Noor, Dhikra, Just for You Femme Woman
-**Perfil oposto:** Amber Sogara, Niche Royal Vert
+**Perfil oposto:** Anhaar Valley, Amber Sogara
 *Fontes: fragrantica*
 
 ## Elie Saab Le Parfum Eau de Toilette
@@ -99,8 +99,8 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 136 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Le Femme, Elixir, Unique
-**Perfil oposto:** Butterfly 3, Origami
+**Sugestão mais próxima / similares:** Le Femme, Elixir, Gharami
+**Perfil oposto:** Gharam, Aqua
 *Fontes: fragrantica*
 
 ## Ellie Saab Le Parfum L'Edition Argent
@@ -123,7 +123,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Avaliação da comunidade:** 4.2271/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Oud Satin Mood, Le Parfum Royal, Enigma Quatre
-**Perfil oposto:** Lelas Chilly Chill, Lelas Bouquet
+**Perfil oposto:** Khashab Al Oud, Jade
 *Fontes: fragrantica*
 
 ## Essence No. 10 Amande Tonka
@@ -133,7 +133,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 227 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.1894/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Pi, Myrrh & Tonka, Royal Cherry
+**Sugestão mais próxima / similares:** Myrrh & Tonka, Pi, Royal Cherry
 *Fontes: fragrantica*
 
 ## Essence No. 2 Gardenia
@@ -143,7 +143,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 353 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1105/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Jannet El Firdaus Black, Prisca, Flora Gorgeous Gardenia Intense
+**Sugestão mais próxima / similares:** Jannet El Firdaus Black, Prisca, Pure Poison
 *Fontes: fragrantica*
 
 ## Essence No. 3 Ambre
@@ -154,7 +154,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Avaliação da comunidade:** 4.2437/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Grand Soir, Ambre Premier, Slow Dance
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Essence No. 4 Oud
@@ -164,7 +164,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 297 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2559/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Sajwaa, Oud Wood, Aoud Lemon Mint
+**Sugestão mais próxima / similares:** Sajwaa, Oud Wood, Onyx Silver
 *Fontes: fragrantica*
 
 ## Essence No. 6 Vetiver
@@ -174,7 +174,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 251 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.3625/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Vetiver Moloko, Mr. Burberry, Brooklyn
+**Sugestão mais próxima / similares:** Vetiver Moloko, Brooklyn, Mr. Burberry
 *Fontes: fragrantica*
 
 ## Essence No. 7 Neroli
@@ -208,7 +208,7 @@ Lebanese couture house with glamorous floral fragrances.
 *Fontes: fragrantica*
 
 ## Girl of Now
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Dominique Ropion, Sophie Labbé
+**Ano:** 2017 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Dominique Ropion, Sophie Labbé
 **Notas de topo:** Pistachio (61), Pera (22), Tangerina (6)
 **Notas de coração:** Amêndoa (100), Flor de Laranjeira (30), Magnólia (2)
 **Notas de fundo:** Almond Milk (100), Fava Tonka (48), Cashmeran (18), Patchouli
@@ -228,7 +228,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 1815 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.827/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** La Rosee, Let's Move Tango, Khalsat
+**Sugestão mais próxima / similares:** Let's Move Tango, La Rosee, Khalsat
 *Fontes: fragrantica*
 
 ## Girl of Now Lovely
@@ -304,7 +304,7 @@ Lebanese couture house with glamorous floral fragrances.
 *Fontes: fragrantica*
 
 ## Le Parfum
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Francis Kurkdjian
+**Ano:** 2011 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Francis Kurkdjian
 **Notas de topo:** African Orange Flower (100)
 **Notas de coração:** Jasmim (95)
 **Notas de fundo:** White Honey (80), Patchouli (25), Rosa, Cedro da Virgínia
@@ -325,7 +325,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Avaliação da comunidade:** 3.74/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Le Parfum Eau de Parfum Intense, Le Parfum, Mia Dolcezza
-**Perfil oposto:** Butterfly 3, Cinderella
+**Perfil oposto:** Ruh Al Ward, Venetian Girl Edition Rogue
 *Fontes: fragrantica*
 
 ## Le Parfum Bridal
@@ -421,7 +421,7 @@ Lebanese couture house with glamorous floral fragrances.
 **Desempenho (comunidade, 710 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8704/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Blooming Flower Gardenia, Le Parfum Resort Collection (2017), Hawas Reina
+**Sugestão mais próxima / similares:** Blooming Flower Gardenia, Le Parfum Resort Collection (2017), Supremacy Gala
 *Fontes: fragrantica*
 
 ## Le Parfum Resort Collection (2017)
@@ -441,11 +441,11 @@ Lebanese couture house with glamorous floral fragrances.
 **Notas de topo:** Peónia, Rosa
 **Notas de coração:** Jasmim, Rosa
 **Notas de fundo:** Patchouli, Sândalo
-**Sugestão mais próxima / similares:** Elie Saab Le Parfum Rose Couture
+**Sugestão mais próxima / similares:** Le Parfum, Elie Saab Le Parfum Rose Couture
 *Fontes: scento*
 
 ## Le Parfum Royal
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Maïa Lernout
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Maïa Lernout
 **Notas de topo:** Tangerina (63)
 **Notas de coração:** Rosa Turca (49), Rosa Búlgara (49), Neroli (21)
 **Notas de fundo:** Patchouli (100), Âmbar (38), Baunilha (23), Sândalo
@@ -476,5 +476,5 @@ Lebanese couture house with glamorous floral fragrances.
 **Avaliação da comunidade:** 4.0716/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Black Orchid, La Yuqawam Femme, Gold Rose Oudh
-**Perfil oposto:** Chic Velvet Vert Secret, Maria
+**Perfil oposto:** Gharam, Butterfly 3
 *Fontes: fragrantica*

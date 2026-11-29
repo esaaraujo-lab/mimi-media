@@ -11,7 +11,7 @@
 Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 
 ## AMEER
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Noz-Moscada, Lavanda
 **Notas de coração:** Flor de Laranjeira, Baunilha, Íris
 **Notas de fundo:** Almíscar Branco, Patchouli, Benjoim
@@ -19,11 +19,11 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 3 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Arabians Tonka, Mon Gracieuse Parfum Intense, Infini Oud
+**Sugestão mais próxima / similares:** Arabians Tonka, Mon Gracieuse Parfum Intense, Eminence Oud
 *Fontes: fragrantica*
 
 ## ASER
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pimenta Rosa, Tangerina, Bergamota
 **Notas de coração:** Âmbar, Pear Blossom, Lírio-do-Vale
 **Notas de fundo:** Âmbar Cinzento, Almíscar Branco
@@ -35,7 +35,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 *Fontes: fragrantica*
 
 ## ATHEER
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Maçã Verde (100), Cardamomo (50), Tangerina, Limão, Pimenta Rosa
 **Notas de coração:** Âmbar (100), Ameixa (50), Cedro
 **Notas de fundo:** Âmbar Cinzento (100), Almíscar
@@ -47,7 +47,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 *Fontes: fragrantica*
 
 ## DAHAB
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Gengibre, Manga, Limão, Ruibarbo
 **Notas de coração:** Jasmim, Violeta, Praliné, Pimenta Rosa
 **Notas de fundo:** Cedro, Âmbar Cinzento, Fava Tonka, Musgo
@@ -59,7 +59,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 *Fontes: fragrantica*
 
 ## ENZO RED
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota, Lavanda, Maçã, Toranja
 **Notas de coração:** Marine notes, Madeira de Cedro, Jasmim
 **Notas de fundo:** Sândalo, Patchouli, Âmbar Cinzento, Musgo
@@ -68,11 +68,11 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Platinum Edition, Wicked Legend, Khumar Gio Elixir
-**Perfil oposto:** Mayar, Shaghaf Oud Elixir
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## ENZO TITANIUM
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota, Maçã, Laranja, Cardamomo
 **Notas de coração:** Gerânio, Flor de Laranjeira, Praliné
 **Notas de fundo:** Âmbar Cinzento, Almíscar, Fava Tonka, Patchouli, Musgo
@@ -80,11 +80,11 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 4 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Layton Eau de Parfum, Le Male Le Parfum, MYSLF Eau de Parfum
+**Sugestão mais próxima / similares:** Layton, Le Male Le Parfum, MYSLF Eau de Parfum
 *Fontes: fragrantica*
 
 ## FAHED
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Gengibre, Bergamota, Toranja
 **Notas de coração:** Rosa, Violeta, Jasmim
 **Notas de fundo:** Patchouli, Vetiver, Cedro
@@ -93,7 +93,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Avaliação da comunidade:** 4.7778/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Turathi Blue, Mousuf Ramadi, REGENT
-**Perfil oposto:** Mayar, Amber Oud Gold Edition
+**Perfil oposto:** Veteran Oud, White Saffron
 *Fontes: fragrantica*
 
 ## Faris
@@ -109,7 +109,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 *Fontes: fragrantica*
 
 ## HADI
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota, Tangerina, Laranja
 **Notas de coração:** Gengibre, Toranja, Jasmim
 **Notas de fundo:** Almíscar Branco, Lírio-do-Vale, Âmbar Cinzento
@@ -121,7 +121,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 *Fontes: fragrantica*
 
 ## HANEEN
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Laranja, Marshmallow, Morango
 **Notas de coração:** Chantilly, Baunilha, Coconut Blossom
 **Notas de fundo:** Caramelo, Almíscar, Framboesa
@@ -133,7 +133,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 *Fontes: fragrantica*
 
 ## HAYAT
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Leite, Coconut Blossom
 **Notas de coração:** Âmbar, Flor de Laranjeira
 **Notas de fundo:** Baunilha, Almíscar, Musgo
@@ -141,8 +141,8 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 2 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Plot Twist, Basma, Grecia
-**Perfil oposto:** Moonstone Bleu, Ocean Blue
+**Sugestão mais próxima / similares:** Plot Twist, Grecia, Basma
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Kenan
@@ -157,7 +157,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 *Fontes: fragrantica*
 
 ## Khayal
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota, Rum, Pimenta Rosa, Madeira de Caxemira, Cherry Liqueur
 **Notas de coração:** Cedro, Âmbar, Dried Fruits, Jasmim, Sugar Cane
 **Notas de fundo:** Almíscar, Fava Tonka, Ládano, Sândalo, Baunilha, Vetiver
@@ -169,7 +169,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 *Fontes: fragrantica*
 
 ## MAWJ
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Laranja, Lima, Hortelã, Cassis
 **Notas de coração:** Manjericão, Coentro, White Tea
 **Notas de fundo:** Almíscar, Musgo, Âmbar Cinzento
@@ -181,7 +181,7 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 *Fontes: fragrantica*
 
 ## NAYA
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Caramelo (100)
 **Notas de coração:** Mel (100), Cumarina (50), Jasmim, Anis
 **Notas de fundo:** Almíscar Branco (100), Baunilha, Âmbar
@@ -190,11 +190,11 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Bianco Latte, The White Cloud, Qafila Choco Latte
-**Perfil oposto:** Oud Laki, Cinderella
+**Perfil oposto:** Asaateer, Club De Nuit Woman Perfume Oil
 *Fontes: fragrantica*
 
 ## NOOR
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Coco, Caramelo, Canela
 **Notas de coração:** Lírio-do-Vale, Jasmim, Flor de Laranjeira
 **Notas de fundo:** Almíscar Branco, Baunilha, Âmbar Cinzento
@@ -202,12 +202,12 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Desempenho (comunidade, 3 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Blanche, Souvenir Blooming Bliss, Infrad Luxe
-**Perfil oposto:** Ya'E, Cedrus Blanc
+**Sugestão mais próxima / similares:** Blanche, Infrad Luxe, Anhaar Dune
+**Perfil oposto:** Khashab Al Oud, Nicocello
 *Fontes: fragrantica*
 
 ## SAMA
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota, Gengibre, Noz-Moscada, Hortelã
 **Notas de coração:** Neroli, Gerânio, Lírio-do-Vale, Jasmim
 **Notas de fundo:** Âmbar Cinzento, Almíscar, Madeira de Guaiaco
@@ -216,5 +216,5 @@ Niche Avenue é uma marca disponível na Maison de MiMi com entrega em todo Bras
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Marwa, Hawas Kobra, HADI
-**Perfil oposto:** Mayar, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*

@@ -8,7 +8,7 @@
 Long-established American beauty house whose perfumes include classics such as Youth Dew, White Linen and Beautiful.
 
 ## Beautiful
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Bernard Chant, Max Gavarry, Sophia Grojsman
+**Ano:** 1985 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Bernard Chant, Max Gavarry, Sophia Grojsman
 **Notas de topo:** Gálbano (63), Rosa (57), Lírio (48), Cassis (25), Notas Frutadas (23), Cassia (22), Tangerina (18), Bergamota (9), Limão
 **Notas de coração:** Tuberosa (100), Cravo (98), Calêndula (88), Mimosa (83), Narciso (67), Jasmim (64), Ylang-Ylang (54), Camomila (53), Lírio-do-Vale (42), Gerânio (41), Magnólia (33), Flor de Laranjeira (33), Lilás (32), Frésia (23), Pink Violet (22), Sálvia (18), Neroli (13)
 **Notas de fundo:** Sândalo (49), Âmbar (33), Vetiver (29), Almíscar (25), Cedro (15), Baunilha (10)
@@ -17,7 +17,7 @@ Long-established American beauty house whose perfumes include classics such as Y
 **Avaliação da comunidade:** 3.748/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Quelques Fleurs L'Original, Eternity, Eternity for Men
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Perfil oposto:** Evoke Red Edition Him, Odyssey Wild One
 *Fontes: fragrantica, scento*
 
 ## Cinnabar
@@ -25,12 +25,12 @@ Long-established American beauty house whose perfumes include classics such as Y
 **Notas de topo:** Tangerina, Flor de Laranjeira, Jasmim
 **Notas de coração:** Lírio, Lírio-do-Vale, Cravo-da-Índia
 **Notas de fundo:** Patchouli, Sândalo, Incenso (olívano)
-**Sugestão mais próxima / similares:** Portrait of a Lady, Vetyverio, Remain
-**Perfil oposto:** 212 VIP Black, Colonia Il Profumo
+**Sugestão mais próxima / similares:** Portrait of a Lady, Remain, Brown Orchid
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## White Linen
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Sophia Grojsman
+**Ano:** 1978 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Sophia Grojsman
 **Notas de topo:** Aldeídos (100), Limão (17), Pêssego (1)
 **Notas de coração:** Jacinto (38), Lírio-do-Vale (28), Cravo (28), Rosa (22), Lilás (21), Íris (20), Jasmim (17), Íris (raiz) (17), Violeta (15), Ylang-Ylang (8), Orquídea
 **Notas de fundo:** Musgo de Carvalho (39), Vetiver (28), Cedro (15), Sândalo (14), Benjoim (11), Mel (11), Âmbar (9), Fava Tonka
@@ -38,8 +38,8 @@ Long-established American beauty house whose perfumes include classics such as Y
 **Desempenho (comunidade, 3906 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7266/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Calèche, L'Air du Temps, Quelques Fleurs L'Original
-**Perfil oposto:** 9 PM Elixir, Oros Pure Blooming Maguey
+**Sugestão mais próxima / similares:** L'Air du Temps, Calèche, Quelques Fleurs L'Original
+**Perfil oposto:** Oros Pure Blooming Maguey, Tag Him Uomo Rosso
 *Fontes: fragrantica, scento*
 
 ## Youth Dew
@@ -52,5 +52,5 @@ Long-established American beauty house whose perfumes include classics such as Y
 **Avaliação da comunidade:** 3.7376/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Amber 07, Acqua di Nabeel Absolute, Fate Woman
-**Perfil oposto:** Riflesso, Nuit Étoilée
+**Perfil oposto:** Riflesso, Vert Fougère
 *Fontes: fragrantica, scento*

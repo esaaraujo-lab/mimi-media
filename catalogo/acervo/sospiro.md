@@ -12,6 +12,6 @@ Sospiro is a niche fragrance house from Italy.
 **Notas de topo:** Amaretto, Cassis, Rum, Bergamota
 **Notas de coração:** Âmbar, Patchouli, Sândalo
 **Notas de fundo:** Ládano, Baunilha, Benjoim
-**Sugestão mais próxima / similares:** Acqua di Nabeel Absolute, Just Peach, Jarrah
-**Perfil oposto:** Riflesso, The Italian Artists of Via Solferino
+**Sugestão mais próxima / similares:** Acqua di Nabeel Absolute, Just Peach, Intense Peach
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: scento*

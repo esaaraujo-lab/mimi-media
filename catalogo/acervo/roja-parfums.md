@@ -31,7 +31,7 @@ Roja Dove é perfumista britânico formado na Guerlain. Sua marca Roja Parfums c
 **Notas de coração:** Rosa, Gardénia, Jasmim, Ylang-Ylang, Violeta, Pêssego
 **Notas de fundo:** Cravo-da-Índia, Patchouli, Sândalo, Baunilha, Fava Tonka, Íris, Almíscar
 **Sugestão mais próxima / similares:** Enigma, Oceania, Quelques Fleurs L'Original
-**Perfil oposto:** Azzure Oud, Bussma
+**Perfil oposto:** Vie Sol, Ateeq
 *Fontes: scento*
 
 ## Diaghilev
@@ -45,8 +45,8 @@ Roja Dove é perfumista britânico formado na Guerlain. Sua marca Roja Parfums c
 **Notas de topo:** Bergamota, Tangerina, Limão
 **Notas de coração:** Gerânio, Rosa, Neroli, Jasmim, Ylang-Ylang, Heliotrópio, Pêssego
 **Notas de fundo:** Patchouli, Sândalo, Baunilha, Íris, Âmbar Cinzento, Almíscar
-**Sugestão mais próxima / similares:** Danger, Quelques Fleurs L'Original, Aseer Al Shawq Bronze
-**Perfil oposto:** Nuit Royale, Tribute
+**Sugestão mais próxima / similares:** Danger, Aseer Al Shawq Bronze, Quelques Fleurs L'Original
+**Perfil oposto:** Passion Nova, Expose Unisexe
 *Fontes: scento*
 
 ## Oasis
@@ -58,7 +58,7 @@ Roja Dove é perfumista britânico formado na Guerlain. Sua marca Roja Parfums c
 **Notas de coração:** Gerânio, Jasmim, Ylang-Ylang, Violeta, Jasmim Sambac
 **Notas de fundo:** Gálbano, Musgo de Carvalho, Vetiver, Madeira de Cedro, Sândalo, Benjoim, Baunilha, Íris, Íris, Ládano, Almíscar
 **Sugestão mais próxima / similares:** Cologne du Maghreb, Liyali Al Hilmiya, Apex Pour Homme
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Oligarch
@@ -66,8 +66,8 @@ Roja Dove é perfumista britânico formado na Guerlain. Sua marca Roja Parfums c
 **Notas de topo:** Bergamota, Lavanda, Lima, Limão, Tomilho
 **Notas de coração:** Flor de Laranjeira, Jasmim, Coco, Lírio, Champaca, Cassis, Maçã
 **Notas de fundo:** Cut Grass, Maté, Gálbano, Pimenta Rosa, Anis, Patchouli, Madeira de Cedro
-**Sugestão mais próxima / similares:** Oceania, 9 AM, Arabia Hamad
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Oceania, 9 AM, Blue Sky
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Prelude

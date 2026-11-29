@@ -12,8 +12,8 @@ German car maker whose fragrance line carries its name.
 **Notas de topo:** Bergamota, Cassis
 **Notas de coração:** Hortelã, Maçã
 **Notas de fundo:** Ambroxan, Almíscar, Patchouli
-**Sugestão mais próxima / similares:** Venti, Man Ice, Prince Charming
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Venti, Jubilant Him, Genius Event
+**Perfil oposto:** Eilish, Blessed Baraka
 *Fontes: scento*
 
 ## Select Night
@@ -21,5 +21,5 @@ German car maker whose fragrance line carries its name.
 **Notas de topo:** Lavanda, Cardamomo, Bergamota
 **Notas de coração:** Flor de Laranjeira, Madeira de Guaiaco, Madeira de Cedro
 **Notas de fundo:** Baunilha, Sândalo, Patchouli
-**Sugestão mais próxima / similares:** Individuel, Layton, Monarch
+**Sugestão mais próxima / similares:** Individuel, Layton, Opus I
 *Fontes: scento*

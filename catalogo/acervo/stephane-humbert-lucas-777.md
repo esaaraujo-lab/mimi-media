@@ -8,7 +8,7 @@
 Stéphane Humbert Lucas 777 is a niche fragrance house from France.
 
 ## Crying of Evil
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Stéphane Humbert Lucas
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Stéphane Humbert Lucas
 **Notas de topo:** Especiarias (61), Frutas Vermelhas (60), Violeta (20), Tuberosa
 **Notas de coração:** Couro (100), Sândalo (36), Rosa (8)
 **Notas de fundo:** Âmbar (56), Olívano (44), Patchouli (28), Almíscar (6)
@@ -16,12 +16,12 @@ Stéphane Humbert Lucas 777 is a niche fragrance house from France.
 **Desempenho (comunidade, 581 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1084/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Behind the Curtain Piazza alla Scala, Cocoa Morado, Godolphin
-**Perfil oposto:** Nuit Étoilée, Oros the Inventor Black
+**Sugestão mais próxima / similares:** Behind the Curtain Piazza alla Scala, Cocoa Morado, Intense Cedrat Boise
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## God of Fire
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Stéphane Humbert Lucas, Vincent Ricord
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Stéphane Humbert Lucas, Vincent Ricord
 **Notas de topo:** Manga (100), Limão (43), Gengibre (43), Frutas Vermelhas (23)
 **Notas de coração:** Cumarina (5), Jasmim (4), Cedro
 **Notas de fundo:** Almíscar (27), Agarwood (Oud) (17), Âmbar (15), Óleo de Cypriol (Nagarmotha) (5)
@@ -33,7 +33,7 @@ Stéphane Humbert Lucas 777 is a niche fragrance house from France.
 *Fontes: fragrantica, scento*
 
 ## Lady White Snake
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Stéphane Humbert Lucas
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Stéphane Humbert Lucas
 **Notas de topo:** Flor de Laranjeira (63), Madressilva (39), Tangerina (11)
 **Notas de coração:** Tuberosa (100), Magnólia (34), Jasmim (33)
 **Notas de fundo:** White Leather (81), Almíscar Branco (45), Âmbar
@@ -41,5 +41,5 @@ Stéphane Humbert Lucas 777 is a niche fragrance house from France.
 **Desempenho (comunidade, 439 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6583/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Flowerhead, Chic, Hundred Silent Ways
+**Sugestão mais próxima / similares:** Chic, Flowerhead, Hundred Silent Ways
 *Fontes: fragrantica, scento*

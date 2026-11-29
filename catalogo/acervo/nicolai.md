@@ -13,8 +13,8 @@ Parisian niche house with classically composed fragrances.
 **Notas de topo:** Bergamota, Laranja, Limão
 **Notas de coração:** Flor de Laranjeira, Lavanda, Alecrim
 **Notas de fundo:** Patchouli, Benjoim, Almíscar
-**Sugestão mais próxima / similares:** Acqua di Giò Eau de Toilette, Beau Acute, Classic
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Acqua di Giò Eau de Toilette, Classic, Beau Acute
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Patchouli Intense
@@ -23,5 +23,5 @@ Parisian niche house with classically composed fragrances.
 **Notas de coração:** Gerânio, Rosa, Canela
 **Notas de fundo:** Patchouli, Sândalo, Baunilha, Ládano, Incenso, Âmbar, Almíscar
 **Sugestão mais próxima / similares:** Ambassador Intense, Voyage Titan pour Homme, Youth Dew
-**Perfil oposto:** 212 VIP Black, Colonia Il Profumo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*

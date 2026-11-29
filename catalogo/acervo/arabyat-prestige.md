@@ -17,7 +17,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## ASHAA OUD NOIR
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Mustafa Firoz
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Mustafa Firoz
 **Notas de topo:** Gálbano (100), juniper berry (75), Bergamota (50), Limão (25)
 **Notas de coração:** Peppermint (75), Lavanda (50), Violeta (50)
 **Notas de fundo:** Musgo de Carvalho (100), Ambroxan (88), Âmbar (63), Sândalo (50), Madeira de Cedro (38), Oud
@@ -29,7 +29,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 *Fontes: fragrantica*
 
 ## ASHÁA BLANC
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** House of My Perfumes
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** House of My Perfumes
 **Notas de topo:** Bergamota (75), Tangerina (63)
 **Notas de coração:** Chá Verde (75), Chá Preto (75), Cassis (38)
 **Notas de fundo:** Almíscar (100), Âmbar Cinzento (38), Sândalo (13), Gálbano
@@ -50,7 +50,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.2945/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Turathi Blue, Majesty, Philos Messenger
-**Perfil oposto:** Tabac, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Aariz Intense
@@ -63,7 +63,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.3175/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Royal Blend Nero, Changing Constance, Khanjar
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Absolute Chill
 *Fontes: fragrantica*
 
 ## Aariz L’Absolu
@@ -76,7 +76,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.1864/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Shaghaf Oud Tonka, Nebula II, Bodacious
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Al Noor
@@ -120,7 +120,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 3.7143/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Carmina, In Perfect Harmony, Berries Weekend Violet
-**Perfil oposto:** Touch Oud, Femme Sport
+**Perfil oposto:** Artistic Perfumery GJ-02, Femme Sport
 *Fontes: fragrantica*
 
 ## Ash'aa Neroli
@@ -133,7 +133,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 2.8/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Neroli Sauvage, Escentric 02, Basil & Neroli
-**Perfil oposto:** Tribute, Prodigy Noir
+**Perfil oposto:** Hyrax, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Ashaa Neroli
@@ -148,12 +148,12 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Wind Flowers, De La Marque Gold, Narciso Rouge
-**Perfil oposto:** Mon Paris, Libre
+**Sugestão mais próxima / similares:** Wind Flowers, De La Marque Gold, Ego Exotic
+**Perfil oposto:** Libre, Miss Dior
 *Fontes: fragrantica*
 
 ## BAHIYA GARNET
-**Género:** Unissex · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cereja (100), Tangerina (33), Manga (33), Pera (33), Bergamota
 **Notas de coração:** Âmbar (67), Figo (33), Marine notes (33), Jasmim (17)
 **Notas de fundo:** Âmbar (67), Baunilha (33), Sândalo (17), Almíscar
@@ -186,7 +186,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.4886/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Hawas Verde, VOUX ZINGY, London Spice
-**Perfil oposto:** 9PM, Elysian
+**Perfil oposto:** Ilham al Oud, 1 Million
 *Fontes: fragrantica*
 
 ## Bedour
@@ -235,7 +235,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.2652/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Pyramid, Jewel Of Kimberly, Nomade
-**Perfil oposto:** Musk Silk Supreme, Fresh As Citrus
+**Perfil oposto:** Cardamom Body Oud, Fresh
 *Fontes: fragrantica*
 
 ## Bois Blanc
@@ -260,7 +260,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.3846/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Bouquet of Euphoria, CHERRY IN THE WOODS, Hypnotic
-**Perfil oposto:** Touch Oud, Luzane
+**Perfil oposto:** Luzane, Sabaya
 *Fontes: fragrantica*
 
 ## Cranberry Musk
@@ -272,7 +272,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 58 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8966/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Azure Royal, Tarteel Silver, Irresistible Givenchy
+**Sugestão mais próxima / similares:** Azure Royal, Irresistible Givenchy, Tarteel Silver
 *Fontes: fragrantica*
 
 ## Cursed
@@ -285,7 +285,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.2558/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Haltane, Aether, Batool
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Aseer Al Shawq Silver
 *Fontes: fragrantica*
 
 ## Ehsasi Bik
@@ -338,11 +338,11 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 61 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6557/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Layton, Individuel, Ani
+**Sugestão mais próxima / similares:** Layton, Individuel, Bandit
 *Fontes: fragrantica*
 
 ## FAHAD GAZE
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Julia Rodriguez
+**Ano:** 2025 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Julia Rodriguez
 **Notas de topo:** Metallic notes (63), Notas Especiadas (38), Elemi (6)
 **Notas de coração:** Flor de Laranjeira (88), Patchouli (56), Incenso (6)
 **Notas de fundo:** Baunilha (100), Musgo (19), Âmbar Cinzento
@@ -351,11 +351,11 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.3182/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Guilty Elixir de Parfum Pour Femme, Reflection 45 Man, Pegasus
-**Perfil oposto:** Stay Young Forever, Ocean Deep
+**Perfil oposto:** Of Course, Charismatic Pour Homme
 *Fontes: fragrantica*
 
 ## FAHAD REGAL
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Mustafa Firoz
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Mustafa Firoz
 **Notas de topo:** Ciclame (55)
 **Notas de coração:** Ládano
 **Notas de fundo:** Baunilha (100), Madeira de Cedro (64), Almíscar (27)
@@ -399,7 +399,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 41 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3171/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** SHAMS AL EMARAT KHUSUSI GLAZE & GLOW, Pi, Hayaz
+**Sugestão mais próxima / similares:** Hayaz, SHAMS AL EMARAT KHUSUSI GLAZE & GLOW, Pi
 *Fontes: fragrantica*
 
 ## Gelato Black Current Lolly
@@ -430,7 +430,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Lychee Musk, Love Key, Wardian
-**Perfil oposto:** Gayah, Libre Intense
+**Perfil oposto:** Anamaria Prodan, Love Strings
 *Fontes: fragrantica*
 
 ## Habibi Ana
@@ -505,7 +505,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.5349/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Ace, Al Qamar, SHAMS AL EMARAT KHUSUSI ICED PETAL
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: fragrantica*
 
 ## Hypnotic Vanilla
@@ -530,7 +530,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.1111/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Eshal Musk, Musk Tahara, Violet Musc
-**Perfil oposto:** The True Bold, Ocean Breeze
+**Perfil oposto:** Veteran Oud, Hawas Love
 *Fontes: fragrantica*
 
 ## Ishatar Amber Vanilla
@@ -555,7 +555,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.4688/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Cedrat Boise, Intense Cedrat Boise, Thé Noir 29
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Ishatar Roses Vanilla
@@ -572,7 +572,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 *Fontes: fragrantica*
 
 ## KOHL LUMINOUS
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Limão (100), Manga (90), Gengibre (40), Ruibarbo (20)
 **Notas de coração:** Violeta (60), Jasmim (20), Praliné (20), Pimenta Rosa
 **Notas de fundo:** Âmbar Cinzento (40), Musgo (40), Madeira de Cedro (30), Fava Tonka (10)
@@ -597,8 +597,8 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 44 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.1136/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Khashabi, Saudia Blend, Oudh Al Aswad
-**Perfil oposto:** So Candid, Inflorescence
+**Sugestão mais próxima / similares:** Khashabi, Saudia Blend, Majestic Oud
+**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Kohl Opulence
@@ -623,7 +623,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 3.9268/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Lynked Forever, Fantastic, De La Marque Rouge
-**Perfil oposto:** Cinderella, Noora Onyx
+**Perfil oposto:** Club De Nuit Woman Perfume Oil, Mera Gold
 *Fontes: fragrantica*
 
 ## La Di Da For Him
@@ -647,7 +647,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 266 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1992/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Si, Floral Bloom, Aristocrat Coral
+**Sugestão mais próxima / similares:** Si, Aristocrat Coral, Wind Flowers
 *Fontes: fragrantica*
 
 ## Lamsat Harir - Dubai Chocolate
@@ -732,14 +732,14 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.3514/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** KHAIR FUSION, Elysia Lychee Fizz, Habiba
-**Perfil oposto:** The True Bold, Ocean Breeze
+**Perfil oposto:** Qasr Al Oud, Veteran Oud
 *Fontes: fragrantica*
 
 ## MAHAD AL DHAHAB
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## MARWA
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota da Calábria (32), Limão (19), Sicilian Orange
 **Notas de coração:** Nigerian Ginger (100), Ceylon Cinnamon (41), Tunisian Neroli (23)
 **Notas de fundo:** Ambroxan (75), Chinese Black Tea (67), Olívano (44), Madeira de Guaiaco (43)
@@ -771,7 +771,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Hareem Al Sultan Blue, Royale, Kohl Opulence
+**Sugestão mais próxima / similares:** Royale, Hareem Al Sultan Blue, Now Women
 *Fontes: fragrantica*
 
 ## Marasi For Her
@@ -784,7 +784,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.3125/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Angel Stellar, Angel, Angel Muse
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** Star Magnolia, Deserve Women
 *Fontes: fragrantica*
 
 ## Marasi For Him
@@ -809,7 +809,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.6818/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** MARSHMALLOW BLUSH, Elysia Marshmallow, Odyssey Marshmallow
-**Perfil oposto:** Oud Laki, Cinderella
+**Perfil oposto:** Star Magnolia, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Marwa Extrait
@@ -846,7 +846,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.459/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** AL DAIEM, Forest Grove, Aariz
-**Perfil oposto:** Tabac, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Musk Tahira
@@ -857,7 +857,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Acordes:** oud (100), floral branco (17), almiscarado (17), lavanda (17), especiado fresco (8), atalcado (5), animalico (3), doce (3)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Exclusive Jeon, Infini Oud, AMEER
+**Sugestão mais próxima / similares:** Exclusive Jeon, Eminence Oud, Oud Mystery Intense
 *Fontes: fragrantica*
 
 ## Mutheer
@@ -881,8 +881,8 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.8333/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Extradose Femme, Uno Sensuale, Imperial
-**Perfil oposto:** CLEOPATRA, Senora
+**Sugestão mais próxima / similares:** Extradose Femme, Uno Sensuale, Yumun
+**Perfil oposto:** Anamaria Prodan, Senora
 *Fontes: fragrantica*
 
 ## Nashwa
@@ -895,7 +895,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 3.95/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Turathi Blue, Hacivat, Stellar Musk
-**Perfil oposto:** Mayar, Tabac
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Nashwa Noir
@@ -908,7 +908,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Sceptre Amazonite, The Serpent, African Leather
-**Perfil oposto:** Inflorescence, Fierte Luna
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Nashwa Oud
@@ -932,8 +932,8 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Portrait Café Noir, Oud Nectar, Revolt Uncaged
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Oud Nectar, Portrait Café Noir, African Leather
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Nayel Her Majesty
@@ -958,7 +958,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Kashmir Musk, Marfa, Moonlit
-**Perfil oposto:** Amber Sogara, Craze Bleu
+**Perfil oposto:** Saaq Al Oud, Fresh
 *Fontes: fragrantica*
 
 ## Nayel Oud
@@ -983,7 +983,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.402/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Babycat, Rifaaqat, Fierte
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Cotton Candy Musk, Dirham
 *Fontes: fragrantica*
 
 ## Nisma
@@ -1056,7 +1056,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.0838/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Infrad Luxe, Kiss, Hawas Addiction
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Ameer Al Arab, Fresh
 *Fontes: fragrantica*
 
 ## Nyla Vani-Elle
@@ -1069,7 +1069,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.1328/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Bianco Latte, Cream Velvet, Éclair Affair
-**Perfil oposto:** Moonstone Bleu, SULTAN AL LAIL
+**Perfil oposto:** Nicocello, Signature Brown
 *Fontes: fragrantica*
 
 ## Omniya
@@ -1082,7 +1082,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.3/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Guidance, Bayn Al Asrar, Decadent Dream
-**Perfil oposto:** Chic Velvet Vert Secret, Artistic Perfumery PM-02
+**Perfil oposto:** Femme Sport, Sueño
 *Fontes: fragrantica*
 
 ## Oud Al Layl
@@ -1094,8 +1094,8 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 303 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9901/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Terhaal, Watani Intense, Hanaa
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Sugestão mais próxima / similares:** Terhaal, Watani Intense, Oud Noir Intense Parfum
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Pear Musk
@@ -1108,7 +1108,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Pear Inc., La Belle, Azure Royal
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Perfil oposto:** Oud Luxuria, Fresh
 *Fontes: fragrantica*
 
 ## Pink Leather
@@ -1132,7 +1132,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** XO Homme, HAYAATI MEN, Bloom Love in Valley
+**Sugestão mais próxima / similares:** XO Homme, HAYAATI MEN, Monarch
 *Fontes: fragrantica*
 
 ## Portrait Azure
@@ -1145,7 +1145,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.8333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Sauvage Elixir, Aventus, Hacivat
-**Perfil oposto:** Skin Couture Sport, Ibreez Pour Homme
+**Perfil oposto:** Shiyaaka Sky, Solo Pour Homme Blue
 *Fontes: fragrantica*
 
 ## Portrait Café Noir
@@ -1201,11 +1201,11 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.6341/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Azzure Oud, Al Qurashi Blend, Celoud
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## RAMAD
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Mustafa Firoz
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Mustafa Firoz
 **Notas de topo:** Cardamomo (100), Laranja Amarga (17), Limão, Hortelã
 **Notas de coração:** Canela (83), Lavanda (67), Noz-Moscada (33), Sálvia Esclareia (17)
 **Notas de fundo:** Tabaco (100), Âmbar (83), Madeira de Cedro (67), Fava Tonka (17)
@@ -1217,7 +1217,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 *Fontes: fragrantica*
 
 ## RUMIEL
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Mustafa Firoz
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Mustafa Firoz
 **Notas de topo:** Banana (100), Canela (29), Noz-Moscada (14)
 **Notas de coração:** Rum (57), Leite (14), Framboesa
 **Notas de fundo:** Patchouli (43), Baunilha (43), Almíscar (29), Fava Tonka (14)
@@ -1225,8 +1225,8 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 53 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.434/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Veneno, Bahiya Ruby, Melissa Royal Bee
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Sugestão mais próxima / similares:** Veneno, Bahiya Ruby, Western Shisha
+**Perfil oposto:** Eau Debonaire, Venti Sublime
 *Fontes: fragrantica*
 
 ## Raees
@@ -1239,7 +1239,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.5253/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Acqua Di Giò Profondo, Tres Nuit Lyric, Jorge di Profondo
-**Perfil oposto:** Elysian, Saam
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Raees Aurum
@@ -1276,7 +1276,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.4231/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Erba Pura, Kirke, Wisdom
-**Perfil oposto:** Skin Couture Sport, 9pm Elixir
+**Perfil oposto:** Skin Couture Sport, Aura Silver
 *Fontes: fragrantica*
 
 ## Raess
@@ -1348,8 +1348,8 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 32 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0938/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Nuha Vanilla Pearl, Kings & Queens Malika, Mmmm...
-**Perfil oposto:** Artistic Perfumery PM-02, Adventurous
+**Sugestão mais próxima / similares:** Nuha Vanilla Pearl, Mmmm..., Ahl
+**Perfil oposto:** Artistic Perfumery GIS-02, Deserve Women
 *Fontes: fragrantica*
 
 ## Revolt Uncaged
@@ -1362,7 +1362,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.2692/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tero, Mazaaj, Private Key To My Success
-**Perfil oposto:** Amber Sogara, Niche Royal Vert
+**Perfil oposto:** Anhaar Valley, Amber Sogara
 *Fontes: fragrantica*
 
 ## Revolt Uprising
@@ -1374,7 +1374,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 44 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3864/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Ani, Spectre Ghost, Dark Scudo
+**Sugestão mais próxima / similares:** Ani, Spectre Ghost, For Men
 *Fontes: fragrantica*
 
 ## Rihla
@@ -1416,7 +1416,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 42 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Hawas Addiction, Yasat, Hayaz Aura
+**Sugestão mais próxima / similares:** Hawas Addiction, Yasat, 9 PM Rebel
 *Fontes: fragrantica*
 
 ## Swar D'Amour
@@ -1428,7 +1428,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Velvet Vanilla, Mouda, Nice Feelings
+**Sugestão mais próxima / similares:** Velvet Vanilla, Mouda, Wanderer
 *Fontes: fragrantica*
 
 ## Swar Seduire
@@ -1441,7 +1441,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 3.5149/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Cocoa Morado, Farah, Zodiac Lunaris
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Absolute Chill
 *Fontes: fragrantica*
 
 ## Swar Serpentine
@@ -1466,11 +1466,11 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Very Good Girl, Very Good Girl Elixir, YUM YUM
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** Femme Sport, Asdaf
 *Fontes: fragrantica*
 
 ## UHUD
-**Género:** Unissex · **Família:** Gourmand · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Gourmand · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Caramelo (100), Frutas Vermelhas (64), Rosa
 **Notas de coração:** Framboesa (66), Mel (51), Fava Tonka (34)
 **Notas de fundo:** Baunilha (94), Almíscar Branco (43), Âmbar (17)
@@ -1479,7 +1479,7 @@ Arabyat Prestige é uma marca disponível na Maison de MiMi com entrega em todo 
 **Avaliação da comunidade:** 4.2741/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Bianco Latte, Melted Glaze, Virgin Musc
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Patchouli, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Youn Habibi

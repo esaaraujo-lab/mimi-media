@@ -21,7 +21,7 @@ French fashion house with a futuristic image, known for mass-appeal fragrances s
 *Fontes: fragrantica, scento*
 
 ## 1 Million Privé
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Christophe Raynaud
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Christophe Raynaud
 **Notas de topo:** Canela (100), Blood Mandarin (24)
 **Notas de coração:** Tabaco (67), Mirra (35)
 **Notas de fundo:** Fava Tonka (55), Patchouli
@@ -29,11 +29,11 @@ French fashion house with a futuristic image, known for mass-appeal fragrances s
 **Desempenho (comunidade, 4296 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3785/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oajan, Milano Prive, Spicebomb Dark Leather
+**Sugestão mais próxima / similares:** Oajan, Milano Prive, Veneno
 *Fontes: fragrantica, scento*
 
 ## Fame Parfum
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas, Dora Baghriche, Marie Salamagne
+**Ano:** 2023 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas, Dora Baghriche, Marie Salamagne
 **Notas de topo:** Manga (100), Bergamota (24), Pimenta Rosa (19)
 **Notas de coração:** Jasmim (58), Incenso (olívano) (27), Patchouli (25)
 **Notas de fundo:** Benjoim (50), Sândalo (50), Almíscar (36), Helvetolide
@@ -41,12 +41,12 @@ French fashion house with a futuristic image, known for mass-appeal fragrances s
 **Desempenho (comunidade, 1224 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1136/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Lamar, Annone, Niswah
-**Perfil oposto:** Morning Chess, Nuit Étoilée
+**Sugestão mais próxima / similares:** Lamar, Niswah, God of Fire
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Fame in Love
-**Concentração:** parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Clement Gavarry, Dora Baghriche, Fabrice Pellegrin
+**Ano:** 2025 · **Concentração:** parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Clement Gavarry, Dora Baghriche, Fabrice Pellegrin
 **Notas de topo:** Morango (100), Green Mandarin (15), Manjericão (4)
 **Notas de coração:** Jasmim (10), Íris (raiz) (1), Incenso
 **Notas de fundo:** Vanilla Absolute (40), Mineral notes (25), Patchouli (2)
@@ -58,7 +58,7 @@ French fashion house with a futuristic image, known for mass-appeal fragrances s
 *Fontes: fragrantica, scento*
 
 ## Invictus Platinum
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Absinthe (100), Toranja (68)
 **Notas de coração:** Hortelã (95), Lavanda (23)
 **Notas de fundo:** Cipreste (31), Patchouli
@@ -66,13 +66,13 @@ French fashion house with a futuristic image, known for mass-appeal fragrances s
 **Desempenho (comunidade, 2788 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2371/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Odyssey Aqua Edition, Modest Pour Homme Une, Viking
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Odyssey Aqua Edition, Viking, Modest Pour Homme Une
+**Perfil oposto:** Fiamma, Evoke Red Edition Him
 **Na loja MAISON de MiMi:** código #350 · R$ 99 · sob encomenda
 *Fontes: fragrantica, scento*
 
 ## Invictus Victory
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
 **Notas de topo:** Pimenta Rosa (17), Limão
 **Notas de coração:** Olívano (19), Lavanda (16)
 **Notas de fundo:** Baunilha (100), Fava Tonka (57), Âmbar (45)
@@ -84,7 +84,7 @@ French fashion house with a futuristic image, known for mass-appeal fragrances s
 *Fontes: fragrantica, scento*
 
 ## Invictus Victory Elixir
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Anne Flipo, Domitille Michalon Bertier, Nicolas Beaulieu
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Anne Flipo, Domitille Michalon Bertier, Nicolas Beaulieu
 **Notas de topo:** Lavanda (24), Cardamomo (20), Pimenta Preta (5)
 **Notas de coração:** Incenso (24), Patchouli
 **Notas de fundo:** Vanilla Pod (100), Fava Tonka (64)
@@ -108,7 +108,7 @@ French fashion house with a futuristic image, known for mass-appeal fragrances s
 *Fontes: fragrantica, scento*
 
 ## Lady Million Fabulous
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Anne Flipo
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Anne Flipo
 **Notas de topo:** Tangerina (16), Pimenta Rosa (13)
 **Notas de coração:** Tuberosa (59), Solar Notes (53), Jasmim (39), Ylang-Ylang (24)
 **Notas de fundo:** Baunilha (100), Fava Tonka (75), Musgo
@@ -120,7 +120,7 @@ French fashion house with a futuristic image, known for mass-appeal fragrances s
 *Fontes: fragrantica, scento*
 
 ## Lady Million Privé
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo
 **Notas de topo:** Notas Amadeiradas (56), Flor de Laranjeira (13)
 **Notas de coração:** Baunilha (50), Framboesa (41), Heliotrópio
 **Notas de fundo:** Cacau (100), Mel (93), Patchouli (72)
@@ -129,11 +129,11 @@ French fashion house with a futuristic image, known for mass-appeal fragrances s
 **Avaliação da comunidade:** 3.7454/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Black Orchid, Tobacco Vanille, Galactic Men Intense
-**Perfil oposto:** Jour d'Hermès, Baiser Volé
+**Perfil oposto:** Baiser Volé, Jour d'Hermès
 *Fontes: fragrantica, scento*
 
 ## Million Gold For Her
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alienor Massenet, Loc Dong, Nathalie Benareau, Suzy Le Helley
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alienor Massenet, Loc Dong, Nathalie Benareau, Suzy Le Helley
 **Notas de topo:** Pera (81), Rosa (11), Lavanda (9)
 **Notas de coração:** Ylang-Ylang (92), Jasmim (66)
 **Notas de fundo:** Baunilha (100), Almíscar (49), Musgo
@@ -142,7 +142,7 @@ French fashion house with a futuristic image, known for mass-appeal fragrances s
 **Avaliação da comunidade:** 4.0399/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Infinity For Women, Céleste, Trussardi Elegantly Cool
-**Perfil oposto:** Morning Chess, C Woody Leather
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Million Gold For Her Le Parfum
@@ -153,7 +153,7 @@ French fashion house with a futuristic image, known for mass-appeal fragrances s
 *Fontes: scento*
 
 ## Phantom Parfum
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Dominique Ropion, Juliette Karagueuzoglou
+**Ano:** 2023 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Dominique Ropion, Juliette Karagueuzoglou
 **Notas de topo:** Cardamomo (42), Bergamota (33), Ruibarbo (23), Limão (21)
 **Notas de coração:** Lavanda (67), Madeira de Cedro (13), Patchouli (9), Gerânio
 **Notas de fundo:** Baunilha (100), Bálsamo de Tolu (20), Vetiver do Haiti (9)
@@ -165,7 +165,7 @@ French fashion house with a futuristic image, known for mass-appeal fragrances s
 *Fontes: fragrantica, scento*
 
 ## Phantom in Red
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Juliette Karagueuzoglou, Nicolas Beaulieu
+**Ano:** 2025 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Juliette Karagueuzoglou, Nicolas Beaulieu
 **Notas de topo:** Plum Liquor (75), Açafrão (74), Bergamota
 **Notas de coração:** Lavanda (86), Sálvia (29), Flor de Laranjeira
 **Notas de fundo:** Madeira de Âmbar (100), Benjoim (64), Oud (55), Tabaco (44)
@@ -177,7 +177,7 @@ French fashion house with a futuristic image, known for mass-appeal fragrances s
 *Fontes: fragrantica, scento*
 
 ## Pure XS
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Bruno Jovanovic, Caroline Dumur
+**Ano:** 2017 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Bruno Jovanovic, Caroline Dumur
 **Notas de topo:** Gengibre (40), Toranja (13), Tomilho (11), Bergamota (10), Green Accord
 **Notas de coração:** Baunilha (100), Liquor (90), Canela (45), Couro (27), Maçã (8)
 **Notas de fundo:** Mirra (84), Açúcar (72), Notas Amadeiradas (15), Cedro (14), Cashmeran (2), Patchouli
@@ -189,12 +189,12 @@ French fashion house with a futuristic image, known for mass-appeal fragrances s
 *Fontes: fragrantica, scento*
 
 ## Pure Xs for Her
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas:** Popcorn (100), Baunilha (82), Ylang-Ylang (36), Coco (31), Pêssego (28), Flor de Laranjeira (18), Almíscar Branco (6), Sândalo (2), Madeira de Âmbar (2), Ambrette
 **Acordes:** baunilha (100), doce (85), amadeirado (67), atalcado (57), floral amarelo (49), coco (45), lactónico (40), almiscarado (40)
 **Desempenho (comunidade, 5852 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0422/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Coco Vanille, Lust For Sun, Terracotta
-**Perfil oposto:** Morning Chess, C Woody Leather
+**Sugestão mais próxima / similares:** Coco Vanille, Lust For Sun, SAWSAN
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*

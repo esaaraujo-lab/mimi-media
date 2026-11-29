@@ -18,7 +18,7 @@
 **Avaliação da comunidade:** 3.6378/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Oud for Greatness, Portrait Revival
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Ambrosia Imperiale
@@ -30,7 +30,7 @@
 **Desempenho (comunidade, 409 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8313/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Western Shisha, Colosseum, Inej
+**Sugestão mais próxima / similares:** Western Shisha, Colosseum, Halfeti Cedar
 *Fontes: fragrantica*
 
 ## Amorous Intense
@@ -54,8 +54,8 @@
 **Desempenho (comunidade, 141 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7376/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Bedour, Classic Moment For Women, Khalsat
-**Perfil oposto:** Fresh As Citrus, Yumna
+**Sugestão mais próxima / similares:** Bedour, Khalsat, Classic Moment For Women
+**Perfil oposto:** Fresh, Rider Blue
 *Fontes: fragrantica*
 
 ## Arcanum
@@ -68,7 +68,7 @@
 **Avaliação da comunidade:** 4.0171/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Herod, Pardon, Thai Wood
-**Perfil oposto:** Zamurrod, Shadow Ice
+**Perfil oposto:** Absolute Chill, Fresh
 *Fontes: fragrantica*
 
 ## Atardecer
@@ -81,7 +81,7 @@
 **Avaliação da comunidade:** 4.0152/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Fahrenheit Parfum, Gucci Guilty Absolute, Qissa Gala
-**Perfil oposto:** Mayar, Shaghaf Oud Elixir
+**Perfil oposto:** Arabian Prestige Absolute, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Aubade
@@ -141,7 +141,7 @@
 **Desempenho (comunidade, 395 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0759/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Mehwish, Cheirosa 62, Poison Girl
+**Sugestão mais próxima / similares:** Mehwish, Cheirosa 62, Sweet Oriental Dream
 *Fontes: fragrantica*
 
 ## Cabana Sunset
@@ -153,7 +153,7 @@
 **Desempenho (comunidade, 109 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.9358/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Venus de Milo Nectar, Kolada, Ifrah
+**Sugestão mais próxima / similares:** Venus de Milo Nectar, Ifrah, Kolada
 *Fontes: fragrantica*
 
 ## Carte Blanche
@@ -190,7 +190,7 @@
 **Avaliação da comunidade:** 3.8615/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Dolce Passione, Tiramisu Coco, Molten Caramel
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## Creme Imepriale
@@ -236,7 +236,7 @@
 **Desempenho (comunidade, 99 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8586/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** The Embrace, Caffe Latte, COFFEE BLEND
+**Sugestão mais próxima / similares:** The Embrace, COFFEE BLEND, Caffe Latte
 *Fontes: fragrantica*
 
 ## Eau Debonaire
@@ -248,7 +248,7 @@
 **Desempenho (comunidade, 45 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9778/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Reflection Man, Tahnoun Exceptional, Aura Ultime
+**Sugestão mais próxima / similares:** Reflection Man, Aura Ultime, Tahnoun Exceptional
 *Fontes: fragrantica*
 
 ## Eclat Pistache
@@ -297,7 +297,7 @@
 **Avaliação da comunidade:** 3.6154/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Atomic Rose, Karus Secret Musk, Infini Rose
-**Perfil oposto:** Pacific Blue, Just Peach
+**Perfil oposto:** Cotton Candy Musk, Daring Blue For Life
 *Fontes: fragrantica*
 
 ## Emblaze
@@ -309,8 +309,8 @@
 **Desempenho (comunidade, 32 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.4375/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Black Lacquer, Maghateer, Fawah Midnight Edition
-**Perfil oposto:** So Candid, Neroli Portofino
+**Sugestão mais próxima / similares:** Black Lacquer, Maghateer, Fate Woman
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Empyreal
@@ -322,7 +322,7 @@
 **Desempenho (comunidade, 84 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9286/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Anar, White Chocolate Ganache, Chocolat Parfum
+**Sugestão mais próxima / similares:** Anar, White Chocolate Ganache, Lelas Kamilia
 *Fontes: fragrantica*
 
 ## Exalt Nuit
@@ -335,7 +335,7 @@
 **Avaliação da comunidade:** 3.5172/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Carlisle, The Blazing Mr Sam, Opus XIV – Royal Tobacco
-**Perfil oposto:** Amber Sogara, Florabellio
+**Perfil oposto:** Anhaar Valley, Amber Sogara
 *Fontes: fragrantica*
 
 ## Intimus
@@ -371,7 +371,7 @@
 **Desempenho (comunidade, 89 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5056/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Zino Davidoff, Highness White, CK Be
+**Sugestão mais próxima / similares:** Zino Davidoff, Highness White, Blue Homme
 *Fontes: fragrantica*
 
 ## Lost in a Dream
@@ -384,7 +384,7 @@
 **Avaliação da comunidade:** 3.7743/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Lelas Bordo, Celestial iris, Soir Exclusif
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Luxe Absolu
@@ -396,8 +396,8 @@
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.3667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** French Leather, Zumar, Oud Madness
-**Perfil oposto:** Neroli Portofino, Lazuli
+**Sugestão mais próxima / similares:** French Leather, Oud Madness, Zumar
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Lyrik
@@ -433,7 +433,7 @@
 **Desempenho (comunidade, 197 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4569/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Biscotti Melon Misk, Cerise, Dirham Cloud
+**Sugestão mais próxima / similares:** Biscotti Melon Misk, Cerise, Coconut Lagoon
 *Fontes: fragrantica*
 
 ## Miel Extase
@@ -469,8 +469,8 @@
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.0588/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud 07, Midnight Amber, Jean Lowe Noir
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Oud 07, Midnight Amber, Oud Luxuria
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Opulentas
@@ -482,7 +482,7 @@
 **Desempenho (comunidade, 50 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.18/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Beau Acute, Empressa, Intimus
+**Sugestão mais próxima / similares:** Beau Acute, Empressa, Red Aoud
 *Fontes: fragrantica*
 
 ## Oud Imperium
@@ -495,7 +495,7 @@
 **Avaliação da comunidade:** 2.8333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oud Makhallat, Oud Satin Mood, Hugo
-**Perfil oposto:** Ustad, MUHARIB
+**Perfil oposto:** Saaq Al Oud, Fresh
 *Fontes: fragrantica*
 
 ## Oud Luxuria
@@ -519,7 +519,7 @@
 **Desempenho (comunidade, 35 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6857/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** CK One, Hide And Seek, Red Sky
+**Sugestão mais próxima / similares:** CK One, Red Sky, Hide And Seek
 *Fontes: fragrantica*
 
 ## Peach Aurum
@@ -531,7 +531,7 @@
 **Desempenho (comunidade, 102 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.7353/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Monarch, Althaïr Exclusif, Mutheer
+**Sugestão mais próxima / similares:** Monarch, Althaïr Exclusif, Powdery
 *Fontes: fragrantica*
 
 ## Primas
@@ -556,7 +556,7 @@
 **Avaliação da comunidade:** 4.1863/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Changing Constance, Aftermath, Farah
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## Reve Nuit
@@ -568,7 +568,7 @@
 **Desempenho (comunidade, 63 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2698/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Vetiver & Golden Vanilla, Versencia Rouge, L'Eau d'Issey Pour Homme
+**Sugestão mais próxima / similares:** Vetiver & Golden Vanilla, Versencia Rouge, Siesta Drive
 *Fontes: fragrantica*
 
 ## Reverie Blanc
@@ -593,7 +593,7 @@
 **Avaliação da comunidade:** 3.7059/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Bodacious, Zukhruf Cherry, Let's Move Tango
-**Perfil oposto:** Touch Oud, Deserve Women
+**Perfil oposto:** Star Magnolia, Deserve Women
 *Fontes: fragrantica*
 
 ## Sartorial Nuit
@@ -617,8 +617,8 @@
 **Desempenho (comunidade, 58 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8276/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Pardon, Scandal, Vie Feu
-**Perfil oposto:** Amber Sogara, Fresh As Citrus
+**Sugestão mais próxima / similares:** Pardon, Scandal, Bavaria The Gemstone Azlan
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## Siesta Drive
@@ -642,8 +642,8 @@
 **Desempenho (comunidade, 118 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9831/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Pegasus, Shahoor Intense, Amore Caffè
-**Perfil oposto:** Moonstone Bleu, Russe Leather
+**Sugestão mais próxima / similares:** Pegasus, Amore Caffè, Shahoor Intense
+**Perfil oposto:** Cotton Candy Musk, Absolute Chill
 *Fontes: fragrantica*
 
 ## Soleil Matin
@@ -655,7 +655,7 @@
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Percival, Juniper Sling, Rasasi Pour Homme L'eau Rouge
+**Sugestão mais próxima / similares:** Percival, Juniper Sling, Club de Nuit Sillage
 *Fontes: fragrantica*
 
 ## Splendeur Absolu
@@ -680,7 +680,7 @@
 **Avaliação da comunidade:** 4.1739/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Falak, Biscotti Caramel Pop, Minya Caramel Dulce
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Absolute Chill
 *Fontes: fragrantica*
 
 ## The Embrace
@@ -717,7 +717,7 @@
 **Avaliação da comunidade:** 4.1116/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Eternal Coffee, Infrad Luxe, Cashmere Vanille
-**Perfil oposto:** Amber Sogara, Lazuli
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## Venom of Love
@@ -729,8 +729,8 @@
 **Desempenho (comunidade, 438 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1986/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Lost Cherry, Bodacious, Forbidden Love
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Sugestão mais próxima / similares:** Lost Cherry, Bodacious, Lush Cherry
+**Perfil oposto:** Lelas Chilly Chill, Turath Malaki
 *Fontes: fragrantica*
 
 ## Verve Matin
@@ -755,7 +755,7 @@
 **Avaliação da comunidade:** 3.8053/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Red Tobacco, Carlisle, Black Onyx
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Vivamor
@@ -768,7 +768,7 @@
 **Avaliação da comunidade:** 4.1272/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Hacivat, Aventus, Baccarat Rouge 540
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## XO Brandy
@@ -780,8 +780,8 @@
 **Desempenho (comunidade, 124 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.121/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Bitter Peach, PHANTOM MY HERO IN NEW YORK, Craft Aura
-**Perfil oposto:** Amber Sogara, Lazuli
+**Sugestão mais próxima / similares:** Bitter Peach, Craft Aura, PHANTOM MY HERO IN NEW YORK
+**Perfil oposto:** Eau Debonaire, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Xenial
@@ -805,6 +805,6 @@
 **Desempenho (comunidade, 52 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7885/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Venom of Love, Queen of Hearts, Reverie Rouge
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Venom of Love, Queen of Hearts, Lush Cherry
+**Perfil oposto:** Patchouli, Lelas Chilly Chill
 *Fontes: fragrantica*

@@ -10,7 +10,7 @@ Spanish luxury house with roots in leather craft, whose fragrance line plays wit
 
 ## 001 Man
 **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Oros Pure Blooming Maguey, Black Opium Intense
 *Fontes: scento*
 
 ## 001 Woman

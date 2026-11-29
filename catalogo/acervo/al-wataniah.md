@@ -14,7 +14,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## AL DAIEM
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Notas Verdes (100), Bergamota (100), Gengibre (86), Limão (71), Cardamomo (57), Toranja (29)
 **Notas de coração:** Pimenta Rosa (86), Mate (86), Incenso (71), Violeta (57), Jasmim Sambac (43), Noz-Moscada
 **Notas de fundo:** Vetiver (71), Bétula (57), Fava Tonka (14), Madeira de Caxemira (14), Madeira de Guaiaco (14), Almíscar
@@ -41,7 +41,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## AMEERATI
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2019 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Almíscar (100), Notas Verdes (39), Cítricos (34)
 **Notas de coração:** Notas Herbais (39), Notas Amadeiradas (10)
 **Notas de fundo:** Notas Atalcadas (63), Notas Especiadas
@@ -53,7 +53,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 *Fontes: fragrantica*
 
 ## AMEERI
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Toranja (100), Granny Smith apple (78), Lilás (67), Frésia (56), Blueberry (44)
 **Notas de coração:** Chinese Tea (78), Nectarine (78), Lírio (78), Madressilva (67)
 **Notas de fundo:** Sequoia (89), Orquídea (56), Baunilha (44), Ameixa (44), Almíscar (33), Zimbro
@@ -65,7 +65,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 *Fontes: fragrantica*
 
 ## AMNIA
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pimenta Rosa (100), Amêndoa (97)
 **Notas de coração:** Tuberosa (94), Flor de Laranjeira (68)
 **Notas de fundo:** Baunilha (90), Fava Tonka (87), Patchouli
@@ -74,11 +74,11 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.28/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Scandal, Rose Arabia Almond, Hypnotic Poison Eau de Parfum
-**Perfil oposto:** Amber Sogara, Ya'E
+**Perfil oposto:** Patchouli, Lelas Chilly Chill
 *Fontes: fragrantica*
 
 ## ATTAR AL WESAL
-**Género:** Unissex · **Concentração:** Óleo (Attar) · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2020 · **Género:** Unissex · **Concentração:** Óleo (Attar) · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lavanda (100), Pera (73), Hortelã (55), Bergamota (19), Limão (17)
 **Notas de coração:** Canela (36), Sálvia Esclareia (23), Cominho
 **Notas de fundo:** Black Vanilla Husk (89), Âmbar (39), Cedro (33), Patchouli (5)
@@ -90,7 +90,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 *Fontes: fragrantica*
 
 ## ATTAR AL WESAL GOLD
-**Género:** Masculino · **Concentração:** Óleo (Attar) · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Masculino · **Concentração:** Óleo (Attar) · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Toranja (100), Hortelã (100), Bergamota (50), Pera (50), Lavanda
 **Notas de coração:** Canela (50), Cominho
 **Notas de fundo:** Baunilha (50), Patchouli, Cedro, Âmbar
@@ -111,7 +111,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** My Way, AMEERATI, Aurum Summer
-**Perfil oposto:** Miraj Exclusif, Aqua
+**Perfil oposto:** Valentino Donna Born in Roma Intense, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Ain Emarat
@@ -123,11 +123,11 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5385/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, Strength in Amber, Layton Eau de Parfum
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, Strength in Amber, Rugir
 *Fontes: fragrantica*
 
 ## Al Daiem Elixir
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Coco (86), Bergamota (57), Melancia (43), Mirabelle Plum (29)
 **Notas de coração:** Chestnut (100), Flor de Laranjeira (86), Âmbar (14), Madeira de Cedro
 **Notas de fundo:** Fava Tonka (100), Sândalo (29), Almíscar (14), Patchouli
@@ -139,7 +139,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 *Fontes: fragrantica*
 
 ## Al Layl
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2021 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Framboesa (100), Café (71), Lavanda (29), Bergamota
 **Notas de coração:** Jasmim (71), Pêssego (48), Rosa (36), Cashmeran (28)
 **Notas de fundo:** Almíscar (33), Sândalo (28), Patchouli (16)
@@ -148,7 +148,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.381/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Golden Honey, Polite Oud, Daarej Passione for Her
-**Perfil oposto:** Fresh As Citrus, Essence de Blanc
+**Perfil oposto:** Fresh, Green Tea
 *Fontes: fragrantica*
 
 ## Alya
@@ -161,7 +161,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 3.5714/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Oud Beyond The Wall, Modest Pour Femme Deux, Black Orchid
-**Perfil oposto:** Touch Oud, Aqua
+**Perfil oposto:** Aqua, Deserve Women
 *Fontes: fragrantica*
 
 ## Anwan
@@ -177,7 +177,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 *Fontes: fragrantica*
 
 ## Arya
-**Género:** Unissex · **Família:** Cítrico Amadeirado · **Inspiração:** Paradoxe - Prada (~70%) · **Faixa de preço de referência:** R$150-260
+**Ano:** 2025 · **Género:** Unissex · **Família:** Cítrico Amadeirado · **Inspiração:** Paradoxe - Prada (~70%) · **Faixa de preço de referência:** R$150-260
 **Notas de topo:** Pera (19), Bergamota (13), Pimenta Rosa (6)
 **Notas de coração:** Lírio (100), Neroli (69), Jasmim (19)
 **Notas de fundo:** Musgo (31), Almíscar (13), Clearwood (13), Âmbar
@@ -185,8 +185,8 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 18 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7778/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Haizum Intense, Lelas Niche Flower, Prince Charming
-**Perfil oposto:** Mayar, Amber Oud Gold Edition
+**Sugestão mais próxima / similares:** Haizum Intense, Lelas Niche Flower, Jubilant Him
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Arya Peony Rose
@@ -199,7 +199,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.1176/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Guidance, Guidance 46, Mahab
-**Perfil oposto:** Cedrus Blanc, Moonstone Bleu
+**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Asateer
@@ -218,7 +218,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Género:** Unissex · **Concentração:** Óleo (Attar) · **Família:** Body Mist · **Faixa de preço de referência:** R$70-250
 
 ## BAREEQ AL DHAHAB
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Rosa (78), Açafrão (49), Pimenta (26)
 **Notas de coração:** Agarwood (Oud) (100), Caramelo (51), Patchouli (7), Notas Florais
 **Notas de fundo:** Incenso (74), Âmbar (53), Notas Amadeiradas (46), Almíscar (5)
@@ -227,7 +227,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 3.9893/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Shaghaf Oud, Blue Sapphire, Nuit Royale
-**Perfil oposto:** Kick, Deux Cent Douze VIP Black
+**Perfil oposto:** Infinite Pour Homme, Disclosure Adventure
 **Na loja MAISON de MiMi:** código 257 · R$ 257 · sob encomenda
 *Fontes: fragrantica*
 
@@ -247,7 +247,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 *Fontes: fragrantica*
 
 ## CASTILLA
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cassis (100), Bergamota (50), Limão, Pera
 **Notas de coração:** Gerânio, Cardamomo
 **Notas de fundo:** Gourmand Accord (100), Baunilha (100), Sândalo (50), Madeira de Cedro
@@ -267,12 +267,12 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Choco Craze, Eternal Coffee, ODYSSEY DUBAI CHOCOLAT
-**Perfil oposto:** Musk Silk Supreme, Lazuli
+**Sugestão mais próxima / similares:** Choco Craze, Eternal Coffee, Jawhari Daniel Rene
+**Perfil oposto:** Lelas Chilly Chill, Turath Malaki
 *Fontes: fragrantica*
 
 ## DAI'M
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Manga (100), Cassis (50), Tangerina (25)
 **Notas de coração:** Jasmim (75), Amêndoa (25), Rosa
 **Notas de fundo:** Sândalo (100), Baunilha (50), Almíscar (50)
@@ -285,7 +285,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 *Fontes: fragrantica*
 
 ## DUHA
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2021 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Sálvia Esclareia (100), Tangerina (27)
 **Notas de coração:** Fava Tonka (27), Caramelo
 **Notas de fundo:** Vetiver (40)
@@ -297,7 +297,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 *Fontes: fragrantica*
 
 ## DURRAT AL AROOS
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Almíscar Branco (100), Óleo de Cypriol (Nagarmotha)
 **Notas de coração:** Baunilha (64), Cardamomo (27), Açafrão (21)
 **Notas de fundo:** Madeira de Guaiaco (15), Cumarina (9)
@@ -309,7 +309,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 *Fontes: fragrantica*
 
 ## DURRAT AL AROOS LOVE
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Almíscar Branco (40), Cypriol (20)
 **Notas de coração:** Baunilha (100), Açafrão (100), Cardamomo
 **Notas de fundo:** Madeira de Guaiaco (40), Cumarina (40)
@@ -318,14 +318,14 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Angel Nova, Very Good Girl, DURRAT AL AROOS
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Durrat Al Aroos Deso Body Spray
 **Género:** Feminino · **Família:** Desodorante · **Faixa de preço de referência:** R$70-250
 
 ## EQAAB
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Tangerina (100), Manga (83), Cassis (50)
 **Notas de coração:** Rosa (58), Jasmim (33), Amêndoa
 **Notas de fundo:** Almíscar (58), Baunilha (50), Sândalo (33)
@@ -394,14 +394,14 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Riqqa, Khumar, Qasr Al Oud
-**Perfil oposto:** Chic Velvet Vert Secret, Maria
+**Perfil oposto:** Ruh Al Ward, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Intenze
 **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Bleu de Chanel (~70%) · **Faixa de preço de referência:** R$150-260
 
 ## KENZ AL MALIK
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Toranja (100), Pimenta Rosa (43), Bergamota (25), Vetiver (25), Notas Marinhas (21), Limão (14)
 **Notas de coração:** Toranja (100), Gengibre (71), Cedro (46), Hortelã (14), Ládano (11), Noz-Moscada, Jasmim
 **Notas de fundo:** Gengibre (71), Madeira de Âmbar (68), Incenso (39), Sândalo (21)
@@ -422,7 +422,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.4502/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Dark Door Intense, Dior Homme Parfum, Obsidian
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Kayaan Gold
@@ -434,7 +434,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 65 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2154/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Club de Nuit Man, Arabia Bon Voyage, Bonbon
+**Sugestão mais próxima / similares:** Club de Nuit Man, Bonbon, Arabia Bon Voyage
 *Fontes: fragrantica*
 
 ## Kayaan Terra
@@ -446,7 +446,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 117 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5556/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Boss Bottled Elixir, Boisee, Overdose Killer Oud
+**Sugestão mais próxima / similares:** Boss Bottled Elixir, Epic Man, Al Bashiq
 *Fontes: fragrantica*
 
 ## Khashabi
@@ -459,7 +459,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 3.7/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Sehr Al Sheila, Khasab & Oud, Red Tobacco
-**Perfil oposto:** Khateer Eau De Parfum, NAJME
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Khayaali
@@ -496,7 +496,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Alien Hypersense, Al Andaleeb, La Fede Aura Crisp Flower
-**Perfil oposto:** Libre Intense, CLEOPATRA
+**Perfil oposto:** Al Taef Rose Nakhb Al Arouss, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## Lemon Soufflé
@@ -520,7 +520,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 52 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1346/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Flowerhead, Lili Fantasy, Lelas Bouquet
+**Sugestão mais próxima / similares:** Flowerhead, Tuberose Angelica, Black
 *Fontes: fragrantica*
 
 ## Massad Royale
@@ -533,7 +533,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Mudiyah, Baccarat Rouge 540, Pure Musk
-**Perfil oposto:** Neroli Portofino, Lazuli
+**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Mayfair
@@ -580,7 +580,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Tom Ford Oud Wood (~70%) · **Faixa de preço de referência:** R$150-260
 
 ## Oud Mystery Intense
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Noz-Moscada (52), Açafrão (40), Lavanda (4)
 **Notas de coração:** Agarwood (100)
 **Notas de fundo:** Almíscar (20), Patchouli
@@ -598,8 +598,8 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Bois Pacifique, Dehn el Ood Shurouq, VOUX BLUE OUD
-**Perfil oposto:** So Candid, Inflorescence
+**Sugestão mais próxima / similares:** Bois Pacifique, Oudh al Suifi, Dehn el Ood Shurouq
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Praline Toffee
@@ -622,7 +622,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.5455/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Shaghaf Oud Abyad, Interlude Man, Blue Sapphire
-**Perfil oposto:** Optimystic Paradox, Nagham
+**Perfil oposto:** Shalki Yellow, Portrayal Woman
 *Fontes: fragrantica*
 
 ## ROWAN BLUSH
@@ -661,8 +661,8 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8824/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Oud Satin Mood, Identity Oud Crescent, Hirfah
-**Perfil oposto:** Bussma, Bavaria Man Intense
+**Sugestão mais próxima / similares:** Oud Satin Mood, Identity Oud Crescent, Noor Al Sabah
+**Perfil oposto:** Galactic Men Intense, Spectre Wraith
 *Fontes: fragrantica*
 
 ## Rawae'e Noble
@@ -690,7 +690,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 *Fontes: fragrantica*
 
 ## Roohi
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cassis (45), Açafrão (45), Cardamomo (18), Pimenta Rosa
 **Notas de coração:** Rosa (100), Cacau (27), Vetiver (9)
 **Notas de fundo:** Maltol (73), Âmbar (64), Patchouli (36), Almíscar (18)
@@ -699,7 +699,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Arabians Tonka, Hawas London, Royal Amber Oud pour Homme
-**Perfil oposto:** PRIVATE KEY TO MY SOUL, Zamurrod
+**Perfil oposto:** Fresh, Royal Water
 *Fontes: fragrantica*
 
 ## Rose Eclat
@@ -735,7 +735,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2381/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Ramad Myrrh, Vibrant Sensual Saffron, Emporio Armani Stronger With You Parfum
+**Sugestão mais próxima / similares:** Ramad Myrrh, STALLION 53, Arabia Khashab
 *Fontes: fragrantica*
 
 ## Royal Oak II
@@ -745,7 +745,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 20 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.55/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Portrayal Woman, Spicebomb Extreme, Spicebomb Dark Leather
+**Sugestão mais próxima / similares:** Portrayal Woman, Vanilla Coffee, Wild Oud
 *Fontes: fragrantica*
 
 ## SABAH AL WARD
@@ -764,7 +764,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## SABAH AL WARD GARDEN OF EDEN
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Blue Lotus (80), Aquatic notes (40), Bergamota (20), Notas Frutadas, Tangerina
 **Notas de coração:** Lírio (100), Íris (40), Frangipani, Jasmim
 **Notas de fundo:** Baunilha (20), Sândalo, Âmbar, Almíscar
@@ -772,11 +772,11 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 34 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** La Belle Paradise Garden, La Vie Est Belle L'Éclat, La Vie Est Belle Intensément
+**Sugestão mais próxima / similares:** La Belle Paradise Garden, Gaultier Divine, La Vie Est Belle L'Éclat
 *Fontes: fragrantica*
 
 ## SABAH AL WARD SUGAR
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Morango (100), Framboesa (79), Cassis (50), Blueberry (50), Cereja (50)
 **Notas de coração:** Violeta (43), Jasmim (29)
 **Notas de fundo:** Baunilha (36), Âmbar (36), Almíscar (36), Rose Petals (29), Musgo de Carvalho (21), Cashmeran (7), Patchouli
@@ -785,7 +785,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.1364/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Burberry Her, Khumar Wardi, Optimystic Her
-**Perfil oposto:** Touch Oud, Kashkha 2
+**Perfil oposto:** Star Magnolia, Artistic Perfumery GJ-02
 *Fontes: fragrantica*
 
 ## SHAGAF AL WARD
@@ -801,7 +801,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 *Fontes: fragrantica*
 
 ## SHOUQ
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Tangerina (28)
 **Notas de coração:** Leite (75), Lírio-do-Vale (9), Jasmim
 **Notas de fundo:** Baunilha (100), Maltol (44), Almíscar (25)
@@ -809,7 +809,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 96 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3542/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Qissa Delicious, Strawberry Pound Cake, Oriana
+**Sugestão mais próxima / similares:** Qissa Delicious, Vanilluxe, Oriana
 *Fontes: fragrantica*
 
 ## SULTAN AL LAIL
@@ -825,7 +825,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 *Fontes: fragrantica*
 
 ## Sabah Al Ward Valentine
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cereja (100), Notas Doces (70), Baunilha (30), Cream (30)
 **Notas de coração:** Café (40), Cítricos (10), Flor de Laranjeira, Flores Brancas
 **Notas de fundo:** Almíscar (20), Patchouli (10), Âmbar (10)
@@ -834,7 +834,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.1132/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Opera Rouge, Hasaa, Cherry Gossip
-**Perfil oposto:** Oud Laki, Cinderella
+**Perfil oposto:** Star Magnolia, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Sabah Al Ward | Body Mist
@@ -853,7 +853,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 3.7143/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Reyna, Oriana, My Way
-**Perfil oposto:** CLEOPATRA, Fierte
+**Perfil oposto:** Anamaria Prodan, CLEOPATRA
 *Fontes: fragrantica*
 
 ## Special Oud
@@ -866,7 +866,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.0849/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Shuhrah Pour Homme, La Yuqawam Tobacco Blaze, Oud Maknoon
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Basil & Neroli, Fresh
 *Fontes: fragrantica*
 
 ## Sugar Rush
@@ -879,14 +879,14 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** KHAIR CONFECTION, Samar, Nayel Her Majesty
-**Perfil oposto:** Ya'E, Cedrus Blanc
+**Perfil oposto:** Lelas Chilly Chill, Enigma Trois
 *Fontes: fragrantica*
 
 ## Sultan AL Lail | Body Mist
 **Género:** Masculino · **Família:** Body Mist · **Faixa de preço de referência:** R$70-250
 
 ## THAHAANI
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pêssego (100), Peónia (80), Osmanthus (60), Violet Leaves (33), Rosa (30), Aldeídos (20)
 **Notas de coração:** Flor de Laranjeira (100), Tuberosa (97), Ameixa (77), Rosa (30), Heliotrópio (20)
 **Notas de fundo:** Almíscar (53), Âmbar (40), Sândalo (20), Musgo de Carvalho
@@ -894,11 +894,11 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 110 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2364/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** L'Interdit Rouge, Vanity Femme Elegance, Jardin de Paris
+**Sugestão mais próxima / similares:** L'Interdit Rouge, Jardin de Paris, Vanity Femme Elegance
 *Fontes: fragrantica*
 
 ## TIBYAN
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2020 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Heliotrópio, Tangerina, Orquídea
 **Notas de coração:** Tropical Fruits, Gourmand Accord
 **Notas de fundo:** Sândalo, Baunilha, Almíscar
@@ -906,7 +906,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 38 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4474/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Haya, Arabia Haya, Qafila Choco Dubai
+**Sugestão mais próxima / similares:** Arabia Haya, Haya, Qafila Choco Dubai
 *Fontes: fragrantica*
 
 ## Thameen
@@ -922,7 +922,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 *Fontes: fragrantica*
 
 ## Tiara Pink
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota (100), Pera (40)
 **Notas de coração:** Rosa Turca (80), Agarwood (30), Incenso (20)
 **Notas de fundo:** Oriental Woodsy notes (40), Âmbar (10), Baunilha
@@ -942,11 +942,11 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8889/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Jicky, Ighra'a, Ripple
+**Sugestão mais próxima / similares:** Jicky, Ripple, Ighra'a
 *Fontes: fragrantica*
 
 ## WATANI
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Fruits (100), Tropical Fruits (69), Notas Herbais
 **Notas de coração:** Fruits (100), Notas Florais (81), Notas Doces (77)
 **Notas de fundo:** Almíscar (96), Notas Doces (77), Âmbar (42)
@@ -961,7 +961,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## WATANI NOIR
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2021 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Açafrão (100), Bergamota (92), Gerânio (92)
 **Notas de coração:** Couro (42), Rosa (8), Lírio-do-Vale
 **Notas de fundo:** Almíscar (83), Notas Amadeiradas (67), Oud (8)
@@ -973,7 +973,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 *Fontes: fragrantica*
 
 ## WATANI PINK
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Tuberosa, Cacau, Flores Brancas
 **Notas de coração:** Notas Amadeiradas, Notas Doces, Cítricos
 **Notas de fundo:** Patchouli
@@ -993,8 +993,8 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 89 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8652/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Terhaal, Oud Al Layl, Hanuna
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Terhaal, Oud Al Layl, iDiva
+**Perfil oposto:** Eau Debonaire, Venti Sublime
 *Fontes: fragrantica*
 
 ## Watani | Body Mist
@@ -1009,7 +1009,7 @@ Al Wataniah é marca saudita premium com foco em oud e rose. Conhecida por Rose 
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Chocolate Greedy, Tobacco Touch, Tobacco Vanille
+**Sugestão mais próxima / similares:** Chocolate Greedy, Tobacco Vanille, Tobacco Touch
 *Fontes: fragrantica*
 
 ## Zaeem

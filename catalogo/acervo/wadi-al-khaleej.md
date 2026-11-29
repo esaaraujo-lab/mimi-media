@@ -15,8 +15,8 @@
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Qasr Al Oud, Wameed, Khamrah
-**Perfil oposto:** Beach Party, Anhaar Valley
+**Sugestão mais próxima / similares:** Qasr Al Oud, Wameed, Hayat
+**Perfil oposto:** Anhaar Valley, Last Swim
 *Fontes: fragrantica*
 
 ## Khumar Absolute
@@ -59,7 +59,7 @@
 **Notas de fundo:** Patchouli, Ládano, Couro, Vetiver
 **Acordes:** cítrico (100), amadeirado (85), aromático (80), especiado fresco (75), patchouli (50), marinho (50), couro (50), terroso (50)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Acqua di Giò Elixir, Vitesse, Sponsor
+**Sugestão mais próxima / similares:** Acqua di Giò Elixir, Sponsor, Vitesse
 *Fontes: fragrantica*
 
 ## Khumar Hermes
@@ -81,7 +81,7 @@
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Versus Crystal Noir, Dubai Nights Midnight, Match Point
+**Sugestão mais próxima / similares:** Dubai Nights Midnight, Versus Crystal Noir, Match Point
 *Fontes: fragrantica*
 
 ## Khumar L'Immensite
@@ -137,7 +137,7 @@
 **Notas de fundo:** Madeira de Caxemira, Fava Tonka, Balsam Fir, Âmbar Cinzento, Dry Wood, Cedro
 **Acordes:** amadeirado (100), aromático (68), cítrico (64), especiado fresco (55), âmbar (40), frutado (26), balsâmico (19), animalico (16)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Luminous Vivid, Perseus, TIMELESS
+**Sugestão mais próxima / similares:** Luminous Vivid, Perseus, Imperium
 *Fontes: fragrantica*
 
 ## Khumar Pistache
@@ -194,7 +194,7 @@
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Sequence, Oud 01, Cuir Infrarouge
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** HADI, Fresh
 *Fontes: fragrantica*
 
 ## Khumar Suger
@@ -206,7 +206,7 @@
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Juicy Melange, Angel, Couteux
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Oud Luxuria, Venti Sublime
 *Fontes: fragrantica*
 
 ## Khumar Tyger
@@ -252,7 +252,7 @@
 **Desempenho (comunidade, 0 votos):** fixação fraca · projecção enorme
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Guidance 46, Guidance, Decadent Dream
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Libbra, NAJME
 *Fontes: fragrantica*
 
 ## Khumar Zanzibar

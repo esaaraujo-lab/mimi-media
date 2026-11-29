@@ -13,6 +13,6 @@ Jennifer Lopez is a designer fragrance house from United States.
 **Notas de topo:** Flor de Laranjeira, Neroli
 **Notas de coração:** Jasmim, Rosa, Tuberosa
 **Notas de fundo:** Almíscar, Sândalo, Âmbar, Baunilha, Íris
-**Sugestão mais próxima / similares:** Classique, Tag Her, Oud Cafu
-**Perfil oposto:** Oud for Greatness Neo, Patchouli on Fire
+**Sugestão mais próxima / similares:** Classique, Oud Cafu, Tag Her
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*

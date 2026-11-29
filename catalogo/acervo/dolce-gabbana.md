@@ -19,7 +19,7 @@
 *Fontes: fragrantica, scento*
 
 ## Devotion Intense, .
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Cresp
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Cresp
 **Notas de topo:** Avelã (35)
 **Notas de coração:** Flor de Laranjeira
 **Notas de fundo:** Baunilha (100)
@@ -31,7 +31,7 @@
 *Fontes: fragrantica, scento*
 
 ## Dolce
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2014 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Neroli (52), Papaya flower (30)
 **Notas de coração:** Nenúfar (100), Narciso (36), Amaryllis
 **Notas de fundo:** Almíscar (59), Cashmeran (9)
@@ -39,8 +39,8 @@
 **Desempenho (comunidade, 5336 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5605/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Ciel Pour Femme, Beautiful, Paris
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Sugestão mais próxima / similares:** Ciel Pour Femme, Beautiful, Gaultier Divine
+**Perfil oposto:** Oros Pure Blooming Maguey, Tag Him Uomo Rosso
 *Fontes: fragrantica, scento*
 
 ## Dolce & Gabbana Pour Homme
@@ -51,14 +51,14 @@
 **Notas de topo:** Manjericão
 **Notas de coração:** Lavanda
 **Notas de fundo:** Sândalo
-**Perfil oposto:** Signature, 9 PM Elixir
+**Perfil oposto:** Oros Pure Blooming Maguey, Chic
 *Fontes: scento*
 
 ## K
 **Ano:** 2019 · **Género:** Masculino · **Família:** Citrico Amadeirado
 
 ## K by Dolce&Gabbana
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Daphné Bugey, Nathalie Lorson
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Daphné Bugey, Nathalie Lorson
 **Notas de topo:** Bagas de Zimbro (100), Cítricos (85), Laranja Sanguínea (58), Sicilian Lemon (31)
 **Notas de coração:** Pimento (43), Lavanda (41), Sálvia Esclareia (17), Gerânio (9)
 **Notas de fundo:** Vetiver (37), Cedro (27), Patchouli
@@ -79,7 +79,7 @@
 **Avaliação da comunidade:** 4.1345/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Light Blue Pour Homme, Acqua Di Giò Profondo, La Uno Intense Blue
-**Perfil oposto:** 9PM, Elysian
+**Perfil oposto:** Ilham al Oud, ASQ Intense for Men
 *Fontes: fragrantica*
 
 ## Light Blue Forever
@@ -91,8 +91,8 @@
 **Desempenho (comunidade, 1423 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8187/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Neroli Portofino, ISO E FIG, Missing Person
-**Perfil oposto:** Libre Intense, CLEOPATRA
+**Sugestão mais próxima / similares:** Neroli Portofino, Missing Person, ISO E FIG
+**Perfil oposto:** Anamaria Prodan, Folklory Al Ward Green
 *Fontes: fragrantica*
 
 ## Light Blue Pour Femme
@@ -111,7 +111,7 @@
 *Fontes: fragrantica*
 
 ## Light Blue Summer Vibes
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Cresp
+**Ano:** 2023 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Cresp
 **Notas de topo:** Bergamota da Calábria (100)
 **Notas de coração:** Pêssego (50)
 **Notas de fundo:** Cedro
@@ -119,7 +119,7 @@
 **Desempenho (comunidade, 1299 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0177/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Sicily, Zahrat Alarjuwan, Shades Men
+**Sugestão mais próxima / similares:** Sicily, Zahrat Alarjuwan, Blackberry & Bay
 *Fontes: fragrantica, scento*
 
 ## Pour Homme
@@ -175,22 +175,22 @@
 **Desempenho (comunidade, 3312 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2074/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Terracotta, SH'MALLOW Fluff, Champ De Rose
+**Sugestão mais próxima / similares:** Champ De Rose, Terracotta, SH'MALLOW Fluff
 *Fontes: fragrantica*
 
 ## Velvet Desert Oud
-**Concentração:** eau-de-parfum · **Família:** Oriental (derivada dos acordes)
+**Ano:** 2013 · **Concentração:** eau-de-parfum · **Família:** Oriental (derivada dos acordes)
 **Notas:** Incenso (100), Agarwood (Oud) (83), Âmbar (22), Almíscar
 **Acordes:** âmbar (100), oud (57), defumado (49), almiscarado (41), balsâmico (30), atalcado (27), especiado quente (24), animalico (15)
 **Desempenho (comunidade, 929 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3434/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tuscan Leather, Pure Desert Oud, Zaeem
-**Perfil oposto:** MYSLF Eau de Parfum, Eternity for Men
+**Perfil oposto:** Inlé, La Tulipe
 *Fontes: fragrantica, scento*
 
 ## Velvet Tender Oud
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2013 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Sweet Almond (14)
 **Notas de coração:** Rosa Damascena (100), Rose de Mai (100)
 **Notas de fundo:** Agarwood (Oud) (72), Notas Amadeiradas
@@ -199,5 +199,5 @@
 **Avaliação da comunidade:** 4.1307/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** More Than Words, Shaghaf Oud Aswad, Velvet Rose & Oud
-**Perfil oposto:** Sauvage Eau de Parfum, Chrome United
+**Perfil oposto:** Winter Palace, Sauvage Eau de Parfum
 *Fontes: fragrantica, scento*

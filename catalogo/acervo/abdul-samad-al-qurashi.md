@@ -20,7 +20,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.3529/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Tuscan Leather, La Yuqawam Homme, Ombré Leather
-**Perfil oposto:** Stay Young Forever, Sedley
+**Perfil oposto:** His Highness Victory, John Gustav Homme Amaze
 *Fontes: fragrantica*
 
 ## Abdul Samad Al Qurashi Blend
@@ -48,8 +48,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Al Hajjar Al'Aswad, Misk Al Oudh, Guapo
-**Perfil oposto:** Inflorescence, Your Touch
+**Sugestão mais próxima / similares:** Al Hajjar Al'Aswad, Guapo, Mukhallat
+**Perfil oposto:** Lelas Chilly Chill, Eternal Meadows
 *Fontes: fragrantica*
 
 ## Akabir
@@ -69,7 +69,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 15 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0667/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Bakhoor Khas, Al Waseem, Ambassador Collection Al Qurashi Blend
+**Sugestão mais próxima / similares:** Al Waseem, Bakhoor Khas, Golden Tears
 *Fontes: fragrantica*
 
 ## Al Basha Blend
@@ -79,7 +79,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7143/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Primavera; Para o dia
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Al Dar Blend
@@ -89,7 +89,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Makkah, Zahrat Al Khalij, Pure Oriental
+**Sugestão mais próxima / similares:** Makkah, Pure Oriental, Zahrat Al Khalij
 *Fontes: fragrantica*
 
 ## Al Ghar
@@ -99,8 +99,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 52 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4038/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Oud Makhallat, Ayoon Al Maha, Molook
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Oud Makhallat, Ayoon Al Maha, Shams Al Doha
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Al Hajjar Al'Aswad
@@ -110,8 +110,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 25 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.48/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Malik Al Atoor, Shines of New York, Khaltat Al Haram
-**Perfil oposto:** Your Touch, Kunouz
+**Sugestão mais próxima / similares:** Khaltat Al Haram, Shines of New York, Malik Al Atoor
+**Perfil oposto:** Lelas Chilly Chill, Eternal Meadows
 *Fontes: fragrantica*
 
 ## Al Kaaba Blend
@@ -141,7 +141,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.1333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Amber, Abdul Samad Blend, Gold Man
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Al Maqam Blend
@@ -151,7 +151,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 36 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2778/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Al Widad, Oud Khas, Qurashi Family Blend
+**Sugestão mais próxima / similares:** Al Widad, Oud Khas, Makkah Blend
 *Fontes: fragrantica*
 
 ## Al Moulouk Blend
@@ -161,8 +161,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Al Ghar, The Heritage Blend, Taif Rose
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Taif Rose, Al Hajjar Al'Aswad, The Heritage Blend
+**Perfil oposto:** Expose Unisexe, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Al Qurashi Blend
@@ -197,7 +197,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.56/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Bold Body Oud, Al Qurashi Blend Oil, Ostoorah
-**Perfil oposto:** Fresh As Citrus, NAIF
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Al Safa Blend
@@ -248,7 +248,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.5667/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Maison Flor Oud, Al Taef Rose Nakhb Al Arouss, Rouh El Ward Al Taifi
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Al Taef Rose Nakhb Al Arouss
@@ -258,8 +258,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.6087/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Taif Rose, Al Taef Rose Blend, Rouh El Ward Al Taifi
-**Perfil oposto:** Ô de l'Orangerie, Farah
+**Sugestão mais próxima / similares:** Taif Rose, Rouh El Ward Al Taifi, Al Taef Rose Blend
+**Perfil oposto:** Yashita, DUHA
 *Fontes: fragrantica*
 
 ## Al Ward Al Taifi
@@ -279,7 +279,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Al Maqam Blend, Musk, White Suede
+**Sugestão mais próxima / similares:** Al Maqam Blend, Musk, Alto Astral
 *Fontes: fragrantica*
 
 ## Ambassador Collection Al Qurashi Blend
@@ -289,7 +289,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 18 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** London, Dehn el Ood Al Salam, Dehn el Ood Nashwa
+**Sugestão mais próxima / similares:** London, Dehn el Ood Nashwa, Dehn el Ood Al Salam
 *Fontes: fragrantica*
 
 ## Amber Spirit
@@ -299,8 +299,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 16 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.5625/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Musk Al Ajeeb, Qurashi Blend Royal, Magic of the Orient - Royal Amber
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Sugestão mais próxima / similares:** Cardamom Body Oud, Musk Al Ajeeb, Qurashi Blend Royal
+**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Ambergris
@@ -310,7 +310,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 48 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5625/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Royal Amber, Sheikh A, L'Eau d'Issey Pure
+**Sugestão mais próxima / similares:** Royal Amber, Sheikh A, Invicto
 *Fontes: fragrantica*
 
 ## Anoud Blend
@@ -320,8 +320,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Royal Princess Oud, Supremacy Gold, Aura
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Royal Princess Oud, Supremacy Gold, L'Interdit
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Antique Aged Aoud
@@ -331,7 +331,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Perfil oposto:** Rania, Prohibit Intense
+**Perfil oposto:** Shalki Yellow, Sumu Woman
 *Fontes: fragrantica*
 
 ## Aoud Musk
@@ -371,7 +371,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.12/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Pomegranate Musk, Pomegranoudh, Dehn el Ood Ghalib
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Gold II, Aseel
 *Fontes: fragrantica*
 
 ## Black Deer Musk
@@ -383,8 +383,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8571/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Deer Musk, Masari, Musk Attractive
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Deer Musk, Agarwood Body Musk, Ambassador Collection Al Qurashi Blend
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Black Incense
@@ -409,7 +409,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** La Vie Est Belle, Bold Body Oud, Ode
-**Perfil oposto:** Adventurous, Ragheeb
+**Perfil oposto:** Ragheeb, Luzane
 *Fontes: fragrantica*
 
 ## Black Star Him
@@ -431,7 +431,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 101 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3069/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Perfil oposto:** Skin Couture Sport, Stay Young Forever
+**Perfil oposto:** Dark Door Intense, Chronicles
 *Fontes: fragrantica*
 
 ## Blue Musk
@@ -440,8 +440,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Acordes:** almiscarado (100), atalcado (50), animalico (15), doce (10)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Masari, Musk Attractive, Ambassador Collection Al Qurashi Blend
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Agarwood Body Musk, Ambassador Collection Al Qurashi Blend, Nepal Tonkin Musk
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Blue Ocean Body Oud
@@ -462,7 +462,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.5043/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Violet Musc, Musk Tahara, Body Musk Limited Edition
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Body Musk Limited Edition
@@ -475,7 +475,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.3433/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** White Body Musk, Body Musk, Reeman
-**Perfil oposto:** Amber Oud Gold Edition, Incense Ebony
+**Perfil oposto:** Bahiya Ruby, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Body Oud Leather
@@ -488,7 +488,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Ombré Leather, Black Saffron, Signatures No I
-**Perfil oposto:** Existence, Your Touch
+**Perfil oposto:** Patchouli, Turath Malaki
 *Fontes: fragrantica*
 
 ## Bold Body Oud
@@ -499,7 +499,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.6481/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Abdul Samad Al Qurashi Blend, Safari Extreme, Satin Body Oud
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Boukhour Blend
@@ -517,7 +517,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.1333/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Oud Satin Mood, Dahn Al Oud Hindi, Tobacco Body Oud
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Lelas Chilly Chill, Eternal Meadows
 *Fontes: fragrantica*
 
 ## Caramel Body Oud
@@ -527,8 +527,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2727/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Search, Golden Sand, Hunter
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Sugestão mais próxima / similares:** Search, Golden Sand, Hayaati Oud
+**Perfil oposto:** Aseer Al Shawq Silver, Hawas Dreams
 *Fontes: fragrantica*
 
 ## Cardamom Body Oud
@@ -538,7 +538,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 52 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5769/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oud Wood, Asheem, Al Shariga
+**Sugestão mais próxima / similares:** Oud Wood, Asheem, Oud Hindi
 *Fontes: fragrantica*
 
 ## Dahn Oud Ateeque
@@ -567,8 +567,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 40 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.275/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Black Deer Musk, Masari, Musk Attractive
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Black Deer Musk, Ambassador Collection Al Qurashi Blend, Agarwood Body Musk
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Dhen Al Oud Safa
@@ -579,7 +579,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.8333/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Ameerat Al Arab
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Douaa Al Janna
@@ -598,7 +598,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Delina, Malik Al Oudh, Nomad
+**Sugestão mais próxima / similares:** Delina, Malik Al Oudh, Peak Pulse
 *Fontes: fragrantica*
 
 ## Fayrouz Blend
@@ -635,8 +635,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5556/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Shadha, Fleurissimo, Zahrat Alkhulood
-**Perfil oposto:** Lelas Chilly Chill, Prodigy Noir
+**Sugestão mais próxima / similares:** Whispers of New York, Zahrat Alkhulood, Shadha
+**Perfil oposto:** Khashab Al Oud, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Fruits Blend
@@ -668,7 +668,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 40 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.85/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Oud Noir Intense Parfum, Sa'ud, Al Qurashi Night Intense
+**Sugestão mais próxima / similares:** Oud Noir Intense Parfum, Sa'ud, Al Wisam Day
 *Fontes: fragrantica*
 
 ## Istanbul Roses
@@ -678,7 +678,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3636/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia
-**Perfil oposto:** Lelas Chilly Chill, Lelas Bouquet
+**Perfil oposto:** Khashab Al Oud, Jade
 *Fontes: fragrantica*
 
 ## Jasmin Cardamom
@@ -690,7 +690,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 26 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3077/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Good Girl, B.A.D. Femme, B.A.D Femme
+**Sugestão mais próxima / similares:** Good Girl, B.A.D Femme, B.A.D. Femme
 *Fontes: fragrantica*
 
 ## Jasmine Roses
@@ -700,8 +700,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1818/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Fol Roses, Body Musk Limited Edition, Shadha
-**Perfil oposto:** Lelas Chilly Chill, Muhit
+**Sugestão mais próxima / similares:** Body Musk Limited Edition, Fol Roses, Whispers of New York
+**Perfil oposto:** Khashab Al Oud, Bahiya Ruby
 *Fontes: fragrantica*
 
 ## Jayidah Blend
@@ -711,7 +711,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Camel, Vanilla Extasy :, Cedrat Boise
-**Perfil oposto:** Zamurrod, Shadow Ice
+**Perfil oposto:** Fresh, Zamurrod
 *Fontes: fragrantica*
 
 ## Jewel Blend
@@ -722,7 +722,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.8571/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Musk Al Ajeeb, Qurashi Blend Royal, Malik Al Atoor
-**Perfil oposto:** Khateer Eau De Parfum, NAJME
+**Perfil oposto:** ODYSSEY BA HA MAS, Khumar Pistache
 *Fontes: fragrantica*
 
 ## Kashmir Musk
@@ -731,8 +731,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Acordes:** almiscarado (100), atalcado (50), animalico (15), doce (10)
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Masari, Musk Attractive, Ambassador Collection Al Qurashi Blend
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Ambassador Collection Al Qurashi Blend, Be My Plum :, Agarwood Body Musk
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Khaltat Al Haram
@@ -743,7 +743,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.1471/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Taifi Rose, Noa, AMEERAT AL ARAB PRIVE ROSE
-**Perfil oposto:** Noora Onyx, Royale Blue
+**Perfil oposto:** Mera Gold, Avenue Blanc
 *Fontes: fragrantica*
 
 ## Khashab Al-Oud Bois de Oud
@@ -756,7 +756,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.315/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Special Oud, Private Label, Highness IV
-**Perfil oposto:** So Candid, Inflorescence
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Khashab Al-Oud Heritage Bois de Oud
@@ -778,7 +778,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3846/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Qurashi Family Blend, Makkah, Makkah Blend
+**Sugestão mais próxima / similares:** Makkah Blend, Qurashi Family Blend, Makkah
 *Fontes: fragrantica*
 
 ## Kunouz
@@ -790,7 +790,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Arabian Knight, Azzaro Pour Homme, The Most Wanted Eau de Parfum Intense
+**Sugestão mais próxima / similares:** Arabian Knight, The Most Wanted Eau de Parfum Intense, Azzaro Pour Homme
 *Fontes: fragrantica*
 
 ## Labbaik
@@ -819,7 +819,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.2235/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** IV, Aurum, Pear Musk
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Perfil oposto:** Oud Luxuria, Saaq Al Oud
 *Fontes: fragrantica*
 
 ## Life Blend
@@ -837,7 +837,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Asheem
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Magic of the Orient - Royal Amber
@@ -847,8 +847,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 8 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Musk Al Ajeeb, Qurashi Blend Royal, Sweet Amber Blue
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Sugestão mais próxima / similares:** Cardamom Body Oud, Musk Al Ajeeb, Qurashi Blend Royal
+**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Magic of the Orient - White Body Musk
@@ -858,8 +858,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 23 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4783/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** White Musk, Musk Tahira, Mukhallat Al Fakhama
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Danhal Oud Khalifa, Eau Plurielle, Lovely
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Makkah
@@ -869,7 +869,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 59 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3559/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Sheikh Anas Blend, Al Dar Blend, Qurashi Family Blend
+**Sugestão mais próxima / similares:** Sheikh Anas Blend, Al Dar Blend, Makkah Blend
 *Fontes: fragrantica*
 
 ## Makkah Blend
@@ -890,7 +890,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.6098/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Al Lolo Al-Maknoon, Tawasul, Saudia Blend
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Malik Al Atoor
@@ -900,8 +900,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3571/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Al Hanouf, Mukhallat Da’aim, Musk Al Ajeeb
-**Perfil oposto:** Captcha 36, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Mukhallat Da’aim, Al Hanouf, Musk Al Ajeeb
+**Perfil oposto:** ODYSSEY BA HA MAS, Khumar Pistache
 *Fontes: fragrantica*
 
 ## Mandarin Musk
@@ -913,7 +913,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Venetian Gold, II, Inara
+**Sugestão mais próxima / similares:** Venetian Gold, EQAAB, II
 *Fontes: fragrantica*
 
 ## Masari
@@ -923,8 +923,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0588/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Oud Simple, Musk Rose Concentrated Perfume Oil, Musk Pure Musk Blend
-**Perfil oposto:** Panther Pour Homme, Agadir
+**Sugestão mais próxima / similares:** Oud Simple, Amber Musc, Musk Rose Concentrated Perfume Oil
+**Perfil oposto:** Orient, Epic Adventure
 *Fontes: fragrantica*
 
 ## Masari (Women)
@@ -934,7 +934,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Emessa, Mukhallat Al Oudh, Mukhallath
+**Sugestão mais próxima / similares:** Emessa, Mukhallat Al Oudh, Oud Noir Intense Parfum
 *Fontes: fragrantica*
 
 ## Moubakhara Blend
@@ -952,7 +952,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.283/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Wondrous Musk, Jewel Blend, Qurashi Blend Royal
-**Perfil oposto:** Khateer Eau De Parfum, NAJME
+**Perfil oposto:** ODYSSEY BA HA MAS, Khumar Pistache
 *Fontes: fragrantica*
 
 ## Musk Attractive
@@ -962,8 +962,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 6 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Masari, Ambassador Collection Al Qurashi Blend, Wondrous Musk
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Agarwood Body Musk, Ambassador Collection Al Qurashi Blend, Nepal Tonkin Musk
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Nepal Tonkin Musk
@@ -973,8 +973,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Kouros, Sweet Amber Blue, Raghba
-**Perfil oposto:** Pacific Blue, Moonstone Bleu
+**Sugestão mais próxima / similares:** Kouros, Sweet Amber Blue, Kalemat Amber
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Oakmoss Amber
@@ -986,7 +986,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2941/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** By Saffron, DAHAB, Infinity Women
+**Sugestão mais próxima / similares:** By Saffron, Infinity Women, DAHAB
 *Fontes: fragrantica*
 
 ## Occasion Blend
@@ -1006,7 +1006,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 47 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.383/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Hawas for Him, Odyssey Homme White Edition Body Mist, Monte Leone Voyager Intense Blue
+**Sugestão mais próxima / similares:** Hawas for Him, Odyssey Homme White Edition Body Mist, Light Blue Eau Intense Pour Homme
 *Fontes: fragrantica*
 
 ## Oud Rose
@@ -1018,7 +1018,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Al Ghar, The Heritage Blend, Taif Rose
+**Sugestão mais próxima / similares:** Taif Rose, Al Hajjar Al'Aswad, The Heritage Blend
 *Fontes: fragrantica*
 
 ## Peppers Body Oud
@@ -1066,7 +1066,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 2 votos):** projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Mandarino di Amalfi, Lys 41, Miss Edge
+**Sugestão mais próxima / similares:** Mandarino di Amalfi, Amber, Cardamom Body Oud
 *Fontes: fragrantica*
 
 ## Qurashi Blend Noir
@@ -1077,7 +1077,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.4259/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Al Qurashi Blend, Cocoa Morado, Bold Body Oud
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, HADI
 *Fontes: fragrantica*
 
 ## Qurashi Blend Royal
@@ -1088,7 +1088,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.5957/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** Defender, Al Qurashi Blend, Oud Satin Mood
-**Perfil oposto:** Khateer Eau De Parfum, NAJME
+**Perfil oposto:** ODYSSEY BA HA MAS, Khumar Pistache
 *Fontes: fragrantica*
 
 ## Qurashi Blue Blend
@@ -1130,7 +1130,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 39 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7436/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Potion for Women, Europa Very Red, Impulse Oud
+**Sugestão mais próxima / similares:** Potion for Women, Europa Very Red, Bucephalus XV
 *Fontes: fragrantica*
 
 ## Rannat Khilkhal
@@ -1148,8 +1148,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 21 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** White Saffron, Aura Silver, Golden Saffron
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** White Saffron, Privé Saffron, Golden Saffron
+**Perfil oposto:** Léonie Intense, Cosmic Giardino
 *Fontes: fragrantica*
 
 ## Rihan Al Aoud
@@ -1160,7 +1160,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.4808/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Rose Wood, Musk Al Ajeeb, Jewel Blend
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Rouh Al Aoud
@@ -1171,7 +1171,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.5263/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Maleeh Al Aoud Blend
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Rouh El Ward Al Taifi
@@ -1181,8 +1181,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Al Taef Rose Blend, Al Taef Rose Nakhb Al Arouss, Masari
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Sugestão mais próxima / similares:** Al Taef Rose Nakhb Al Arouss, Al Taef Rose Blend, Masari
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Royal Amber
@@ -1192,7 +1192,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 70 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6143/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Ambergris, Sheikh A, L'Eau d'Issey Pure
+**Sugestão mais próxima / similares:** Ambergris, Sheikh A, Invicto
 *Fontes: fragrantica*
 
 ## Royal Blend
@@ -1210,8 +1210,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2941/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Jasmin Rouge, Fol Roses, Jasmine Roses
-**Perfil oposto:** Solace, Memoir Woman
+**Sugestão mais próxima / similares:** Jasmin Rouge, Body Musk Limited Edition, Jasmine Roses
+**Perfil oposto:** Shalki Yellow, Alia
 *Fontes: fragrantica*
 
 ## Sadine Blend
@@ -1221,7 +1221,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 46 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1957/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Safari
@@ -1232,7 +1232,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.51/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Safari Extreme, Poême, Mais
-**Perfil oposto:** Fresh As Citrus, Yumna
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## Safari Body Musk
@@ -1242,7 +1242,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Safari Extreme, Trussardi Elegantly Cool, Luban
+**Sugestão mais próxima / similares:** Safari Extreme, Trussardi Elegantly Cool, Safari
 *Fontes: fragrantica*
 
 ## Safari Extreme
@@ -1255,7 +1255,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.443/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Safari, Safari Body Musk, Antar
-**Perfil oposto:** Pride Red Moon Men, Salvo
+**Perfil oposto:** Of Course, A Chaos In The Ocean
 *Fontes: fragrantica*
 
 ## Safari Homme
@@ -1280,7 +1280,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.1818/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Gold I, Le Parfait Mon Amour, Prime Beste
-**Perfil oposto:** Chic Velvet Vert Secret, Maria
+**Perfil oposto:** Ruh Al Ward, Star Magnolia
 *Fontes: fragrantica*
 
 ## Sandalwood Flowers
@@ -1290,7 +1290,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Soleil Blanc, Sandal Rose, Santal Sohar
+**Sugestão mais próxima / similares:** Soleil Blanc, Sandal Rose, Sandal Rose
 *Fontes: fragrantica*
 
 ## Sandalwood Spirit
@@ -1300,7 +1300,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 20 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** I, Sandalwood Flowers, Lelas Lelasniech Oud
+**Sugestão mais próxima / similares:** Abdul Samad Blend, Lelas Lelasniech Oud, Sandalwood Flowers
 *Fontes: fragrantica*
 
 ## Sandous Blend
@@ -1310,8 +1310,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5789/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Nada, Dehn el Ood Shurouq, Oudh al Suifi
-**Perfil oposto:** Fierte Luna, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Nada, Oudh al Suifi, Dehn el Ood Shurouq
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Sasora Oud
@@ -1323,8 +1323,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 18 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9444/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Classique, Dulzura Vanilla Envie, Delicacy Cotton Candy
-**Perfil oposto:** Saviour Intense, Moonstone Bleu
+**Sugestão mais próxima / similares:** Classique, Confetto, Delicacy Cotton Candy
+**Perfil oposto:** Lelas Chilly Chill, Turath Malaki
 *Fontes: fragrantica*
 
 ## Satin Body Oud
@@ -1335,7 +1335,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.5207/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Bold Body Oud
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Saudia Blend
@@ -1377,7 +1377,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, Al Qurashi Blend Oil, Al Ghar
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, Al Qurashi Blend Oil, Attar Mubakhar
 *Fontes: fragrantica*
 
 ## Sunnah Musk
@@ -1386,8 +1386,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Acordes:** amadeirado (100), oud (100), almiscarado (100), frutado (100), floral (100), doce (60), atalcado (50), especiado fresco (20)
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Elite Women Pink, Dark Purple, Nomad
-**Perfil oposto:** Khumar Parfum, Hawas Fire
+**Sugestão mais próxima / similares:** Elite Women Pink, Dark Purple, Skye pour Femme Woman
+**Perfil oposto:** Hawas Fire, Khumar Parfum
 *Fontes: fragrantica*
 
 ## Sweet Amber Blue
@@ -1397,8 +1397,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 18 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3889/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Nepal Tonkin Musk, Raghba, Zahir Cobalt
-**Perfil oposto:** Pacific Blue, Moonstone Bleu
+**Sugestão mais próxima / similares:** Nepal Tonkin Musk, Kalemat Amber, Sultanah
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Taif Rose
@@ -1409,7 +1409,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.7583/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** The Heritage Blend, Taif Roses, Al Taef Rose Nakhb Al Arouss
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Expose Unisexe, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Taif Roses
@@ -1436,8 +1436,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 69 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1739/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Maleeh Al Aoud Blend, Musk Al Ajeeb, Bushra
-**Perfil oposto:** Moonstone Bleu, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Maleeh Al Aoud Blend, Musk Al Ajeeb, Jewel Blend
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## The Black
@@ -1459,8 +1459,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 130 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.7538/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Taif Rose, Khashab Al-Oud Bois de Oud, Al Ghar
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Taif Rose, Khashab Al-Oud Bois de Oud, Al Hajjar Al'Aswad
+**Perfil oposto:** Expose Unisexe, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## The Legend
@@ -1470,7 +1470,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Abeer, Così Blu, Rose Aqor
+**Sugestão mais próxima / similares:** Abeer, Rose Aqor, Così Blu
 *Fontes: fragrantica*
 
 ## The One Blend
@@ -1487,8 +1487,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Supreme Amber, Al Shariga, Oud Hindi
-**Perfil oposto:** Optimystic Paradox, Nagham
+**Sugestão mais próxima / similares:** Oud Hindi, Al Shariga, Supreme Amber
+**Perfil oposto:** Portrayal Woman, Yashita
 *Fontes: fragrantica*
 
 ## Tobacco Body Oud
@@ -1499,7 +1499,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.7368/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Herod, Carlisle, Red Tobacco
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Eternal Meadows, Zarqaa Sehr Aleuyun
 *Fontes: fragrantica*
 
 ## Treasure Blend
@@ -1517,7 +1517,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.4643/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oud for Greatness, Haltane, Oud for Greatness Neo
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Welcome December
@@ -1535,7 +1535,7 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Avaliação da comunidade:** 4.7586/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Body Musk Limited Edition, Body Musk, Bahrain Pearl
-**Perfil oposto:** Your Touch, Moonstone Bleu
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## White Saffron
@@ -1545,8 +1545,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Red Saffron, Aura Silver, Golden Saffron
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Red Saffron, Privé Saffron, Golden Saffron
+**Perfil oposto:** Léonie Intense, Cosmic Giardino
 *Fontes: fragrantica*
 
 ## Wondrous Musk
@@ -1556,8 +1556,8 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.25/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Musk Al Ajeeb, Masari, Musk Attractive
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Musk Al Ajeeb, Agarwood Body Musk, Ambassador Collection Al Qurashi Blend
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Zahrat Al Khalij
@@ -1567,5 +1567,5 @@ Abdul Samad Al Qurashi é uma marca disponível na Maison de MiMi com entrega em
 **Desempenho (comunidade, 21 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0952/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Abdul Samad Blend, Obsession, The One and Only Golden Nights
+**Sugestão mais próxima / similares:** Abdul Samad Blend, Obsession, The One & Only Secret Nights
 *Fontes: fragrantica*

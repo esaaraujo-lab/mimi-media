@@ -8,7 +8,7 @@
 American independent fragrance brand making modern, wearable perfumes.
 
 ## Myth
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jérôme Epinette
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jérôme Epinette
 **Notas de topo:** Ambrette (70), Bergamota (27), Cassis (15)
 **Notas de coração:** Pink Lotus (62), Jasmim (35), Orquídea (28)
 **Notas de fundo:** Almíscar (100), White Cedar Extract (11), Patchouli
@@ -17,5 +17,5 @@ American independent fragrance brand making modern, wearable perfumes.
 **Avaliação da comunidade:** 3.7624/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Romance, Dahliya, Fahrenheit Parfum
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Perfil oposto:** Evoke Red Edition Him, Odyssey Wild One
 *Fontes: fragrantica, scento*

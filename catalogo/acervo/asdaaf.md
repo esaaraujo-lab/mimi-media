@@ -11,7 +11,7 @@
 Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orientais. Conhecida por Ameerat Al Arab, Blue Sapphire e Tariq. Compartilha infraestrutura de produção com Lattafa, mantendo preços acessíveis e alta similaridade com fragrâncias de nicho.
 
 ## AMEER AL ARAB IMPERIUM
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota (100), Gengibre (96), Sálvia (29)
 **Notas de coração:** Maçã (96), Cashmeran (43), Gerânio
 **Notas de fundo:** Almíscar (50), Âmbar (21), Sândalo
@@ -19,12 +19,12 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 266 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2707/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Y Eau de Toilette, Yeah!, Odyssey Mega Man
-**Perfil oposto:** Immortal, Ilham al Oud
+**Sugestão mais próxima / similares:** Y Eau de Toilette, Yeah!, Odyssey Mega
+**Perfil oposto:** Ilham al Oud, Hawas Venom
 *Fontes: fragrantica*
 
 ## AMEERAT AL ARAB PRIVE ROSE
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Morango (50), Grapes (25), Laranja (6)
 **Notas de coração:** Rosa (100), Almíscar Branco (64), Jasmim (8), Gardénia (6), Ylang-Ylang (5), Lírio
 **Notas de fundo:** Fava Tonka (22), Âmbar (13), Sândalo (12)
@@ -33,11 +33,11 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Avaliação da comunidade:** 3.8898/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Delina Exclusif, Club de Nuit White Imperiale, Very Good Girl
-**Perfil oposto:** Noora Onyx, Royale Blue
+**Perfil oposto:** Mera Gold, Avenue Blanc
 *Fontes: fragrantica*
 
 ## AMEERAT AL ARAB SUGAR CROWN
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Laranja Amarga (100), Limão (67), Candied Fruits (56)
 **Notas de coração:** Blueberry (78), Pêssego (78), Gengibre (67), Peach Blossom (56), Bubble Gum (44), Rosa Búlgara (22), Canela
 **Notas de fundo:** Ambroxan (89), Almíscar (56), Cedro (33)
@@ -79,7 +79,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Maison Margiela By The Fireplace (~75%) · **Faixa de preço de referência:** R$70-130
 
 ## Ameerat Al Arab
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Corniche Ameerat Al Arab (~80%) · **Faixa de preço de referência:** R$70-130
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Corniche Ameerat Al Arab (~80%) · **Faixa de preço de referência:** R$70-130
 **Notas de topo:** Cítricos (69), Bergamota (49)
 **Notas de coração:** Almíscar Branco (69), Aloe Vera (33)
 **Notas de fundo:** Jasmim (100), Almíscar (69), Notas Amadeiradas (20), Oud
@@ -88,7 +88,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Avaliação da comunidade:** 4.0616/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** My Way, AMEERATI, L'Eau de Neroli
-**Perfil oposto:** Mayar, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Andaleeb Flora
@@ -101,7 +101,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Avaliação da comunidade:** 3.9302/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Coco Mademoiselle, Sandra, Valentino Donna Born in Roma
-**Perfil oposto:** CLEOPATRA, Fierte
+**Perfil oposto:** CLEOPATRA, Artistic Perfumery GJ-02
 *Fontes: fragrantica*
 
 ## Aqmar
@@ -117,7 +117,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Avaliação da comunidade:** 4.0708/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Aurum Winter, Light Blue Summer Vibes, CK Be
-**Perfil oposto:** Tribute, Tabac
+**Perfil oposto:** Almas, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Atlantis Coral
@@ -129,7 +129,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.5455/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Chameleon, Club de Nuit Precieux IV, Marfa
+**Sugestão mais próxima / similares:** Marfa, Club de Nuit Precieux IV, Chameleon
 *Fontes: fragrantica*
 
 ## Badria
@@ -142,7 +142,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Avaliação da comunidade:** 4.5714/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Million Gold For Her, Starry Nights, Céleste
-**Perfil oposto:** Amber Oud Gold Edition, Incense Ebony
+**Perfil oposto:** Expose Unisexe, Patchouli
 *Fontes: fragrantica*
 
 ## Bawadi
@@ -155,7 +155,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Avaliação da comunidade:** 4.08/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Shaghaf Oud, Cream Velvet, Star Men
-**Perfil oposto:** Ghazi, Kick
+**Perfil oposto:** Infinite Pour Homme, Ghazi
 *Fontes: fragrantica*
 
 ## Blue Sapphire
@@ -186,8 +186,8 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Red Tobacco, Angel Nova, Badr
-**Perfil oposto:** Chic Velvet Vert Secret, Artistic Perfumery PM-02
+**Sugestão mais próxima / similares:** Red Tobacco, Angel Nova, Super Scent for Women
+**Perfil oposto:** Alia, D'light
 *Fontes: fragrantica*
 
 ## Ghali
@@ -208,7 +208,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 60 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Red Jeans, Potion for Women, Blanche Collection III
+**Sugestão mais próxima / similares:** Red Jeans, Blanche Collection III, Potion for Women
 *Fontes: fragrantica*
 
 ## Majd Al Sultan
@@ -220,7 +220,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 761 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.226/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Hunter Killer Man, Opus Magnum, Overdose Killer Oud
+**Sugestão mais próxima / similares:** Opus Magnum, Hunter Killer Man, Overdose Killer Oud
 *Fontes: fragrantica*
 
 ## Moud
@@ -242,7 +242,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## REEM
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cítricos (93), Grapes (87), Bergamota (67)
 **Notas de coração:** Jasmim (93), Rosa (87), Tuberosa
 **Notas de fundo:** Almíscar Branco (100), Notas Amadeiradas (7), Baunilha (7)
@@ -251,7 +251,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Avaliação da comunidade:** 3.4615/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Valentino Donna Born in Roma, La Belle, Glacier Bella
-**Perfil oposto:** Lelas Chilly Chill, Incense Ebony
+**Perfil oposto:** Expose Unisexe, Patchouli
 *Fontes: fragrantica*
 
 ## Rana
@@ -263,7 +263,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 17 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.6471/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Nyla Vani-Elle, Special Nights Silver, Le Parfait Azure Femme
+**Sugestão mais próxima / similares:** Nyla Vani-Elle, Le Parfait Azure Femme, Special Nights Silver
 *Fontes: fragrantica*
 
 ## Raneen
@@ -332,8 +332,8 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0909/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Watani Intense, Oud Al Layl, Gelato Cotton Candy Craze
-**Perfil oposto:** Amber Sogara, Moonstone Bleu
+**Sugestão mais próxima / similares:** Watani Intense, Oud Al Layl, Private Oud
+**Perfil oposto:** Daring Blue For Life, Voyage d'Hermès
 *Fontes: fragrantica*
 
 ## Wadi
@@ -346,7 +346,7 @@ Asdaaf é marca-irmã do grupo Lattafa, com lineup paralelo de fragrâncias orie
 **Género:** Feminino · **Família:** Floral Rosado · **Inspiração:** Rosendo Mateu Nº 5 (~70%) · **Faixa de preço de referência:** R$70-130
 
 ## YA HABIBTI OH MY LOVE
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Tangerina (100), Toranja (67)
 **Notas de coração:** Rosa (67), Jasmim (33)
 **Notas de fundo:** Baunilha (100), Sândalo (67), Almíscar Branco, Âmbar

@@ -110,7 +110,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de topo:** Gengibre, Tangerina, Pimenta Rosa
 **Notas de coração:** Lavanda, Praliné, Chocolate, Jasmim
 **Notas de fundo:** Baunilha, Âmbar, Almíscar
-**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Parfum, Boccanera, ATHEER
+**Sugestão mais próxima / similares:** Boccanera, Emporio Armani Stronger With You Parfum, ATHEER
 *Fontes: scento*
 
 ## Angham Second Song
@@ -149,7 +149,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de coração:** Patchouli, Café, Íris
 **Notas de fundo:** Baunilha, Âmbar, Dry Wood, Benjoim, Ládano
 **Sugestão mais próxima / similares:** Ighra'a, Salvo Elixir, Acqua di Nabeel Absolute
-**Perfil oposto:** Skin Couture Sport, Futura La Homme Intense
+**Perfil oposto:** Highness X, Jacques Yves Imaginari
 *Fontes: scento*
 
 ## Asad Bourbon
@@ -161,7 +161,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de coração:** Tabaco, Madeira de Cedro, Baunilha
 **Notas de fundo:** Patchouli, Incenso (olívano), Cashmeran, Âmbar
 **Sugestão mais próxima / similares:** Niswah, Khumar Revision, Her Majesty
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: scento*
 
 ## Asad Zanzibar Limited Edition
@@ -182,7 +182,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de coração:** Lírio-do-Vale, Notas Marinhas
 **Notas de fundo:** Ambroxan, Musgo de Carvalho, Patchouli, Almíscar
 **Sugestão mais próxima / similares:** Fierce Cologne, Romance, Madhawi
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Atlas Glacial Valley
@@ -191,7 +191,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de coração:** Jasmim, Patchouli, Sal
 **Notas de fundo:** Musgo de Carvalho, Almíscar, Baunilha, Âmbar
 **Sugestão mais próxima / similares:** Individuel, Escape, Ego Tigre
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Atlas Orto
@@ -244,7 +244,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de topo:** Pimenta Rosa, Bergamota
 **Notas de coração:** Rosa Turca, Rosa, Jasmim
 **Notas de fundo:** Oud, Âmbar, Baunilha
-**Sugestão mais próxima / similares:** Tafakhar, Reckless, Evoke
+**Sugestão mais próxima / similares:** Tafakhar, Dallah Turkish, Evoke
 *Fontes: scento*
 
 ## Bade’e Al Oud for Glory
@@ -297,7 +297,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de topo:** Bergamota, Sálvia Esclareia, Gengibre, Noz-Moscada, Framboesa
 **Notas de coração:** Chá, Camurça
 **Notas de fundo:** Madeira de Âmbar, Madeira de Cedro, Cashmeran
-**Sugestão mais próxima / similares:** KENZ AL MALIK, Royal Wood, Emir Acadia Intenso
+**Sugestão mais próxima / similares:** Zenith Deep, KENZ AL MALIK, Royal Wood
 *Fontes: scento*
 
 ## Eclaire
@@ -306,7 +306,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de coração:** Mel, Flores Brancas
 **Notas de fundo:** Baunilha, Praliné, Almíscar
 **Sugestão mais próxima / similares:** Shahrazada, Delicious Bouquet, L'Extase
-**Perfil oposto:** Cedrus Blanc, Zenith Santal
+**Perfil oposto:** Khashab Al Oud, Nicocello
 *Fontes: scento*
 
 ## Eclaire Banoffi
@@ -341,7 +341,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de topo:** Maçã, Bergamota, Gengibre
 **Notas de coração:** Lavanda, Sálvia, Zimbro, Gerânio
 **Notas de fundo:** Fava Tonka, Madeira de Cedro, Madeira de Âmbar, Vetiver
-**Sugestão mais próxima / similares:** Masterpiece Safran Mandarin, Iconic Dubai III, Mint and Wood
+**Sugestão mais próxima / similares:** Iconic Dubai III, Masterpiece Safran Mandarin, Mint and Wood
 *Fontes: scento*
 
 ## Fakhar Extrait
@@ -362,7 +362,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de coração:** Tuberosa, Gardénia, Jasmim, Ylang-Ylang, Madressilva, Peónia, Rosa
 **Notas de fundo:** Baunilha, Ambroxan, Almíscar, Sândalo
 **Sugestão mais próxima / similares:** Magma Love, Niswah, Dune
-**Perfil oposto:** Ô de l'Orangerie, Farah
+**Perfil oposto:** Alia, Barq
 *Fontes: scento*
 
 ## Fakhar Woman Body Spray 200ml
@@ -396,8 +396,8 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de topo:** Noz-Moscada, Pimenta Rosa, Gengibre, Bergamota
 **Notas de coração:** Incenso, Madeira de Cedro, Ládano, Woody notes
 **Notas de fundo:** Âmbar, Almíscar, Âmbar Cinzento
-**Sugestão mais próxima / similares:** Maghateer, Irth, Emir Acadia Intenso
-**Perfil oposto:** 212 VIP Black, Libre Vanille Couture
+**Sugestão mais próxima / similares:** Maghateer, Zenith Deep, Irth
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: scento*
 
 ## Hayaati Al Maleky
@@ -420,7 +420,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de topo:** Canela, Lavanda, Tangerina
 **Notas de coração:** Íris, Benjoim, Cipreste, Mahonial
 **Notas de fundo:** Baunilha, Fava Tonka, Âmbar, Madeira de Cedro, Incenso, Patchouli
-**Sugestão mais próxima / similares:** Al Bashiq, Masterpiece Safran Mandarin, Les Infusions Iris
+**Sugestão mais próxima / similares:** Al Bashiq, Wayfarer, Iconic Dubai III
 *Fontes: scento*
 
 ## Ishq Al Shuyukh
@@ -474,7 +474,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de coração:** Tâmaras, Praliné, Tuberosa, Mahonial
 **Notas de fundo:** Baunilha, Fava Tonka, Madeira de Âmbar, Mirra, Benjoim, Akigalawood
 **Sugestão mais próxima / similares:** Khumar, Hayat, Qasr Al Oud
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: scento*
 
 ## Khamrah Body Spray
@@ -488,8 +488,8 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de topo:** Canela, Cardamomo, Gengibre
 **Notas de coração:** Praliné, Candied fruits, Flores Brancas
 **Notas de fundo:** Baunilha, Café, Fava Tonka, Benjoim, Almíscar
-**Sugestão mais próxima / similares:** Acqua di Nabeel Absolute, Maghateer, Spartacus
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Maghateer, Acqua di Nabeel Absolute, Spartacus
+**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
 *Fontes: scento*
 
 ## Khamrah Qahwa | Deso Body Spray 200ml
@@ -716,8 +716,8 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de topo:** Framboesa, Lychee, Cassis
 **Notas de coração:** Rosa, Magnólia, Benjoim
 **Notas de fundo:** Âmbar, Patchouli
-**Sugestão mais próxima / similares:** In Perfect Harmony, Roseate Glow, Albert Einstein Timeless
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Roseate Glow, In Perfect Harmony, Identity Unique Portrait
+**Perfil oposto:** Khashab Al Oud, Patchouli
 *Fontes: scento*
 
 ## Mayar Cherry Intense
@@ -810,7 +810,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de coração:** Oud, Caramelo, Floral notes, Patchouli
 **Notas de fundo:** Woody notes, Âmbar, Resinas, Incenso, Almíscar
 **Sugestão mais próxima / similares:** Niswah, La Fede Opera Noir L'Or, Summer Oud
-**Perfil oposto:** 212 VIP Black, Colonia Il Profumo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Oud Mood Elixir
@@ -818,8 +818,8 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de topo:** Açafrão, Noz-Moscada, Canela
 **Notas de coração:** Oud, Camurça, Sândalo
 **Notas de fundo:** Âmbar, Baunilha
-**Sugestão mais próxima / similares:** Heritage Man, Acqua di Nabeel Absolute, Al Bashiq
-**Perfil oposto:** Libre Vanille Couture, Riflesso
+**Sugestão mais próxima / similares:** Heritage Man, Al Bashiq, Acqua di Nabeel Absolute
+**Perfil oposto:** Inlé, Miss Dior Rose N'Roses
 *Fontes: scento*
 
 ## PEACE &LOVE
@@ -854,7 +854,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de topo:** Abacaxi, Açafrão
 **Notas de coração:** Fir Balsam, Jasmim
 **Notas de fundo:** Âmbar, Madeira de Cedro, Oud
-**Sugestão mais próxima / similares:** Dulook, Lé Prestige Royal, Imperial Unus
+**Sugestão mais próxima / similares:** Dulook, Imperial Unus, Lé Prestige Royal
 *Fontes: scento*
 
 ## Qaed Al Fursan Deso Body Spray
@@ -886,7 +886,7 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de topo:** Cítricos, Spice, Tangerina
 **Notas de coração:** Canela, Cravo-da-Índia, Âmbar, Açafrão
 **Notas de fundo:** Baunilha, Âmbar Cinzento, Almíscar, Couro, Oud
-**Sugestão mais próxima / similares:** Soleil D'Ombre, Marj, La Nuit Uomo
+**Sugestão mais próxima / similares:** Soleil D'Ombre, Marj, Oud Wood
 *Fontes: scento*
 
 ## Raghba For Men
@@ -1034,8 +1034,8 @@ Lattafa é uma das marcas árabes mais populares do mundo, conhecida por fragrâ
 **Notas de topo:** Manga, Coco, Passion fruit
 **Notas de coração:** Jasmim, Heliotrópio, Flor de Laranjeira
 **Notas de fundo:** Baunilha, Almíscar, Cashmeran
-**Sugestão mais próxima / similares:** Chameleon, Cotton Malaki, Niswah
-**Perfil oposto:** Chic Velvet Vert Secret, Artistic Perfumery PM-02
+**Sugestão mais próxima / similares:** Cotton Malaki, Chameleon, Niswah
+**Perfil oposto:** Alia, D'light
 *Fontes: scento*
 
 ## Yara Tous Mist 250ml

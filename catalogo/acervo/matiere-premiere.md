@@ -8,7 +8,7 @@
 French niche house centred on a few highly concentrated raw materials.
 
 ## Encens Suave
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aurélien Guichard
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aurélien Guichard
 **Notas de topo:** Café
 **Notas de coração:** Incenso (100), Baunilha de Madagáscar (55)
 **Notas de fundo:** Benjoim (67), Ládano (31)
@@ -16,17 +16,17 @@ French niche house centred on a few highly concentrated raw materials.
 **Desempenho (comunidade, 2819 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2235/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Babycat, Spicy Amber, Qahwa
-**Perfil oposto:** Jour d'Hermès, Venetian Girl From Venice With Love
+**Sugestão mais próxima / similares:** Babycat, Spicy Amber, Fondue Velvet Dip
+**Perfil oposto:** Inlé, Baiser Volé
 *Fontes: fragrantica, scento*
 
 ## Radical Rose
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aurélien Guichard
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aurélien Guichard
 **Notas:** Rosa (100), Patchouli (49), Açafrão (25), Ládano (8), Pimenta
 **Acordes:** rosa (100), especiado quente (88), patchouli (66), amadeirado (51), âmbar (38), especiado fresco (33), terroso (31), floral (30)
 **Desempenho (comunidade, 1807 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1505/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Exotic Rose, Gold Rose Oudh, Rose Prick
+**Sugestão mais próxima / similares:** Exotic Rose, Gold Rose Oudh, Lady Vengeance
 **Perfil oposto:** 212 VIP Black, Le Beau Narcisse
 *Fontes: fragrantica, scento*

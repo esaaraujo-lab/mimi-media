@@ -12,7 +12,7 @@ British house whose perfumes, led by Icon, favour classic, tailored styles.
 **Notas de topo:** Lychee, Tangerina, Lótus, Bergamota
 **Notas de coração:** Laranja, Rosewood, Notas Marinhas
 **Notas de fundo:** Fava Tonka, Âmbar, Almíscar, Benjoim
-**Sugestão mais próxima / similares:** Tagarid, Apex Pour Homme, Faris
+**Sugestão mais próxima / similares:** Tagarid, Herbal Aquatica :, Apex Pour Homme
 *Fontes: scento*
 
 ## Icon
@@ -20,7 +20,7 @@ British house whose perfumes, led by Icon, favour classic, tailored styles.
 **Notas de topo:** Bergamota, Neroli, Pimenta, Petitgrain
 **Notas de coração:** Lavanda, Pimenta, Cardamomo, Sálvia, Zimbro
 **Notas de fundo:** Vetiver, Oud, Couro, Lichen, Íris
-**Sugestão mais próxima / similares:** Awtad, Acqua di Nabeel Absolute, Irth
+**Sugestão mais próxima / similares:** Awtad, Irth, Castley
 *Fontes: scento*
 
 ## London
@@ -28,5 +28,5 @@ British house whose perfumes, led by Icon, favour classic, tailored styles.
 **Notas de topo:** Bergamota, Maçã, Cardamomo
 **Notas de coração:** Gerânio, Jasmim, Rosa
 **Notas de fundo:** Patchouli, Almíscar, Sândalo, Baunilha
-**Sugestão mais próxima / similares:** Nomad, Dulook, Le Parfait Azure Femme
+**Sugestão mais próxima / similares:** Le Parfait Azure Femme, Nomad, Dulook
 *Fontes: scento*

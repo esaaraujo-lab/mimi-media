@@ -9,7 +9,7 @@
 American designer label best known for the playful Daisy fragrance family.
 
 ## Bang
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ann Gottlieb, Yann Vasnier
+**Ano:** 2010 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ann Gottlieb, Yann Vasnier
 **Notas de topo:** Pimenta Rosa (100), Pepperwood™
 **Notas de coração:** Notas Amadeiradas (75)
 **Notas de fundo:** Vetyver (46), Elemi resin (37), Benjoim (33), Musgo de Carvalho (26), Patchouli (19)
@@ -33,7 +33,7 @@ American designer label best known for the playful Daisy fragrance family.
 *Fontes: fragrantica, scento*
 
 ## Daisy Dream
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Alberto Morillas, Ann Gottlieb
+**Ano:** 2014 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Alberto Morillas, Ann Gottlieb
 **Notas de topo:** Amora (90), Pera (61), Toranja (40)
 **Notas de coração:** Wisteria (100), Lichia (60), Jasmim (47)
 **Notas de fundo:** Almíscar (38), White Wood (17), Coconut Water
@@ -41,11 +41,11 @@ American designer label best known for the playful Daisy fragrance family.
 **Desempenho (comunidade, 4337 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.8633/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Blue Talisman, Legacy, Kohl Opulence
+**Sugestão mais próxima / similares:** Blue Talisman, Daisy Eau So Fresh, Miracle
 *Fontes: fragrantica, scento*
 
 ## Daisy Eau So Fresh
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2011 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Notas Verdes (100), Framboesa (82), Pera (57), Toranja (39)
 **Notas de coração:** Violeta (71), Lichia (47), Apple Blossom (38), Rosa (14), Jasmim (10)
 **Notas de fundo:** Almíscar (22), Ameixa (6), Cedro da Virgínia
@@ -57,7 +57,7 @@ American designer label best known for the playful Daisy fragrance family.
 *Fontes: fragrantica, scento*
 
 ## Daisy Ever So Fresh
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Manga (100), Abacaxi (67), Tangerina (66)
 **Notas de coração:** Flor de Laranjeira (45), Rose Water
 **Notas de fundo:** Madeira de Caxemira (15)
@@ -69,7 +69,7 @@ American designer label best known for the playful Daisy fragrance family.
 *Fontes: fragrantica, scento*
 
 ## Daisy Love
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
+**Ano:** 2018 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
 **Notas de topo:** Cloudberry (100)
 **Notas de coração:** Daisy (35)
 **Notas de fundo:** Cashmere Musk (30), Driftwood
@@ -77,11 +77,11 @@ American designer label best known for the playful Daisy fragrance family.
 **Desempenho (comunidade, 3084 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0062/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Crab Apple Blossom, Millésime Impérial, Reham Rose Petals
+**Sugestão mais próxima / similares:** Crab Apple Blossom, White Tea, Skye pour Femme Woman
 *Fontes: fragrantica, scento*
 
 ## Decadence
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ann Gottlieb, Annie Buzantian
+**Ano:** 2015 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ann Gottlieb, Annie Buzantian
 **Notas de topo:** Ameixa (100), Açafrão (51), Íris (45)
 **Notas de coração:** Íris (raiz) (31), Jasmim Sambac (23), Rosa Búlgara (23)
 **Notas de fundo:** Vetiver (62), Papyrus (42), Liquidambar
@@ -93,7 +93,7 @@ American designer label best known for the playful Daisy fragrance family.
 *Fontes: fragrantica, scento*
 
 ## Divine Decadence
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Champagne (100), Flor de Laranjeira (29), Bergamota
 **Notas de coração:** Madressilva (59), Hortensia (32), Gardénia (29)
 **Notas de fundo:** Baunilha (99), Açafrão (64), Âmbar (33)
@@ -105,7 +105,7 @@ American designer label best known for the playful Daisy fragrance family.
 *Fontes: fragrantica, scento*
 
 ## Honey
-**Concentração:** eau-de-parfum · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Ann Gottlieb, Annie Buzantian
+**Ano:** 2013 · **Concentração:** eau-de-parfum · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Ann Gottlieb, Annie Buzantian
 **Notas de topo:** Punch (100), Pera (67), Tangerina (34)
 **Notas de coração:** Madressilva (68), Flor de Laranjeira (37), Pêssego (34)
 **Notas de fundo:** Mel (89), Baunilha (34), Notas Amadeiradas
@@ -113,11 +113,11 @@ American designer label best known for the playful Daisy fragrance family.
 **Desempenho (comunidade, 2759 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6419/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Forbidden Sugar, J'adore, Aqua Allegoria Forte Mandarine Basilic
+**Sugestão mais próxima / similares:** Forbidden Sugar, J'adore, Velvet
 *Fontes: fragrantica, scento*
 
 ## Perfect
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Domitille Michalon Bertier
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Domitille Michalon Bertier
 **Notas de topo:** Ruibarbo (100), Narciso (63)
 **Notas de coração:** Almond Milk (79)
 **Notas de fundo:** Cashmeran (31), Cedro
@@ -129,7 +129,7 @@ American designer label best known for the playful Daisy fragrance family.
 *Fontes: fragrantica, scento*
 
 ## Perfect Intense
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Domitille Michalon Bertier
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Domitille Michalon Bertier
 **Notas de topo:** Narciso (33), Night Blooming Jasmine (19)
 **Notas de coração:** Amêndoa (100)
 **Notas de fundo:** Sândalo

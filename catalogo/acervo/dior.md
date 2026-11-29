@@ -8,7 +8,7 @@
 
 ## Addict
 **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Addict Eau Fraîche
@@ -16,8 +16,8 @@
 **Notas de topo:** Bergamota
 **Notas de coração:** Lírio-do-Vale, Frésia
 **Notas de fundo:** Almíscar
-**Sugestão mais próxima / similares:** Omniya, Venetian Girl From Venice With Love, Badria
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Omniya, Bergamask, Musk Rose
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Dior Homme Intense
@@ -25,7 +25,7 @@
 **Notas de topo:** Íris
 **Notas de coração:** Ambrette
 **Notas de fundo:** Madeira de Cedro
-**Sugestão mais próxima / similares:** Emir Frenetic Homme Intense, Delicate, Fleur de Peau
+**Sugestão mais próxima / similares:** Emir Frenetic Homme Intense, Irth, Spirito Ignite
 *Fontes: scento*
 
 ## Dior Homme Original
@@ -41,7 +41,7 @@
 *Fontes: fragrantica*
 
 ## Dior Homme Parfum
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** François Demachy
+**Ano:** 2014 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** François Demachy
 **Notas de topo:** Tuscan Iris (100), Italian Orange
 **Notas de coração:** Couro (86), Rosa (22)
 **Notas de fundo:** Sândalo (38), Ambrette (28), Agarwood (Oud) (21), Cedro (8)
@@ -50,7 +50,7 @@
 **Avaliação da comunidade:** 4.5332/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Gentleman Réserve Privée, Iris Prima, Rare Carbon
-**Perfil oposto:** Nuit Étoilée, Oros the Inventor Black
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Dior Homme Sport
@@ -70,12 +70,12 @@
 **Notas de topo:** Green leaves, Bergamota
 **Notas de coração:** Alecrim, Lírio, Lilás, Jasmim, Boronia, Amaryllis, Ylang-Ylang, Lírio-do-Vale
 **Notas de fundo:** Sândalo, Civeta
-**Sugestão mais próxima / similares:** Quelques Fleurs L'Original, Dune
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Dune, Quelques Fleurs L'Original
+**Perfil oposto:** Oros Pure Blooming Maguey, Angel Stellar
 *Fontes: scento*
 
 ## Dune
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Dominique Ropion, Jean-Louis Sieuzac, Nejla Barbir
+**Ano:** 1991 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Dominique Ropion, Jean-Louis Sieuzac, Nejla Barbir
 **Notas de topo:** Brazilian Rosewood (100), Aldeídos (55), Tangerina (35), Bergamota (10), Peónia (8)
 **Notas de coração:** Lírio (29), Ylang-Ylang (25), Wallflower (21), Jasmim (11), Rosa
 **Notas de fundo:** Âmbar (81), Sândalo (80), Benjoim (52), Musgo de Carvalho (38), Baunilha (32), Patchouli (21), Almíscar (9)
@@ -83,7 +83,7 @@
 **Desempenho (comunidade, 13044 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9904/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Noa, Hawa, Alya
+**Sugestão mais próxima / similares:** Noa, Alya, Hawa
 *Fontes: fragrantica, scento*
 
 ## Eau Sauvage
@@ -96,7 +96,7 @@
 **Avaliação da comunidade:** 4.2202/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Eau de Rochas, Ô de Lancôme, Trussardi Uomo
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Evoke Red Edition Him, Odyssey Toffee Coffee
 *Fontes: fragrantica, scento*
 
 ## Fahrenheit
@@ -112,7 +112,7 @@
 *Fontes: fragrantica, scento*
 
 ## Fahrenheit Parfum
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jean-Louis Sieuzac, Maurice Roger, Michel Almairac
+**Ano:** 1988 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jean-Louis Sieuzac, Maurice Roger, Michel Almairac
 **Notas de topo:** Nutmeg Flower (34), Lavanda (23), Cedro (21), Tangerina (12), Camomila (10), Bergamota (5), Hawthorn (4), Limão (1)
 **Notas de coração:** Folha de Violeta (74), Noz-Moscada (34), Cedro (21), Sândalo (13), Cravo (6), Madressilva (3), Jasmim (2), Lírio-do-Vale
 **Notas de fundo:** Couro (100), Vetiver (26), Almíscar (18), Âmbar (11), Patchouli (8), Fava Tonka (5)
@@ -132,7 +132,7 @@
 **Desempenho (comunidade, 1486 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1279/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Shades Men, 212 VIP Men, Pi
+**Sugestão mais próxima / similares:** Shades Men, Pi, 212 VIP Men
 *Fontes: fragrantica, scento*
 
 ## Homme
@@ -147,8 +147,8 @@
 **Notas de topo:** Bergamota
 **Notas de coração:** Toranja
 **Notas de fundo:** Almíscar
-**Sugestão mais próxima / similares:** Vanguard, Mouda High End, Philos Messenger
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Forest Grove, Island Dreams, Ajwaa Oud Black
+**Perfil oposto:** Black Opium Intense, Dangerous Complicity
 *Fontes: scento*
 
 ## Homme Intense
@@ -164,11 +164,11 @@
 **Avaliação da comunidade:** 4.0842/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Mmmm..., Scandal Le Parfum, Tardes
-**Perfil oposto:** Artistic Perfumery PM-02, Femme Sport
+**Perfil oposto:** Artistic Perfumery GIS-02, Femme Sport
 *Fontes: fragrantica, scento*
 
 ## Hypnotic Poison Eau de Parfum
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** François Demachy
+**Ano:** 2014 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** François Demachy
 **Notas de topo:** Alcaçuz (100), Amêndoa (81)
 **Notas de coração:** Jasmim Sambac (18), Flor de Laranjeira
 **Notas de fundo:** Baunilha (99), Fava Tonka (66)
@@ -177,7 +177,7 @@
 **Avaliação da comunidade:** 4.1585/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Hypnotic Poison, Confetto, AMNIA
-**Perfil oposto:** Oud for Greatness Neo, Azzaro Pour Homme
+**Perfil oposto:** Buongiorno, Note Di Colonia Ii
 *Fontes: fragrantica, scento*
 
 ## J'adore
@@ -205,7 +205,7 @@
 *Fontes: fragrantica*
 
 ## J'adore Infinissime
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** François Demachy
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** François Demachy
 **Notas de topo:** Laranja Sanguínea (14), Pimenta Rosa (3), Bergamota
 **Notas de coração:** Tuberosa (100), Jasmim Sambac (64), Ylang-Ylang (62), Lírio-do-Vale (7), Rosa (1)
 **Notas de fundo:** Sândalo (36)
@@ -223,12 +223,12 @@
 **Desempenho (comunidade, 3083 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0645/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** J'adore, Tommy Girl, J'adore Infinissime
-**Perfil oposto:** Aqua, Memoir Woman
+**Sugestão mais próxima / similares:** J'adore, J'adore Infinissime, Tommy Girl
+**Perfil oposto:** MANAAL, Luscious
 *Fontes: fragrantica*
 
 ## Joy by Dior
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** François Demachy
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** François Demachy
 **Notas de topo:** Bergamota (75), Tangerina (64)
 **Notas de coração:** Jasmim (100), Grasse Rose (60), Pêssego (17), Cassis
 **Notas de fundo:** Almíscar Branco (98), Sândalo (55), Cedro (20), Patchouli (16), Benjoim (6)
@@ -236,7 +236,7 @@
 **Desempenho (comunidade, 4780 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4063/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Inara, Dune, Wisal Dhahab
+**Sugestão mais próxima / similares:** Dune, Inara, Wisal Dhahab
 *Fontes: fragrantica, scento*
 
 ## Miss Dior
@@ -244,11 +244,11 @@
 **Notas de topo:** Tangerina
 **Notas de coração:** Jasmim
 **Notas de fundo:** Madeira de Âmbar
-**Perfil oposto:** Junoon Leather Pour Femme, Miraj Exclusif
+**Perfil oposto:** Anamaria Prodan, Wahaj
 *Fontes: scento*
 
 ## Miss Dior Absolutely Blooming
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** François Demachy
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** François Demachy
 **Notas de topo:** Framboesa (100), Cassis (57), Pomegranate (44), Pimenta Rosa
 **Notas de coração:** May Rose (68), Peónia (8)
 **Notas de fundo:** Almíscar Branco (15)
@@ -256,7 +256,7 @@
 **Desempenho (comunidade, 4977 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0536/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Si, Trésor Midnight Rose, Rose de Nuit
+**Sugestão mais próxima / similares:** Si, Rose de Nuit, Trésor Midnight Rose
 *Fontes: fragrantica, scento*
 
 ## Miss Dior Blooming Bouquet
@@ -264,12 +264,12 @@
 **Notas de topo:** Bergamota
 **Notas de coração:** Rosa, Peónia
 **Notas de fundo:** Almíscar
-**Sugestão mais próxima / similares:** Venetian Girl From Venice With Love, Cheap & Chic, Rika
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Aurum Summer, Venetian Girl From Venice With Love, Rika
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Miss Dior Rose N'Roses
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** François Demachy
+**Ano:** 2020 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** François Demachy
 **Notas de topo:** Gerânio (33), Bergamota (1), Italian Mandarin
 **Notas de coração:** Grasse Rose (100), Rosa Damascena (100)
 **Notas de fundo:** Almíscar Branco (63)
@@ -277,8 +277,8 @@
 **Desempenho (comunidade, 3834 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.82/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Musk, Decosta Essence Sport, Intoxicate Mystique
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Sugestão mais próxima / similares:** Musk, Intoxicate Mystique, Decosta Essence Sport
+**Perfil oposto:** Evoke Red Edition Him, By the Fireplace
 *Fontes: fragrantica, scento*
 
 ## Poison
@@ -291,7 +291,7 @@
 **Avaliação da comunidade:** 3.924/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** The Library Collection Opus I, Honour 43 Woman, JASMINA
-**Perfil oposto:** Narissa For Her, PRIVATE KEY TO MY SOUL
+**Perfil oposto:** Narissa For Her, Fresh
 *Fontes: fragrantica, scento*
 
 ## Poison Girl
@@ -303,11 +303,11 @@
 **Desempenho (comunidade, 9851 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.955/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Heliotrope, Bodacious, Vanilla Haze
+**Sugestão mais próxima / similares:** Heliotrope, Vanilla Haze, Bodacious
 *Fontes: fragrantica, scento*
 
 ## Pure Poison
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Dominique Ropion, Olivier Polge
+**Ano:** 2004 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Dominique Ropion, Olivier Polge
 **Notas de topo:** Jasmim (100), Laranja (14), Bergamota (14), Sicilian Mandarin (5)
 **Notas de coração:** Gardénia (69), Flor de Laranjeira (66)
 **Notas de fundo:** Sândalo (27), White Amber (12), Cedro (8), Almíscar Branco
@@ -331,7 +331,7 @@
 *Fontes: fragrantica, scento*
 
 ## Sauvage Eau Forte
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Francis Kurkdjian
+**Ano:** 2024 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Francis Kurkdjian
 **Notas de topo:** Especiarias (50), Elemi resin (36)
 **Notas de coração:** Lavanda (100)
 **Notas de fundo:** Almíscar (80), Notas Amadeiradas
@@ -339,11 +339,11 @@
 **Desempenho (comunidade, 2970 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.4461/5
 **Sensação e ocasiões (leitura editorial):** frescor clássico e sereno — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Sauvage Extrait, Rehab, Hatem
+**Sugestão mais próxima / similares:** Sauvage Extrait, Rehab, Blue Ocean Body Oud
 *Fontes: fragrantica, scento*
 
 ## Sauvage Eau de Parfum
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** François Demachy
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** François Demachy
 **Notas de topo:** Bergamota (75)
 **Notas de coração:** Sichuan Pepper (71), Lavanda (47), Anis Estrelado (19), Noz-Moscada
 **Notas de fundo:** Ambroxan (100), Baunilha (12)
@@ -368,7 +368,7 @@
 *Fontes: fragrantica, scento*
 
 ## Sauvage Extrait
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Francis Kurkdjian
+**Ano:** 2026 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Francis Kurkdjian
 **Notas de topo:** Lavanda (74), Ambroxan (74), Bergamota (9)
 **Notas de coração:** Vietnamese Oud (100)
 **Notas de fundo:** Cedro da Virgínia (42), Atlas Cedar (42), Vetiver (34), Patchouli
@@ -380,7 +380,7 @@
 *Fontes: fragrantica, scento*
 
 ## Sauvage Parfum
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** François Demachy
+**Ano:** 2019 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** François Demachy
 **Notas de topo:** Bergamota (68), Tangerina (56), Elemi
 **Notas de coração:** Sândalo (100)
 **Notas de fundo:** Olívano (45), Fava Tonka (35), Baunilha (1)

@@ -14,7 +14,7 @@ Paris house that publishes perfumes by independent perfumers and names the perfu
 **Notas de coração:** Tuberosa, Jasmim
 **Notas de fundo:** Almíscar
 **Sugestão mais próxima / similares:** Passion Of New York, Ador, J'adore
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Ormonde Woman, Fille en Aiguilles
 *Fontes: scento*
 
 ## Dans tes Bras
@@ -22,7 +22,7 @@ Paris house that publishes perfumes by independent perfumers and names the perfu
 **Notas de topo:** Violeta
 **Notas de coração:** Cashmeran, Heliotrópio
 **Notas de fundo:** Sândalo, Almíscar
-**Sugestão mais próxima / similares:** Bankam, Nader, Khumar Wardi
+**Sugestão mais próxima / similares:** Nader, Bankam, Midori
 *Fontes: scento*
 
 ## Eau de Magnolia
@@ -30,8 +30,8 @@ Paris house that publishes perfumes by independent perfumers and names the perfu
 **Notas de topo:** Bergamota
 **Notas de coração:** Magnólia, Vetiver, Patchouli
 **Notas de fundo:** Madeira de Cedro, Musgo de Carvalho, Âmbar
-**Sugestão mais próxima / similares:** Madhawi, Vetiver Extraordinaire, Pacific Isles
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Madhawi, Eau Sauvage, Pacific Isles
+**Perfil oposto:** Tag Him Uomo Rosso, Babycat
 *Fontes: scento*
 
 ## French Lover
@@ -47,8 +47,8 @@ Paris house that publishes perfumes by independent perfumers and names the perfu
 **Notas de topo:** Toranja, Violeta
 **Notas de coração:** Rosa, Íris, Framboesa
 **Notas de fundo:** Baunilha, Almíscar
-**Sugestão mais próxima / similares:** Daisy Eau So Fresh, Extradose Femme, Shamsi
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Sugestão mais próxima / similares:** Daisy Eau So Fresh, Shamsi, Acqua di Nabeel
+**Perfil oposto:** Fille en Aiguilles, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Monsieur
@@ -56,7 +56,7 @@ Paris house that publishes perfumes by independent perfumers and names the perfu
 **Notas de topo:** Tangerina, Rum
 **Notas de coração:** Patchouli
 **Notas de fundo:** Madeira de Cedro, Camurça, Incenso
-**Sugestão mais próxima / similares:** Brown Orchid, Blue Sky, La Montara Paris Tropical Breeze
+**Sugestão mais próxima / similares:** Blue Sky, Brown Orchid, La Montara Paris Tropical Breeze
 *Fontes: scento*
 
 ## Musc Ravageur
@@ -64,7 +64,7 @@ Paris house that publishes perfumes by independent perfumers and names the perfu
 **Notas de topo:** Bergamota, Tangerina, Lavanda
 **Notas de coração:** Âmbar, Baunilha, Almíscar
 **Notas de fundo:** Sândalo, Almíscar
-**Sugestão mais próxima / similares:** Adonis Icarus, ASER, Voux Alma Verde
+**Sugestão mais próxima / similares:** Voux Alma Verde, Adonis Icarus, Ravine Ginger
 *Fontes: scento*
 
 ## Music for a While
@@ -72,8 +72,8 @@ Paris house that publishes perfumes by independent perfumers and names the perfu
 **Notas de topo:** Limão, Tangerina, Bergamota
 **Notas de coração:** Lavanda
 **Notas de fundo:** Patchouli, Ládano
-**Sugestão mais próxima / similares:** Man Ice, Blue Sky, Trussardi Uomo
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Blue Sky, Trussardi Uomo, Man Ice
+**Perfil oposto:** Eilish, Blessed Baraka
 *Fontes: scento*
 
 ## Northern Love
@@ -82,7 +82,7 @@ Paris house that publishes perfumes by independent perfumers and names the perfu
 **Notas de coração:** Baunilha, Jasmim
 **Notas de fundo:** Sândalo, Balsam of Peru, Patchouli, Couro, Estoraque
 **Sugestão mais próxima / similares:** Maghateer, Heritage Man, Acqua di Nabeel Absolute
-**Perfil oposto:** Blanc Kogane, Eternity for Men
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Portrait of a Lady
@@ -91,7 +91,7 @@ Paris house that publishes perfumes by independent perfumers and names the perfu
 **Notas de coração:** Cassis, Framboesa, Cravo-da-Índia
 **Notas de fundo:** Patchouli, Sândalo, Incenso (olívano)
 **Sugestão mais próxima / similares:** French Portrait, The Artist No.1, Identity Unique Portrait
-**Perfil oposto:** 212 VIP Black, Colonia Il Profumo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Promise
@@ -99,8 +99,8 @@ Paris house that publishes perfumes by independent perfumers and names the perfu
 **Notas de topo:** Pimenta Rosa, Alecrim, Maçã
 **Notas de coração:** Rosa, Rosa Turca, Cravo-da-Índia
 **Notas de fundo:** Patchouli, Ambroxan, Ládano, Cypriol
-**Sugestão mais próxima / similares:** Niswah, Club De Nuit Urban Man Elixir, Uniq Oud Forever
-**Perfil oposto:** 212 VIP Black, Paragon
+**Sugestão mais próxima / similares:** Uniq Oud Forever, Club De Nuit Urban Man Elixir, Niswah
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Rose & Cuir
@@ -116,8 +116,8 @@ Paris house that publishes perfumes by independent perfumers and names the perfu
 **Notas de topo:** Neroli, Bergamota, Petitgrain
 **Notas de coração:** Daffodil, Rosa, Violeta
 **Notas de fundo:** Almíscar
-**Sugestão mais próxima / similares:** Cheap & Chic, Madhawi, Uno Sensuale
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Sugestão mais próxima / similares:** Madhawi, Cheap & Chic, Uno Sensuale
+**Perfil oposto:** Tag Him Uomo Rosso, Evoke Red Edition Him
 *Fontes: scento*
 
 ## Synthetic Jungle
@@ -132,8 +132,8 @@ Paris house that publishes perfumes by independent perfumers and names the perfu
 **Notas de topo:** Framboesa, Lychee, Açafrão
 **Notas de coração:** Incenso (olívano), Rosa Turca
 **Notas de fundo:** Oud, Couro
-**Sugestão mais próxima / similares:** Khumar Sequence, Cherry Wood, Portrait of a Lady
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Khumar Sequence, Cherry Wood, Oros Oud
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Vetiver Extraordinaire
@@ -142,5 +142,5 @@ Paris house that publishes perfumes by independent perfumers and names the perfu
 **Notas de coração:** Vetiver, Cashmeran, Madeira de Cedro, Sândalo
 **Notas de fundo:** Musgo de Carvalho, Almíscar
 **Sugestão mais próxima / similares:** Aventus, Aristo Signature, Granada
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Black Opium Intense, Fiamma
 *Fontes: scento*

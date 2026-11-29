@@ -11,11 +11,11 @@
 **Notas de topo:** Chá, Rice Powder
 **Notas de coração:** Heliotrópio, Frangipani, Cherry Blossom
 **Notas de fundo:** Incenso (olívano), Baunilha, Almíscar, Tanaka wood
-**Sugestão mais próxima / similares:** Silk Noir, Wonderstruck, Anarch
+**Sugestão mais próxima / similares:** Silk Noir, Limitless Shopping Via della Spiga, Anarch
 *Fontes: scento*
 
 ## Flower by Kenzo
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Alberto Morillas, Christian Dussoulier
+**Ano:** 2000 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Alberto Morillas, Christian Dussoulier
 **Notas de topo:** Rosa Búlgara (74), Hawthorn (33), Cassis (12), Tangerina
 **Notas de coração:** Parma Violet (100), Rosa (74), Opoponax (29), Jasmim (22)
 **Notas de fundo:** Almíscar Branco (64), Baunilha (63), Incenso (35)
@@ -24,7 +24,7 @@
 **Avaliação da comunidade:** 3.6441/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Red Rose, Potion for Women, Roses Greedy
-**Perfil oposto:** Oud for Greatness Neo, Patchouli on Fire
+**Perfil oposto:** Morning Chess, Viking Cologne
 **Na loja MAISON de MiMi:** código #216 · R$ 75 · sob encomenda
 *Fontes: fragrantica, scento*
 
@@ -33,7 +33,7 @@
 **Notas de topo:** Pera
 **Notas de coração:** Rosa, Gardénia
 **Notas de fundo:** Wood
-**Sugestão mais próxima / similares:** Niswah, Cotton Candy, Caramel Oud
+**Sugestão mais próxima / similares:** Cotton Candy, Niswah, Coach Dreams
 *Fontes: scento*
 
 ## FlowerbyKenzo
@@ -44,12 +44,12 @@
 **Notas de topo:** Notas Marinhas
 **Notas de coração:** Couro
 **Notas de fundo:** Patchouli
-**Sugestão mais próxima / similares:** Asateer, Bracken Woman, Gucci Guilty Absolute
-**Perfil oposto:** MYSLF Eau de Parfum, Acqua e Zucchero
+**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Tabac Blond, Oud Nirvana
+**Perfil oposto:** Invictus Victory, Black Opium Intense
 *Fontes: scento*
 
 ## Kenzo Homme Intense
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2021 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas de topo:** Notas Marinhas (100), Calypsone (60), Pimenta Rosa (24), Especiarias (18)
 **Notas de coração:** Figo (73), Fig Tree (53), Vetiver (6)
 **Notas de fundo:** Sândalo (63), Akigalawood (37), Patchouli
@@ -66,11 +66,11 @@
 **Notas de coração:** Ylang-Ylang, Liquorice, Gardénia
 **Notas de fundo:** Patchouli, Baunilha, Âmbar
 **Sugestão mais próxima / similares:** Alya, Black Orchid, Vigour
-**Perfil oposto:** Invictus Platinum, Riflesso
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Kenzo World
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Francis Kurkdjian
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Francis Kurkdjian
 **Notas de topo:** Frutas Vermelhas (100)
 **Notas de coração:** Peónia (36), Notas Florais (30), Egyptian Jasmine
 **Notas de fundo:** Ambroxan (61)
@@ -78,7 +78,7 @@
 **Desempenho (comunidade, 3437 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.334/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** My Burberry, Luna, Exclusif Rose
+**Sugestão mais próxima / similares:** My Burberry, Luna, Musk & Roses
 *Fontes: fragrantica, scento*
 
 ## L'Eau Kenzo
@@ -90,5 +90,5 @@
 **Desempenho (comunidade, 267 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.8427/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Raindrops, Yuzu, Sea Cruiser
+**Sugestão mais próxima / similares:** Raindrops, Kashkha 2, Yuzu
 *Fontes: fragrantica, scento*

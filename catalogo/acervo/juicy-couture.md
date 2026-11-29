@@ -8,7 +8,7 @@
 American fashion label known for sweet, playful perfumes, led by the gourmand Viva La Juicy.
 
 ## Viva La Juicy
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2008 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Wild Berries (58), Tangerina (54)
 **Notas de coração:** Gardénia (35), Madressilva (32), Jasmim (19)
 **Notas de fundo:** Caramelo (100), Praliné (73), Baunilha (66), Âmbar (10), Sândalo
@@ -20,7 +20,7 @@ American fashion label known for sweet, playful perfumes, led by the gourmand Vi
 *Fontes: fragrantica, scento*
 
 ## Viva La Juicy Gold Couture
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Honorine Blanc
+**Ano:** 2014 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Honorine Blanc
 **Notas de topo:** Wild Berries (47), Gardénia (1), Lírio-do-Vale
 **Notas de coração:** Madressilva (29), Jasmim Sambac (19), Vanilla Orchid (2)
 **Notas de fundo:** Caramelo (100), Baunilha (69), Sândalo (24), Praliné (8)
@@ -29,5 +29,5 @@ American fashion label known for sweet, playful perfumes, led by the gourmand Vi
 **Avaliação da comunidade:** 4.2082/5
 **Sensação e ocasiões (leitura editorial):** doçura quente e viciante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Viva La Juicy, Ari, La Nuit Trésor
-**Perfil oposto:** C Woody Leather, Nuit Étoilée
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*

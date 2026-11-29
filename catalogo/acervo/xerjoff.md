@@ -45,7 +45,7 @@ Xerjoff é casa italiana de nicho fundada por Sergio Momo em 2003. Linha 1861 (N
 **Avaliação da comunidade:** 3.9683/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Bahar Al Gharam, L'Interdit, Rouge Assassin
-**Perfil oposto:** Tabac, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Join the Club - Cefiro
@@ -76,8 +76,8 @@ Xerjoff é casa italiana de nicho fundada por Sergio Momo em 2003. Linha 1861 (N
 **Desempenho (comunidade, 3273 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0199/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** VOUX BLUE OUD, Oudh al Mithali, Dahn Al Oud Hindi
-**Perfil oposto:** PRIVATE KEY TO MY SOUL, Zamurrod
+**Sugestão mais próxima / similares:** VOUX BLUE OUD, Oudh al Mithali, Jubilation XXV
+**Perfil oposto:** Fresh, Royal Water
 *Fontes: fragrantica*
 
 ## Naxos
@@ -119,5 +119,5 @@ Xerjoff é casa italiana de nicho fundada por Sergio Momo em 2003. Linha 1861 (N
 **Desempenho (comunidade, 2084 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1507/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** I, Youth Dew, Fawah Midnight Edition
+**Sugestão mais próxima / similares:** I, Youth Dew, Maghateer
 *Fontes: fragrantica*

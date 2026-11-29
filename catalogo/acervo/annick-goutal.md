@@ -13,8 +13,8 @@ A French perfume house whose scents lean on light, airy compositions around citr
 **Notas de topo:** Limão, Cedrat, Toranja, Bergamota
 **Notas de coração:** Tangerina, Zimbro
 **Notas de fundo:** Cipreste, Almíscar
-**Sugestão mais próxima / similares:** Brooklyn, Oceania, Apex Pour Homme
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Brooklyn, Oceania, DXB
+**Perfil oposto:** Eilish, Blessed Baraka
 *Fontes: scento*
 
 ## Nuit Étoilée
@@ -23,7 +23,7 @@ A French perfume house whose scents lean on light, airy compositions around citr
 **Notas de coração:** Pinheiro, Fir Balsam
 **Notas de fundo:** Fava Tonka, Sempre-Viva
 **Sugestão mais próxima / similares:** Odyssey Mega Body Spray, Odyssey Mega, Odyssey Mega Man
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Eilish, Blessed Baraka
 *Fontes: scento*
 
 ## Petite Chérie
@@ -31,7 +31,7 @@ A French perfume house whose scents lean on light, airy compositions around citr
 **Notas de topo:** Pera, Cut Grass
 **Notas de coração:** Rosa
 **Notas de fundo:** Baunilha, Almíscar
-**Sugestão mais próxima / similares:** Le Chameau Swano, Daisy Eau So Fresh, BLOOM BLOOM
+**Sugestão mais próxima / similares:** Daisy Eau So Fresh, Hummingbird, Le Chameau Swano
 *Fontes: scento*
 
 ## Rose Pompon
@@ -39,8 +39,8 @@ A French perfume house whose scents lean on light, airy compositions around citr
 **Notas de topo:** Framboesa, Cassis, Pimenta Rosa
 **Notas de coração:** Rosa, Rosa, Violeta
 **Notas de fundo:** Patchouli, Almíscar
-**Sugestão mais próxima / similares:** High End Delicious Peach, Jazeera, Niswah
-**Perfil oposto:** Jimmy Choo Man Blue, Colonia Il Profumo
+**Sugestão mais próxima / similares:** High End Delicious Peach, Niswah, Infinity Women
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Un Matin d'Orage
@@ -48,6 +48,6 @@ A French perfume house whose scents lean on light, airy compositions around citr
 **Notas de topo:** Shiso, Gengibre
 **Notas de coração:** Tuberosa, Gardénia, Noz-Moscada
 **Notas de fundo:** Madeira de Guaiaco, Mirra, Baunilha
-**Sugestão mais próxima / similares:** Nomad, Niswah, Blonde Amber
-**Perfil oposto:** 212 VIP Black, Colonia Il Profumo
+**Sugestão mais próxima / similares:** Blonde Amber, Khumar, Nomad
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*

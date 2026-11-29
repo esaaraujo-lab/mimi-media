@@ -8,7 +8,7 @@
 
 ## Black Opium
 **Ano:** 2014 · **Género:** Feminino · **Concentração:** eau-de-parfum · **Família:** Oriental Gourmand
-**Perfil oposto:** Chic Velvet Vert Secret, Artistic Perfumery PM-02
+**Perfil oposto:** Alia, Asaateer
 *Fontes: scento*
 
 ## Black Opium Over Red
@@ -22,7 +22,7 @@
 **Notas de topo:** Pimenta, Anis, Bergamota
 **Notas de coração:** Lavanda, Ládano
 **Notas de fundo:** Baunilha, Patchouli, Vetiver
-**Sugestão mais próxima / similares:** Magnificent Blue, Kuro, Odyssey Wild One
+**Sugestão mais próxima / similares:** Magnificent Blue, Odyssey Wild One, Kuro
 *Fontes: scento*
 
 ## Libre
@@ -31,7 +31,7 @@
 **Notas de coração:** Flor de Laranjeira, Jasmim Sambac
 **Notas de fundo:** Almíscar, Baunilha
 **Sugestão mais próxima / similares:** Optimystic Paradox, Mirage Woman, Cologne du Maghreb
-**Perfil oposto:** Junoon Leather Pour Femme, Miraj Exclusif
+**Perfil oposto:** Anamaria Prodan, Wahaj
 *Fontes: scento*
 
 ## Libre Intense
@@ -39,8 +39,8 @@
 **Notas de topo:** Lavanda, Flor de Laranjeira, Orquídea
 **Notas de coração:** Jasmim Sambac, Flor de Laranjeira, Orquídea
 **Notas de fundo:** Fava Tonka, Baunilha, Âmbar Cinzento, Vetiver
-**Sugestão mais próxima / similares:** A, Soir Exclusif, Phi Une Rose de Kandahar
-**Perfil oposto:** Chic Velvet Vert Secret, Artistic Perfumery PM-02
+**Sugestão mais próxima / similares:** A, Soir Exclusif, Guidance
+**Perfil oposto:** Alia, Asaateer
 **Na loja MAISON de MiMi:** código #159 · R$ 75 · sob encomenda
 *Fontes: scento*
 
@@ -50,7 +50,7 @@
 **Notas de coração:** Datura flower, Peónia, Flor de Laranjeira, Jasmim Sambac
 **Notas de fundo:** Patchouli, Almíscar, Ambroxan, Madeira de Cedro, Musgo de Carvalho, Baunilha
 **Sugestão mais próxima / similares:** Miss Armaf Chic, Chic, Mon Paris Intensément
-**Perfil oposto:** Junoon Leather Pour Femme, Miraj Exclusif
+**Perfil oposto:** Anamaria Prodan, Valentino Donna Born in Roma Intense
 *Fontes: scento*
 
 ## Y
@@ -58,7 +58,7 @@
 **Notas de topo:** Bergamota, Gengibre
 **Notas de coração:** Maçã, Zimbro, Sálvia
 **Notas de fundo:** Vetiver, Incenso (olívano)
-**Sugestão mais próxima / similares:** Yeah!, Mint and Wood, Fakhar Black
+**Sugestão mais próxima / similares:** Yeah!, Mint and Wood, Iconic Dubai III
 *Fontes: scento*
 
 ## Y Le Parfum
@@ -66,7 +66,7 @@
 **Notas de topo:** Gengibre, Bergamota
 **Notas de coração:** Pinheiro, Fir Balsam
 **Notas de fundo:** Âmbar, Patchouli
-**Sugestão mais próxima / similares:** Maître de Blue, Hawas Kobra, Hawas Thunder
+**Sugestão mais próxima / similares:** Maître de Blue, Tag Him Man, Hawas Thunder
 *Fontes: scento*
 
 ## YSL Libre Le Parfum

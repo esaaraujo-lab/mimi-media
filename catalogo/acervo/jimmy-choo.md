@@ -13,8 +13,8 @@ British luxury footwear brand with sweet, glamorous fragrances for women.
 **Notas de topo:** Cítricos, Red berries, Framboesa
 **Notas de coração:** Sweet Pea, Rosa
 **Notas de fundo:** Sândalo, Almíscar
-**Sugestão mais próxima / similares:** Cotton Candy, Salvatore Ferragamo Pour Femme, Nijood
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Cotton Candy, Salvatore Ferragamo Pour Femme, Blue
+**Perfil oposto:** Tag Him Uomo Rosso, Babycat
 *Fontes: scento*
 
 ## Fever
@@ -22,12 +22,12 @@ British luxury footwear brand with sweet, glamorous fragrances for women.
 **Notas de topo:** Toranja, Lychee, Ameixa
 **Notas de coração:** Heliotrópio, Baunilha, Jasmim
 **Notas de fundo:** Fava Tonka, Sândalo, Benjoim
-**Sugestão mais próxima / similares:** Niswah, Lost Cherry, Habanita
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Niswah, Lost Cherry, Poison
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## I Want Choo Forever
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Louise Turner, Sonia Constant
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Louise Turner, Sonia Constant
 **Notas de topo:** Bitter Almond (83), Rosa (38)
 **Notas de coração:** Cereja (96), Jasmim (18), Vetiver (1)
 **Notas de fundo:** Baunilha (100), Fava Tonka (55), Âmbar (15), Musgo de Carvalho
@@ -36,11 +36,11 @@ British luxury footwear brand with sweet, glamorous fragrances for women.
 **Avaliação da comunidade:** 4.0919/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Good Girl, Bella Vita, Vogue Party
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: fragrantica, scento*
 
 ## Illicit
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo
+**Ano:** 2015 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo
 **Notas de topo:** Gengibre (60), Laranja Amarga (46)
 **Notas de coração:** Jasmim Sambac (31), Flor de Laranjeira (26), Rosa
 **Notas de fundo:** Mel (100), Âmbar (51), Caramelo (46), Baunilha (36), Sândalo (24), Madeira de Caxemira (12)
@@ -56,12 +56,12 @@ British luxury footwear brand with sweet, glamorous fragrances for women.
 **Notas de topo:** Green leaves, Pera, Tangerina
 **Notas de coração:** Orquídea
 **Notas de fundo:** Patchouli, Toffee
-**Sugestão mais próxima / similares:** Rose Pink, Palatine, Cotton Candy
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Rose Pink, Miss Armaf Chic, Cotton Candy
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Jimmy Choo Man
-**Concentração:** eau-de-toilette · **Família:** Couro (derivada dos acordes) · **Perfumista:** Anne Flipo
+**Ano:** 2014 · **Concentração:** eau-de-toilette · **Família:** Couro (derivada dos acordes) · **Perfumista:** Anne Flipo
 **Notas:** Pineapple Leaf (100), Camurça (68), Lavanda (65), Melão (50), Pimenta Rosa (33), Patchouli
 **Acordes:** doce (100), frutado (98), lavanda (70), almiscarado (52), fresco (52), couro (50), ozónico (44), tropical (44)
 **Desempenho (comunidade, 1939 votos):** fixação moderada · projecção moderada
@@ -71,7 +71,7 @@ British luxury footwear brand with sweet, glamorous fragrances for women.
 *Fontes: fragrantica, scento*
 
 ## Jimmy Choo Man Blue
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Nathalie Lorson
+**Ano:** 2018 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Nathalie Lorson
 **Notas de topo:** Lavanda (95), Pimenta Preta (54), Sálvia Esclareia (36), Bergamota (21)
 **Notas de coração:** Âmbar Cinzento (67), Couro (49), Cipreste (13), Maçã (7), Abacaxi
 **Notas de fundo:** Baunilha (100), Sândalo (45), Vetiver (8), Patchouli (4)
@@ -87,6 +87,6 @@ British luxury footwear brand with sweet, glamorous fragrances for women.
 **Notas de topo:** Tangerina, Bergamota, Limão
 **Notas de coração:** Vetiver, Patchouli, Madeira de Cedro, Maçã
 **Notas de fundo:** Almíscar, Musgo de Carvalho, Ambroxan
-**Sugestão mais próxima / similares:** Blue Sky, Aventus, Genius Event
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Blue Sky, Aventus, Aqua Marine
+**Perfil oposto:** Eilish, Blessed Baraka
 *Fontes: scento*

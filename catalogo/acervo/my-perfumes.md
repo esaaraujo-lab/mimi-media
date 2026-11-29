@@ -16,7 +16,7 @@
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** This is Her!, Honour Man, Intense Sandal
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Aux Fleurs de Safran
@@ -24,8 +24,8 @@
 **Notas:** Açafrão
 **Acordes:** especiado quente (100), metálico (59), couro (47), tabaco (35), terroso (12)
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Amber Saffron, Golden Saffron, Aura Silver
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Amber Saffron, Golden Saffron, Privé Saffron
+**Perfil oposto:** Léonie Intense, Cosmic Giardino
 *Fontes: fragrantica*
 
 ## Compassionate Sandal
@@ -37,7 +37,7 @@
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.25/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kirke, Polo Black, Liwa Hair Mist
+**Sugestão mais próxima / similares:** Kirke, Polo Black, Facets of Him
 *Fontes: fragrantica*
 
 ## Dark Amber
@@ -50,7 +50,7 @@
 **Avaliação da comunidade:** 2.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Supremacy Gold, The Only One EDP, Maison Oud
-**Perfil oposto:** Amber Sogara, Inflorescence
+**Perfil oposto:** Macaque, Long Island Sunset
 *Fontes: fragrantica*
 
 ## Fleur
@@ -62,8 +62,8 @@
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Paris, Mutheer Elixir, 9pm Pour Femme
-**Perfil oposto:** Tabac, Amber Oud Gold Edition
+**Sugestão mais próxima / similares:** Mutheer Elixir, Paris, 9pm Pour Femme
+**Perfil oposto:** Amazonas Solstice, 2000 - The Roots
 *Fontes: fragrantica*
 
 ## Gateau D'Iris
@@ -71,7 +71,7 @@
 **Notas:** Íris
 **Acordes:** íris (100), atalcado (60), violeta (50), terroso (40), amadeirado (20), floral (10)
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Athalia, Nardo Red, Attar Al Sheila
+**Sugestão mais próxima / similares:** Dark Door Intense, Irisss, Pure Musk
 *Fontes: fragrantica*
 
 ## Golden Saffron
@@ -84,7 +84,7 @@
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Aux Fleurs de Safran, Alif, Aura Silver
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Cosmic Giardino
 *Fontes: fragrantica*
 
 ## Golden Vanilla
@@ -97,7 +97,7 @@
 **Avaliação da comunidade:** 3.5714/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Mojave Ghost, Dazzling, Tender Musk
-**Perfil oposto:** Moonstone Bleu, Ocean Blue
+**Perfil oposto:** Patchouli, Signature Brown
 *Fontes: fragrantica*
 
 ## Hot Vanilla
@@ -131,8 +131,8 @@
 **Notas de fundo:** Almíscar Branco, Almíscar, Couro, Light Amber
 **Acordes:** amadeirado (100), atalcado (67), lactónico (60), especiado quente (53), doce (33), almiscarado (33), frutado (33), especiado fresco (33)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Alluring Sandal, Nomad, Dan Dana
-**Perfil oposto:** Inflorescence, Rawaa
+**Sugestão mais próxima / similares:** Alluring Sandal, Nomad, Jannet El Firdaus White
+**Perfil oposto:** Rawaa, Hawas Fire
 *Fontes: fragrantica*
 
 ## Jasmine Gardenia
@@ -167,7 +167,7 @@
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Trésor Midnight Rose, Let's Move Salsa, Le Parfait Azure Femme
+**Sugestão mais próxima / similares:** Trésor Midnight Rose, Le Parfait Azure Femme, Let's Move Salsa
 *Fontes: fragrantica*
 
 ## Musk Le Sorcier
@@ -180,7 +180,7 @@
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Birwaz, Zodiac Lunaris, Diwan
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Oud Nectar
@@ -192,8 +192,8 @@
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud for Greatness, Jean Lowe Nouveau, Kayaan Gold
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Oud for Greatness, Jean Lowe Nouveau, Summer Oud
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Patchouli Immortals
@@ -205,7 +205,7 @@
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Crown of Emirates, SECRET FRANKINCENSE CPO, Summer Oud
+**Sugestão mais próxima / similares:** Crown of Emirates, SECRET FRANKINCENSE CPO, Ameer Al-Oud Classic
 *Fontes: fragrantica*
 
 ## Powdery
@@ -217,8 +217,8 @@
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Alluring Sandal, Sensual Vanilla, Peach Aurum
-**Perfil oposto:** Amber Sogara, Lazuli
+**Sugestão mais próxima / similares:** Alluring Sandal, Sensual Vanilla, XO Brandy
+**Perfil oposto:** Turath Malaki, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Redolent Musk
@@ -240,7 +240,7 @@
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Gossip Homme, Emir Opulentia Empyreal, Outlands
+**Sugestão mais próxima / similares:** Gossip Homme, Emir Opulentia Empyreal, Ashjan
 *Fontes: fragrantica*
 
 ## Ryk Iris
@@ -253,7 +253,7 @@
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Iris Prima, Berlinetta, Feminity
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Vanilla Noirè
@@ -265,8 +265,8 @@
 **Desempenho (comunidade, 18 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Falak, VANILLA VOYAGE, Cream Velvet
-**Perfil oposto:** Moonstone Bleu, Ocean Blue
+**Sugestão mais próxima / similares:** Falak, Cream Velvet, VANILLA VOYAGE
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Warm Patchouli
@@ -277,5 +277,5 @@
 **Acordes:** amadeirado (100), âmbar (95), frutado (90), especiado quente (87), especiado suave (72), floral (58), patchouli (50), defumado (40)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Incense Wood, Petra, Smoke Show
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** HADI, Fresh
 *Fontes: fragrantica*

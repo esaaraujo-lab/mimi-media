@@ -9,7 +9,7 @@
 Dutch fashion house known for the Flowerbomb and Spicebomb fragrances, which pair explosive florals and spices with grenade-shaped bottles.
 
 ## Bonbon
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Cecile Matton, Serge Majoullier
+**Ano:** 2014 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Cecile Matton, Serge Majoullier
 **Notas de topo:** Pêssego (57), Tangerina (29), Laranja (24)
 **Notas de coração:** Caramelo (100), Flor de Laranjeira (24), Jasmim (14)
 **Notas de fundo:** Âmbar (33), Sândalo (16), Madeira de Guaiaco (3), Cedro
@@ -29,7 +29,7 @@ Dutch fashion house known for the Flowerbomb and Spicebomb fragrances, which pai
 *Fontes: scento*
 
 ## Flowerbomb
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Dominique Ropion, Domitille Michalon Bertier, Olivier Polge
+**Ano:** 2005 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Dominique Ropion, Domitille Michalon Bertier, Olivier Polge
 **Notas de topo:** Chá (51), Bergamota (12), Osmanthus (3)
 **Notas de coração:** Orquídea (69), Jasmim (27), Rosa (23), Frésia (11), African Orange Flower (8)
 **Notas de fundo:** Patchouli (100), Almíscar (29), Baunilha
@@ -41,7 +41,7 @@ Dutch fashion house known for the Flowerbomb and Spicebomb fragrances, which pai
 *Fontes: fragrantica, scento*
 
 ## Flowerbomb Nectar
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Dominique Ropion, Domitille Michalon Bertier, Olivier Polge
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Dominique Ropion, Domitille Michalon Bertier, Olivier Polge
 **Notas de topo:** gunpowder (79), Cassis (48), Bergamota
 **Notas de coração:** Osmanthus (18), Flor de Laranjeira (17), Jasmim Sambac (1)
 **Notas de fundo:** Baunilha (100), Fava Tonka (74), Benjoim (62), Patchouli (38)
@@ -53,7 +53,7 @@ Dutch fashion house known for the Flowerbomb and Spicebomb fragrances, which pai
 *Fontes: fragrantica, scento*
 
 ## Spicebomb Dark Leather
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
 **Notas de topo:** Pimenta Preta (44), Noz-Moscada (4)
 **Notas de coração:** Canela (24), Incenso (olívano)
 **Notas de fundo:** Black Leather (100), Tabaco (32)
@@ -65,14 +65,14 @@ Dutch fashion house known for the Flowerbomb and Spicebomb fragrances, which pai
 *Fontes: fragrantica, scento*
 
 ## Spicebomb Extreme
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Jean-Christophe Hérault
+**Ano:** 2015 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Jean-Christophe Hérault
 **Notas:** Baunilha (100), Tabaco (80), Canela (33), Cominho (10), Bourbon Whiskey (8), Açafrão
 **Acordes:** baunilha (100), tabaco (89), especiado quente (67), doce (62), canela (45), atalcado (30), especiado fresco (21), uísque (17)
 **Desempenho (comunidade, 17375 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4871/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Rehab, Eau De Spice Extreme, Spicebomb Dark Leather
-**Perfil oposto:** Venetian Man, Sel Marin
+**Perfil oposto:** French Leather, Gucci Bloom Acqua di Fiori
 *Fontes: fragrantica, scento*
 
 ## Spicebomb Night Vision

@@ -31,7 +31,7 @@ Le Labo é marca nova-iorquina fundada em 2006, hoje pertencente à Estée Laude
 **Avaliação da comunidade:** 4.0182/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Not a Perfume, Irth, Club de Nuit Oud
-**Perfil oposto:** NAJME, Khumar Parfum
+**Perfil oposto:** Hawas Love, Caramel Bash
 *Fontes: fragrantica, scento*
 
 ## Baie 19
@@ -41,7 +41,7 @@ Le Labo é marca nova-iorquina fundada em 2006, hoje pertencente à Estée Laude
 **Desempenho (comunidade, 2158 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8276/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Tempo, Icy Roses, Khayaali
+**Sugestão mais próxima / similares:** Tempo, Icy Roses, Gentleman Secret
 *Fontes: fragrantica*
 
 ## Bergamote 22
@@ -52,7 +52,7 @@ Le Labo é marca nova-iorquina fundada em 2006, hoje pertencente à Estée Laude
 **Avaliação da comunidade:** 4.1391/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Factory Edition: Just Bergamot, Grey Vetiver, Imperium Intense
-**Perfil oposto:** Mayar, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Fleur d'Oranger 27
@@ -73,7 +73,7 @@ Le Labo é marca nova-iorquina fundada em 2006, hoje pertencente à Estée Laude
 **Avaliação da comunidade:** 3.8496/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Ylang 49, Ghali Imperial, Areeq Al Oud
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Jasmin 17
@@ -98,12 +98,12 @@ Le Labo é marca nova-iorquina fundada em 2006, hoje pertencente à Estée Laude
 
 ## Noir 29
 **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
-**Sugestão mais próxima / similares:** Thé Noir 29, Thé Matcha 26, Limitless Shopping Via della Spiga
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Thé Matcha 26, Thé Noir 29, Masa Sparkle
+**Perfil oposto:** Eilish, Blessed Baraka
 *Fontes: scento*
 
 ## Néroli 36
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Daphné Bugey
+**Ano:** 2006 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Daphné Bugey
 **Notas de topo:** Flor de Laranjeira (100), Aldeídos (73), Tangerina (17)
 **Notas de coração:** Jasmim (52), Rosa
 **Notas de fundo:** Almíscar (55), Baunilha (9), Fava Tonka (5)
@@ -111,7 +111,7 @@ Le Labo é marca nova-iorquina fundada em 2006, hoje pertencente à Estée Laude
 **Desempenho (comunidade, 1288 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7244/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Captcha 36, Eau de Soleil Blanc, Valaya
+**Sugestão mais próxima / similares:** Captcha 36, Eau de Soleil Blanc, Black Forest Elixir
 *Fontes: fragrantica, scento*
 
 ## Oud 36
@@ -126,8 +126,8 @@ Le Labo é marca nova-iorquina fundada em 2006, hoje pertencente à Estée Laude
 **Desempenho (comunidade, 1970 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7655/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Hawas Venom, Jean Lowe Nouveau, Kayaan Terra
-**Perfil oposto:** So Candid, Neroli Portofino
+**Sugestão mais próxima / similares:** Hawas Venom, Fate Woman, Kayaan Terra
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Rose 31
@@ -149,11 +149,11 @@ Le Labo é marca nova-iorquina fundada em 2006, hoje pertencente à Estée Laude
 **Desempenho (comunidade, 13639 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.745/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Silverado 83, Big Ben London Blanc, Factory Edition: Rich Santal
+**Sugestão mais próxima / similares:** Big Ben London Blanc, Silverado 83, Factory Edition: Rich Santal
 *Fontes: fragrantica, scento*
 
 ## Thé Matcha 26
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Figo (100), Cedro (65), Matcha Tea (21), Laranja Amarga (3), Vetiver
 **Acordes:** amadeirado (100), frutado (48), cítrico (40), verde (34), aromático (33), atalcado (32), doce (30), terroso (24)
 **Desempenho (comunidade, 4481 votos):** fixação moderada · projecção moderada
@@ -181,7 +181,7 @@ Le Labo é marca nova-iorquina fundada em 2006, hoje pertencente à Estée Laude
 **Desempenho (comunidade, 1554 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9646/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Rose 31, Ashjan, Big Ben London Azul
+**Sugestão mais próxima / similares:** Rose 31, Ashjan, Dominer
 *Fontes: fragrantica*
 
 ## Ylang 49
@@ -192,5 +192,5 @@ Le Labo é marca nova-iorquina fundada em 2006, hoje pertencente à Estée Laude
 **Avaliação da comunidade:** 3.8242/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Aromatics Elixir, Soir de Lune, Ilang 62
-**Perfil oposto:** Amber Sogara, Fresh As Citrus
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*

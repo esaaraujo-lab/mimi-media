@@ -8,7 +8,7 @@
 The fragrance line launched under Beyoncé's name, led by Heat.
 
 ## Heat
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Claude Dir, Olivier Gillotin
+**Ano:** 2010 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Claude Dir, Olivier Gillotin
 **Notas de topo:** Pêssego (100), Orquídea (30), Magnólia (2), Neroli
 **Notas de coração:** Amêndoa (52), Macarons (49), Almíscar (38), Madressilva (8)
 **Notas de fundo:** Âmbar (48), Fava Tonka (43), Sequoia (20)
@@ -16,12 +16,12 @@ The fragrance line launched under Beyoncé's name, led by Heat.
 **Desempenho (comunidade, 3725 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5678/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** V, Emporio Armani She, Bodacious
-**Perfil oposto:** Oud for Greatness Neo, Patchouli on Fire
+**Sugestão mais próxima / similares:** V, Emporio Armani She, High Frequency
+**Perfil oposto:** Morning Chess, Viking Cologne
 *Fontes: fragrantica, scento*
 
 ## Heat Rush
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Honorine Blanc
+**Ano:** 2010 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Honorine Blanc
 **Notas de topo:** Maracujá (100), Laranja Sanguínea (98), Cereja (61)
 **Notas de coração:** Mango Blossom (40), Orquídea (17), Hibiscus (16)
 **Notas de fundo:** Âmbar (14), Almíscar (8), Teak Wood
@@ -29,5 +29,5 @@ The fragrance line launched under Beyoncé's name, led by Heat.
 **Desempenho (comunidade, 2877 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.9545/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** God of Fire, Incanto Shine, Halley
+**Sugestão mais próxima / similares:** God of Fire, Halley, Miss Beauty
 *Fontes: fragrantica, scento*

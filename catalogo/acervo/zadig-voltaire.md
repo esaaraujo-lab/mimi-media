@@ -9,7 +9,7 @@
 Parisian fashion label with a rock-leaning spirit, whose This is Him! and This is Her! fragrances translate that attitude into woody-spicy and floral scents.
 
 ## This is Her!
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Michel Almairac, Sidonie Lancesseur
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Michel Almairac, Sidonie Lancesseur
 **Notas de topo:** Pimenta Rosa (23), Jasmim Sambac (5), Silkwood Blossom
 **Notas de coração:** Chantilly (100), Baunilha (55), Chestnut (40)
 **Notas de fundo:** Sândalo (39), Madeira de Caxemira (30)
@@ -18,5 +18,5 @@ Parisian fashion label with a rock-leaning spirit, whose This is Him! and This i
 **Avaliação da comunidade:** 4.0019/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Jabal Al Tamya, Evoke Red Her, Vanilla Skin
-**Perfil oposto:** Nuit Étoilée, Oros the Inventor Black
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*

@@ -7,7 +7,7 @@
 <details> <summary>📖 Detalhes olfativos completos — Issey Miyake</summary> #### 125. L'Eau d'Issey (Issey Miyake) - **Marca:** Issey Miyake - **Ano de lançamento:** 1992 - **Gênero:** Feminino - **Família Olfativa:** Aquático Floral - **Notas de Topo:** Yuzu, Limão, Bergamota, Estragão, Tangerina - **Notas de Coração:** Lotus, Freesia, Lirio d'Agua, Peônia, Rosa - **Notas de Fundo:** Cedro, Sândalo, Vetiver, Almiscar, Ambre - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 350-700 - **Descrição:** Aquático floral feminino — água fresca japonesa pioneira. #### 126. L'Eau d'Issey Pour Homme (Issey Miyake) - **Marca:** Issey Miyake - **Ano de lançamento:** 1994 - **Gênero:** Masculino - **Família Olfativa:** Aquático Citrico - **Notas de Topo:** Yuzu, Tangerina, Bergamota, Limão, Coentro, Sálvia, Bérberos - **Notas de Coração:** Cipreste, Zimbro, Curcuma, Gerânio, Folhas Azuis - **Notas de Fundo:** Sândalo, Vetiver, Almiscar, Tabaco - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 350-700 - **Descrição:** Yuzu cipreste masculino — aquático japonês clássico. </details> ---
 
 ## A Drop d'Issey
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Ane Ayo
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Ane Ayo
 **Notas de topo:** Almond Milk (69), Rosa Damascena
 **Notas de coração:** Lilás (100), Solar Notes (52), Jasmim (25), Flor de Laranjeira (11), Anis Estrelado (11)
 **Notas de fundo:** Almíscar (45), Baunilha (27), Ambroxan (14), Atlas Cedar (3)
@@ -19,7 +19,7 @@
 *Fontes: fragrantica, scento*
 
 ## L'Eau Majeure d'Issey
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aurélien Guichard, Fabrice Pellegrin
+**Ano:** 2017 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aurélien Guichard, Fabrice Pellegrin
 **Notas de topo:** Toranja (67), Bergamota (41), Hortelã (8)
 **Notas de coração:** Notas Marinhas (100), Hedione (21), Chá (12)
 **Notas de fundo:** Cashmeran (81), Notas Amadeiradas (59), Madeira de Âmbar (21), Cedro (10), Cumarina
@@ -40,7 +40,7 @@
 **Avaliação da comunidade:** 3.823/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Escape, Hugo Woman, Dahliya
-**Perfil oposto:** CLEOPATRA, Aqamaar
+**Perfil oposto:** Aristocrat for Her, Tiramisu S’mores
 **Na loja MAISON de MiMi:** código #176 · R$ 75 · sob encomenda
 *Fontes: fragrantica, scento*
 
@@ -57,7 +57,7 @@
 *Fontes: fragrantica, scento*
 
 ## L'Eau d'Issey Pure
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Claire Liégent, Dominique Ropion
+**Ano:** 2016 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Claire Liégent, Dominique Ropion
 **Notas de topo:** Notas Marinhas (96)
 **Notas de coração:** Lírio (100), Jasmim (86), Flor de Laranjeira (6), Rosa Damascena
 **Notas de fundo:** Âmbar Cinzento (27), Madeira de Caxemira (12)
@@ -65,11 +65,11 @@
 **Desempenho (comunidade, 1084 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7694/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** L'Eau d'Issey, Hawas Fire, Dallah Cuba
+**Sugestão mais próxima / similares:** L'Eau d'Issey, Dallah Cuba, Hawas Fire
 *Fontes: fragrantica, scento*
 
 ## Nuit d'Issey
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Dominique Ropion, Loc Dong
+**Ano:** 2014 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Dominique Ropion, Loc Dong
 **Notas de topo:** Toranja (27), Bergamota (15)
 **Notas de coração:** Couro (78), Notas Amadeiradas (72), Especiarias (49), Pimenta Preta (44), Vetiver (5)
 **Notas de fundo:** Incenso (100), ebony tree (51), Fava Tonka (6), Patchouli
@@ -77,11 +77,11 @@
 **Desempenho (comunidade, 2374 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.936/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** I Will, Heritage Man, Ebony Fume
+**Sugestão mais próxima / similares:** I Will, Maghateer, Heritage Man
 *Fontes: fragrantica, scento*
 
 ## Pleats Please
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aurélien Guichard
+**Ano:** 2012 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aurélien Guichard
 **Notas de topo:** Pera (81)
 **Notas de coração:** Sweet Pea (100), Peónia (63), Indole (39)
 **Notas de fundo:** Almíscar Branco (30), Patchouli (16), Vanilla Absolute (15), Cedro

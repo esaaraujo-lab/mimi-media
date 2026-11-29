@@ -9,7 +9,7 @@
 New York perfume house that names its fragrances after the city’s neighbourhoods and landmarks, from Chinatown to Madison Square Park.
 
 ## Brooklyn
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Laurice Rahmé
+**Ano:** 2008 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Laurice Rahmé
 **Notas de topo:** Cardamomo (64), Toranja (20)
 **Notas de coração:** Cipreste (100), Gin (81), Zimbro (70), Gerânio
 **Notas de fundo:** Cedro (43), Madeira de Guaiaco (20), Couro (7)

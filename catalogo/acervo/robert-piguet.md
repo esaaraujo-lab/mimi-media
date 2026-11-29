@@ -8,7 +8,7 @@
 A couture-born French perfume house associated with classic compositions such as Fracas, Bandit and Baghari.
 
 ## Futur
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aurélien Guichard
+**Ano:** 2009 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aurélien Guichard
 **Notas de topo:** Notas Verdes (100), Neroli (66), Bergamota (23)
 **Notas de coração:** Jasmim (37), Ylang-Ylang (36), Folha de Violeta (28), Violeta (17)
 **Notas de fundo:** Vetiver (52), Cedro da Virgínia (13), Patchouli
@@ -17,5 +17,5 @@ A couture-born French perfume house associated with classic compositions such as
 **Avaliação da comunidade:** 3.7921/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Beautiful, La Rosa, Paris
-**Perfil oposto:** 9 PM Elixir, Dallachaï :
+**Perfil oposto:** Evoke Red Edition Him, Amber Rouge
 *Fontes: fragrantica, scento*

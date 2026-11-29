@@ -8,7 +8,7 @@
 The fragrance line launched under Taylor Swift's name, including Wonderstruck and Enchanted.
 
 ## Wonderstruck
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Olivier Gillotin
+**Ano:** 2011 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Olivier Gillotin
 **Notas de topo:** Framboesa (100), Amora (84), Chá (51), Apple Blossom (21), Frésia (12)
 **Notas de coração:** Baunilha (89), Madressilva (16), Hibiscus (8)
 **Notas de fundo:** Pêssego (74), Sândalo (10), Âmbar (1), Almíscar
@@ -16,5 +16,5 @@ The fragrance line launched under Taylor Swift's name, including Wonderstruck an
 **Desempenho (comunidade, 3443 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.982/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Halley, Angélique Noire, Aurum
+**Sugestão mais próxima / similares:** Halley, Aurum, Angélique Noire
 *Fontes: fragrantica, scento*

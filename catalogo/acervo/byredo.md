@@ -14,14 +14,14 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Notas de coração:** Couro, Íris, Violeta
 **Notas de fundo:** Âmbar, Patchouli, Baunilha
 **Sugestão mais próxima / similares:** Opus 1870, Bibliothèque, Roadster Intense
-**Perfil oposto:** MYSLF Eau de Parfum, Eternity for Men
+**Perfil oposto:** Buongiorno, Wild Aoud
 *Fontes: scento*
 
 ## African Elephant
 **Ano:** 2017 · **Género:** Unissex · **Família:** Amadeirado Especiado · **Faixa de preço de referência:** R$ 1.700-2.500
 
 ## Alto Astral
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jérôme Epinette
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jérôme Epinette
 **Notas de topo:** Coconut Water (100), Aldeídos (70)
 **Notas de coração:** Almíscar (54), Incenso (5), Jasmim
 **Notas de fundo:** Cashmeran (38), Sândalo (37), Âmbar (2)
@@ -29,11 +29,11 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Desempenho (comunidade, 1678 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.767/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Wurood Blanc Sapphire, Swiss Musk, Noa
+**Sugestão mais próxima / similares:** Swiss Musk, Noa, Wurood Blanc Sapphire
 *Fontes: fragrantica, scento*
 
 ## Animalique
-**Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes)
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes)
 **Notas de topo:** Bergamota (5), Limão
 **Notas de coração:** Violeta (55), Mimosa (34)
 **Notas de fundo:** Camurça (100), Tobacco Leaf (43), Âmbar (41)
@@ -53,8 +53,8 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Desempenho (comunidade, 18810 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1394/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Attitude for Men, Note Di Colonia I, Vision
-**Perfil oposto:** Tabac, Amber Oud Gold Edition
+**Sugestão mais próxima / similares:** Vision, Note Di Colonia I, Attitude for Men
+**Perfil oposto:** Amazonas Solstice, 2000 - The Roots
 *Fontes: fragrantica, scento*
 
 ## Baudelaire
@@ -70,7 +70,7 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 *Fontes: fragrantica*
 
 ## Bibliothèque
-**Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes)
+**Ano:** 2017 · **Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes)
 **Notas de topo:** Ameixa (100), Pêssego (52)
 **Notas de coração:** Violeta (47), Peónia
 **Notas de fundo:** Couro (96), Patchouli (31), Baunilha (24), Almíscar (19)
@@ -79,7 +79,7 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Avaliação da comunidade:** 3.7249/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Berlinetta, London, The Pearl
-**Perfil oposto:** Eternity for Men, Oud for Greatness Neo
+**Perfil oposto:** Buongiorno, Viking Cologne
 *Fontes: fragrantica, scento*
 
 ## Black Saffron
@@ -104,11 +104,11 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Avaliação da comunidade:** 3.6944/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Toy 2, Jannet El Baqui Original, Rose Bouquet
-**Perfil oposto:** Tabac, Amber Oud Gold Edition
+**Perfil oposto:** Ameer Al Arab, Veteran Oud
 *Fontes: fragrantica, scento*
 
 ## De Los Santos
-**Família:** Frutado (derivada dos acordes)
+**Ano:** 2022 · **Família:** Frutado (derivada dos acordes)
 **Notas de topo:** Sálvia (100), Mirabelle (21)
 **Notas de coração:** Raiz de Íris (34), Cistus Incanus
 **Notas de fundo:** Olívano (37), Almíscar (28), Ambroxan (16)
@@ -123,7 +123,7 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Ano:** 2019 · **Género:** Unissex · **Concentração:** Eau de Parfum · **Família:** Almiscar Amadeirado · **Faixa de preço de referência:** R$ 1.300-1.900
 
 ## Eyes Closed
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Canela (100), Cardamomo (42)
 **Notas de coração:** Íris (raiz) (71), Carrot (67), Gengibre (20)
 **Notas de fundo:** Papyrus (3), Patchouli
@@ -135,7 +135,7 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 *Fontes: fragrantica, scento*
 
 ## Flowerhead
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2014 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Angelica (42), Cranberry (26), Limão (11)
 **Notas de coração:** Tuberosa (100), Jasmim Sambac (98), Notas Verdes (76), Rose Petals (3)
 **Notas de fundo:** Camurça, Âmbar Cinzento
@@ -143,11 +143,11 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Desempenho (comunidade, 1447 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.5245/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Chic, Intense For Women, Lili Fantasy
+**Sugestão mais próxima / similares:** Chic, Intense For Women, Lady White Snake
 *Fontes: fragrantica, scento*
 
 ## Future Memories
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Givaudan, Quentin Bisch
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Givaudan, Quentin Bisch
 **Notas de topo:** Cassis (42), Aldeídos (41), Gálbano (14)
 **Notas de coração:** Baunilha (100), Iris Butter (22), Ládano (18), Flor de Laranjeira
 **Notas de fundo:** Baunilha Bourbon (100), Cream Liqueur (82), Ambrofix™ (67), Almíscar (42)
@@ -155,7 +155,7 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Desempenho (comunidade, 539 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6976/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Solid, Decision, Halley
+**Sugestão mais próxima / similares:** Solid, Decision, Valaya
 *Fontes: fragrantica, scento*
 
 ## Gypsy Water
@@ -167,7 +167,7 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Desempenho (comunidade, 11451 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9789/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Jicky, Must de Cartier, Erolfa
+**Sugestão mais próxima / similares:** Must de Cartier, Jicky, Luna Rossa Black
 *Fontes: fragrantica, scento*
 
 ## Havana Tonka
@@ -175,8 +175,8 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Notas de topo:** Bergamota, Rum, Pimenta Rosa, Crème Brûlée
 **Notas de coração:** Tabaco, Violeta, Madeira de Caxemira, Camurça
 **Notas de fundo:** Almíscar, Fava Tonka, Patchouli, Benjoim
-**Sugestão mais próxima / similares:** Animalique, Ceaser Giovanni Lorenzi, Maghateer
-**Perfil oposto:** Blanc Kogane, Eternity for Men
+**Sugestão mais próxima / similares:** Ceaser Giovanni Lorenzi, Animalique, Maghateer
+**Perfil oposto:** Buongiorno, Wild Aoud
 *Fontes: scento*
 
 ## Inflorescence
@@ -189,11 +189,11 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Avaliação da comunidade:** 3.8544/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Melissa Wildflower Kiss, Boss Ma Vie, Very Irresistible
-**Perfil oposto:** Prodigy Noir, Amber Oud Gold Edition
+**Perfil oposto:** Expose Unisexe, Hyrax
 *Fontes: fragrantica*
 
 ## La Tulipe
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ben Gorham, Jérôme Epinette
+**Ano:** 2010 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ben Gorham, Jérôme Epinette
 **Notas de topo:** Frésia (54), Ciclame (29), Rhuburb (24)
 **Notas de coração:** pink tulip (100)
 **Notas de fundo:** Notas Verdes (75), Vetyver (5), Notas Amadeiradas
@@ -223,7 +223,7 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Desempenho (comunidade, 3282 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7681/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Fahrenheit Parfum, Fortuitous Finley, Dublin Leather
+**Sugestão mais próxima / similares:** Dublin Leather, Fortuitous Finley, Irish Leather
 *Fontes: fragrantica, scento*
 
 ## Mojave Ghost
@@ -243,11 +243,11 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Notas de topo:** Naseberry, Ambrette, Pera
 **Notas de coração:** Magnólia, Sândalo, Violeta, Amyris
 **Notas de fundo:** Madeira de Cedro, Almíscar, Âmbar, Vetiver
-**Sugestão mais próxima / similares:** Jazeera, Songs of Roses, Nava Sol
+**Sugestão mais próxima / similares:** Songs of Roses, Jazeera, Nava Sol
 *Fontes: scento*
 
 ## Mumbai Noise
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2021 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Davana (46)
 **Notas de coração:** Café (35), Fava Tonka
 **Notas de fundo:** Agarwood (Oud) (100), Sândalo (29), Ládano (5)
@@ -279,7 +279,7 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Desempenho (comunidade, 4578 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7621/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Absolu Aventus, Pacific Aura, Just for You Femme Woman
+**Sugestão mais próxima / similares:** Absolu Aventus, Just for You Femme Woman, Pacific Aura
 *Fontes: fragrantica*
 
 ## Rose of No Man's Land
@@ -292,11 +292,11 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Avaliação da comunidade:** 3.9992/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Roses D'emotion, Roses Are White, Lust in Paradise
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** Fresh, Jour
 *Fontes: fragrantica, scento*
 
 ## Slow Dance
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jérôme Epinette
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jérôme Epinette
 **Notas de topo:** Opoponax (100), Cognac (73)
 **Notas de coração:** Ládano (37), Violeta (17), Gerânio
 **Notas de fundo:** Baunilha (80), Patchouli (41), Incenso (26)
@@ -305,7 +305,7 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Avaliação da comunidade:** 3.8273/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Carlisle, Individuel, Pantheon R
-**Perfil oposto:** Nuit Étoilée, Oros the Inventor Black
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Sunday Cologne
@@ -321,7 +321,7 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 *Fontes: fragrantica, scento*
 
 ## Sundazed
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Jérôme Epinette
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Jérôme Epinette
 **Notas de topo:** Tangerina (88), Californian Lemon (59)
 **Notas de coração:** Neroli (100), Jasmim Sambac (7)
 **Notas de fundo:** Cotton Candy (91), Almíscar Branco
@@ -342,7 +342,7 @@ Byredo é marca sueca fundada por Ben Gorham em 2006. Gypsy Water, Bal d'Afrique
 **Avaliação da comunidade:** 3.764/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Another 13, Pacific Isles, Rose 31
-**Perfil oposto:** Tabac, Amber Oud Gold Edition
+**Perfil oposto:** Veteran Oud, Espada Prime
 *Fontes: fragrantica, scento*
 
 ## Tobacco Symphony

@@ -11,7 +11,7 @@
 **Notas de topo:** Toranja, Cardamomo
 **Notas de coração:** Tuberosa, Ylang-Ylang
 **Notas de fundo:** Vetiver, Camurça
-**Sugestão mais próxima / similares:** Downtown Blanc, Avenue Blanc, Skin Couture Gold Men
+**Sugestão mais próxima / similares:** Avenue Blanc, Downtown Blanc, White Diamond
 *Fontes: scento*
 
 ## L.12.12 Rouge
@@ -19,7 +19,7 @@
 **Notas de topo:** Tangerina, Manga, Chá
 **Notas de coração:** Gengibre, Cardamomo, Pimenta
 **Notas de fundo:** Benjoim, Woody notes
-**Sugestão mais próxima / similares:** Davidoff Adventure, Crystal Noir, Castley
+**Sugestão mais próxima / similares:** Castley, Davidoff Adventure, Crystal Noir
 *Fontes: scento*
 
 ## Lacoste Challenge
@@ -33,7 +33,7 @@
 **Notas de topo:** Bergamota, Tangerina, Blackcurrant leaf
 **Notas de coração:** Pimenta, Rosa
 **Notas de fundo:** Patchouli, Sândalo
-**Sugestão mais próxima / similares:** Flora, 9 AM, Zahrat Alkhulood
+**Sugestão mais próxima / similares:** Flora, Zahrat Alkhulood, 9 AM
 *Fontes: scento*
 
 ## Lacoste Essential Sport
@@ -59,8 +59,8 @@
 **Notas de topo:** Frésia, Pimenta
 **Notas de coração:** Jasmim, Heliotrópio
 **Notas de fundo:** Madeira de Cedro, Camurça
-**Sugestão mais próxima / similares:** De Costa Pour Femme, Charisma Pour Femme, Navy
-**Perfil oposto:** Stay Young Forever, Ocean Deep
+**Sugestão mais próxima / similares:** De Costa Pour Femme, Infinity Women, Egra Women
+**Perfil oposto:** His Highness Victory, Arabia Heroes
 *Fontes: scento*
 
 ## Lacoste Red Style in Play
@@ -74,6 +74,6 @@
 **Notas de topo:** Laranja Sanguínea, Cardamomo
 **Notas de coração:** Jasmim, Folha de Violeta
 **Notas de fundo:** Sândalo, Almíscar
-**Sugestão mais próxima / similares:** Yuzu, Chrome, CK One
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** CK One, Yuzu, Chrome
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*

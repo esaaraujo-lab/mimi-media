@@ -12,7 +12,7 @@
 **Notas de coração:** Jasmim, Neroli, Sândalo, Gerânio
 **Notas de fundo:** Âmbar, Almíscar, Tabaco, Madeira de Cedro, Musgo de Carvalho
 **Sugestão mais próxima / similares:** Marrakesh, Conviction Pour Homme, Individuel
-**Perfil oposto:** Your Touch Amber, Champion Sugar
+**Perfil oposto:** Chronicles, Ateeq
 *Fontes: scento*
 
 ## Cool Water Exotic Summer
@@ -24,8 +24,8 @@
 **Desempenho (comunidade, 72 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Skin Couture Wood, Viking Cologne, Caliber Declaration
-**Perfil oposto:** 9PM, Y
+**Sugestão mais próxima / similares:** Viking Cologne, Skin Couture Wood, PRIVATE KEY TO MY SOUL
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Cool Water Game
@@ -37,11 +37,11 @@
 **Desempenho (comunidade, 435 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7425/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** One Night in Arabia, Oud Silsila, J'adore
+**Sugestão mais próxima / similares:** One Night in Arabia, Oud Silsila, Mijaas
 *Fontes: fragrantica*
 
 ## Cool Water Intense
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Annick Menardo
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Annick Menardo
 **Notas de topo:** Green Mandarin (68)
 **Notas de coração:** Coconut Nectar
 **Notas de fundo:** Âmbar (100)
@@ -49,7 +49,7 @@
 **Desempenho (comunidade, 3987 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0517/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Le Beau, Kolada, Coconut Leche
+**Sugestão mais próxima / similares:** Le Beau, Kolada, Creamy Biscuit
 *Fontes: fragrantica, scento*
 
 ## Cool Water Wave
@@ -61,7 +61,7 @@
 **Notas de coração:** Jasmim, Lírio-do-Vale, Rosa, Nenúfar, Hawthorn, Mel, Lótus
 **Notas de fundo:** Framboesa, Almíscar, Sândalo, Violeta, Amora, Vetiver, Pêssego, Baunilha
 **Sugestão mais próxima / similares:** Passion Of New York, Saadaik, One Night in Arabia
-**Perfil oposto:** Le Male Le Parfum, Jimmy Choo Man Blue
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Davidoff Adventure
@@ -91,7 +91,7 @@
 **Ano:** 2007 · **Género:** Masculino · **Família:** Aromático Amadeirado
 
 ## Run Wild
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alexandra Carlin, Pierre-Constantin Guéros
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alexandra Carlin, Pierre-Constantin Guéros
 **Notas de topo:** Gengibre (100), Canela
 **Notas de coração:** Lavanda (81)
 **Notas de fundo:** Fir Resin (100), Fava Tonka (56)
@@ -99,7 +99,7 @@
 **Desempenho (comunidade, 353 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7564/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Odyssey Spectra, Odyssey Spectra Blue Edition, Le Male Elixir Absolu
+**Sugestão mais próxima / similares:** Odyssey Spectra, Le Male Elixir Absolu, Odyssey Spectra Blue Edition
 *Fontes: fragrantica, scento*
 
 ## Zino
@@ -107,8 +107,8 @@
 **Notas de topo:** Bergamota, Lavanda, Rosewood, Sálvia
 **Notas de coração:** Jasmim, Lírio-do-Vale, Rosa, Gerânio
 **Notas de fundo:** Madeira de Cedro, Patchouli, Sândalo, Baunilha
-**Sugestão mais próxima / similares:** Blue Jeans, Cool Water, DECIDUOUS WINTER
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Blue Jeans, Cool Water, No.89
+**Perfil oposto:** Oros Pure Blooming Maguey, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Zino Davidoff
@@ -120,5 +120,5 @@
 **Desempenho (comunidade, 5437 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1532/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Beau de Jour, Riche & Royale, Riche & Royale Intense
+**Sugestão mais próxima / similares:** Beau de Jour, Riche & Royale Intense, Riche & Royale
 *Fontes: fragrantica*

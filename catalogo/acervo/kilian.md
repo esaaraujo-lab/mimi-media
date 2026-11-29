@@ -13,8 +13,8 @@ Kilian é marca de nicho fundada por Kilian Hennessy (herdeiro da família LVMH)
 **Notas de topo:** Cognac
 **Notas de coração:** Oakwood, Canela
 **Notas de fundo:** Fava Tonka, Sândalo, Praliné
-**Sugestão mais próxima / similares:** Emir Fire Your Desire, Ikhtiyari, Kismet Magic
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Emir Fire Your Desire, Arabia Hubbi, Vanilla Muse
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: scento*
 
 ## Back to Black
@@ -22,8 +22,8 @@ Kilian é marca de nicho fundada por Kilian Hennessy (herdeiro da família LVMH)
 **Notas de topo:** Madeira de Cedro
 **Notas de coração:** Mel
 **Notas de fundo:** Incenso, Baunilha
-**Sugestão mais próxima / similares:** Tornado, Magma Ember Dusk, Club de Nuit Imperiale
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Swar Venin, Club de Nuit Imperiale, Tornado
+**Perfil oposto:** Absolute Chill, Ameer Al Arab
 *Fontes: scento*
 
 ## Bamboo Harmony
@@ -41,7 +41,7 @@ Kilian é marca de nicho fundada por Kilian Hennessy (herdeiro da família LVMH)
 **Notas de coração:** Íris
 **Notas de fundo:** Fava Tonka
 **Sugestão mais próxima / similares:** Rihanna, SHAGHAF OUD AHMAR CPO, Shaghaf Oud Ahmar
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** White Jasmine & Mint, Asaateer
 *Fontes: scento*
 
 ## Gold Knight
@@ -59,8 +59,8 @@ Kilian é marca de nicho fundada por Kilian Hennessy (herdeiro da família LVMH)
 **Notas de topo:** Café
 **Notas de coração:** Cardamomo
 **Notas de fundo:** Baunilha
-**Sugestão mais próxima / similares:** Acqua di Nabeel Absolute, ODYSSEY DUBAI CHOCOLAT, Maghateer
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Maghateer, ODYSSEY DUBAI CHOCOLAT, Khamrah Qahwa
+**Perfil oposto:** Cotton Candy Musk, Absolute Chill
 *Fontes: scento*
 
 ## Love Don't Be Shy
@@ -68,8 +68,8 @@ Kilian é marca de nicho fundada por Kilian Hennessy (herdeiro da família LVMH)
 **Notas de topo:** Neroli
 **Notas de coração:** Rosa, Madressilva
 **Notas de fundo:** Marshmallow, Ládano
-**Sugestão mais próxima / similares:** Tag Her, Heat, Edition One
-**Perfil oposto:** Cedrus Blanc, Essence No. 7 Neroli
+**Sugestão mais próxima / similares:** Tag Her, Heat, Noir Extreme
+**Perfil oposto:** Khashab Al Oud, Nicocello
 *Fontes: scento*
 
 ## Musk Oud
@@ -77,8 +77,8 @@ Kilian é marca de nicho fundada por Kilian Hennessy (herdeiro da família LVMH)
 **Notas de topo:** Rum
 **Notas de coração:** Gerânio, Davana
 **Notas de fundo:** Oud, Patchouli, Almíscar
-**Sugestão mais próxima / similares:** Elysia Sugar Patchouli, Vanilla Royale Sugared Patchouli, Phi Une Rose de Kandahar
-**Perfil oposto:** Musk Silk Supreme, Existence
+**Sugestão mais próxima / similares:** Vanilla Royale Sugared Patchouli, Elysia Sugar Patchouli, Dark Purple
+**Perfil oposto:** Khashab Al Oud, Nicocello
 *Fontes: scento*
 
 ## Pearl Oud
@@ -92,8 +92,8 @@ Kilian é marca de nicho fundada por Kilian Hennessy (herdeiro da família LVMH)
 **Notas de topo:** Patchouli
 **Notas de coração:** Noz-Moscada
 **Notas de fundo:** Madeira de Cedro
-**Sugestão mais próxima / similares:** Fursan Brown, Volakas, Legend
-**Perfil oposto:** Ocean Deep, Lion
+**Sugestão mais próxima / similares:** Fursan Brown, Volakas, Roadster Intense
+**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
 *Fontes: scento*
 
 ## Vodka on the Rocks

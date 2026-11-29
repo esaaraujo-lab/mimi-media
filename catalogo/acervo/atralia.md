@@ -20,7 +20,7 @@ Atralia é marca árabe emergente. Matcha Latte é dupe aclamado do Escapade Gou
 **Avaliação da comunidade:** 4.4722/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Pacific Aura, Jean Lowe Vibe, Jean Lowe Verde Aura
-**Perfil oposto:** Tribute, Oud Satin
+**Perfil oposto:** Kayaan Classic, Almas
 *Fontes: fragrantica*
 
 ## Absolute Ice
@@ -32,7 +32,7 @@ Atralia é marca árabe emergente. Matcha Latte é dupe aclamado do Escapade Gou
 **Desempenho (comunidade, 44 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5682/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Shiyaaka Sky, Elation, Lure for Him
+**Sugestão mais próxima / similares:** Shiyaaka Sky, Elation, Hunter Intense
 *Fontes: fragrantica*
 
 ## Absolute Noir
@@ -129,7 +129,7 @@ Atralia é marca árabe emergente. Matcha Latte é dupe aclamado do Escapade Gou
 **Avaliação da comunidade:** 3.6875/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Oud Noir, Tuscan Leather, Jean Lowe Noir
-**Perfil oposto:** Pacific Blue, Niche Royal Vert
+**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
 *Fontes: fragrantica*
 
 ## Amora Essence
@@ -142,7 +142,7 @@ Atralia é marca árabe emergente. Matcha Latte é dupe aclamado do Escapade Gou
 **Avaliação da comunidade:** 4.6071/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Delina, Delilah, Rose 01
-**Perfil oposto:** Amber Oud Gold Edition, Oud Al Shams
+**Perfil oposto:** Date Caramel, Veteran Oud
 *Fontes: fragrantica*
 
 ## Amora Lumiere
@@ -167,7 +167,7 @@ Atralia é marca árabe emergente. Matcha Latte é dupe aclamado do Escapade Gou
 **Avaliação da comunidade:** 4.05/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Oud Satin Mood, Oud Satin, Impulse Oud
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Elixir
@@ -227,7 +227,7 @@ Atralia é marca árabe emergente. Matcha Latte é dupe aclamado do Escapade Gou
 **Desempenho (comunidade, 27 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4074/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Opus VII – Reckless Leather, Jimmy Choo Man Blue, Verde
+**Sugestão mais próxima / similares:** Opus VII – Reckless Leather, Jimmy Choo Man Blue, Tyrannosaurus Rex
 *Fontes: fragrantica*
 
 ## Imperial Unus
@@ -252,11 +252,11 @@ Atralia é marca árabe emergente. Matcha Latte é dupe aclamado do Escapade Gou
 **Avaliação da comunidade:** 4.413/5
 **Sensação e ocasiões (leitura editorial):** doçura dourada e quente — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Voux Elegante, Italia, Ateeq
-**Perfil oposto:** Amber Sogara, Craze Bleu
+**Perfil oposto:** Absolute Chill, Fresh
 *Fontes: fragrantica*
 
 ## Matcha Latte
-**Género:** Unissex · **Família:** Oriental Gourmand · **Inspiração:** Escapade Gourmande - Maison Mataha (~85%) · **Faixa de preço de referência:** R$80-140
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Gourmand · **Inspiração:** Escapade Gourmande - Maison Mataha (~85%) · **Faixa de preço de referência:** R$80-140
 **Notas de topo:** Baunilha (100), Leite (76), Anis
 **Notas de coração:** Açúcar (94), Toffee (68), Alcaçuz (29)
 **Notas de fundo:** Baunilha de Madagáscar (100), Fava Tonka (79), Almíscar (24)
@@ -265,7 +265,7 @@ Atralia é marca árabe emergente. Matcha Latte é dupe aclamado do Escapade Gou
 **Avaliação da comunidade:** 4.2919/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Falak, Sugar Me Crème Brulée, Spanish Vanilla Concentrated Perfume Oil
-**Perfil oposto:** Pacific Blue, Moonstone Bleu
+**Perfil oposto:** Nicocello, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Rouge Orchard
@@ -278,7 +278,7 @@ Atralia é marca árabe emergente. Matcha Latte é dupe aclamado do Escapade Gou
 **Avaliação da comunidade:** 4.1471/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Ria, Layla, Hawwa Red
-**Perfil oposto:** Chic Velvet Vert Secret, Maria
+**Perfil oposto:** Star Magnolia, D'light
 *Fontes: fragrantica*
 
 ## Sensual Vanilla
@@ -291,7 +291,7 @@ Atralia é marca árabe emergente. Matcha Latte é dupe aclamado do Escapade Gou
 **Avaliação da comunidade:** 3.5455/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Sensual Vanilla, Sexy Vanilla, REHAM VANILLA MOOD
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Patchouli, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Sugar Mallow
@@ -304,7 +304,7 @@ Atralia é marca árabe emergente. Matcha Latte é dupe aclamado do Escapade Gou
 **Avaliação da comunidade:** 4.4301/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** MARSHMALLOW BLUSH, SHAMS AL EMARAT PINK BLUSH, Cloud Candy
-**Perfil oposto:** Oud Laki, Cinderella
+**Perfil oposto:** Asaateer, Club De Nuit Woman Perfume Oil
 *Fontes: fragrantica*
 
 ## Sugar Mallow Pink Cloud
@@ -317,7 +317,7 @@ Atralia é marca árabe emergente. Matcha Latte é dupe aclamado do Escapade Gou
 **Avaliação da comunidade:** 4.1364/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Burberry Her, Ria, Haizum Intense
-**Perfil oposto:** Butterfly 3, Ragheeb
+**Perfil oposto:** Ruh Al Ward, Butterfly 3
 *Fontes: fragrantica*
 
 ## Tonka Gold
@@ -330,5 +330,5 @@ Atralia é marca árabe emergente. Matcha Latte é dupe aclamado do Escapade Gou
 **Avaliação da comunidade:** 4.5677/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Royal Blend, Kismet Angel, Cocktail Intense
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*

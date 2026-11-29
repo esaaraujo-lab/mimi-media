@@ -29,8 +29,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 50 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Kawthar, Basmah, Dahn Al Oudh Moattaq
-**Perfil oposto:** Captcha 36, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Kawthar, Basmah, Mukhallat Shams
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Al Andalus
@@ -43,7 +43,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.2051/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Green Irish Tweed, Debonair, Dahn Oud Ateeque
-**Perfil oposto:** Imperial Belle, Fakhar Rose
+**Perfil oposto:** Al Taef Rose Nakhb Al Arouss, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## Al Mas
@@ -55,7 +55,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 68 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3235/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Asrar, Haltane, Dahn Al Oud Hindi
+**Sugestão mais próxima / similares:** Asrar, Haltane, Wadeema
 *Fontes: fragrantica*
 
 ## Al Shomoukh
@@ -65,7 +65,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 98 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.449/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Afrah, Epic Woman, Molook
+**Sugestão mais próxima / similares:** Afrah, Epic Woman, Lyric Woman
 *Fontes: fragrantica*
 
 ## Amanie
@@ -75,7 +75,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 17 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 3.8824/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Pacific Isles, Honour 43 Woman, Black
+**Sugestão mais próxima / similares:** Honour 43 Woman, Pacific Isles, Black
 *Fontes: fragrantica*
 
 ## Amber
@@ -85,8 +85,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 34 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2059/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Sareef, Al Madina Al Mounawara, Basmah
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Sugestão mais próxima / similares:** Sareef, Al Madina Al Mounawara, Gold Man
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Amber Sogara
@@ -98,8 +98,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 34 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9412/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Néroli 36, Blanche, Existence
-**Perfil oposto:** Tabac, Amber Oud Gold Edition
+**Sugestão mais próxima / similares:** Blanche, Néroli 36, Existence
+**Perfil oposto:** Soir, Date Caramel
 *Fontes: fragrantica*
 
 ## Arcus
@@ -112,7 +112,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 3.7547/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Eternity for Men, Hugo, Blue Jeans
-**Perfil oposto:** Elysian, Saam
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Asana
@@ -124,7 +124,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Rawda, CK One, Hunter Jungle Man
+**Sugestão mais próxima / similares:** CK One, Rawda, Hunter Jungle Man
 *Fontes: fragrantica*
 
 ## Ashore
@@ -149,7 +149,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Al Mas, Amber Saffron, Attar Bashair
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Attar Al Jawhar
@@ -162,7 +162,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Gold Man, Sandous Blend, Musk Abiyad
-**Perfil oposto:** Fresh As Citrus, Khateer Eau De Parfum
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Attar Bashair
@@ -172,8 +172,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 5 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 3.4/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Asrar, Jaathbia Collection Mukhallat, Amber Saffron
-**Perfil oposto:** So Candid, Neroli Portofino
+**Sugestão mais próxima / similares:** Asrar, Jaathbia Collection Mukhallat, Royal
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Ayoon Al Maha
@@ -185,8 +185,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 83 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3976/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Molook, Al Ghar, Badr Al Badour
-**Perfil oposto:** Prohibit Intense, Vogue Night
+**Sugestão mais próxima / similares:** Molook, Al Ghar, Shams Al Doha
+**Perfil oposto:** Vogue Night, Essence de Rouge
 *Fontes: fragrantica*
 
 ## Badr Al Badour
@@ -199,7 +199,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.4023/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Molook, Epic Woman, Shams Al Doha
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Bahjah
@@ -223,8 +223,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 33 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1515/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Ajwad, Amber, Dhanel Oudh Mukhallat
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Sugestão mais próxima / similares:** Ajwad, Amber, Ostoorah
+**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Beach Hut Man
@@ -236,7 +236,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 3919 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1865/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Mawj Moscow Mule, Eau de Campagne, Eau de Rochas
+**Sugestão mais próxima / similares:** Mawj Moscow Mule, Eau de Campagne, Eau Sauvage
 *Fontes: fragrantica*
 
 ## Beloved Man
@@ -320,8 +320,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 2770 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9314/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Dahliya, Vicolo Fiori, L'Eau d'Issey
-**Perfil oposto:** CLEOPATRA, Girl of Now Lovely
+**Sugestão mais próxima / similares:** Dahliya, Night Club Silver, Vicolo Fiori
+**Perfil oposto:** Shalki Yellow, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## Ciel Pour Homme
@@ -346,7 +346,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 3.8018/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Abraaj Carmine, Boundless, Ibtehal
-**Perfil oposto:** Musk Silk Supreme, Fresh As Citrus
+**Perfil oposto:** Sceptre Bronzite, Eau Debonaire
 *Fontes: fragrantica*
 
 ## Cristal & Gold Man
@@ -374,7 +374,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 *Fontes: fragrantica*
 
 ## Decision
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas de topo:** Cardamomo (34), Bergamota (27), Pimenta Rosa (10)
 **Notas de coração:** Incenso (olívano) (100), Mirra (54), Bagas de Zimbro (47)
 **Notas de fundo:** Baunilha (43), Madeira de Cedro (13), Patchouli
@@ -407,7 +407,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.0499/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Gold Man, L'Interdit, L'Air du Temps
-**Perfil oposto:** Miraj Exclusif, Mystique
+**Perfil oposto:** Shalki Yellow, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Dia Man
@@ -459,7 +459,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 *Fontes: fragrantica*
 
 ## Epic 56 Woman
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Cécile Zarokian
+**Ano:** 2021 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Cécile Zarokian
 **Notas de topo:** Pimenta Rosa (67), Cominho (62), Canela (17)
 **Notas de coração:** Rosa Damascena (100), Jasmine Tea (46), Gerânio (36)
 **Notas de fundo:** Olívano (74), Agarwood (Oud) (48), Patchouli (46), Madeira de Guaiaco (32), Âmbar (28), Sândalo (18), Almíscar (14), Íris (raiz) (12), Baunilha
@@ -468,7 +468,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.302/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Epic Woman, Rose Aqor, Voyage Titan pour Homme
-**Perfil oposto:** Nuit Étoilée, Oros the Inventor Black
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Epic Man
@@ -516,7 +516,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 1864 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8455/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Musc Nurasana, Néroli 36, Cristal & Gold Woman
+**Sugestão mais próxima / similares:** Musc Nurasana, Cristal & Gold Woman, Néroli 36
 *Fontes: fragrantica*
 
 ## Fate Man
@@ -541,7 +541,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.0327/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Maghateer, Mysterium, Fawah Midnight Edition
-**Perfil oposto:** Farah, Chic Velvet Vert Secret
+**Perfil oposto:** Ruh Al Ward, Gharam
 *Fontes: fragrantica*
 
 ## Figment Man
@@ -553,7 +553,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 1443 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6431/5
 **Sensação e ocasiões (leitura editorial):** profundidade terrosa e natural — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Bat, Club De Nuit Urban Man Elixir, Big Ben London Azul
+**Sugestão mais próxima / similares:** Bat, Club De Nuit Urban Man Elixir, Sauvage
 *Fontes: fragrantica*
 
 ## Figment Woman
@@ -569,7 +569,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 *Fontes: fragrantica*
 
 ## Gold Man
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Guy Robert
+**Ano:** 1983 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Guy Robert
 **Notas de topo:** Lírio-do-Vale (74), Rose Hip (63), Incenso (50)
 **Notas de coração:** Jasmim (72), Raiz de Íris (39), Mirra (33)
 **Notas de fundo:** Civeta (100), Almíscar (80), Musgo de Carvalho (33), Âmbar (22), Sândalo (12), Patchouli (3), Cedro
@@ -578,7 +578,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 3.8974/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Calèche, Cristal & Gold Man, Divin Aoud
-**Perfil oposto:** Riflesso, Nuit Étoilée
+**Perfil oposto:** Riflesso, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Guidance
@@ -591,11 +591,11 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 3.7898/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Guidance 46, Bayn Al Asrar, Decadent Dream
-**Perfil oposto:** Zamurrod, Shadow Ice
+**Perfil oposto:** Fresh, Zamurrod
 *Fontes: fragrantica, scento*
 
 ## Guidance 46
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2024 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas de topo:** Rose Water (100), Pera (90), Avelã (76), Bitter Almond (47), Incenso (olívano) (39), Pimenta Rosa (15)
 **Notas de coração:** Rosa (100), Osmanthus (24), Açafrão (17), Jasmim Sambac (10)
 **Notas de fundo:** Sândalo (94), Akigalawood (57), Baunilha (46), Ambrette (27), Âmbar Cinzento (11), Ládano (9), Georgywood (6), Cypriol
@@ -604,7 +604,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.1601/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Guidance, Purpose 50, Daiman Eden
-**Perfil oposto:** Morning Chess, Nuit Étoilée
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Guidance Hair Perfume
@@ -617,7 +617,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.0417/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Guidance, Guidance 46, Bayn Al Asrar
-**Perfil oposto:** Fresh As Citrus, Yumna
+**Perfil oposto:** Cardamom Body Oud, Fresh
 *Fontes: fragrantica*
 
 ## Homage
@@ -633,7 +633,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 *Fontes: fragrantica*
 
 ## Honour 43 Woman
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alexandra Carlin
+**Ano:** 2021 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alexandra Carlin
 **Notas de topo:** Rhubarb Leaf (37), Pimenta (30), Coentro (27)
 **Notas de coração:** Tuberosa (100), Lírio-do-Vale (80), Jasmim (73), Cravo (27)
 **Notas de fundo:** Sândalo (22), Vetiver (16), Opoponax (11), Ládano (9), Olívano (4), Couro
@@ -677,8 +677,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 1335 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0082/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** SILKY SAFFRON EAU DE PARFUM, Spirito Ignite, Attar Al Sheila
-**Perfil oposto:** Skin Couture Sport, Stay Young Forever
+**Sugestão mais próxima / similares:** SILKY SAFFRON EAU DE PARFUM, Spirito Ignite, Iris Patchouli
+**Perfil oposto:** Ateeq, A Chaos In The Ocean
 *Fontes: fragrantica*
 
 ## Imitation Woman
@@ -690,7 +690,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 2125 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9416/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Vanity Femme Elegance, Boss Nuit Pour Femme, Meliora
+**Sugestão mais próxima / similares:** Vanity Femme Elegance, Meliora, Boss Nuit Pour Femme
 *Fontes: fragrantica*
 
 ## Incense Rori
@@ -700,11 +700,11 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 134 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3881/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Ebène Fumé, Outcast Blue, Black Star Him
+**Sugestão mais próxima / similares:** Ebène Fumé, Outcast Blue, Grey Vetiver
 *Fontes: fragrantica*
 
 ## Interlude 53 Man
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Pierre Negrin
+**Ano:** 2020 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Pierre Negrin
 **Notas de topo:** Oregano (59), Pimento (33), Bergamota
 **Notas de coração:** Incenso (95), Âmbar (70), Opoponax (62), Ládano (23)
 **Notas de fundo:** Fumaça (100), Agarwood (Oud) (63), Couro (58), Patchouli (25), Sândalo (16)
@@ -716,7 +716,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 *Fontes: fragrantica, scento*
 
 ## Interlude Black Iris
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Pierre Negrin
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Pierre Negrin
 **Notas de topo:** Folha de Violeta (43), Alecrim (30), Bergamota
 **Notas de coração:** Íris (raiz) (100), Olívano (83), Myrhh (70), Âmbar (36), Ládano (33), Baunilha (30)
 **Notas de fundo:** Couro (74), Agarwood (Oud) (64), Sândalo (27), Patchouli (17), Cedro (17)
@@ -737,7 +737,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.1176/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Midnight Oud, Interlude Black Iris, Shaghaf Oud Abyad
-**Perfil oposto:** Kick, Deux Cent Douze VIP Black
+**Perfil oposto:** Nice Feelings, Disclosure Adventure
 *Fontes: fragrantica*
 
 ## Jasmine
@@ -747,12 +747,12 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 35 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2571/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Shadha, Le Parfait pour Femme, Beauty
-**Perfil oposto:** Nuit Royale, Tribute
+**Sugestão mais próxima / similares:** Pure Musk, Whispers of New York, Clio Pour Femme
+**Perfil oposto:** Khashab Al Oud, Bahiya Ruby
 *Fontes: fragrantica*
 
 ## Journey Man
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas, Pierre Negrin
+**Ano:** 2014 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas, Pierre Negrin
 **Notas de topo:** Sichuan Pepper (100), Cardamomo (32), Bergamota (18), Neroli
 **Notas de coração:** Tobacco Leaf (81), Incenso (78), Bagas de Zimbro (50)
 **Notas de fundo:** Couro (42), Óleo de Cypriol (Nagarmotha) (31), Fava Tonka (6), Almíscar
@@ -760,7 +760,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 2944 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Strings of Oud, Opus 1870, Lost in the Woods
+**Sugestão mais próxima / similares:** Opus 1870, Lost in the Woods, Charuto Regal Reserve
 *Fontes: fragrantica, scento*
 
 ## Jubilation 25 Woman
@@ -772,7 +772,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 2776 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0548/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Maghateer, Jabal Al Toubad, Al Bashiq
+**Sugestão mais próxima / similares:** Maghateer, Al Bashiq, Jabal Al Toubad
 *Fontes: fragrantica*
 
 ## Jubilation 40 Man
@@ -797,7 +797,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.3748/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Jubilation 40 Man, Dahn Al Oud Hindi, Royal Amber Oud pour Homme
-**Perfil oposto:** Nice Feelings, Danger
+**Perfil oposto:** Nice Feelings, Acqua di Giò
 *Fontes: fragrantica, scento*
 
 ## Leather Sadah
@@ -808,11 +808,11 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.2973/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Private Label, Dehn El Oud Сambodi, Oud Ulya
-**Perfil oposto:** Amber Sogara, Existence
+**Perfil oposto:** Aseer Al Shawq Silver, Reserve Eau Extreme
 *Fontes: fragrantica*
 
 ## Lilac Love
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Elise Benat, Nathalie Lorson
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Elise Benat, Nathalie Lorson
 **Notas de topo:** Heliotrópio (94), Lilás (85), Gardénia (36), Jasmim (17), Peónia (14), Rosa
 **Notas de coração:** Cacau (100), Fava Tonka (51), Íris (raiz) (34)
 **Notas de fundo:** Baunilha (64), Sândalo (13), Patchouli (10)
@@ -820,7 +820,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 4011 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.911/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Love Delight, Good Girl, Ecstatic Blanc Fleur
+**Sugestão mais próxima / similares:** Love Delight, Good Girl, Eilish
 *Fontes: fragrantica, scento*
 
 ## Line 618
@@ -832,12 +832,12 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 331 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.716/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Soul of Bali, Nomad, Anniversario
-**Perfil oposto:** Amber Sogara, Inflorescence
+**Sugestão mais próxima / similares:** Soul of Bali, Anniversario, Nomad
+**Perfil oposto:** Amber Sogara, Rawaa
 *Fontes: fragrantica*
 
 ## Lineage
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Karine Vinchon Spehner
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Karine Vinchon Spehner
 **Notas de topo:** Sichuan Pepper (82), Gengibre (75), Peruvian Pepper (36), Açafrão (24)
 **Notas de coração:** Olívano (100), Mirra (70), Fenugreek (47)
 **Notas de fundo:** Olívano (100), Mirra (70), Ládano (31), Benjoim (28), Vetiver (17), Patchouli
@@ -845,11 +845,11 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 1472 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6766/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Squid, Big Ben London Azul, Paradox Vetivier
+**Sugestão mais próxima / similares:** Squid, Terre d'Hermès Eau Intense Vétiver, Paradox Vetivier
 *Fontes: fragrantica, scento*
 
 ## Love Delight
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Pascal Gaurin
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Pascal Gaurin
 **Notas de topo:** Gengibre (74), Tangerina (49), Canela (34), Rose Water (9)
 **Notas de coração:** Heliotrópio (96), Jasmim (51), Rosa (9)
 **Notas de fundo:** Baunilha (100), Cacau (50), Rum (25), Óleo de Cypriol (Nagarmotha)
@@ -861,7 +861,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 *Fontes: fragrantica, scento*
 
 ## Love Hibiscus
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jérôme Epinette
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jérôme Epinette
 **Notas de topo:** Maracujá (93), Salted Caramel (71), Bergamota
 **Notas de coração:** Hibiscus (100), Íris (raiz) (22), Incenso (olívano) (18)
 **Notas de fundo:** Baunilha (48), Sândalo (21), Cypriol
@@ -869,8 +869,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 613 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6754/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Mango Skin, Banana Rush, Passionfroudh
-**Perfil oposto:** C Woody Leather, Nuit Étoilée
+**Sugestão mais próxima / similares:** Mango Skin, Passionfroudh, Banana Rush
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Love Mimosa
@@ -895,7 +895,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.1229/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Habanera White, Prisca, Mélodie de l'Amour
-**Perfil oposto:** Adventurous, Gharam
+**Perfil oposto:** Gharam, Ragheeb
 *Fontes: fragrantica*
 
 ## Luban Al Akhdar
@@ -905,7 +905,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 99 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2626/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Purpose 50, Obsidian, Decision
+**Sugestão mais próxima / similares:** Purpose 50, Decision, Obsidian
 *Fontes: fragrantica*
 
 ## Lustre
@@ -953,7 +953,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 41 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3171/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Cadiz, Rose 31, Narissa Rouge
+**Sugestão mais próxima / similares:** Rose 31, Cadiz, Lyric Woman
 *Fontes: fragrantica*
 
 ## Material
@@ -1024,7 +1024,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.4681/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Badr Al Badour, Asrar, Ayoon Al Maha
-**Perfil oposto:** Kick, Al Barari Shore
+**Perfil oposto:** Infinite Pour Homme, Al Barari Shore
 *Fontes: fragrantica*
 
 ## Musk Abyadh
@@ -1035,7 +1035,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.2464/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Arabian Musk, Body Musk, Rose Seduction Secret Reveal Cloud Of Crème
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Myths Man
@@ -1079,8 +1079,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Notas de topo:** Cardamomo, Bitter orange, Ameixa
 **Notas de coração:** Jasmim, Ylang-Ylang, Tuberosa, Rosa, Lírio-do-Vale
 **Notas de fundo:** Vetiver, Sândalo, Madeira de Guaiaco, Madeira de Cedro, Incenso (olívano), Fava Tonka, Papyrus
-**Sugestão mais próxima / similares:** The Library Collection Opus I, Hunter for Man, Ocean
-**Perfil oposto:** 212 VIP Black, Riflesso
+**Sugestão mais próxima / similares:** The Library Collection Opus I, Hunter for Man, Lyric Woman
+**Perfil oposto:** Morning Chess, Forever Wanted Elixir
 *Fontes: scento*
 
 ## Opus V – Woods Symphony
@@ -1093,7 +1093,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 3.9423/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** The Library Collection Opus V, Optus V, Orris Wakan
-**Perfil oposto:** Fierte Luna, Fresh As Citrus
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Opus VII – Reckless Leather
@@ -1130,7 +1130,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 3.9024/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** The Library Collection Silver Oud, Opus XV King Blue, Oud Ulya
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** Arabian Prestige Absolute, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Opus XIV – Royal Tobacco
@@ -1146,7 +1146,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 *Fontes: fragrantica*
 
 ## Opus XV King Blue
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alexis Grugeon, Hamid Merati-Kashani
+**Ano:** 2023 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alexis Grugeon, Hamid Merati-Kashani
 **Notas de topo:** Tangerina (51), Cassis (49), Pimenta Rosa
 **Notas de coração:** Incenso (olívano) (27), Âmbar (15)
 **Notas de fundo:** Agarwood (Oud) (100), Couro (48), Carvalho (22), Sândalo (14), Patchouli (13)
@@ -1177,7 +1177,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Opus V – Woods Symphony, Via Verri, Jannet El Naeem
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Oud Kumzar
@@ -1187,7 +1187,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8462/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Oud Ulya
@@ -1198,7 +1198,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.3439/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Opus XIII – Silver Oud, The Library Collection Silver Oud, Awfa
-**Perfil oposto:** Neroli Portofino, Lazuli
+**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Oud Zuhal
@@ -1221,7 +1221,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 3.9375/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Gucci Guilty Absolute
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Outlands
@@ -1249,7 +1249,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 *Fontes: fragrantica*
 
 ## Overture Woman
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Annick Menardo
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Annick Menardo
 **Notas de topo:** Brandy (100), Maçã (90), Açafrão (66), Bergamota
 **Notas de coração:** Benjoim (43), Myrhh (38), Canela (37), May Rose (22), Gerânio (1)
 **Notas de fundo:** Couro (80), Olívano (23), Ládano (21)
@@ -1271,7 +1271,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.0274/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Fahrenheit Parfum, Original Wood, Fig & Lotus Flower
-**Perfil oposto:** SUPREMACY COLLECTOR'S EDITION POUR HOMME, Elysian
+**Perfil oposto:** Taraf Black, Le Gemme Tygar
 *Fontes: fragrantica*
 
 ## Portrayal Woman
@@ -1320,7 +1320,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 3.0667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Purpose 50, Purpose, Khumar Luban
-**Perfil oposto:** So Candid, Amber Sogara
+**Perfil oposto:** ODYSSEY BA HA MAS, Millésime Impérial
 *Fontes: fragrantica*
 
 ## Reasons
@@ -1369,7 +1369,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.3929/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Guilty Elixir de Parfum Pour Femme, Reflection 45 Man, Shiyaaka For Men
-**Perfil oposto:** 9PM, Y
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica, scento*
 
 ## Reflection Woman
@@ -1381,8 +1381,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 3299 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7269/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Paris, Uno Sensuale, CK One
-**Perfil oposto:** CLEOPATRA, Senora
+**Sugestão mais próxima / similares:** Paris, CK One, Uno Sensuale
+**Perfil oposto:** Anamaria Prodan, Senora
 *Fontes: fragrantica, scento*
 
 ## Remain
@@ -1404,8 +1404,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 35 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9143/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Amber Sogara
-**Perfil oposto:** Lelas Chilly Chill, Lelas Bouquet
+**Sugestão mais próxima / similares:** Santal Sohar
+**Perfil oposto:** Khashab Al Oud, Jade
 *Fontes: fragrantica*
 
 ## Rose Aqor
@@ -1416,7 +1416,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.236/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Epic 56 Woman, Epic Woman, The Library Collection Rose Incense
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Ruh Al Ward
@@ -1426,8 +1426,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 55 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4727/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Hayaz Rose, Miss Dior Rose N'Roses, The Italian Artists of Via Solferino
-**Perfil oposto:** Junoon Leather Pour Femme, Miraj Exclusif
+**Sugestão mais próxima / similares:** Miss Dior Rose N'Roses, The Italian Artists of Via Solferino, Hayaz Rose
+**Perfil oposto:** Miraj Exclusif, Demure Luxe
 *Fontes: fragrantica*
 
 ## Saffron Hamra
@@ -1437,7 +1437,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 92 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4348/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Behind the Curtain Piazza alla Scala, Opus XIII – Silver Oud, Alif
+**Sugestão mais próxima / similares:** Behind the Curtain Piazza alla Scala, Opus XIII – Silver Oud, Naseej Al Zafaran
 *Fontes: fragrantica*
 
 ## Salamah
@@ -1459,7 +1459,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 42 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2143/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** The Library Collection Rose Incense, Decision 42 Man, Santal Sohar
+**Sugestão mais próxima / similares:** Reasons, Opus XVI – Timber, The Library Collection Rose Incense
 *Fontes: fragrantica*
 
 ## Santal Sohar
@@ -1495,8 +1495,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 415 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9928/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Cuir Infrarouge, Khumar Sequence, Crescendo de Oud
-**Perfil oposto:** Pacific Blue, Niche Royal Vert
+**Sugestão mais próxima / similares:** Cuir Infrarouge, Khumar Sequence, Maestro’s Symphony
+**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
 *Fontes: fragrantica*
 
 ## Shams Al Doha
@@ -1509,7 +1509,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.4342/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Balkis, Molook, Al Mas
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Silver Cristal
@@ -1533,7 +1533,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 778 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9974/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Ciel Pour Homme, Acqua di Nabeel, Saadaik
+**Sugestão mais próxima / similares:** Ciel Pour Homme, Acqua di Nabeel, X for Women
 *Fontes: fragrantica*
 
 ## Sindbad
@@ -1580,7 +1580,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.0482/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Hypnotic Poison Eau de Parfum, AMNIA, Q Essence Woman
-**Perfil oposto:** Adventurous, Aristocrat for Her
+**Perfil oposto:** Aristocrat for Her, Adventurous
 *Fontes: fragrantica*
 
 ## Tahani
@@ -1600,8 +1600,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 69 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5942/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Hanuna, Khaltat Al Haram, Gold Rose Oudh
-**Perfil oposto:** Khumar Parfum, Granada
+**Sugestão mais próxima / similares:** Hanuna, Khaltat Al Haram, Folklory Al Ward Green
+**Perfil oposto:** Granada, Long Island Sunset
 *Fontes: fragrantica*
 
 ## Tayyiba
@@ -1637,7 +1637,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 614 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8583/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Amber Wood, Opus 1870, Sauvage Elixir
+**Sugestão mais próxima / similares:** Amber Wood, Opus 1870, Magnificent Blue
 *Fontes: fragrantica*
 
 ## The Library Collection Opus III
@@ -1650,7 +1650,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.0526/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Cruel Gardénia, Feminite Du Bois, Fatenah
-**Perfil oposto:** Fresh As Citrus, Zamurrod
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## The Library Collection Opus IV
@@ -1674,8 +1674,8 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 762 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9921/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** 2025 The Alchemy Lab, LEO, Afrika-Olifant
-**Perfil oposto:** Khateer Eau De Parfum, ATTAR AL WESAL
+**Sugestão mais próxima / similares:** 2025 The Alchemy Lab, Afrika-Olifant, LEO
+**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
 *Fontes: fragrantica*
 
 ## The Library Collection Opus V
@@ -1688,7 +1688,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.089/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Outono; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Opus V – Woods Symphony, Optus V, Exquisite Prive
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## The Library Collection Opus VI
@@ -1700,7 +1700,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 1384 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2572/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Arabians Tonka, Inferno, Abraaj Valour 50
+**Sugestão mais próxima / similares:** Arabians Tonka, Inferno, Abraaj Valour
 *Fontes: fragrantica*
 
 ## The Library Collection Opus VII
@@ -1722,7 +1722,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 745 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.949/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** The Library Collection Opus I, Tool Box Silver, Remain
+**Sugestão mais próxima / similares:** The Library Collection Opus I, Jasmin Rouge, Remain
 *Fontes: fragrantica*
 
 ## The Library Collection Opus X
@@ -1746,7 +1746,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Desempenho (comunidade, 368 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1576/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Limited 71 Extreme, Lineage
+**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Lineage, Limited 71 Extreme
 *Fontes: fragrantica*
 
 ## The Library Collection Rose Incense
@@ -1771,7 +1771,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.375/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Opus XIII – Silver Oud, Oud Ulya, Private Label
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** Arabian Prestige Absolute, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Tonka Misfah
@@ -1794,7 +1794,7 @@ Amouage é a casa de nicho mais luxuosa do Oriente Médio, fundada em 1983 pelo 
 **Avaliação da comunidade:** 4.5166/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Myths Man, Al Bashiq, Memoir Woman
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Ubar

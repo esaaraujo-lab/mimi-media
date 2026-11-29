@@ -9,7 +9,7 @@
 Jean Patou is a heritage fragrance house from France.
 
 ## Colony
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Henri Almeras
+**Ano:** 1938 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Henri Almeras
 **Notas de topo:** Abacaxi (100), Ylang-Ylang (76)
 **Notas de coração:** Carvalho (64), Opoponax (60), Cravo (32), Vetiver (20), Íris
 **Notas de fundo:** Couro (52), Almíscar (48)
@@ -17,5 +17,5 @@ Jean Patou is a heritage fragrance house from France.
 **Desempenho (comunidade, 84 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.3452/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Tabac Blond, Cedrat Boise, Godolphin
+**Sugestão mais próxima / similares:** Tabac Blond, Cedrat Boise, Dhikra
 *Fontes: fragrantica, scento*

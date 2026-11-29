@@ -8,7 +8,7 @@
 Vilhelm Parfumerie is a niche fragrance house from Sweden.
 
 ## Mango Skin
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Manga (100), Amora (15), Pimenta Preta
 **Notas de coração:** Íris (raiz) (3), Jasmim (3), Lótus (1)
 **Notas de fundo:** Baunilha (15), Icing Pink (11), Patchouli (7)
@@ -17,11 +17,11 @@ Vilhelm Parfumerie is a niche fragrance house from Sweden.
 **Avaliação da comunidade:** 3.6635/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Mango Punch, La Fede Aura Manga Splash, Odyssey Go Mango
-**Perfil oposto:** C Woody Leather, Nuit Étoilée
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Morning Chess
-**Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes) · **Perfumista:** Jérôme Epinette
+**Ano:** 2015 · **Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes) · **Perfumista:** Jérôme Epinette
 **Notas de topo:** Bergamota (100)
 **Notas de coração:** Couro (87), Gálbano (58)
 **Notas de fundo:** Patchouli (21), Black Amber
@@ -33,7 +33,7 @@ Vilhelm Parfumerie is a niche fragrance house from Sweden.
 *Fontes: fragrantica, scento*
 
 ## Smoke Show
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jérôme Epinette
+**Ano:** 2015 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jérôme Epinette
 **Notas de topo:** Açafrão (82), Pimenta Rosa (49)
 **Notas de coração:** Couro (100), Rose Oil
 **Notas de fundo:** Agarwood (Oud) (93), Vetiver (82), Cedro (38)

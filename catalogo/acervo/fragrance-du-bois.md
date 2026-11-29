@@ -8,7 +8,7 @@
 Fragrance du Bois is a niche fragrance house from France.
 
 ## London Spice
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Francois Merle-Baudoin
+**Ano:** 2021 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Francois Merle-Baudoin
 **Notas de topo:** Peppermint (91), Bergamota (56), Limão
 **Notas de coração:** Notas Marinhas (100), Lavanda (81), Flores Brancas (50), Jasmim (16)
 **Notas de fundo:** Noz-Moscada (63), Cardamomo (44), Cedro (31), Patchouli
@@ -17,11 +17,11 @@ Fragrance du Bois is a niche fragrance house from France.
 **Avaliação da comunidade:** 3.9714/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Blue Homme, Eternity for Men, Fraiche Intense
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Evoke Red Edition Him, Odyssey Toffee Coffee
 *Fontes: fragrantica, scento*
 
 ## Lucius
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Pimenta Rosa (78), Bergamota (70), Tangerina (38)
 **Notas de coração:** Madeira de Cedro (100), Flor de Laranjeira (26)
 **Notas de fundo:** Âmbar (88), Vetiver
@@ -33,7 +33,7 @@ Fragrance du Bois is a niche fragrance house from France.
 *Fontes: fragrantica, scento*
 
 ## Oud Noir Intense Parfum
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Francois Merle-Baudoin
+**Ano:** 2013 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Francois Merle-Baudoin
 **Notas de topo:** Cardamomo (71), Bergamota (25)
 **Notas de coração:** Rosa (30), Jasmim (22)
 **Notas de fundo:** Agarwood (Oud) (100), Almíscar (52), Açafrão (40), Sândalo (39), Patchouli (31), Âmbar (22), Baunilha
@@ -41,11 +41,11 @@ Fragrance du Bois is a niche fragrance house from France.
 **Desempenho (comunidade, 401 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.197/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Oud Wood, Safari Homme, Hayati
+**Sugestão mais próxima / similares:** Oud Wood, Hayati, Safari Homme
 *Fontes: fragrantica, scento*
 
 ## Oud Orange Intense
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Caroline Sabas
+**Ano:** 2013 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Caroline Sabas
 **Notas de topo:** Notas Frutadas (100), Coco (68)
 **Notas de coração:** Baunilha Bourbon (95)
 **Notas de fundo:** Baunilha (95), Agarwood (Oud) (4), Almíscar
@@ -54,5 +54,5 @@ Fragrance du Bois is a niche fragrance house from France.
 **Avaliação da comunidade:** 4.1016/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Elixir des Merveilles, Luna Bella Amara, HERITAGE
-**Perfil oposto:** Eternity for Men, Patchouli on Fire
+**Perfil oposto:** Morning Chess, Viking Cologne
 *Fontes: fragrantica, scento*

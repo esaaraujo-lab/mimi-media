@@ -30,12 +30,12 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6923/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** By The Shore, L'Éternité, Nagham
-**Perfil oposto:** Gayah, Libre Intense
+**Sugestão mais próxima / similares:** By The Shore, L'Éternité, Souvenir Desert Rose
+**Perfil oposto:** Anamaria Prodan, Love Strings
 *Fontes: fragrantica*
 
 ## Aquatic Allure
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Petitgrain (100), Cítricos (75), Cocktail accord (75), Alecrim (50), Lavanda
 **Notas de coração:** Flor de Laranjeira (100), Neroli (100)
 **Notas de fundo:** Almíscar (75), Âmbar (50), Baunilha
@@ -44,7 +44,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Neroli Portofino, Lagoon Dream, Buongiorno Al Bacio
-**Perfil oposto:** Mayar, Tribute
+**Perfil oposto:** Kayaan Classic, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Arancia
@@ -113,7 +113,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor clássico e sereno — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Layton Eau de Parfum, Meethaq, Reverie Aqua
+**Sugestão mais próxima / similares:** Layton, Meethaq, Reverie Aqua
 *Fontes: fragrantica*
 
 ## By The Shore
@@ -137,7 +137,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Kirke, Shadow for Her, Slow Dance
-**Perfil oposto:** Moonstone Bleu, SULTAN AL LAIL
+**Perfil oposto:** Nicocello, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Couteux
@@ -160,7 +160,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** cítrico (100), amadeirado (79), doce (59), frutado (36), rosa (33), musgoso (33), marinho (33), âmbar (33)
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Ego Tigre, Floral Rose, Al Sheik Rich Special Edition
+**Sugestão mais próxima / similares:** Ego Tigre, Floral Rose, Wicked Legend
 *Fontes: fragrantica*
 
 ## Daring Femme
@@ -197,7 +197,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.1343/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Black Afgano, Tempest, Brown
-**Perfil oposto:** Kick, Ibreez Pour Homme
+**Perfil oposto:** Infinite Pour Homme, Solo Pour Homme Blue
 *Fontes: fragrantica*
 
 ## Dark Scudo
@@ -208,7 +208,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** cítrico (100), amadeirado (68), especiado fresco (64), aromático (62), atalcado (54), almiscarado (36), fresco (24), âmbar (24)
 **Desempenho (comunidade, 0 votos):** fixação moderada
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Stellar Musk, Forest Grove, Masterpiece Safran Mandarin
+**Sugestão mais próxima / similares:** Stellar Musk, Forest Grove, Iconic Dubai III
 *Fontes: fragrantica*
 
 ## Dj Femme
@@ -219,7 +219,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** amadeirado (100), floral (82), baunilha (53), rosa (53), patchouli (53), frutado (53), âmbar (53), especiado suave (34)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Black Current Lolly, Si Passione, Chloé Rose Tangerine
-**Perfil oposto:** Farah, Chic Velvet Vert Secret
+**Perfil oposto:** Femme Sport, Sueño
 *Fontes: fragrantica*
 
 ## Dj Homme
@@ -231,7 +231,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** L'Uomo, Radical Blue Man, Chrome United
+**Sugestão mais próxima / similares:** L'Uomo, Radical Blue Man, Shades Men
 *Fontes: fragrantica*
 
 ## Dominer
@@ -287,7 +287,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** especiado quente (100), âmbar (72), amadeirado (53), musgoso (38), caramelo (38), defumado (30), terroso (30), balsâmico (30)
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Hayaz Aura, Maghateer, Al Bashiq
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Endless California
@@ -311,7 +311,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Bleu de Chanel, Sauvage, Blue de Chance
+**Sugestão mais próxima / similares:** Bleu de Chanel, Sauvage, Blue by Ahmed
 *Fontes: fragrantica*
 
 ## Europa
@@ -346,7 +346,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** III THRILLER, Jicky, Original Santal
+**Sugestão mais próxima / similares:** III THRILLER, Jicky, Reflection 45 Man
 *Fontes: fragrantica*
 
 ## Farcent
@@ -372,7 +372,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 *Fontes: fragrantica*
 
 ## Fizzy Cherry
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pimenta Rosa (100), Gengibre (33), Cereja (33)
 **Notas de coração:** Lírio-do-Vale (67), Ylang-Ylang (67), Jasmim (67)
 **Notas de fundo:** Âmbar (33), Almíscar (33), Fava Tonka
@@ -393,7 +393,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Fleur Narcotique, Rose 01, Amora Essence
-**Perfil oposto:** The True Bold, TONIC MALT
+**Perfil oposto:** Oud Madness, Veteran Oud
 *Fontes: fragrantica*
 
 ## Fluffy
@@ -429,11 +429,11 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Léonie Intense, Tool Box Silver, Abadi Saga
+**Sugestão mais próxima / similares:** Léonie Intense, Tool Box Silver, Confident
 *Fontes: fragrantica*
 
 ## Gossip Homme
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Toranja, Bergamota, Lavanda, Coco, Caramelo, Limão
 **Notas de coração:** Lírio-do-Vale, Flor de Laranjeira, Heliotrópio, Gerânio, Jasmim, Frésia
 **Notas de fundo:** Sândalo, Patchouli, Âmbar Cinzento, Fava Tonka, Almíscar, Musgo
@@ -465,7 +465,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** My Way, Fikrah, Bedour
+**Sugestão mais próxima / similares:** My Way, Bedour, Fikrah
 *Fontes: fragrantica*
 
 ## Highway | MPF
@@ -493,7 +493,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Idôle, iDiva, Rania
-**Perfil oposto:** Fresh As Citrus, Yumna
+**Perfil oposto:** Wicked Noir, Cardamom Body Oud
 *Fontes: fragrantica*
 
 ## Infamy
@@ -533,7 +533,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Bitter Peach, Artistic Perfumery PM-02, One Self
-**Perfil oposto:** Tribute, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Just Peachs
@@ -571,7 +571,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Jean Lowe Immortal, Vanilla & Tobacco, Artistry
-**Perfil oposto:** Amber Oud Gold Edition, NAIF
+**Perfil oposto:** Veteran Oud, Tonquin Giza
 *Fontes: fragrantica*
 
 ## La Montagne
@@ -594,7 +594,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Adonis Icarus, ODYSSEY LIMONI FRESH, Aqua Allegoria Mandarine Basilic
-**Perfil oposto:** Mayar, Tabac
+**Perfil oposto:** Veteran Oud, Tonquin Giza
 *Fontes: fragrantica*
 
 ## Leather For Men
@@ -604,7 +604,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Couro, Âmbar, Camurça
 **Acordes:** couro (100), floral branco (48), frutado (48), aromático (48), âmbar (48), especiado quente (40), animalico (36), doce (33)
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Tuscan Leather, Lelas Leather Blend, Arab Tradition
+**Sugestão mais próxima / similares:** Tuscan Leather, Arab Tradition, Lelas Leather Blend
 *Fontes: fragrantica*
 
 ## MPF BEFORE DAWN FOR HER EDP 100ML
@@ -617,7 +617,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Baunilha, Âmbar, Almíscar
 **Acordes:** âmbar (100), atalcado (98), baunilha (68), cítrico (52), rosa (50), almiscarado (50), frutado (35), tropical (30)
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Entangle, The Pride of Armaf Rose Oud, Halley
+**Sugestão mais próxima / similares:** The Pride of Armaf Rose Oud, Entangle, Halley
 *Fontes: fragrantica*
 
 ## Maison Oud
@@ -629,7 +629,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Hayaz Oud, Dark Amber, Club De Nuit Intense Woman Perfume Oil
-**Perfil oposto:** Hawas Fire, Ambergris
+**Perfil oposto:** Lelas Chilly Chill, Macaque
 *Fontes: fragrantica*
 
 ## Maison Rouge
@@ -665,7 +665,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Silver Mountain Water, Club de Nuit Milestone, Glam
-**Perfil oposto:** Mayar, Tabac
+**Perfil oposto:** Qasr Al Oud, Veteran Oud
 *Fontes: fragrantica*
 
 ## Miracles In Pink
@@ -676,29 +676,29 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** floral branco (100), cítrico (54), rosa (53), almiscarado (50), fresco (40), atalcado (25), floral (23), verde (20)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Roses Greedy, Badria, Prima Donna
-**Perfil oposto:** CLEOPATRA, Jubilation 25 Woman
+**Perfil oposto:** Safari La Femme, Jubilation 25 Woman
 *Fontes: fragrantica*
 
 ## Murano
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Notas Verdes (100), Pimenta Rosa (50), Cítricos (50)
 **Notas de coração:** Aquatic notes (100), Gardénia (100), Cravo-da-Índia
 **Notas de fundo:** Almíscar (50), Sândalo, Âmbar
 **Acordes:** verde (100), floral branco (91), marinho (91), almiscarado (79), cítrico (61), aromático (61), atalcado (50), especiado suave (45)
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Infini Musk, Desire, Perle D'or
-**Perfil oposto:** Nuit Royale, Mayar
+**Sugestão mais próxima / similares:** Infini Musk, Perle D'or, Bamboo Reflection
+**Perfil oposto:** Amazonas Solstice, Boulevard of New York
 *Fontes: fragrantica*
 
 ## Murano Crystal
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cítricos (50), Pomegranate, Yuzu
 **Notas de coração:** Magnólia (100), Peónia (100), Lótus (100)
 **Notas de fundo:** Almíscar (50), Madeira de Âmbar
 **Acordes:** floral (100), cítrico (49), fresco (40), almiscarado (23), aquático (21), amadeirado (19), rosa (17), ozónico (17)
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Versencia Crystal, Occasion, Bright Crystal
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Perfil oposto:** Funoon Beauty, Valentino Donna Born in Roma Intense
 *Fontes: fragrantica*
 
 ## Murano Noir
@@ -708,8 +708,8 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Sândalo (50), Âmbar (50), Baunilha
 **Acordes:** floral branco (100), tuberosa (56), especiado suave (41), verde (39), frutado (37), fresco (33), floral (31), amadeirado (30)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Princess Noir, My Euphoria, Ricci Ricci
-**Perfil oposto:** Musk Al Sabah, Oud Al Shams
+**Sugestão mais próxima / similares:** Princess Noir, My Euphoria, Gucci Bloom Acqua di Fiori
+**Perfil oposto:** Oud Madness, Oud for Greatness
 *Fontes: fragrantica*
 
 ## Myriad
@@ -725,7 +725,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 *Fontes: fragrantica*
 
 ## Nurturing Dreams
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Framboesa, Bergamota, Cassis
 **Notas de coração:** Jasmim, Cereja, Rosa
 **Notas de fundo:** Sândalo, Patchouli, Cocoa
@@ -745,7 +745,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7143/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Escentric 02, Athalia, Ishraq
+**Sugestão mais próxima / similares:** Escentric 02, Athalia, Africana
 *Fontes: fragrantica*
 
 ## Ombre
@@ -769,7 +769,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** By The Shore, L'Éternité, Potion for Women
-**Perfil oposto:** Oud Laki, Noora Onyx
+**Perfil oposto:** Asaateer, Mera Gold
 *Fontes: fragrantica*
 
 ## Orchid Noir
@@ -782,7 +782,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 3.9053/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Black Orchid, Oud 24 Hours, Black Orchid Reserve
-**Perfil oposto:** Zamurrod, Oud Is Great
+**Perfil oposto:** Absolute Chill, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Oud Memoir
@@ -793,7 +793,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** amadeirado (100), atalcado (75), especiado quente (58), violeta (36), rosa (36), patchouli (36), almiscarado (36), frutado (36)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** L'Éternité, Songs of Roses, Jazeera
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** Royal Oak II, Fierte Luna
 *Fontes: fragrantica*
 
 ## Pacific Drift
@@ -809,7 +809,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 *Fontes: fragrantica*
 
 ## Poudre
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota
 **Notas de coração:** Notas Florais, Notas Amadeiradas
 **Notas de fundo:** Sândalo, Baunilha, Âmbar, Almíscar
@@ -821,14 +821,14 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 *Fontes: fragrantica*
 
 ## Prima Donna
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Laranja (100), Rosa (100), Limão (75)
 **Notas de coração:** Lírio-do-Vale (100), Heliotrópio (75), Cereja
 **Notas de fundo:** Madeira de Cedro (75), Almíscar (75), Âmbar (50), Musgo (50)
 **Acordes:** cítrico (100), rosa (59), atalcado (59), floral branco (56), amadeirado (43), fresco (41), almiscarado (37), floral (37)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** L'Éternité, Q by Dolce & Gabbana, Badria
-**Perfil oposto:** CLEOPATRA, Fierte
+**Perfil oposto:** CLEOPATRA, Artistic Perfumery GJ-02
 *Fontes: fragrantica*
 
 ## Qamar Alzeyan
@@ -841,7 +841,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Titan, Kayaan Gold, Raghba
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Rhapsody
@@ -865,7 +865,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Solo Pour Homme Blue, Polo Blue, His Highness Victory
-**Perfil oposto:** Mayar, Tribute
+**Perfil oposto:** Kayaan Classic, Almas
 *Fontes: fragrantica*
 
 ## Rose Bourbon
@@ -878,18 +878,18 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Lelas Classic Away, Hayba, Lelas Noir
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Roseate Glow
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Rosa (100), Cassis (75), Cravo-da-Índia (50), Framboesa
 **Notas de coração:** Incenso (75), Sândalo, Canela
 **Notas de fundo:** Almíscar (75), Âmbar (50), Benjoim
 **Acordes:** rosa (100), almiscarado (71), âmbar (64), defumado (57), floral (50), frutado (36), especiado suave (29), animalico (29)
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** L'Éternité, Identity Unique Portrait, Elara Blush
-**Perfil oposto:** Atheer, Club De Nuit Lionheart Woman
+**Perfil oposto:** Barq, Asaateer
 *Fontes: fragrantica*
 
 ## Rouge Lights
@@ -900,7 +900,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Acordes:** âmbar (100), almiscarado (68), amadeirado (53), especiado quente (53), baunilha (53), frutado (53), floral (53), atalcado (50)
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** L'Éternité, Walhan Alaik Arabs, Karima
-**Perfil oposto:** Farah, Femme Sport
+**Perfil oposto:** Femme Sport, Farah
 *Fontes: fragrantica*
 
 ## Scudo Electrique
@@ -912,7 +912,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Run Wild, Taaj Al Oud, Modhesh Aura
+**Sugestão mais próxima / similares:** Taaj Al Oud, Run Wild, Modhesh Aura
 *Fontes: fragrantica*
 
 ## Secret Promise
@@ -924,7 +924,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Cedrat Boise, Hamdan The Hero, Just Oud and Wood
+**Sugestão mais próxima / similares:** Cedrat Boise, Just Oud and Wood, Hamdan The Hero
 *Fontes: fragrantica*
 
 ## Sheikh 2020
@@ -937,7 +937,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** By The Shore, L'Éternité, Al Widad
-**Perfil oposto:** Your Touch Amber, Champion Sugar
+**Perfil oposto:** Chronicles, Ateeq
 *Fontes: fragrantica*
 
 ## Songs of Roses
@@ -949,8 +949,8 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Jazeera, Oud Memoir, Bellodgia
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Sugestão mais próxima / similares:** Jazeera, Oud Memoir, Infinity Women
+**Perfil oposto:** Royal Oak II, Fresh
 *Fontes: fragrantica*
 
 ## Souls Intertwined For Her
@@ -960,8 +960,8 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Precious Woods, Vetiver, Almíscar
 **Acordes:** amadeirado (100), floral branco (59), baunilha (59), almiscarado (59), âmbar (59), atalcado (56), floral (53), frutado (47)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Redriguez for Her Black, Angélique Noire, Rouge Lights
-**Perfil oposto:** Skin Couture Sport, Ibreez Pour Homme
+**Sugestão mais próxima / similares:** Redriguez for Her Black, Rouge Lights, Gelato Viva La Vanilla
+**Perfil oposto:** Morning Chess, Fresh
 *Fontes: fragrantica*
 
 ## Strength in Amber
@@ -1010,7 +1010,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Radical Rose, Cairo, Celoud
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Thrive In Red
@@ -1022,8 +1022,8 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Red Tobacco, Bankam, Just Oud and Wood
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Sugestão mais próxima / similares:** Red Tobacco, Just Oud and Wood, Bankam
+**Perfil oposto:** Fresh, iS Intense
 *Fontes: fragrantica*
 
 ## Timeline Homme
@@ -1033,7 +1033,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Notas de fundo:** Baunilha, Cedro, Âmbar, Almíscar
 **Acordes:** especiado fresco (100), aromático (62), especiado quente (58), verde (58), atalcado (52), cítrico (50), amadeirado (46), floral branco (42)
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** CK One, Escentric 03, Imperium Intense
+**Sugestão mais próxima / similares:** CK One, Imperium Intense, Escentric 03
 *Fontes: fragrantica*
 
 ## Titanium
@@ -1046,7 +1046,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Legesi Pour Homme, Platinum, Platinum
-**Perfil oposto:** Mayar, Shaghaf Oud Elixir
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Two Dare
@@ -1061,11 +1061,11 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Pharaoh, Fudge, Nayel Queen
-**Perfil oposto:** Ocean Deep, Hatem Ruh Al Mughamarah
+**Perfil oposto:** Surf, Officer Concentrated Perfume Oil
 *Fontes: fragrantica*
 
 ## Vanilla & Tobacco
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2020 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Canela (100), Açafrão (67), Cardamomo (33)
 **Notas de coração:** Patchouli (67), Sândalo (67), Caramelo
 **Notas de fundo:** Baunilha (100), Almíscar (67), Âmbar (33)
@@ -1074,7 +1074,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Tobacco Vanille, By The Shore, L'Éternité
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Velvet
@@ -1099,7 +1099,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Black Orchid, Oud 24 Hours, Orchid Noir
-**Perfil oposto:** Fresh As Citrus, Zamurrod
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## Virtuel
@@ -1111,8 +1111,8 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 1 votos):** projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Aventus, Voyager Silver, Prime Joyful
-**Perfil oposto:** Pride Red Moon Men, Salvo
+**Sugestão mais próxima / similares:** Aventus, Prime Joyful, Voyager Silver
+**Perfil oposto:** Of Course, A Chaos In The Ocean
 *Fontes: fragrantica*
 
 ## Wicekd Elixir
@@ -1138,7 +1138,7 @@ Mpf é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Acqua Di Giò Profondo, Shiyaaka Shadow, Titanium
-**Perfil oposto:** Mayar, Shaghaf Oud Elixir
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Wicked Noir

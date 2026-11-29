@@ -31,7 +31,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 184 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7065/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Trésor Midnight Rose, Minnie Mouse, Aswan
+**Sugestão mais próxima / similares:** Trésor Midnight Rose, Minnie Mouse, Opulentia Inverno
 *Fontes: fragrantica*
 
 ## Admire
@@ -43,7 +43,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** CK Be, Mukhallat Al Oudh, Zenne
+**Sugestão mais próxima / similares:** CK Be, Mukhallat Al Oudh, Personality Blue Pour Homme
 *Fontes: fragrantica*
 
 ## Adorable
@@ -56,7 +56,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.0577/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Coco Mademoiselle, Raindrops, Como Moiselle
-**Perfil oposto:** Aqua, Libre Intense
+**Perfil oposto:** Club De Nuit Lionheart Woman, Younique
 *Fontes: fragrantica*
 
 ## Adorer
@@ -68,7 +68,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 3 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Prime Esmerald, Al Sheik Platinum Edition, Invicto
+**Sugestão mais próxima / similares:** Prime Esmerald, Invicto, Al Sheik Platinum Edition
 *Fontes: fragrantica*
 
 ## Adventurous
@@ -105,7 +105,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.6931/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** L'Air du Temps, Sonia, White Misk
-**Perfil oposto:** Fresh As Citrus, Hawas Fire
+**Perfil oposto:** Fresh, Green Tea
 *Fontes: fragrantica*
 
 ## After Dark
@@ -118,7 +118,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Grey Vetiver, Greenley, Coronelle
-**Perfil oposto:** Skin Couture Sport, Ultra Male
+**Perfil oposto:** Skin Couture Sport, Allure Homme Sport
 *Fontes: fragrantica*
 
 ## Aim
@@ -141,8 +141,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** frutado (100), doce (87), tropical (60), baunilha (43), amadeirado (37), floral branco (33), atalcado (33), coco (33)
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Elysia Sweet Banana, Tropical Vibe, Faith
-**Perfil oposto:** Amber Sogara, Fresh As Citrus
+**Sugestão mais próxima / similares:** Elysia Sweet Banana, Faith, Tropical Vibe
+**Perfil oposto:** Oud Luxuria, Saaq Al Oud
 *Fontes: fragrantica*
 
 ## Aisha
@@ -155,7 +155,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Delilah, Delina, Souvenir Floral Bouquet
-**Perfil oposto:** Miraj Exclusif, Near
+**Perfil oposto:** Valentino Donna Born in Roma Intense, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Aiyara Pour Femme
@@ -205,7 +205,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.9048/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Joop Homme, Black Saffron, Shaghaf Oud Elixir
-**Perfil oposto:** Pacific Blue, Porto Neroli
+**Perfil oposto:** Ameer Al Arab, Saaq Al Oud
 *Fontes: fragrantica*
 
 ## Al Hobb Al Abady
@@ -252,7 +252,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Roaa, Al Taif, Shatha Al Oudh
-**Perfil oposto:** Rania, Farah
+**Perfil oposto:** Shalki Yellow, Artistic Perfumery GIS-02
 *Fontes: fragrantica*
 
 ## Al Maqam
@@ -265,7 +265,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Oudh al Suifi, Ostoorah, Zinobia
-**Perfil oposto:** Khateer Eau De Parfum, NAJME
+**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
 *Fontes: fragrantica*
 
 ## Al Oudh Al Mumaiz
@@ -278,7 +278,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** Dahn Oudh Al Shams, Tempest, Faqat Lil Rijal
-**Perfil oposto:** Stay Young Forever, Ocean Deep
+**Perfil oposto:** Allure Homme Sport, Surf
 *Fontes: fragrantica*
 
 ## Al Taif
@@ -301,7 +301,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.7857/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Shatha Al Oudh, Soir de Lune, Ahla Awqat
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Al Wisam Day
@@ -314,7 +314,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1431/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Silver Mountain Water, Silver, Club de Nuit Sillage
-**Perfil oposto:** 9PM, Y
+**Perfil oposto:** La Nuit de L'Homme, Hawas Venom
 *Fontes: fragrantica*
 
 ## Al Wisam Evening
@@ -327,7 +327,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.6957/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Royal Oud, Bois du Portugal, Legesi Pour Homme
-**Perfil oposto:** SUPREMACY COLLECTOR'S EDITION POUR HOMME, Y
+**Perfil oposto:** Le Gemme Tygar, 1 Million
 *Fontes: fragrantica*
 
 ## Amber Alive
@@ -339,7 +339,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 41 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4878/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Legesi Pour Homme, Lure for Him, Aspiration
+**Sugestão mais próxima / similares:** Legesi Pour Homme, Aspiration, Lure for Him
 *Fontes: fragrantica*
 
 ## Amber Oudh
@@ -352,7 +352,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.0386/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Maisam, Majestic Oud, Dhanal Oudh Ruwah
-**Perfil oposto:** Khateer Eau De Parfum, NAJME
+**Perfil oposto:** ODYSSEY BA HA MAS, Khumar Pistache
 *Fontes: fragrantica*
 
 ## Ambergris Showers
@@ -367,7 +367,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 53 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.1887/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Evoke Blue Homme, Craze Bleu, Skin Couture Wood
+**Sugestão mais próxima / similares:** Evoke Blue Homme, Craze Bleu, Pepper So Spicy
 *Fontes: fragrantica*
 
 ## Appealing Blue Pour Homme
@@ -378,7 +378,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** aromático (100), lavanda (77), cítrico (77), amadeirado (74), especiado fresco (62), especiado quente (59), herbal (55), almiscarado (36)
 **Desempenho (comunidade, 0 votos):** projecção forte
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Zirwa, Endymion, Sauvage
+**Sugestão mais próxima / similares:** Endymion, Zirwa, Sauvage
 *Fontes: fragrantica*
 
 ## Appealing Red Pour Homme
@@ -391,7 +391,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Awtar, Solitude Night, ODYSSEY BLACK FOREST
-**Perfil oposto:** Pride Red Moon Men, Salvo
+**Perfil oposto:** His Highness Victory, Of Course
 *Fontes: fragrantica*
 
 ## Arba Wardat
@@ -403,7 +403,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 324 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7747/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Lady Vengeance, Sonia, Just Married
+**Sugestão mais próxima / similares:** Lady Vengeance, Just Married, Sonia
 *Fontes: fragrantica*
 
 ## Ashaar Pour Femme
@@ -427,7 +427,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2273/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Epic Man, Kashkha, Marwa
+**Sugestão mais próxima / similares:** Epic Man, Marwa, Kashkha
 *Fontes: fragrantica*
 
 ## Aspiration
@@ -451,8 +451,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 46 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6304/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Berlinetta, Flowerhead, Be My Plum :
-**Perfil oposto:** Nuit Royale, Tribute
+**Sugestão mais próxima / similares:** Berlinetta, Be My Plum :, Flowerhead
+**Perfil oposto:** Expose Unisexe, Patchouli
 *Fontes: fragrantica*
 
 ## Attar Al Boruzz Lamaat Musk Tabriz
@@ -501,7 +501,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1493/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Bushra, Sultan Al Oud, Baaqa
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Attar Mubakhar
@@ -514,7 +514,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.9796/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Saat Safa, Shaikhah, Touch Maroon
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Aura Accept
@@ -527,7 +527,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para a noite
 **Sugestão mais próxima / similares:** Sedley, Rumz Al Rasasi 9459 Pour Lui, Club De Nuit Urban Man Elixir
-**Perfil oposto:** Mayar, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Aura Aware
@@ -552,7 +552,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Hacivat, Aventus, Silver Mountain Water
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** HADI, Fresh
 *Fontes: fragrantica*
 
 ## Aura Connect
@@ -564,7 +564,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 2.6/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Paragon, Layton, Layton Eau de Parfum
+**Sugestão mais próxima / similares:** Paragon, Layton, Rugir
 *Fontes: fragrantica*
 
 ## Aura Feels Right
@@ -576,7 +576,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.25/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Aoud Lemon Mint, L'Eau des Hesperides, Riviera Lazuli
+**Sugestão mais próxima / similares:** Aoud Lemon Mint, L'Eau des Hesperides, JBEIL
 *Fontes: fragrantica*
 
 ## Aura Trust
@@ -589,7 +589,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** CK Be, Aariz, Mouda High End
-**Perfil oposto:** Tribute, Tabac
+**Perfil oposto:** Almas, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Aura Voice
@@ -601,7 +601,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 7 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.1429/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Downtown Epic, Presidente Sports, Debonair
+**Sugestão mais próxima / similares:** Downtown Epic, Debonair, Presidente Sports
 *Fontes: fragrantica*
 
 ## Awesome Pour Homme
@@ -635,8 +635,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.1765/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Beezer Silver Pour Femme, Myst, Lailet Umoor
-**Perfil oposto:** Elixir, CLEOPATRA
+**Sugestão mais próxima / similares:** Beezer Silver Pour Femme, Lailet Umoor, Myst
+**Perfil oposto:** Shalki Yellow, MANAAL
 *Fontes: fragrantica*
 
 ## Beezer Gold Pour Femme
@@ -647,7 +647,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** amadeirado (100), rosa (100), almiscarado (100), frutado (100), âmbar (100), atalcado (65), doce (60), animalico (35)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Royal Musk, Junoon Satin, Citrus Floral
-**Perfil oposto:** Kashkha 2, Versus Crystal Noir
+**Perfil oposto:** Asdaf, Kashkha 2
 *Fontes: fragrantica*
 
 ## Beezer Silver Pour Femme
@@ -659,7 +659,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 0 votos):** fixação muito longa · projecção enorme
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Leylak, 212 Sexy, Renata
-**Perfil oposto:** Oud Laki, Cinderella
+**Perfil oposto:** Coco Noir, Club De Nuit Woman Perfume Oil
 *Fontes: fragrantica*
 
 ## Bent Al Ezz Hana
@@ -672,7 +672,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.2667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Soir de Lune, Wanted by Night, Sondos
-**Perfil oposto:** My Glamour, Gharam
+**Perfil oposto:** Gharam, Luzane
 *Fontes: fragrantica*
 
 ## Bent Al Ezz Nabah
@@ -718,7 +718,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 15 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Confidence, Haya, Amor Amor
+**Sugestão mais próxima / similares:** Confidence, Amor Amor, Haya
 *Fontes: fragrantica*
 
 ## Black Leather
@@ -743,7 +743,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.7647/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Le Parfum, Al Ibdaa, XO Homme
-**Perfil oposto:** Libre Intense, Club De Nuit Intense Woman Perfume Oil
+**Perfil oposto:** Al Taef Rose Nakhb Al Arouss, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## Blue For Men
@@ -779,8 +779,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Emir Cosmopolitan London, Suede Intense, Signatures No I
-**Perfil oposto:** Touch Oud, FAIRY TALE
+**Sugestão mais próxima / similares:** Emir Cosmopolitan London, Signatures No I, Suede Intense
+**Perfil oposto:** Star Magnolia, Studio Fiesta
 *Fontes: fragrantica*
 
 ## Brilliant Bronze
@@ -793,7 +793,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Halfeti Leather, Red Tobacco, Rare Carbon
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Brilliant Gold
@@ -806,7 +806,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.5714/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Jean Lowe Ombre, Cuir Infrarouge, Gentle Oud
-**Perfil oposto:** Ocean Deep, Kick
+**Perfil oposto:** Solo Pour Homme Blue, Nice Feelings
 *Fontes: fragrantica*
 
 ## Brilliant Silver
@@ -855,8 +855,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 33 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.5455/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Attar Al Oudh Red, Khaltat Al Khasa, Amber Saffron
-**Perfil oposto:** Farah, Prohibit Intense
+**Sugestão mais próxima / similares:** Attar Al Oudh Red, Khaltat Al Khasa, Baaqa
+**Perfil oposto:** Femme Sport, Vogue Night
 *Fontes: fragrantica*
 
 ## Catherine
@@ -868,8 +868,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 498 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5783/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Nudiflorum, White Linen, Calèche
-**Perfil oposto:** Miraj Exclusif, Mystique
+**Sugestão mais próxima / similares:** Nudiflorum, White Linen, L'Interdit
+**Perfil oposto:** Shalki Yellow, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## Charismatic Pour Homme
@@ -880,7 +880,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** marinho (100), íris (100), doce (63), violeta (50), aromático (50), âmbar (50), atalcado (48), salgado (40)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Antar, Ocean, Acqua di Nabeel Absolute
+**Sugestão mais próxima / similares:** Antar, Ocean, Oud Cafu
 *Fontes: fragrantica*
 
 ## Chastity Men
@@ -892,7 +892,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 191 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.089/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Ignite Shine, Vetiver and Orange, Terre d'Hermès
+**Sugestão mais próxima / similares:** Ignite Shine, Terre d'Hermès, Vetiver and Orange
 *Fontes: fragrantica*
 
 ## Chastity Women
@@ -905,7 +905,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.6283/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Chrome, Jour d'Hermès, Spring Flower
-**Perfil oposto:** La Nuit Rose, Fakhar Rose
+**Perfil oposto:** Anamaria Prodan, Wahaj
 *Fontes: fragrantica*
 
 ## Cherish
@@ -918,7 +918,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.5556/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Not a Perfume, While in Love... Forever, Special Nights Silver
-**Perfil oposto:** Miraj Exclusif, Aqua
+**Perfil oposto:** Valentino Donna Born in Roma Intense, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Classic Collection Numero Due
@@ -930,7 +930,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.3077/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Green Irish Tweed, Waterfall, Urban Man Elixir
+**Sugestão mais próxima / similares:** Green Irish Tweed, Waterfall, Y Eau de Toilette
 *Fontes: fragrantica*
 
 ## Classic Collection Numero Uno
@@ -943,7 +943,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.0435/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Via Verri, Wasm Al Musk, Rouge Assassin
-**Perfil oposto:** 9PM, Y
+**Perfil oposto:** Ilham al Oud, La Nuit de L'Homme
 *Fontes: fragrantica*
 
 ## Classic Moment For Men
@@ -966,7 +966,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** frutado (100), atalcado (87), amadeirado (84), doce (74), floral (68), floral branco (53), baunilha (53), rosa (53)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Khalsat, Romance, Oody Woody
-**Perfil oposto:** Adventurous, Skin Couture Sport
+**Perfil oposto:** Adventurous, Morning Chess
 *Fontes: fragrantica*
 
 ## Confidence
@@ -991,7 +991,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Grey Vetiver, Race The Competition, Eau de Rochas
-**Perfil oposto:** 9PM, Elysian
+**Perfil oposto:** Taraf Black, Le Gemme Tygar
 *Fontes: fragrantica*
 
 ## Crown
@@ -1016,7 +1016,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Amberly Amoroso, Interlude Black Iris, Baha'a
-**Perfil oposto:** Farah, Prohibit Intense
+**Perfil oposto:** Portrayal Woman, Alluring Dawn
 *Fontes: fragrantica*
 
 ## Crown Noir
@@ -1027,7 +1027,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** doce (100), floral (88), almiscarado (68), musgoso (68), âmbar (68), terroso (48), aromático (48), atalcado (44)
 **Desempenho (comunidade, 0 votos):** fixação longa
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Aurum Winter, The Pride Of Armaf Pour Femme Rouge, Aqua Sapphire
+**Sugestão mais próxima / similares:** Aurum Winter, The Pride Of Armaf Pour Femme Rouge, NIGHT IN PARIS
 *Fontes: fragrantica*
 
 ## Daala Al Banat Amani
@@ -1064,7 +1064,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.2941/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Amor Amor, Bodacious, Let's Move Tango
-**Perfil oposto:** Oud Laki, Cinderella
+**Perfil oposto:** Asaateer, Club De Nuit Woman Perfume Oil
 *Fontes: fragrantica*
 
 ## Daarej
@@ -1089,7 +1089,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Si Passione, Fantasy, Al Layl
-**Perfil oposto:** Touch Oud, Luzane
+**Perfil oposto:** Luzane, Sabaya
 *Fontes: fragrantica*
 
 ## Danah
@@ -1100,7 +1100,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Khaltat Al Oudh, Khaltat Al Khasa, Oud Noir Intense Parfum
-**Perfil oposto:** Farah, Prohibit Intense
+**Perfil oposto:** Femme Sport, Vogue Night
 *Fontes: fragrantica*
 
 ## Darin
@@ -1113,7 +1113,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.4615/5
 **Sensação e ocasiões (leitura editorial):** frescor clássico e sereno — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Busaina, Roses Musk, Rasasi Pour Homme L'eau Verte
-**Perfil oposto:** Fakhar Rose, Libre Intense
+**Perfil oposto:** Aura, Symphony
 *Fontes: fragrantica*
 
 ## Day
@@ -1125,7 +1125,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Poison, Empressa, Romance Forever
+**Sugestão mais próxima / similares:** Poison, Empressa, African Sunset
 *Fontes: fragrantica*
 
 ## Dedicate
@@ -1135,8 +1135,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Notas de fundo:** Madeira de Cedro (50), Patchouli
 **Acordes:** amadeirado (100), aromático (59), especiado fresco (45), cítrico (41), atalcado (12), verde (10), floral (6), herbal (2)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Ellwood, Muheeb, Centro
-**Perfil oposto:** 9PM, Y
+**Sugestão mais próxima / similares:** Ellwood, Muheeb, L'Eau D'Riviere Pour Homme
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Dedication
@@ -1149,7 +1149,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Eros, Imperium Intense, Venti Absolu
-**Perfil oposto:** Ilham al Oud, Hawas Venom
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Deep Blue
@@ -1173,7 +1173,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** BORNTOSTANDOUT® by FUGAZZI, Radical Brown Man, Journey Man
+**Sugestão mais próxima / similares:** Radical Brown Man, BORNTOSTANDOUT® by FUGAZZI, Journey Man
 *Fontes: fragrantica*
 
 ## Deserve Women
@@ -1198,7 +1198,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.5198/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Dhanal Oudh Jurrah, ODYSSEY CANDEE, Oudh al Suifi
-**Perfil oposto:** Inflorescence, Rawaa
+**Perfil oposto:** Rawaa, Khetaam
 *Fontes: fragrantica*
 
 ## Dhan Al Oudh Safwa
@@ -1221,7 +1221,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Red Aoud, Rakaan
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dhanal Oudh Estethnay
@@ -1233,8 +1233,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5385/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Jubilation XXV, Lalibela, Wave
-**Perfil oposto:** Fresh As Citrus, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Jubilation XXV, Lalibela, La Yuqawam Orchid Prairie
+**Perfil oposto:** ODYSSEY BA HA MAS, Aubade
 *Fontes: fragrantica*
 
 ## Dhanal Oudh Jurrah
@@ -1246,7 +1246,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 105 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7905/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Mukhallat Shams, Dhaneloudh Al Nafees, Qasamat Mohraf Oud Moattar
+**Sugestão mais próxima / similares:** Mukhallat Shams, Dhaneloudh Al Nafees, Oud Noir Intense Parfum
 *Fontes: fragrantica*
 
 ## Dhanal Oudh Nashwah
@@ -1268,8 +1268,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 43 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Dhan Al Oudh Safwa, Oud Wood, Amber Oudh
-**Perfil oposto:** Khateer Eau De Parfum, NAJME
+**Sugestão mais próxima / similares:** Dhan Al Oudh Safwa, Oud Wood, Zinobia
+**Perfil oposto:** ODYSSEY BA HA MAS, Khumar Pistache
 *Fontes: fragrantica*
 
 ## Dhanel Oudh Mukhallat
@@ -1282,7 +1282,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Black Saffron, Dahn Al Oudh Moattaq, Ostoorah
-**Perfil oposto:** Khateer Eau De Parfum, ATTAR AL WESAL
+**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Dhaneloudh Al Nafees
@@ -1294,8 +1294,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5455/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Khaltat Al Oudh, Dhan Al Oudh Safwa, Amber
-**Perfil oposto:** Prohibit Intense, Explorer Gold
+**Sugestão mais próxima / similares:** Khaltat Al Oudh, Dhan Al Oudh Safwa, Oudh al Suifi
+**Perfil oposto:** Portrayal Woman, Vogue Night
 *Fontes: fragrantica*
 
 ## Dhaneloudh Al Zahab
@@ -1308,7 +1308,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Dhaneloudh Al Nafees, Oudh al Suifi, Hatkora Wood
-**Perfil oposto:** Optimystic Paradox, Nagham
+**Perfil oposto:** Portrayal Woman, Vogue Night
 *Fontes: fragrantica*
 
 ## Dhaneloudh Combodi
@@ -1320,8 +1320,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 28 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1786/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Dahn Oudh Al Shams, Oudh al Suifi, Al Maqam
-**Perfil oposto:** FAIRY TALE, Anfas Al Ward
+**Sugestão mais próxima / similares:** Dahn Oudh Al Shams, Al Maqam, Oudh al Suifi
+**Perfil oposto:** Libre, Rose Istanbuli 1st
 *Fontes: fragrantica*
 
 ## Diamonte Celestial Pour Femme
@@ -1346,7 +1346,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 2.8333/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Chloé Eau de Parfum, After Dark
-**Perfil oposto:** Cinderella, My Glamour
+**Perfil oposto:** Wahaj, Believe For Her
 *Fontes: fragrantica*
 
 ## Diamonte Heavenly Pour Femme
@@ -1372,7 +1372,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## EMIR NOIR
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Toranja, Cardamomo, Gengibre, Limão
 **Notas de coração:** Lírio-do-Vale, Sândalo, Madeira de Cedro, Dry Wood
 **Notas de fundo:** Musgo (100), Fava Tonka, Couro
@@ -1393,7 +1393,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Jasey, Khaltat Al Khasa, Manal
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Egra Women
@@ -1502,7 +1502,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.7535/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Oud Al Mubakhar, Oud Sharqia, Aseel
-**Perfil oposto:** Farah, Prohibit Intense
+**Perfil oposto:** Deserve Women, Femme Sport
 *Fontes: fragrantica*
 
 ## Excellency Black Pour Homme
@@ -1535,7 +1535,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Notas de fundo:** Almíscar (75), Vetiver
 **Acordes:** especiado fresco (100), lavanda (68), cítrico (68), almiscarado (45), âmbar (45), atalcado (36), aromático (36), especiado quente (30)
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Zenith Blue, Sauvage, Hatem
+**Sugestão mais próxima / similares:** Zenith Blue, Sauvage, Sauville pour Homme
 *Fontes: fragrantica*
 
 ## Extraordinary Red Pour Homme
@@ -1546,11 +1546,11 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** íris (100), especiado suave (77), amadeirado (73), âmbar (67), oud (60), atalcado (53), violeta (50), terroso (40)
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Splendid Black Pour Homme, Africana, Narissa Peach
-**Perfil oposto:** Skin Couture Sport, Ocean Deep
+**Perfil oposto:** Hawas Viper, Solo Pour Homme Blue
 *Fontes: fragrantica*
 
 ## FARAYA
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Tangerina (50), Frésia
 **Notas de coração:** Jasmim Sambac (25), Rosa, Lírio
 **Notas de fundo:** Âmbar (100), Sândalo (50), Almíscar (50)
@@ -1570,8 +1570,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Brilliant Gold, Mouj, Behind the Curtain Piazza alla Scala
-**Perfil oposto:** Neroli Portofino, Amber Sogara
+**Sugestão mais próxima / similares:** Mouj, Brilliant Gold, Muharib
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 **Na loja MAISON de MiMi:** código #365 · R$ 99 · sob encomenda
 *Fontes: fragrantica*
 
@@ -1596,11 +1596,11 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 0 votos):** fixação moderada · projecção moderada
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Honor, Jean Lowe Ombre, Lueur D’Espoir Ambre
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Hawas Dreams, Fierte Luna
 *Fontes: fragrantica*
 
 ## Fattan
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$180-300
+**Ano:** 2018 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$180-300
 **Notas de topo:** Toranja (65), Bergamota (44), Pimenta Rosa (25)
 **Notas de coração:** Vetiver (100), Cedro (34), Patchouli (16), Lírio-do-Vale (5)
 **Notas de fundo:** Musgo de Carvalho (42), Benjoim (6), Âmbar
@@ -1623,7 +1623,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 117 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8547/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Vanilla Extasy :, Trophy, Obsession
+**Sugestão mais próxima / similares:** Vanilla Extasy :, Trophy, Peak Pulse
 *Fontes: fragrantica*
 
 ## Fighting Temptation
@@ -1636,7 +1636,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.7308/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** L'Eau d'Issey Pour Homme, Amber Empire, Ego Tigre
-**Perfil oposto:** Shaghaf Oud Elixir, Tabac
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## First Love
@@ -1648,7 +1648,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7778/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Wind Flowers, Elinor Green, Delicate
+**Sugestão mais próxima / similares:** Wind Flowers, Elinor Green, Irresistible Givenchy
 *Fontes: fragrantica*
 
 ## Firuzeh
@@ -1659,7 +1659,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** fresco (100), floral (59), frutado (50), especiado fresco (47), tropical (35), rosa (29), cítrico (12), aquático (12)
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Rayhaan Divine, Delina, Delina Exclusif
-**Perfil oposto:** Junoon Leather Pour Femme, Miraj Exclusif
+**Perfil oposto:** Valentino Donna Born in Roma Intense, MANAAL
 *Fontes: fragrantica*
 
 ## Floral
@@ -1683,7 +1683,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.5882/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Hanuna, Taifi Rose, Gold Rose Oudh
+**Sugestão mais próxima / similares:** Hanuna, Gold Rose Oudh, Taifi Rose
 *Fontes: fragrantica*
 
 ## Folklory Al Ward Pink
@@ -1696,7 +1696,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1702/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** X for Women, Ashaar Pour Femme, Kun Mukthalifan Women
-**Perfil oposto:** Noora Onyx, Hope Women
+**Perfil oposto:** Mera Gold, Avenue Blanc
 *Fontes: fragrantica*
 
 ## For You
@@ -1752,7 +1752,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Notas de fundo:** Sândalo, Âmbar, Almíscar
 **Acordes:** atalcado (100), amadeirado (64), cítrico (54), violeta (51), rosa (51), almiscarado (51), âmbar (51), floral (38)
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** À La Rose, Bucephalus XV, Mojave Ghost
+**Sugestão mais próxima / similares:** Bucephalus XV, À La Rose, Daala Al Banat Anaqa
 *Fontes: fragrantica*
 
 ## Glorious Black Pour Femme
@@ -1764,7 +1764,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 1 votos):** fixação muito fraca
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Si, Victory Women, Jubilant Her
+**Sugestão mais próxima / similares:** Si, Jubilant Her, Victory Women
 *Fontes: fragrantica*
 
 ## Glorious Pink
@@ -1788,7 +1788,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Victorioso Legacy, Black Gold, Thunder Extrait
+**Sugestão mais próxima / similares:** Victorioso Legacy, Black Gold, Aura
 *Fontes: fragrantica*
 
 ## Gorgeous Woman
@@ -1800,8 +1800,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Chrome, Acqua della Regina, Buongiorno Al Bacio
-**Perfil oposto:** Flower of Immortality, Opus Femme
+**Sugestão mais próxima / similares:** Chrome, Aqua Allegoria Forte Nerolia Vetiver, Buongiorno Al Bacio
+**Perfil oposto:** Anamaria Prodan, Tiramisu S’mores
 *Fontes: fragrantica*
 
 ## Grace
@@ -1851,7 +1851,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Bianco Latte, Cream Velvet, Infrad Luxe
-**Perfil oposto:** Amber Sogara, Lazuli
+**Perfil oposto:** Absolute Chill, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Hawas Alpha For Him
@@ -1879,7 +1879,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## Hawas Black
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota (71), Abacaxi (49), Toranja (44)
 **Notas de coração:** Patchouli (38), Madeira de Cedro (35), Jasmim
 **Notas de fundo:** Musgo de Carvalho (100), Notas Amadeiradas (54), Âmbar (9)
@@ -1923,15 +1923,15 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 2.25/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Musc Noir Perfume Enhancer, Chance Eau Fraîche, REGENT
-**Perfil oposto:** Mayar, Amber Oud Gold Edition
+**Sugestão mais próxima / similares:** Musc Noir Perfume Enhancer, Chance Eau Fraîche, Reflection Man
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Hawas Dulce
 **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** JPG Le Male Le Parfum (~70%) · **Faixa de preço de referência:** R$180-300
 
 ## Hawas Elixir
-**Género:** Unissex · **Família:** Amadeirado Doce · **Inspiração:** Jean Paul Gaultier Le Male Elixir (~75%) · **Faixa de preço de referência:** R$180-300
+**Ano:** 2024 · **Género:** Unissex · **Família:** Amadeirado Doce · **Inspiração:** Jean Paul Gaultier Le Male Elixir (~75%) · **Faixa de preço de referência:** R$180-300
 **Notas de topo:** Hortelã (81), Bergamota (10), Artemísia
 **Notas de coração:** Dark Chocolate (64), Lavanda (43), Benjoim (24)
 **Notas de fundo:** Baunilha (100), Fava Tonka (49), Almíscar Branco (17)
@@ -1952,7 +1952,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.5098/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Le Male Elixir Absolu, 9pm Elixir, Zayaan Gold
-**Perfil oposto:** Ocean Deep, Lion
+**Perfil oposto:** Allure Homme Sport, Surf
 *Fontes: fragrantica*
 
 ## Hawas Fire
@@ -1968,7 +1968,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## Hawas For Her Eclat
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Amandine Galliano
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Amandine Galliano
 **Notas de topo:** Lichia (73), Pera (50), Bergamota (18), Pistachio
 **Notas de coração:** Rosa (100), Incenso (9)
 **Notas de fundo:** Baunilha (55), Almíscar (41), Âmbar (32), Notas Amadeiradas
@@ -1977,7 +1977,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.0921/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** Delina Exclusif, Club de Nuit White Imperiale, Delina
-**Perfil oposto:** Kashkha 2, Femme Sport
+**Perfil oposto:** Femme Sport, Asdaf
 *Fontes: fragrantica*
 
 ## Hawas Glitz
@@ -1989,7 +1989,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 24 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Guidance, Guidance 46, Glam
+**Sugestão mais próxima / similares:** Guidance, Guidance 46, Arba Wardat
 *Fontes: fragrantica*
 
 ## Hawas Gold Digger
@@ -2017,7 +2017,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## Hawas Ice
-**Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Cítrico Amadeirado · **Inspiração:** Invictus Aqua - Paco Rabanne (~85%) · **Faixa de preço de referência:** R$180-300
+**Ano:** 2023 · **Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Cítrico Amadeirado · **Inspiração:** Invictus Aqua - Paco Rabanne (~85%) · **Faixa de preço de referência:** R$180-300
 **Notas de topo:** Maçã (88), Italian Lemon (60), Sicilian Bergamot (56), Anis Estrelado (12)
 **Notas de coração:** Ameixa (100), Flor de Laranjeira (20), Cardamon (6)
 **Notas de fundo:** Almíscar (36), Âmbar (20), Driftwood (4), Musgo
@@ -2029,7 +2029,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica, scento*
 
 ## Hawas Kobra
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Gengibre (100), Bergamota (31), Tangerina
 **Notas de coração:** Chá Verde (43), Canela (20), Neroli (16)
 **Notas de fundo:** Almíscar (58), Notas Amadeiradas (26), Âmbar (21)
@@ -2037,7 +2037,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 2370 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3181/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Marwa, Mamnoon, Supremacy In Heaven
+**Sugestão mais próxima / similares:** Marwa, Aqua Allegoria Bergamote Calabria, Mamnoon
 *Fontes: fragrantica*
 
 ## Hawas La Mer
@@ -2050,7 +2050,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Rare Reef, Jean Lowe Vibe, Pacific Aura
-**Perfil oposto:** Majestic Oud, 1 Million
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Hawas Lava Gold
@@ -2063,7 +2063,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1176/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Ignite Oud, Hawas Fire, Forever Wanted Elixir
-**Perfil oposto:** Sedley, Explorer Silver
+**Perfil oposto:** His Highness Victory, Al Wisam Evening
 *Fontes: fragrantica*
 
 ## Hawas London
@@ -2075,8 +2075,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 346 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6618/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Immortal London, Bidun Esam, Desert Angel
-**Perfil oposto:** Cedrus Blanc, Casamorando Mafesto
+**Sugestão mais próxima / similares:** Immortal London, Desert Angel, Bidun Esam
+**Perfil oposto:** Macaque, Enigma Trois
 *Fontes: fragrantica*
 
 ## Hawas Love
@@ -2107,7 +2107,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## Hawas Malibu
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Abacaxi (100), Laranja (35), Toranja (19)
 **Notas de coração:** Íris (raiz) (35), Âmbar (34), Lavanda (31)
 **Notas de fundo:** Fava Tonka (76), Almíscar (11), Patchouli (4), Cashmeran
@@ -2127,7 +2127,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 76 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0921/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Rage Of The Ocean, L'Eau d'Issey Pure, Myriad
+**Sugestão mais próxima / similares:** Rage Of The Ocean, Platinum Edition, Invicto
 *Fontes: fragrantica*
 
 ## Hawas Overdose
@@ -2140,11 +2140,11 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.6164/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Althaïr, Liquid Brun, Liquid Brun Limited Edition
-**Perfil oposto:** Agadir, Epic Adventure
+**Perfil oposto:** Orient, Vivant Sunlit
 *Fontes: fragrantica*
 
 ## Hawas Pink for Her
-**Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Prada Paradoxe (~70%) · **Faixa de preço de referência:** R$180-300
+**Ano:** 2025 · **Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Prada Paradoxe (~70%) · **Faixa de preço de referência:** R$180-300
 **Notas de topo:** Canela (83), Noz-Moscada (17), Neroli
 **Notas de coração:** Marshmallow (62), Tuberosa (52), Flor de Laranjeira (21)
 **Notas de fundo:** Cotton Candy (100), Baunilha (52), Fava Tonka (17)
@@ -2153,7 +2153,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Oriana, Hawas Love, Royal Blend Nero
-**Perfil oposto:** Oud Laki, Cinderella
+**Perfil oposto:** Gharam, Venetian Girl Edition Rogue
 *Fontes: fragrantica*
 
 ## Hawas Private Dulce
@@ -2166,7 +2166,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Angel Muse, Luxe Blanc, La Rosa
-**Perfil oposto:** Fierte Luna, Elixir
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Hawas Private Luceo
@@ -2203,7 +2203,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.217/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Flowerbomb, Ifrah, Red Velvet
-**Perfil oposto:** Saviour Intense, Moonstone Bleu
+**Perfil oposto:** Patchouli, Lelas Chilly Chill
 *Fontes: fragrantica*
 
 ## Hawas Rouge
@@ -2215,7 +2215,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.0625/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Si Passione, Black Current Lolly, Kun Mukthalifan Women
+**Sugestão mais próxima / similares:** Si Passione, Black Current Lolly, Celestial iris
 *Fontes: fragrantica*
 
 ## Hawas Sapphire
@@ -2228,7 +2228,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.8562/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Date Night, Fleur de Hypnotic, Nude
-**Perfil oposto:** The True Bold, TONIC MALT
+**Perfil oposto:** Qasr Al Oud, Oud Luxuria
 *Fontes: fragrantica*
 
 ## Hawas Terra
@@ -2247,7 +2247,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## Hawas Tropical
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Le Beau Paradise Garden - JPG (~85%) · **Faixa de preço de referência:** R$180-300
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Le Beau Paradise Garden - JPG (~85%) · **Faixa de preço de referência:** R$180-300
 **Notas de topo:** Coconut Water (83), Fig Leaf (53), Gengibre
 **Notas de coração:** Coco (100), Figo (44), Hortelã (28)
 **Notas de fundo:** Sândalo (57), Fava Tonka (53), Almíscar (27)
@@ -2268,7 +2268,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.5625/5
 **Sensação e ocasiões (leitura editorial):** mistério defumado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Moonstone Noire, Paragon, Noir
-**Perfil oposto:** Ocean Deep, Emir Frenetic Homme Intense
+**Perfil oposto:** Dark Door Intense, Al Wisam Evening
 *Fontes: fragrantica*
 
 ## Hawas Verde
@@ -2294,7 +2294,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## Hawas for Her
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Claire Liégent, Dominique Ropion
+**Ano:** 2015 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Claire Liégent, Dominique Ropion
 **Notas de topo:** Pomegranate (58), Maçã (31), Toranja
 **Notas de coração:** Íris (38), Jasmim Sambac (19), Cítricos (8)
 **Notas de fundo:** Praliné (100), Patchouli (42), Vetiver (8)
@@ -2306,7 +2306,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## Hawas for Him
-**Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Frutado Aquatico · **Inspiração:** Creed Aventus / Invictus Aqua (~70%) · **Faixa de preço de referência:** R$180-300
+**Ano:** 2015 · **Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Frutado Aquatico · **Inspiração:** Creed Aventus / Invictus Aqua (~70%) · **Faixa de preço de referência:** R$180-300
 **Notas de topo:** Maçã (60), Bergamota (51), Limão (35), Canela (11)
 **Notas de coração:** Notas Aquáticas (100), Ameixa (72), Flor de Laranjeira (8), Cardamon (5)
 **Notas de fundo:** Âmbar Cinzento (38), Almíscar (32), Patchouli (1), Driftwood
@@ -2324,7 +2324,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Notas de fundo:** Baunilha, Benjoim, Almíscar
 **Acordes:** frutado (100), doce (72), amadeirado (25), especiado quente (25), fresco (22), especiado fresco (21), baunilha (20), verde (17)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Le Male Elixir Absolu, Royal Blend Nero, Sharaf Blend
+**Sugestão mais próxima / similares:** Le Male Elixir Absolu, Royal Blend Nero, Forbidden
 *Fontes: fragrantica*
 
 ## Hayaz Aura
@@ -2335,7 +2335,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** amadeirado (100), floral branco (77), musgoso (77), caramelo (77), âmbar (77), doce (67), especiado quente (65), terroso (62)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Private Musk, Echoes In Saffron, Eclipse
-**Perfil oposto:** Amber Sogara, Melted Spell
+**Perfil oposto:** Absolute Chill, Fresh
 *Fontes: fragrantica*
 
 ## Hayaz Azure
@@ -2356,7 +2356,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** doce (100), atalcado (94), especiado quente (88), baunilha (79), almiscarado (76), amadeirado (68), rosa (65), violeta (59)
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Oud Satin Mood, Eshal Vanilla, Maison Oud
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Hayaz Pearl
@@ -2387,7 +2387,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** rosa (100), frutado (85), floral (85), especiado fresco (80), aromático (65), fresco (60), atalcado (53), cítrico (53)
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Delina, Club de Nuit White Imperiale, Burj Dubai Melina
-**Perfil oposto:** Junoon Leather Pour Femme, Miraj Exclusif
+**Perfil oposto:** Miraj Exclusif, Demure Luxe
 *Fontes: fragrantica*
 
 ## Hemisphere
@@ -2399,7 +2399,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Sicily, Unveil, Aroma Senora VIII
+**Sugestão mais próxima / similares:** Sicily, Dedication, Le Parfait Azure Femme
 *Fontes: fragrantica*
 
 ## Honor
@@ -2411,7 +2411,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Fareeha, Jean Lowe Ombre, Lueur D’Espoir Ambre
-**Perfil oposto:** Emir Frenetic Homme Intense, Ramsh Imperium
+**Perfil oposto:** Dark Door Intense, Quercus
 *Fontes: fragrantica*
 
 ## Honour
@@ -2421,7 +2421,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Notas de fundo:** Musgo de Carvalho, Civeta, Mel
 **Acordes:** aromático (100), herbal (83), musgoso (56), lavanda (56), mel (56), almiscarado (50), animalico (50), especiado fresco (39)
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Ustad, Epic Adventure, Platinum
+**Sugestão mais próxima / similares:** Epic Adventure, Ustad, Platinum
 *Fontes: fragrantica*
 
 ## Hope Women
@@ -2432,7 +2432,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** CK One, Sel Marin, Crab Apple Blossom
-**Perfil oposto:** Miraj Exclusif, Elara Blush
+**Perfil oposto:** Anamaria Prodan, Funoon Beauty
 *Fontes: fragrantica*
 
 ## Ibreez Pour Femme
@@ -2444,7 +2444,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6923/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Yumn Pour Femme, Nayel King, Historic Doria
+**Sugestão mais próxima / similares:** Yumn Pour Femme, Historic Doria, Nayel King
 *Fontes: fragrantica*
 
 ## Ibreez Pour Homme
@@ -2457,7 +2457,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.2073/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Light Blue Eau Intense Pour Homme, Imperial Ocean, Downtown Thunder
-**Perfil oposto:** Azzure Oud, Bussma
+**Perfil oposto:** Stallion, Taraf Black
 *Fontes: fragrantica*
 
 ## Ignite Fusion
@@ -2493,8 +2493,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Sultan The Conqueror, Halfeti Leather, Warek
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Sugestão mais próxima / similares:** Sultan The Conqueror, Halfeti Leather, Maghateer
+**Perfil oposto:** HADI, Fierte Luna
 *Fontes: fragrantica*
 
 ## Ikon Be Your Own Ikon
@@ -2519,7 +2519,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Sauvage, Eau Sauvage, Ô de Lancôme
-**Perfil oposto:** 9PM, Elysian
+**Perfil oposto:** 1 Million, Ghazi Oud
 *Fontes: fragrantica*
 
 ## Inefable
@@ -2543,7 +2543,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Al Wisam Evening, Sierra, Aroma V
-**Perfil oposto:** Y, Le Gemme Tygar
+**Perfil oposto:** Le Gemme Tygar, 1 Million
 *Fontes: fragrantica*
 
 ## Infinity Women
@@ -2556,7 +2556,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Daarej, La Yuqawam Femme, Black Orchid
-**Perfil oposto:** Touch Oud, Stay Young Forever
+**Perfil oposto:** Touch Oud, His Highness Victory
 *Fontes: fragrantica*
 
 ## Innocence
@@ -2592,7 +2592,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 15 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Sonia, Oud Noir Intense Parfum, Manal
+**Sugestão mais próxima / similares:** Sonia, Oud Noir Intense Parfum, Arba Wardat
 *Fontes: fragrantica*
 
 ## Inspiration
@@ -2617,7 +2617,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1038/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Coastal Pour Femme, Pink Fame, Wonderlust
-**Perfil oposto:** Cake Temptations, Jenan Purple
+**Perfil oposto:** Jenan Purple, Cake Temptations
 *Fontes: fragrantica*
 
 ## Intimacy
@@ -2627,7 +2627,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Notas de fundo:** Madeira de Cedro
 **Acordes:** especiado fresco (100), amadeirado (73), cítrico (67), aromático (33), especiado quente (27), atalcado (20), floral (10), verde (7)
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Dedicate, CK One, Erolfa
+**Sugestão mais próxima / similares:** Dedicate, CK One, Deux Cent Douze Sexy Men
 *Fontes: fragrantica*
 
 ## Iqra
@@ -2655,7 +2655,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## JBEIL
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Spearmint (100), Cassis (57), Bergamota (29), Pimenta Rosa, Limão
 **Notas de coração:** Manjericão (71), Lavanda, Jasmim
 **Notas de fundo:** Marine notes (14), Âmbar Cinzento, Madeira de Cedro
@@ -2664,7 +2664,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.6923/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** VOUX ZINGY, Hawas Verde, Buongiorno
-**Perfil oposto:** Solid, Ilham al Oud
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Jaish
@@ -2689,7 +2689,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Ebda’a, Khaltat Al Khasa, Manal
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Jawaher
@@ -2702,7 +2702,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Arabians Tonka, Karus Secret Musk, Turath
-**Perfil oposto:** Pacific Blue, Cedrus Blanc
+**Perfil oposto:** Cotton Candy Musk, Enigma Trois
 *Fontes: fragrantica*
 
 ## Jewel
@@ -2714,7 +2714,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 28 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Candid, Al Andaleeb, Le Parfum Essentiel
+**Sugestão mais próxima / similares:** Candid, Al Andaleeb, Coco Mademoiselle
 *Fontes: fragrantica*
 
 ## Jubilant Her
@@ -2738,7 +2738,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Aventus, Prince Charming, Dedication
-**Perfil oposto:** Accord Boise, Qissat Al Najah Kiamichi
+**Perfil oposto:** Chronicles, Ateeq
 *Fontes: fragrantica*
 
 ## Junoon Leather Pour Femme
@@ -2751,7 +2751,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Blue Sapphire, Kajal V, Happy Oud
-**Perfil oposto:** Butterfly 3, Luzane
+**Perfil oposto:** Ruh Al Ward, Butterfly 3
 *Fontes: fragrantica*
 
 ## Junoon Leather Pour Homme
@@ -2774,7 +2774,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** The One, Marfa, Beezer Gold Pour Femme
-**Perfil oposto:** Skin Couture Sport, 9pm Elixir
+**Perfil oposto:** Ameer Al Arab, Fresh
 *Fontes: fragrantica*
 
 ## Junoon Velvet Pour Homme
@@ -2809,7 +2809,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** amadeirado (100), âmbar (100), balsâmico (67), doce (56), especiado fresco (33)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Splendid Gold Pour Homme, Khumar Revision, Cocoa Morado
-**Perfil oposto:** Skin Couture Sport, Kick
+**Perfil oposto:** Infinite Pour Homme, Skin Couture Sport
 *Fontes: fragrantica*
 
 ## Khaltat Al Khasa
@@ -2822,7 +2822,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.9931/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Odah Al Abiad, Kashaf, Bushra
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Khaltat Al Oudh
@@ -2835,7 +2835,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.8769/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Al Shariga, Al Sharquiah, Dhaneloudh Al Nafees
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Kick
@@ -2847,8 +2847,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 1.0/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Dubai Mist, Explorer Platinum, Bavaria Pour Homme
-**Perfil oposto:** Xrome Legende, Bussma
+**Sugestão mais próxima / similares:** Explorer Platinum, Dubai Mist, Ambre Lumiere
+**Perfil oposto:** Stallion, Uden
 *Fontes: fragrantica*
 
 ## Kinza
@@ -2858,7 +2858,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Notas de fundo:** Âmbar, Almíscar
 **Acordes:** atalcado (100), amadeirado (87), floral branco (87), almiscarado (87), verde (87), frutado (87), âmbar (87), doce (52)
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Citrus Floral, Strawbea, Angélique Noire
+**Sugestão mais próxima / similares:** Citrus Floral, Strawbea, Skin Couture Signature
 *Fontes: fragrantica*
 
 ## Knowledge Men
@@ -2882,7 +2882,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 94 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.883/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Sedley, Obsession, Treasure
+**Sugestão mais próxima / similares:** Sedley, Obsession, Ghair 2
 *Fontes: fragrantica*
 
 ## Kun Mukthalifan Women
@@ -2917,7 +2917,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 28 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6786/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Blue Lady, Tres Jour, AZM
+**Sugestão mais próxima / similares:** Blue Lady, Tres Jour, Poême
 *Fontes: fragrantica*
 
 ## La Yuqawam Ambergris Showers
@@ -2933,7 +2933,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## La Yuqawam Femme
-**Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Velvet Orchid (~70%) · **Faixa de preço de referência:** R$180-300
+**Ano:** 2012 · **Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Velvet Orchid (~70%) · **Faixa de preço de referência:** R$180-300
 **Notas de topo:** Incenso (81), Bergamota (14), Limão
 **Notas de coração:** Canela (78), Ylang-Ylang (51), Pimenta Rosa (35)
 **Notas de fundo:** Sândalo (100), Leite (61), Almíscar (47)
@@ -2945,7 +2945,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## La Yuqawam Homme
-**Género:** Masculino · **Família:** Couro Amadeirado · **Inspiração:** Tuscan Leather - Tom Ford (~85%) · **Faixa de preço de referência:** R$180-300
+**Ano:** 2012 · **Género:** Masculino · **Família:** Couro Amadeirado · **Inspiração:** Tuscan Leather - Tom Ford (~85%) · **Faixa de preço de referência:** R$180-300
 **Notas de topo:** Framboesa (87), Açafrão (21), Tomilho (8)
 **Notas de coração:** Olívano (16), Jasmim (2), Artemísia
 **Notas de fundo:** Couro (100), Camurça (67), Notas Amadeiradas (30), Âmbar (13)
@@ -2954,7 +2954,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.3968/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Tuscan Leather, Ombré Leather, Godolphin
-**Perfil oposto:** Ibreez Pour Homme, Skin Couture Men
+**Perfil oposto:** Craze Noir, Surf
 *Fontes: fragrantica*
 
 ## La Yuqawam Jasmine Wisp
@@ -2991,7 +2991,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1897/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Shuhrah Pour Homme, Nudiflorum, Oud Maknoon
-**Perfil oposto:** Stay Young Forever, Pride Red Moon Men
+**Perfil oposto:** His Highness Victory, Of Course
 *Fontes: fragrantica*
 
 ## Layali
@@ -3019,7 +3019,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## MARYAM
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Ylang-Ylang (100), Flores Brancas, Laranja
 **Notas de coração:** Tuberosa (100), Gardénia, Jasmim
 **Notas de fundo:** Sândalo, Vetiver, Âmbar
@@ -3031,7 +3031,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## MURADE
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Toranja, Bergamota, Tangerina, Gengibre
 **Notas de coração:** Flor de Laranjeira, Jasmim, Íris (raiz)
 **Notas de fundo:** Sândalo, Fava Tonka, Patchouli, Âmbar Cinzento, Madeira de Cedro, Almíscar
@@ -3064,7 +3064,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.9143/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Silver Mountain Water, Starry Nights, Busaina
-**Perfil oposto:** Tabac, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Maisam
@@ -3074,8 +3074,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 48 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8958/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Amber Oudh, Attar Mubakhar, Khaltat Al Khasa
-**Perfil oposto:** Farah, Explorer Gold
+**Sugestão mais próxima / similares:** Amber Oudh, Attar Mubakhar, Highness IV
+**Perfil oposto:** Star Magnolia, My Secret
 *Fontes: fragrantica*
 
 ## Manal
@@ -3087,8 +3087,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 31 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8065/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Najla, Montera Instant Love, Amber Saffron
-**Perfil oposto:** My Glamour, Vogue Night
+**Sugestão mais próxima / similares:** Montera Instant Love, Najla, Amber Saffron
+**Perfil oposto:** Gharam, Vogue Night
 *Fontes: fragrantica*
 
 ## Marha Pour Homme
@@ -3101,7 +3101,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1905/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Ombré Leather, Tuscan Leather, La Yuqawam Homme
-**Perfil oposto:** Nice Feelings, Danger
+**Perfil oposto:** Nice Feelings, Acqua di Giò
 *Fontes: fragrantica*
 
 ## Marjan
@@ -3113,7 +3113,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Valaya, Chic, Queen of Silk
+**Sugestão mais próxima / similares:** Valaya, Chic, Venti Silky Princess
 *Fontes: fragrantica*
 
 ## Mehrab
@@ -3126,7 +3126,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Saat Safa, Mukhallat Lil Abhaya Wa Shela, Tempest
-**Perfil oposto:** FAIRY TALE, Alluring Dawn
+**Perfil oposto:** Alluring Dawn, Femme Sport
 *Fontes: fragrantica*
 
 ## Men in Blue
@@ -3149,7 +3149,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Rehab, Karina Rose, Ameer Al-Oud Classic
-**Perfil oposto:** Origami, Voux Zeste
+**Perfil oposto:** Skin Couture, Hawwa Red
 *Fontes: fragrantica*
 
 ## Miss
@@ -3161,7 +3161,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 2.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Bushra, Instant Crush, Attar Al Oudh Red
-**Perfil oposto:** Rania, Farah
+**Perfil oposto:** Rose Musk, Black Cherish
 *Fontes: fragrantica*
 
 ## Monarch
@@ -3174,7 +3174,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Hawas for Him, Zamurrod, Classique
-**Perfil oposto:** Accord Boise, Qissat Al Najah Kiamichi
+**Perfil oposto:** Ateeq, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Motivation
@@ -3197,7 +3197,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Sauvage Parfum, Hamdan The Sheikh, III THRILLER
+**Sugestão mais próxima / similares:** Sauvage Parfum, III THRILLER, Hamdan The Sheikh
 *Fontes: fragrantica*
 
 ## Mukhallat Al Oudh
@@ -3209,7 +3209,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 98 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9388/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Floral Rose, Aseel, Lyric Woman
+**Sugestão mais próxima / similares:** Floral Rose, Aseel, Mukhallat Oudh Al Mubakhar
 *Fontes: fragrantica*
 
 ## Mukhallat Lil Abhaya Wa Shela
@@ -3221,8 +3221,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 29 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6552/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Aromatics Elixir, Suède et Safran, Mezyuna
-**Perfil oposto:** Ô de l'Orangerie, Farah
+**Sugestão mais próxima / similares:** Aromatics Elixir, Mezyuna, Suède et Safran
+**Perfil oposto:** Yashita, DUHA
 *Fontes: fragrantica*
 
 ## Mukhallat Oudh Al Mubakhar
@@ -3247,7 +3247,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1875/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oud Fakhir, Mukhallat Dahn Al Oudh Moattaq, Shaghaf Oud Aswad
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Lelas Chilly Chill, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Mushreqah
@@ -3260,7 +3260,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Shaghaf Oud, Emir Oud and Vanille, Rhea
-**Perfil oposto:** Fresh As Citrus, Leather and Oud
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Musk Al Amir
@@ -3296,7 +3296,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Le Parfait Mon Amour, Safari La Femme, Black Opium Intense
-**Perfil oposto:** Amber Sogara, Niche Royal Vert
+**Perfil oposto:** Anhaar Valley, Amber Sogara
 *Fontes: fragrantica*
 
 ## Muthir
@@ -3324,7 +3324,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## NAJME
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lavanda, Sálvia, Hortelã
 **Notas de coração:** Patchouli, Tabaco
 **Notas de fundo:** Fava Tonka, Baunilha
@@ -3332,7 +3332,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** La Fede Intoxicate Blue Elixir, Le Male Elixir, Mystic Elixir
+**Sugestão mais próxima / similares:** Le Male Elixir, La Fede Intoxicate Blue Elixir, Mystic Elixir
 *Fontes: fragrantica*
 
 ## Nafaeis Al Shaghaf Pour Femme
@@ -3382,7 +3382,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.5714/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Qasamat Ebhar, Solid, Casablanca
-**Perfil oposto:** Moonstone Bleu, Fresh As Citrus
+**Perfil oposto:** Lelas Chilly Chill, Royal Blend Bourbon
 *Fontes: fragrantica*
 
 ## Night
@@ -3417,7 +3417,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.9048/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Khaltat Al Khasa, Khallab, Mizyaan
-**Perfil oposto:** Amber Oud Gold Edition, Kolada
+**Perfil oposto:** Tonquin Giza, Caramel Bash
 *Fontes: fragrantica*
 
 ## Opera
@@ -3453,7 +3453,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Riqqa, Proud of You Intense, Glacier Gold
-**Perfil oposto:** Amber Sogara, Inflorescence
+**Perfil oposto:** Macaque, Long Island Sunset
 *Fontes: fragrantica*
 
 ## Oudh AL Boruzz Atheer Cambodia
@@ -3466,7 +3466,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.5962/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Khaltat Al Khasa, Mukhallat Shams, Oudh Al Boruzz Cambodia
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** Fierte Luna, Fresh
 *Fontes: fragrantica*
 
 ## Oudh Al Boruzz Abeer Malaysia
@@ -3479,7 +3479,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.7419/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Rhinoceros, Ouddiction, Ursa
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Gold II, Aseel
 *Fontes: fragrantica*
 
 ## Oudh Al Boruzz Asrar Indonesia
@@ -3504,7 +3504,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** Oudh AL Boruzz Atheer Cambodia, Niswah, La Yuqawam Homme
-**Perfil oposto:** Pacific Blue, PRIVATE KEY TO MY SOUL
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Oudh Al Boruzz Rooh Al Assam
@@ -3517,7 +3517,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.7179/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Aoud Queen Roses, Shaghaf Oud Aswad, Ishq
-**Perfil oposto:** Captcha 36, Niche Royal Vert
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Oudh Al Misk
@@ -3565,8 +3565,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.3529/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Aoud Musk, Dehn el Ood Shurouq, Dhaneloudh Al Nafees
-**Perfil oposto:** Inflorescence, Fierte Luna
+**Sugestão mais próxima / similares:** Aoud Musk, Dehn el Ood Shurouq, Al Maqam
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Passion
@@ -3579,7 +3579,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Genius, Ô de Lancôme, Imagination
-**Perfil oposto:** Elysian, Saam
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Personality Black Pour Homme
@@ -3612,7 +3612,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** amadeirado (100), âmbar (50), especiado quente (42), animalico (30), metálico (25), couro (20), tabaco (15), balsâmico (15)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Soleil D'Ombre, Is It Me, Alif
-**Perfil oposto:** Chic Velvet Vert Secret, Persian
+**Perfil oposto:** Ruh Al Ward, Gharam
 *Fontes: fragrantica*
 
 ## Poise
@@ -3625,7 +3625,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Halfeti, Tiger, Historic Cedar
-**Perfil oposto:** Captcha 36, Khateer Eau De Parfum
+**Perfil oposto:** ODYSSEY BA HA MAS, HADI
 *Fontes: fragrantica*
 
 ## Pride
@@ -3649,7 +3649,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.375/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Kenzy, Challenge For Women, Draco
+**Sugestão mais próxima / similares:** Kenzy, Challenge For Women, Cuir Infrarouge
 *Fontes: fragrantica*
 
 ## Prince
@@ -3659,7 +3659,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Notas de fundo:** Âmbar Cinzento, Baunilha, Musgo de Carvalho, Almíscar
 **Acordes:** frutado (100), amadeirado (63), doce (41), terroso (41), rosa (39), cítrico (39), floral branco (37), baunilha (37)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Aventus, Voyager Silver, Prime Joyful
+**Sugestão mais próxima / similares:** Aventus, Prime Joyful, Voyager Silver
 *Fontes: fragrantica*
 
 ## Prince Charming
@@ -3672,7 +3672,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Jubilant Him, Dedication, Hawas La Mer
-**Perfil oposto:** Accord Boise, Qissat Al Najah Kiamichi
+**Perfil oposto:** Chronicles, Ateeq
 *Fontes: fragrantica*
 
 ## Princess
@@ -3713,8 +3713,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Notas de fundo:** Sândalo, Patchouli, Baunilha, Vetiver, Cedro, Almíscar, Ládano
 **Acordes:** amadeirado (100), aromático (80), atalcado (45), frutado (44), almiscarado (43), especiado suave (40), floral (37), floral branco (32)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** LUXE BOLD, Blonde Amber, Ignite Fusion
-**Perfil oposto:** Touch Oud, Minya Caramel Dulce
+**Sugestão mais próxima / similares:** LUXE BOLD, Blonde Amber, Ahubbak Love In Paris
+**Perfil oposto:** Anamaria Prodan, Abeer Al Sharq
 *Fontes: fragrantica*
 
 ## Princess Violette
@@ -3736,7 +3736,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Rumz Al Rasasi 9459 Pour Lui, Bracken Man, Jaish
+**Sugestão mais próxima / similares:** Rumz Al Rasasi 9459 Pour Lui, Jaish, Bracken Man
 *Fontes: fragrantica*
 
 ## Private Collection by Riyaz Kalsekar Al Oud Lure
@@ -3770,7 +3770,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0625/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Honour Woman, Ajmal Ehsas Bloom, Floral Ambrosia
+**Sugestão mais próxima / similares:** Honour Woman, Blue Lady, Ajmal Ehsas Bloom
 *Fontes: fragrantica*
 
 ## Pure Musk
@@ -3786,7 +3786,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## QUEEN FATME
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Osmanthus (100), Rosa (100), Tuberosa (50), Jasmim
 **Notas de coração:** Narciso (100), Madeira de Cedro (100), Gerânio (50), Jasmim, Pêssego
 **Notas de fundo:** Âmbar Cinzento (100), Vetiver, Almíscar, Lactones
@@ -3843,7 +3843,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1512/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Sehr Al Sheila, Velvet Rose & Oud, Qisaty
-**Perfil oposto:** Fierte Luna, Khateer Eau De Parfum
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Qasamat Rasana
@@ -3856,7 +3856,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.2567/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Aventus For Her, Hacivat, Dunescape
-**Perfil oposto:** Miss Armaf Attitude, Pride
+**Perfil oposto:** Oud Madness, Veteran Oud
 *Fontes: fragrantica*
 
 ## RASASI HAWAS CHROME 100ML
@@ -3873,7 +3873,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** aromático (100), cítrico (97), especiado fresco (61), herbal (60), terroso (47), atalcado (37), amadeirado (36), almiscarado (33)
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Coronelle, After Dark, Epic Adventure
-**Perfil oposto:** 9PM, Y
+**Perfil oposto:** Ilham al Oud, 1 Million
 *Fontes: fragrantica*
 
 ## Raees
@@ -3896,7 +3896,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** oud (100), almiscarado (100), âmbar (100), atalcado (65), animalico (35), especiado fresco (20), doce (10), especiado suave (10)
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Mukhallat Al Fakhama, Qurashi Blend Royal, Musk Al Ajeeb
-**Perfil oposto:** Hope Women, Rose Seduction Secret Night
+**Perfil oposto:** Yashita, Black & Gold Elegant Combination
 *Fontes: fragrantica*
 
 ## Rania
@@ -3909,7 +3909,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.0392/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Bakhour, Hawas London, Amaali
-**Perfil oposto:** Skin Couture Sport, 9pm Elixir
+**Perfil oposto:** Morning Chess, Fresh
 *Fontes: fragrantica*
 
 ## Rasasi
@@ -3922,7 +3922,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.8478/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Hawas Kobra, Inspiration, Berlinetta
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** Star Magnolia, Deserve Women
 *Fontes: fragrantica*
 
 ## Rasasi Pour Femme
@@ -3946,7 +3946,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Hawas Kobra, Hawas Verde, Blue de Chance
+**Sugestão mais próxima / similares:** Hawas Kobra, Hawas Verde, Kings & Queens Blue
 *Fontes: fragrantica*
 
 ## Rasasi Pour Homme L'eau Verte
@@ -3982,7 +3982,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 26 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7692/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Asana, Hunter Jungle Man, Acqua di Nabeel Absolute
+**Sugestão mais próxima / similares:** Asana, Hunter Jungle Man, Alya
 *Fontes: fragrantica*
 
 ## Red Secret
@@ -3995,7 +3995,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Oud Al Shahamah, Rose Arabia White, Cruel Gardénia
-**Perfil oposto:** My Glamour, Luzane
+**Perfil oposto:** Luzane, Sabaya
 *Fontes: fragrantica*
 
 ## Relation Pour Homme
@@ -4019,8 +4019,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Princess Noir, Black, Giovany Brezza
-**Perfil oposto:** Solace, Rose Couture
+**Sugestão mais próxima / similares:** Princess Noir, Black, Attar Al Boruzz Jazeebiyat Musk Tabriz
+**Perfil oposto:** Al Taef Rose Nakhb Al Arouss, Shalki Yellow
 *Fontes: fragrantica*
 
 ## Riyaz Kalsekar Classic
@@ -4042,7 +4042,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** amadeirado (100), aromático (47), patchouli (28), verde (28), cítrico (28), especiado fresco (25), balsâmico (19), especiado quente (14)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Qalban wa Qaliban, Clio Pour Homme, Dedicate
+**Sugestão mais próxima / similares:** Qalban wa Qaliban, Dedicate, Clio Pour Homme
 *Fontes: fragrantica*
 
 ## Roaa
@@ -4100,7 +4100,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia
-**Perfil oposto:** Junoon Leather Pour Femme, Miraj Exclusif
+**Perfil oposto:** Ignite, Funoon Beauty
 *Fontes: fragrantica*
 
 ## Royal Musk
@@ -4111,7 +4111,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** almiscarado (100), âmbar (70), especiado quente (53), rosa (50), frutado (50), atalcado (45), amadeirado (40), animalico (25)
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Beezer Gold Pour Femme, Arabella, Irth
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** Fierte Luna, Fresh
 *Fontes: fragrantica*
 
 ## Royale
@@ -4123,7 +4123,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 119 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.958/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Butterfly 1, Sugar Me Candy Floss, Limitless Shopping Via della Spiga
+**Sugestão mais próxima / similares:** Butterfly 1, Limitless Shopping Via della Spiga, Angel
 *Fontes: fragrantica*
 
 ## Royale Blue
@@ -4135,8 +4135,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 43 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8372/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Idôle, Herbal Aquatica :, Fraiche Intense
-**Perfil oposto:** Imperial Belle, Miraj Exclusif
+**Sugestão mais próxima / similares:** Idôle, Herbal Aquatica :, Aquilo
+**Perfil oposto:** Al Taef Rose Nakhb Al Arouss, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## Ruh Al Teeb
@@ -4164,7 +4164,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 *Fontes: fragrantica*
 
 ## Rumz Al Rasasi 9325 Pour Lui
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Paco Rabanne 1 Million Lucky (~70%) · **Faixa de preço de referência:** R$180-300
+**Ano:** 2013 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Paco Rabanne 1 Million Lucky (~70%) · **Faixa de preço de referência:** R$180-300
 **Notas de topo:** Abacaxi (100), Lima (82), Limão (75), Bergamota (67), Pimenta Preta (26), Ameixa (19), Pera (6)
 **Notas de coração:** Jasmim (13), Lírio-do-Vale, Frésia
 **Notas de fundo:** Âmbar Cinzento (54), Cedro (52), Couro (35), Almíscar Branco (25), Musgo de Carvalho (23), Patchouli (15)
@@ -4211,7 +4211,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 53 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9623/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Hawa Oil, Poudre, Magnificent Pour Homme
+**Sugestão mais próxima / similares:** Magnificent Pour Homme, Poudre, Hawa Oil
 *Fontes: fragrantica*
 
 ## Rumz Al Rasasi 9459 Pour Lui
@@ -4234,7 +4234,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** amadeirado (100), frutado (100), cítrico (76), âmbar (74), almiscarado (59), doce (41), terroso (41), rosa (39)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Aventus, Voyager Silver, Prince
+**Sugestão mais próxima / similares:** Aventus, Supremacy Silver, Prime Joyful
 *Fontes: fragrantica*
 
 ## Sadaf
@@ -4253,7 +4253,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** amadeirado (100), especiado quente (67), doce (67), baunilha (63), canela (37), atalcado (30), âmbar (26), aromático (22)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Emir Fire Your Desire, Kismet Magic, Arabia Hubbi
+**Sugestão mais próxima / similares:** Emir Fire Your Desire, Arabia Hubbi, Vanilla Muse
 *Fontes: fragrantica*
 
 ## Safina
@@ -4266,7 +4266,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Soir de Lune, Catherine, Eau Sauvage
-**Perfil oposto:** Miraj Exclusif, Blossom Love
+**Perfil oposto:** Funoon Beauty, Valentino Donna Born in Roma Intense
 *Fontes: fragrantica*
 
 ## Sahar
@@ -4279,7 +4279,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.8485/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Coco Mademoiselle, Odah Al Abiad, Spicy Woody
-**Perfil oposto:** ATTAR AL WESAL, NAJME
+**Perfil oposto:** ODYSSEY BA HA MAS, Fresh
 *Fontes: fragrantica*
 
 ## Samia
@@ -4291,7 +4291,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7273/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Youth Dew, Poudre, Deux Cent Douze Sexy Men
+**Sugestão mais próxima / similares:** Youth Dew, Deux Cent Douze Sexy Men, Poudre
 *Fontes: fragrantica*
 
 ## Sandal Wood
@@ -4303,7 +4303,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Obsession, Sotoor Waaw, Aoud Lemon Mint
+**Sugestão mais próxima / similares:** Aoud Lemon Mint, Sotoor Waaw, Obsession
 *Fontes: fragrantica*
 
 ## Secret
@@ -4316,14 +4316,14 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.9179/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Tommy Girl, X for Women, Spring Flower
-**Perfil oposto:** CLEOPATRA, Jubilation 25 Woman
+**Perfil oposto:** Jubilation 25 Woman, CLEOPATRA
 *Fontes: fragrantica*
 
 ## Shaghaf Oud
 **Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Tobacco Vanille - Tom Ford (~70%) · **Faixa de preço de referência:** R$180-300
 
 ## Shaghaf Pour Femme
-**Género:** Feminino · **Família:** Floral Oriental Gourmand · **Inspiração:** Paco Rabanne 1 Million / Lady Million (~70%) · **Faixa de preço de referência:** R$180-300
+**Ano:** 2018 · **Género:** Feminino · **Família:** Floral Oriental Gourmand · **Inspiração:** Paco Rabanne 1 Million / Lady Million (~70%) · **Faixa de preço de referência:** R$180-300
 **Notas de topo:** Amêndoa (91), Limão (18), Café (18)
 **Notas de coração:** Íris (82), Jasmim (45), Tuberosa (32), Lírio (18)
 **Notas de fundo:** Baunilha (100), Almíscar (68), Sândalo (23), Âmbar
@@ -4332,7 +4332,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.3397/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Good Girl, Bint Hooran, Sonnet
-**Perfil oposto:** My Glamour, Believe For Her
+**Perfil oposto:** Believe For Her, Folklory Al Ward Green
 *Fontes: fragrantica*
 
 ## Shaghaf Woman
@@ -4348,7 +4348,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1749/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Kalemat, Telaal, Kalemat Black
-**Perfil oposto:** Optimystic Paradox, Nagham
+**Perfil oposto:** Portrayal Woman, Red Roses
 *Fontes: fragrantica*
 
 ## Shatha Al Oudh
@@ -4361,7 +4361,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.8065/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Aoud Queen Roses, Musk al Madinah, Al Ward Al Musk
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Shuhrah Avenoir
@@ -4373,7 +4373,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.375/5
 **Sensação e ocasiões (leitura editorial):** calor resinoso e profundo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Godolphin, Ani, Pi
+**Sugestão mais próxima / similares:** Godolphin, Ani, Girl of Now Lovely
 *Fontes: fragrantica*
 
 ## Shuhrah Elixir
@@ -4430,7 +4430,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Safari Extreme
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Somow Al Rasasi Lamaan Oud Rose
@@ -4462,8 +4462,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 36 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.1389/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Warek, Horoof, Adorable
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Sugestão mais próxima / similares:** Warek, Horoof, Gucci Guilty Absolute
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Sonia
@@ -4473,7 +4473,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 206 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6553/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Afshan, Sahar, Insherah Silver
+**Sugestão mais próxima / similares:** Afshan, Sahar, White Absolu
 **Perfil oposto:** Vogue Night, Cerise
 *Fontes: fragrantica*
 
@@ -4486,7 +4486,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** all of me, Dark Purple, Wisal Dhahab
+**Sugestão mais próxima / similares:** all of me, Dark Purple, X for Women
 *Fontes: fragrantica*
 
 ## Soryani Pour Homme
@@ -4498,8 +4498,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 28 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Green Irish Tweed, Tres Nuit, Beau Acute
-**Perfil oposto:** Azzure Oud, Bussma
+**Sugestão mais próxima / similares:** Green Irish Tweed, Tres Nuit, Bergamask
+**Perfil oposto:** Spectre, Galactic Men Intense
 *Fontes: fragrantica*
 
 ## Sotoor Raa'
@@ -4511,8 +4511,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 76 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7237/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** CK One, Beau Acute, Blue Homme
-**Perfil oposto:** Tribute, Amber Oud Gold Edition
+**Sugestão mais próxima / similares:** CK One, Beau Acute, Bergamask
+**Perfil oposto:** Amazonas Solstice, Boulevard of New York
 *Fontes: fragrantica*
 
 ## Sotoor Seen
@@ -4548,7 +4548,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 348 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.319/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** The Blazing Mr Sam, Halfeti, Your Touch
+**Sugestão mais próxima / similares:** The Blazing Mr Sam, Halfeti, Kashkha
 *Fontes: fragrantica*
 
 ## Soul's Secret
@@ -4572,7 +4572,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Redriguez Pour Homme, Extraordinary Red Pour Homme, Africana
-**Perfil oposto:** Skin Couture Sport, 9pm Elixir
+**Perfil oposto:** Cardamom and Apple, Skin Couture Sport
 *Fontes: fragrantica*
 
 ## Splendid Gold Pour Homme
@@ -4595,7 +4595,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** STALLION 53, Amora Serenity, Royal Princess Oud
-**Perfil oposto:** Ocean Deep, Kick
+**Perfil oposto:** Infinite Pour Homme, Solo Pour Homme Blue
 *Fontes: fragrantica*
 
 ## Stay Young Forever
@@ -4643,7 +4643,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Sultani, Privacy Pour Homme, Clio Pour Homme
+**Sugestão mais próxima / similares:** Sultani, Privacy Pour Homme, Al Andaleeb
 *Fontes: fragrantica*
 
 ## Superb Green
@@ -4654,7 +4654,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** especiado quente (100), especiado fresco (96), rosa (80), oud (80), almiscarado (80), âmbar (80), frutado (60), atalcado (52)
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Virtue, Bombay Oud, Love Me Now
-**Perfil oposto:** Explorer Gold, Optimystic Paradox
+**Perfil oposto:** Portrayal Woman, Yashita
 *Fontes: fragrantica*
 
 ## Superb Purple Pour Femme
@@ -4664,8 +4664,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Notas de fundo:** Madeira de Guaiaco (75), Incenso (75), Couro (50), Cypriol (50), Baunilha (25), Sândalo
 **Acordes:** rosa (100), floral branco (98), frutado (98), defumado (75), doce (69), amadeirado (66), âmbar (59), floral (48)
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Acqua di Nabeel Absolute, Oud Noir, Asateer Ruaa
-**Perfil oposto:** Skin Couture Sport, 9pm Elixir
+**Sugestão mais próxima / similares:** Acqua di Nabeel Absolute, Oud Noir, Sahret Al Arais
+**Perfil oposto:** Fresh, Royal Water
 *Fontes: fragrantica*
 
 ## Taaj Al Oud
@@ -4676,7 +4676,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Acordes:** especiado quente (100), âmbar (97), amadeirado (72), floral (56), oud (51), musgoso (51), lavanda (51), doce (49)
 **Desempenho (comunidade, 0 votos):** projecção forte
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Oud Al Saqr Peregrine, Gentle Oud, Oud
+**Sugestão mais próxima / similares:** Oud Al Saqr Peregrine, Oud, Gentle Oud
 *Fontes: fragrantica*
 
 ## Tagreed
@@ -4688,7 +4688,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 33 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9697/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Wisal Dhahab, Tagreed Al Nagham, Azhaar
+**Sugestão mais próxima / similares:** Wisal Dhahab, Tagreed Al Nagham, Mukhallat Al Oudh
 *Fontes: fragrantica*
 
 ## Tagreed Al Nagham
@@ -4724,7 +4724,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 48 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9167/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** CK One, Eternity, Quelques Fleurs L'Original
+**Sugestão mais próxima / similares:** CK One, Eternity, Dune
 *Fontes: fragrantica*
 
 ## Tawahuj
@@ -4737,7 +4737,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Delina Exclusif, Burberry Her, Rare Passion
-**Perfil oposto:** Moonstone Bleu, Ocean Blue
+**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Trophy
@@ -4749,7 +4749,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Riyaz Kalsekar Classic, Sahra, Celestial iris
+**Sugestão mais próxima / similares:** Riyaz Kalsekar Classic, Sahra, B.A.D Femme
 *Fontes: fragrantica*
 
 ## True Nature
@@ -4761,8 +4761,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** French Leather, Ambition, Al Wisam Day
-**Perfil oposto:** 9PM, Elysian
+**Sugestão mais próxima / similares:** French Leather, Ambition, Princess Verte
+**Perfil oposto:** La Nuit de L'Homme, Hawas Venom
 *Fontes: fragrantica*
 
 ## Truly For Men
@@ -4774,7 +4774,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Dior Homme Parfum, Flaming Elixir, Tribute Black
+**Sugestão mais próxima / similares:** Dior Homme Parfum, Tribute Black, Qurashi Blend Noir
 *Fontes: fragrantica*
 
 ## Twinkle
@@ -4824,7 +4824,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.6452/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Touch Maroon, Jihan, Attar Mubakhar
-**Perfil oposto:** Stay Young Forever, Luminescence for Him
+**Perfil oposto:** Infinite Pour Homme, Lord Concentrated Perfume Oil
 *Fontes: fragrantica*
 
 ## Victory Women
@@ -4848,8 +4848,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 2 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** La Yuqawam Homme, Jean Lowe Ombre, Wissam Al Oud
-**Perfil oposto:** Fabriquer, D'Hommes Intense
+**Sugestão mais próxima / similares:** La Yuqawam Homme, Jean Lowe Ombre, Amazonas Solstice
+**Perfil oposto:** Dark Door Intense, Deep Blue
 *Fontes: fragrantica*
 
 ## Waqar
@@ -4859,7 +4859,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Notas de fundo:** Fava Tonka, Baunilha, Tabaco
 **Acordes:** especiado quente (100), baunilha (65), especiado fresco (58), cítrico (46), doce (42), aromático (42), tabaco (38), oud (38)
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** The Blazing Mr Sam, Blazing, Apex
+**Sugestão mais próxima / similares:** Apex, Blazing, The Blazing Mr Sam
 *Fontes: fragrantica*
 
 ## Wave
@@ -4882,7 +4882,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.325/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Love in White, Special Nights Silver, Diva
-**Perfil oposto:** Aqua, CLEOPATRA
+**Perfil oposto:** Tiramisu S’mores, CLEOPATRA
 *Fontes: fragrantica*
 
 ## White Musk
@@ -4918,7 +4918,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.2/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Lost in the Woods, Overdose Killer Oud, Club de Nuit Iconic
+**Sugestão mais próxima / similares:** Lost in the Woods, Overdose Killer Oud, Al Bashiq
 *Fontes: fragrantica*
 
 ## Wood Excess Pour Homme
@@ -4942,7 +4942,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Dan Dana, Rasasi Pour Homme L'eau Rouge, Aoud Musk
+**Sugestão mais próxima / similares:** Irth, Dominer, Aoud Musk
 *Fontes: fragrantica*
 
 ## Woody
@@ -4977,7 +4977,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.1333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Percival, Beau Acute, It's Essential
-**Perfil oposto:** Le Gemme Tygar, Immortal
+**Perfil oposto:** Le Gemme Tygar, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Yumn Pour Femme
@@ -5001,7 +5001,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Desempenho (comunidade, 89 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.382/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Sandalo, Amber Wood, Maa Arwaak
+**Sugestão mais próxima / similares:** Sandalo, Amber Wood, Leyden
 *Fontes: fragrantica*
 
 ## Zamurrod
@@ -5011,8 +5011,8 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Notas de fundo:** Flor de Laranjeira, Vetiver, Almíscar
 **Acordes:** aromático (100), floral branco (91), cítrico (82), especiado fresco (59), almiscarado (45), lavanda (45), anis (45), especiado suave (41)
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Sauvage Eau de Parfum, Club De Nuit Urban Man Elixir, Salvo Intense
-**Perfil oposto:** Mayar, Tribute
+**Sugestão mais próxima / similares:** Sauvage Eau de Parfum, Salvo Intense, Club De Nuit Urban Man Elixir
+**Perfil oposto:** Kayaan Classic, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Zinobia
@@ -5025,7 +5025,7 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Santal 33, Dhanal Oudh Ruwah, Amber Oudh
-**Perfil oposto:** Eternal Blossom, Shalki Yellow
+**Perfil oposto:** Shalki Yellow, Yashita
 *Fontes: fragrantica*
 
 ## Zirwa
@@ -5049,5 +5049,5 @@ Rasasi é casa árabe clássica fundada em 1979. Hawas (similar a Bad Boy), La Y
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** CK Be, Acqua della Regina, Modest Pour Homme Une
-**Perfil oposto:** Shaghaf Oud Elixir, Tabac
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*

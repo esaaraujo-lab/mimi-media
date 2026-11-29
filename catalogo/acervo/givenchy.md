@@ -11,8 +11,8 @@
 **Notas de topo:** Tangerina, Tomilho, Açafrão
 **Notas de coração:** Lírio
 **Notas de fundo:** Oakwood
-**Sugestão mais próxima / similares:** Fleur de Rêve, Miss Armaf Catwalk, Oligarch
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Oceania, Fleur de Rêve, Bon Bon
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Gentleman
@@ -20,7 +20,7 @@
 **Notas de topo:** Pimenta, Lavanda
 **Notas de coração:** Íris, Balsam of Peru
 **Notas de fundo:** Patchouli, Baunilha
-**Perfil oposto:** Skin Couture Sport, One Self
+**Perfil oposto:** Higher, Highness X
 *Fontes: scento*
 
 ## Gentleman Eau de Toilette
@@ -28,12 +28,12 @@
 **Notas de topo:** Pera, Folha de Violeta
 **Notas de coração:** Íris, Lavanda
 **Notas de fundo:** Couro, Patchouli
-**Sugestão mais próxima / similares:** Mutheer Elixir, District of Nolo, Love Mimosa
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Sugestão mais próxima / similares:** Mutheer Elixir, Love Mimosa, District of Nolo
+**Perfil oposto:** Angel Stellar, The Most Wanted Eau de Parfum Intense
 *Fontes: scento*
 
 ## Gentleman Réserve Privée
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Nathalie Lorson, Olivier Cresp
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Nathalie Lorson, Olivier Cresp
 **Notas de topo:** Bergamota
 **Notas de coração:** Íris (100), Chestnut (68)
 **Notas de fundo:** Whiskey (79), Notas Amadeiradas (66), Âmbar (48)
@@ -42,11 +42,11 @@
 **Avaliação da comunidade:** 4.4331/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Dior Homme Parfum, Genuine Man Giovany Reserve, L'Interdit
-**Perfil oposto:** Riflesso, Jour d'Hermès
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: fragrantica, scento*
 
 ## Gentleman Society
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Karine Dubreuil-Sereni, Maïa Lernout
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Karine Dubreuil-Sereni, Maïa Lernout
 **Notas de topo:** Cardamomo (82), Sálvia (16)
 **Notas de coração:** French Narcissus (29), Vetiver do Haiti (16), Madagascar Vetiver (16)
 **Notas de fundo:** Baunilha (100), Palo Santo (39), Cedro
@@ -62,12 +62,12 @@
 **Notas de topo:** Pera, Ambrette
 **Notas de coração:** Rosa, Íris
 **Notas de fundo:** Madeira de Cedro, White Woods
-**Sugestão mais próxima / similares:** Delicate, Irresistible Givenchy, Mutheer Elixir
+**Sugestão mais próxima / similares:** Irresistible Givenchy, Delicate, Mutheer Elixir
 **Na loja MAISON de MiMi:** código #026 · R$ 80 · sob encomenda
 *Fontes: scento*
 
 ## Irresistible Givenchy
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Dominique Ropion, Fanny Bal
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Dominique Ropion, Fanny Bal
 **Notas de topo:** Pera (100), Ambrette (33)
 **Notas de coração:** Rosa (79), Íris (36)
 **Notas de fundo:** Almíscar (61), Cedro da Virgínia
@@ -103,7 +103,7 @@
 *Fontes: fragrantica*
 
 ## L'Interdit Rouge
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Dominique Ropion, Fanny Bal
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Dominique Ropion, Fanny Bal
 **Notas de topo:** Gengibre (68), Laranja Sanguínea (64)
 **Notas de coração:** Tuberosa (100), Jasmim (31), Pimento Leaf (9)
 **Notas de fundo:** Sândalo (53), Patchouli (30), Vetiver
@@ -111,12 +111,12 @@
 **Desempenho (comunidade, 9164 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.194/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** L'Interdit Intense, Prohibit Rouge, L’Intense Rouge Addiction
+**Sugestão mais próxima / similares:** L'Interdit Intense, L’Intense Rouge Addiction, Prohibit Rouge
 **Na loja MAISON de MiMi:** código #294 · R$ 99 · sob encomenda
 *Fontes: fragrantica, scento*
 
 ## Pi
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
+**Ano:** 1998 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
 **Notas de topo:** Tangerina (18), Tarragon (14), Alecrim (12), Manjericão (9)
 **Notas de coração:** Anis (17), Neroli (7), Gerânio (2), Lírio-do-Vale
 **Notas de fundo:** Baunilha (100), Amêndoa (74), Fava Tonka (56), Benjoim (52), Cedro (16)
@@ -132,12 +132,12 @@
 **Notas de topo:** Bitter orange, Toranja
 **Notas de coração:** Amyris
 **Notas de fundo:** Vetiver
-**Sugestão mais próxima / similares:** Dynamic, Empire Crown, Extreme Warrior
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Colonia Essenza, Extreme Warrior, Club de Nuit Urban Man
+**Perfil oposto:** Black Opium Intense, Fiamma
 *Fontes: scento*
 
 ## Very Irresistible
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Dominique Ropion, Sophie Labbé
+**Ano:** 2003 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Dominique Ropion, Sophie Labbé
 **Notas de topo:** Cassia (40), Lemon Verbena (39), Anis Estrelado (3)
 **Notas de coração:** Rosa (100), Peónia (57), Magnólia (42)
 **Notas de fundo:** Taif Rose (51), Almíscar (2), Baunilha (1), Patchouli
@@ -145,5 +145,5 @@
 **Desempenho (comunidade, 6504 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8985/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Salvatore Ferragamo Pour Femme, Pacific Aura, LUXE EMERALD
+**Sugestão mais próxima / similares:** Salvatore Ferragamo Pour Femme, French Leather, Signorina
 *Fontes: fragrantica, scento*

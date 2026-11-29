@@ -9,7 +9,7 @@
 Parisian fashion house with soft, romantic floral fragrances.
 
 ## Chloé Eau de Parfum
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Amandine Clerc-Marie, Michel Almairac
+**Ano:** 2008 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Amandine Clerc-Marie, Michel Almairac
 **Notas de topo:** Peónia (59), Lichia (36), Frésia (19)
 **Notas de coração:** Rosa (100), Lírio-do-Vale (17), Magnólia (10)
 **Notas de fundo:** Cedro da Virgínia (3), Âmbar
@@ -29,11 +29,11 @@ Parisian fashion house with soft, romantic floral fragrances.
 **Desempenho (comunidade, 1477 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7989/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Chloé Eau de Parfum, Si Passione, Roses D'emotion
+**Sugestão mais próxima / similares:** Chloé Eau de Parfum, Si Passione, Blue Sky
 *Fontes: fragrantica, scento*
 
 ## Nomade
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas de topo:** Mirabelle (93), Bergamota (27), Limão (13), Laranja (7)
 **Notas de coração:** Frésia (48), Pêssego (33), Jasmim (3), Rosa
 **Notas de fundo:** Musgo de Carvalho (100), Patchouli (23), Madeira de Âmbar (19), Almíscar Branco (16), Sândalo (13)
@@ -57,7 +57,7 @@ Parisian fashion house with soft, romantic floral fragrances.
 *Fontes: fragrantica, scento*
 
 ## Nomade Jasmin Naturel Intense
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Caroline Dumur
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Caroline Dumur
 **Notas de topo:** Mirabelle (37), Pera (27)
 **Notas de coração:** Egyptian Jasmine (100), Tâmaras (90), Frésia (12)
 **Notas de fundo:** Baunilha (49), Sândalo (36), Musgo de Carvalho (4), Patchouli
@@ -74,5 +74,5 @@ Parisian fashion house with soft, romantic floral fragrances.
 **Notas de coração:** Magnólia, Pêssego, Madeira de Cedro, Cassis, Maçã, Rosa
 **Notas de fundo:** Âmbar, Almíscar, Woody notes
 **Sugestão mais próxima / similares:** Legasi pour Femme, Fleur de Hypnotic, Musk Rose
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Tag Him Uomo Rosso, Babycat
 *Fontes: scento*

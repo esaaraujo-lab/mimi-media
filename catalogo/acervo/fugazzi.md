@@ -10,13 +10,13 @@
 Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 
 ## Angel Dust
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2021 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Cashmeran (100), Cashmere Musk (98), Pimenta (35), White Amber (23), Bergamota da Calábria
 **Acordes:** almiscarado (100), atalcado (72), âmbar (57), especiado fresco (51), amadeirado (50), cítrico (26), animalico (16), especiado quente (15)
 **Desempenho (comunidade, 2515 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9185/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Orange Crush, FOUR Cashmere Comfort, Himalaya
+**Sugestão mais próxima / similares:** Orange Crush, FOUR Cashmere Comfort, Fadeitak
 *Fontes: fragrantica, scento*
 
 ## Angel Dust Body Mist
@@ -27,7 +27,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Angel Dust, Jovian, Oud Zayed
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Angel Dust x Numéro
@@ -37,8 +37,8 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4444/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Aventos For Her, Evoke, Vanilla Skin
-**Perfil oposto:** Pacific Blue, Ala Baali
+**Sugestão mais próxima / similares:** Aventos For Her, Evoke, Roses D'emotion
+**Perfil oposto:** Ameer Al Arab, Venti Sublime
 *Fontes: fragrantica*
 
 ## BORNTOSTANDOUT® by FUGAZZI
@@ -62,8 +62,8 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 24 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Eclipse Extrait Nova, Ambroise Pour Femme, SABAH AL WARD SUGAR
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Eclipse Extrait Nova, Ambroise Pour Femme, Evoke Midnight Edition
+**Perfil oposto:** Patchouli, Lelas Chilly Chill
 *Fontes: fragrantica*
 
 ## Cash Flower
@@ -76,7 +76,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 3.4552/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Roses Musk, Intense Cafe, Atomic Rose
-**Perfil oposto:** So Candid, Melted Sugar
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Cloudh Nine
@@ -101,7 +101,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Hypnotic Poison, Vanilla Vibes, Dune
-**Perfil oposto:** Khateer Eau De Parfum, KHAYYAL
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## FOUR Cashmere Comfort
@@ -125,8 +125,8 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Lagoon Dream, Rumz Al Rasasi 9459 Pour Lui, Private Key To My Life
-**Perfil oposto:** Mayar, Tabac
+**Sugestão mais próxima / similares:** Lagoon Dream, Rumz Al Rasasi 9459 Pour Lui, Viking
+**Perfil oposto:** Veteran Oud, Ombré Leather
 *Fontes: fragrantica*
 
 ## FOUR Smooth Suede
@@ -150,7 +150,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 5 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Santal 33, Reflection 45 Man, Black Marquina
+**Sugestão mais próxima / similares:** Santal 33, Reflection 45 Man, DUBAI LONDON
 *Fontes: fragrantica*
 
 ## Fugazzi Parfum 1
@@ -174,7 +174,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.0909/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Fahrenheit Parfum, Ghershoob, Ciel Pour Femme
+**Sugestão mais próxima / similares:** Ghershoob, Fahrenheit Parfum, Ciel Pour Femme
 *Fontes: fragrantica*
 
 ## Fugazzi Parfum 3 Rest@Home
@@ -199,7 +199,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 3.6247/5
 **Sensação e ocasiões (leitura editorial):** intensidade torrada e adulta — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Intense Cafe, Ristretto Intense Café :, Amore Caffè
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Goudh
@@ -247,7 +247,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 360 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Zafferano, Sara, Avant Ruby
+**Sugestão mais próxima / similares:** Sara, Zafferano, Avant Ruby
 *Fontes: fragrantica*
 
 ## Insimbi Oudh
@@ -272,7 +272,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 3.5297/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Eau Debonaire, Magic Mango Body Mist, Azzure Oud
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Eau Debonaire, Venti Sublime
 *Fontes: fragrantica*
 
 ## Magic Mango Body Mist
@@ -284,8 +284,8 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Magic Mango, Rubellite, Desert Rose
-**Perfil oposto:** Amber Sogara, Lazuli
+**Sugestão mais próxima / similares:** Magic Mango, Rubellite, Shaheen Oud
+**Perfil oposto:** Eau Debonaire, Venti Sublime
 *Fontes: fragrantica*
 
 ## Matchabuya
@@ -297,8 +297,8 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 74 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9054/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Megamare, Aqua Pura, Ramz
-**Perfil oposto:** Mayar, Tabac
+**Sugestão mais próxima / similares:** Aqua Pura, Megamare, Ramz
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Miauw Miauw
@@ -311,7 +311,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 3.7117/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Hypnotic Poison, SAWSAN, Grecia
-**Perfil oposto:** Fresh As Citrus, Khateer Eau De Parfum
+**Perfil oposto:** ODYSSEY BA HA MAS, Aubade
 *Fontes: fragrantica*
 
 ## Mood Swings
@@ -323,8 +323,8 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 136 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.3382/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** La Vie Est Belle, Phantom My Hero In Las Vegas, Baroque Satin Oud
-**Perfil oposto:** So Candid, Amber Sogara
+**Sugestão mais próxima / similares:** La Vie Est Belle, Phantom My Hero In Las Vegas, Red Aoud
+**Perfil oposto:** Amber Sogara, Rawaa
 *Fontes: fragrantica*
 
 ## Nicocello
@@ -349,11 +349,11 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 3.8355/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Bad Boy Le Parfum, Mandarino di Amalfi, The Warrior Man
-**Perfil oposto:** Tribute, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Orange Crush
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2022 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Laranja (100), Iso E Super (23), White Amber
 **Acordes:** cítrico (100), âmbar (72), amadeirado (51), almiscarado (41), doce (30), especiado fresco (20), animalico (17), atalcado (11)
 **Desempenho (comunidade, 1002 votos):** fixação moderada · projecção moderada
@@ -379,7 +379,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0769/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Santal 33, Black Marquina, Interlude Black Iris
+**Sugestão mais próxima / similares:** Santal 33, Black Marquina, Crown Bleu
 *Fontes: fragrantica*
 
 ## Parfum 1
@@ -387,8 +387,8 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Notas de topo:** Cítricos, Cassis, Hortelã, Tangerina
 **Notas de coração:** Davana, Incenso (olívano), Flor de Laranjeira, Pimenta Rosa
 **Notas de fundo:** Patchouli, Almíscar, Sândalo, Madeira de Cedro
-**Sugestão mais próxima / similares:** Espada Azul, Fugazzi Parfum 1, AYKA
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Espada Azul, Fugazzi Parfum 1, Yumun
+**Perfil oposto:** Black Opium Intense, Fiamma
 *Fontes: scento*
 
 ## Parfum 5 Thirsty
@@ -404,7 +404,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 *Fontes: fragrantica*
 
 ## Passionfroudh
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ilias Ermenidis
+**Ano:** 2025 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ilias Ermenidis
 **Notas de topo:** Maracujá (69), Manga (42), Chá Preto (38), Gengibre (15)
 **Notas de coração:** Gurjan balsam (8), Pimenta Preta
 **Notas de fundo:** Agarwood (100), Cypriol (20)
@@ -412,7 +412,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 674 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9599/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Azzure Oud, Virgo, 212 VIP Men
+**Sugestão mais próxima / similares:** Azzure Oud, Virgo, God of Fire
 *Fontes: fragrantica, scento*
 
 ## Pomegranoudh
@@ -425,7 +425,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 3.9821/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Terroni, Berries Body Oud, Dehn el Ood Ghalib
-**Perfil oposto:** Amber Sogara, Niche Royal Vert
+**Perfil oposto:** Corium, Amber Sogara
 *Fontes: fragrantica*
 
 ## Purple
@@ -449,7 +449,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 19 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.5789/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Celestial, Alif
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Celestial, Bussma
 *Fontes: fragrantica*
 
 ## Saint Rémy
@@ -477,7 +477,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 *Fontes: fragrantica*
 
 ## Sugardaddy
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2021 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Tangerina (91), Bergamota (18)
 **Notas de coração:** Cassis (100), Cravo-da-Índia (98), Noz-Moscada (96), Jasmim (9)
 **Notas de fundo:** Cashmeran (40), Âmbar Cinzento (35), Patchouli (26), Musgo
@@ -489,7 +489,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 *Fontes: fragrantica, scento*
 
 ## Vanilla Haze
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Amêndoa (51), Avelã (46), Coconut Milk (38), Tangerina
 **Notas de coração:** Vanilla Pod (100), Fava Tonka (55), Jasmim
 **Notas de fundo:** Caramelo (78), Almíscar (28), Madeira de Caxemira (27), Âmbar (19)
@@ -510,7 +510,7 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Vanilla Haze, MAHA, Hypnotic Poison
-**Perfil oposto:** Cedrus Blanc, Rose Bouquet
+**Perfil oposto:** Khashab Al Oud, Nicocello
 *Fontes: fragrantica*
 
 ## Watch Oudh
@@ -522,6 +522,6 @@ Fugazzi is a Gulf fragrance house from the United Arab Emirates.
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.1429/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Jabal Al Nour, Dhanel Oudh Mukhallat, Ostoorah
-**Perfil oposto:** Khateer Eau De Parfum, ATTAR AL WESAL
+**Sugestão mais próxima / similares:** Jabal Al Nour, Ostoorah, Dhanel Oudh Mukhallat
+**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
 *Fontes: fragrantica*

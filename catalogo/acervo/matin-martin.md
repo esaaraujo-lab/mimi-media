@@ -19,8 +19,8 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Desempenho (comunidade, 41 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.878/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Club de Nuit Untold, Heritage Man
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Club de Nuit Untold, Tuscan Leather
+**Perfil oposto:** Cotton Candy Musk, Dirham
 *Fontes: fragrantica*
 
 ## CROWN EAU DE PARFUM
@@ -45,7 +45,7 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Avaliação da comunidade:** 4.4375/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Guidance, Mahab, Cotton Candy
-**Perfil oposto:** CLEOPATRA, Aqamaar
+**Perfil oposto:** CLEOPATRA, Artistic Perfumery GJ-02
 *Fontes: fragrantica*
 
 ## Illusion
@@ -82,7 +82,7 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Delina, Delina Exclusif, Souvenir Floral Bouquet
-**Perfil oposto:** Miraj Exclusif, Near
+**Perfil oposto:** Valentino Donna Born in Roma Intense, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## LIMITLESS EAU DE PARFUM
@@ -119,7 +119,7 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Avaliação da comunidade:** 4.4545/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Moonlit Night, Lumière Garçon, Cloud
-**Perfil oposto:** Moonstone Bleu, Russe Leather
+**Perfil oposto:** Enigma Trois, Fresh
 *Fontes: fragrantica*
 
 ## SANTORINI EAU DE PARFUM
@@ -147,7 +147,7 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 *Fontes: fragrantica*
 
 ## Shahama
-**Género:** Unissex · **Família:** Oriental Doce · **Inspiração:** Maison Francis Kurkdjian Baccarat Rouge 540 (~70%) · **Faixa de preço de referência:** R$80-180
+**Ano:** 2021 · **Género:** Unissex · **Família:** Oriental Doce · **Inspiração:** Maison Francis Kurkdjian Baccarat Rouge 540 (~70%) · **Faixa de preço de referência:** R$80-180
 **Notas de topo:** Notas Frutadas (100), Notas Especiadas (42), Notas Ozónicas
 **Notas de coração:** Agarwood (Oud) (58), Cravo (17), Gerânio (8)
 **Notas de fundo:** Couro (92), Balsamic Notes (25), Notas Amadeiradas (8)
@@ -167,5 +167,5 @@ Matin Martin é marca árabe premium. Shahama é dupe aclamado do BR540 MFK.
 **Desempenho (comunidade, 52 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1346/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Layton Eau de Parfum, Masa, Musc Noir Rose for Her
+**Sugestão mais próxima / similares:** Layton, Masa, Musc Noir Rose for Her
 *Fontes: fragrantica*

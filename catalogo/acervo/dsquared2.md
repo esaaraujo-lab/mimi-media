@@ -9,7 +9,7 @@
 Italian-Canadian fashion label making bold, youthful designer fragrances.
 
 ## Green Wood
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2019 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Limão (100), Bourbon Pepper (31), Santolina
 **Notas de coração:** Vetiver (91), Cedro (79), Resinas (37)
 **Notas de fundo:** Ambroxan (40), Óleo de Cypriol (Nagarmotha) (30), Almíscar (26)
@@ -17,11 +17,11 @@ Italian-Canadian fashion label making bold, youthful designer fragrances.
 **Desempenho (comunidade, 1421 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9831/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Club de Nuit Sillage, Caballo Pour Homme, Club De Nuit Urban Man Elixir
+**Sugestão mais próxima / similares:** Club de Nuit Sillage, Caballo Pour Homme, Posh Sirius
 *Fontes: fragrantica, scento*
 
 ## Original Wood
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Daphné Bugey
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Daphné Bugey
 **Notas de topo:** Folha de Violeta (100), Notas Aquáticas (66), Guatemalan Cardamom (21)
 **Notas de coração:** Cedro (58), Silver Fir (58), Vetiver do Haiti (34)
 **Notas de fundo:** Almíscar (23), Âmbar (4), Indonesian Patchouli Leaf
@@ -29,11 +29,11 @@ Italian-Canadian fashion label making bold, youthful designer fragrances.
 **Desempenho (comunidade, 903 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9989/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Boss Bottled Triumph Elixir, Chrome United, Portrayal Man
+**Sugestão mais próxima / similares:** Boss Bottled Triumph Elixir, Portrayal Man, Chrome United
 *Fontes: fragrantica, scento*
 
 ## Potion
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Annick Menardo
+**Ano:** 2011 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Annick Menardo
 **Notas de topo:** Angelica (19), Hortelã (9), Tomilho (9)
 **Notas de coração:** Canela (100), Pimenta (48), Gentiana (4), Rosa
 **Notas de fundo:** Âmbar (82), Madeira de Caxemira (79), Patchouli (24), Almíscar (18)
@@ -45,7 +45,7 @@ Italian-Canadian fashion label making bold, youthful designer fragrances.
 *Fontes: fragrantica, scento*
 
 ## Potion for Women
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Christine Nagel
+**Ano:** 2012 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Christine Nagel
 **Notas de topo:** Violeta (100), Amora (93), Bergamota (28)
 **Notas de coração:** Ruibarbo (95), Rosa (67), Jasmim (14), Lírio-do-Vale
 **Notas de fundo:** Baunilha (92), Almíscar (81), Almíscar Branco (81), Black Amber (55), Patchouli (47)

@@ -7,7 +7,7 @@
 *Notas sobre a marca:* Hugo Boss é uma casa de moda alemã fundada em 1924 por Hugo Ferdinand Boss em Metzingen. A linha de fragrâncias, lançada em 1985 em parceria com Procter & Gamble (atualmente licensed para Coty), tornou-se uma das mais bem-sucedidas no segmento masculino. Boss Bottled (1998) é o grande ícone, símbolo do "homem de sucesso", enquanto a linha Hugo (1995) e Iced miram o público jovem urbano. As fragrâncias femininas (Boss Orange, Femme, Ma Vie, Nuit) complementam o portfólio com florais comerciais elegantes. Forte presença no Brasil em magazines e perfumarias. <details> <summary>📖 Detalhes olfativos completos — Hugo Boss</summary> #### 207. Boss Bottled (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 1998 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Especiado - **Notas de Topo:** Maçã, Bergamota, Ameixa, Canela - **Notas de Coração:** Cravo, Cedro, Gerânio, Lavanda - **Notas de Fundo:** Sândalo, Vetiver, Cedro, Baunilha, Olive Tree, Couro - **Melhor estação:** Outono, Inverno, Primavera - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 250-500 - **Descrição:** Maçã canela sândalo — masculino amadeirado especiado icônico Boss. #### 208. Boss Bottled Night (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 2010 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Aromático - **Notas de Topo:** Bergamota, Limão, Pêra, Maçã, Artemísia - **Notas de Coração:** Lavanda, Sálvia, Violeta, Folhas de Violeta, Cardamomo - **Notas de Fundo:** Sândalo, Vetiver, Madeira, Fava Tonka, Âmbar, Almiscar, Louro - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Trabalho - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 280-550 - **Descrição:** Lavanda sândalo vetiver — versão noturna masculina intensa do Bottled. #### 209. Boss Bottled Unlimited (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 2013 - **Gênero:** Masculino - **Família Olfativa:** Aromático Amadeirado - **Notas de Topo:** Pimenta Rosa, Bergamota, Limão, Mandarina, Hortelã - **Notas de Coração:** Rosa, Lavanda, Pimenta Preta - **Notas de Fundo:** Sândalo, Cedro, Vetiver, Madeira, Almiscar - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 250-500 - **Descrição:** Pimenta rosa hortelã sândalo — versão energética fresca do Bottled. #### 210. Boss Bottled Tonic (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 2017 - **Gênero:** Masculino - **Família Olfativa:** Aromático Cítrico - **Notas de Topo:** Bergamota, Limão, Tangerina, Pimenta Rosa - **Notas de Coração:** Sálvia, Lavanda, Gerânio, Maçã - **Notas de Fundo:** Sândalo, Cedro, Almiscar, Vetiver - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 4-6h - **Faixa de preço (BRL):** R$ 250-500 - **Descrição:** Citrico sálvia maçã — versão fresca tônica energética do Bottled. #### 211. Boss The Scent (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 2015 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Especiado - **Notas de Topo:** Bergamota, Pimenta Dulce, Mandarina, Cassis - **Notas de Coração:** Lavanda, Sálvia, Maninka Fruit, Rosa - **Notas de Fundo:** Sândalo, Vetiver, Almiscar, Âmbar, Couro - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Sedução - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 350-650 - **Descrição:** Maninka lavanda couro — masculino sedutor amadeirado especiado. #### 212. Boss The Scent Private Accord (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 2017 - **Gênero:** Masculino - **Família Olfativa:** Oriental Amadeirado - **Notas de Topo:** Mandarina, Pimenta Dulce, Bergamota, Maninka Fruit - **Notas de Coração:** Sálvia, Café, Pimenta, Couro, Rosa - **Notas de Fundo:** Sândalo, Vetiver, Madeira, Almiscar, Âmbar - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Sedução - **Fixação:** 10-12h - **Faixa de preço (BRL):** R$ 400-750 - **Descrição:** Café maninka couro — versão intensa privada do The Scent masculina. #### 213. Boss The Scent For Her (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 2016 - **Gênero:** Feminino - **Família Olfativa:** Floral Frutado - **Notas de Topo:** Pêssego, Bergamota, Mandarina, Cassis - **Notas de Coração:** Osmanthus, Rosa, Freesia, Peônia - **Notas de Fundo:** Sândalo, Tonka, Almiscar, Âmbar, Madeira - **Melhor estação:** Outono, Primavera - **Ocasião ideal:** Noite, Eventos, Sedução - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 350-650 - **Descrição:** Osmanthus pêssego sândalo — feminino floral frutado sedutor Boss. #### 214. Boss Orange (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 2009 - **Gênero:** Feminino - **Família Olfativa:** Floral Frutado Doce - **Notas de Topo:** Maçã, Bergamota, Laranja, Tangerina, Cassis - **Notas de Coração:** Flor de Laranjeira, Rosa, Jasmine, Plum - **Notas de Fundo:** Sândalo, Baunilha, Tonka, Almiscar, Madeira - **Melhor estação:** Primavera, Outono - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 4-6h - **Faixa de preço (BRL):** R$ 200-450 - **Descrição:** Maçã flor de laranjeira baunilha — feminino floral frutado doce comercial. #### 215. Boss Orange Man (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 2011 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Especiado - **Notas de Topo:** Maçã Vermelha, Bergamota, Coriandro, Cardamomo - **Notas de Coração:** Sálvia, Gerânio, Lavanda, Canela - **Notas de Fundo:** Sândalo, Vetiver, Madeira, Almiscar, Balsamo - **Melhor estação:** Outono, Primavera - **Ocasião ideal:** Dia, Noite, Trabalho - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 250-500 - **Descrição:** Maçã vermelha canela sândalo — masculino amadeirado especiado comercial. #### 216. Hugo Iced (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 2017 - **Gênero:** Masculino - **Família Olfativa:** Aromático Mentolado - **Notas de Topo:** Hortelã, Bergamota, Limão, Pimenta Rosa, Tea - **Notas de Coração:** Lavanda, Sálvia, Gerânio, Maninka Fruit - **Notas de Fundo:** Sândalo, Vetiver, Cedro, Almiscar, Madeira - **Melhor estação:** Verão - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 4-6h - **Faixa de preço (BRL):** R$ 250-500 - **Descrição:** Hortelã lavanda sândalo — masculino aromático mentolado fresco jovem. #### 217. Hugo Just Different (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 2011 - **Gênero:** Masculino - **Família Olfativa:** Aromático Fresco - **Notas de Topo:** Folhas de Menta, Limão, Bergamota, Mandarina - **Notas de Coração:** Lavanda, Sálvia, Basil, Freesia, Flor de Laranjeira - **Notas de Fundo:** Almiscar, Vetiver, Madeira, Âmbar, Patchouli - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 4-6h - **Faixa de preço (BRL):** R$ 200-450 - **Descrição:** Menta lavanda almiscar — masculino aromático fresco urbano jovem. #### 218. Hugo (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 1995 - **Gênero:** Masculino - **Família Olfativa:** Aromático Verde - **Notas de Topo:** Maçã Verde, Bergamota, Limão, Toranja, Hortelã, Lavanda - **Notas de Coração:** Sálvia, Gerânio, Cravo, Jasmine - **Notas de Fundo:** Sândalo, Vetiver, Cedro, Almiscar, Olive Tree - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 200-450 - **Descrição:** Maçã verde hortelã sândalo — masculino aromático verde clássico juvenil. #### 219. Boss Femme (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 2006 - **Gênero:** Feminino - **Família Olfativa:** Floral Frutado - **Notas de Topo:** Pêssego, Cassis, Mandarina, Bergamota, Stéphanotis - **Notas de Coração:** Rosa, Jasmine, Lírio-do-Vale, Freesia, Peônia - **Notas de Fundo:** Sândalo, Almiscar, Âmbar, Madeira, Vanilla - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 200-450 - **Descrição:** Pêssego rosa sândalo — feminino floral frutado elegante cotidiano Boss. #### 220. Boss Ma Vie (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 2016 - **Gênero:** Feminino - **Família Olfativa:** Floral - **Notas de Topo:** Folhas de Violeta, Pêra, Bergamota, Limão - **Notas de Coração:** Cactus Blossom, Rosa, Peônia, Jasmine, Flor de Laranjeira - **Notas de Fundo:** Sândalo, Cedro, Almiscar, Âmbar, Madeira - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 280-550 - **Descrição:** Cactus blossom rosa pêra — feminino floral moderno luminoso Boss. #### 221. Boss Nuit Pour Femme (Hugo Boss) - **Marca:** Hugo Boss - **Ano de lançamento:** 2012 - **Gênero:** Feminino - **Família Olfativa:** Floral Branco - **Notas de Topo:** Bergamota, Pêssego, Aldeídos, Cassis - **Notas de Coração:** Rosa, Jasmine Sambac, Violeta, Flor de Laranjeira, Lírio - **Notas de Fundo:** Sândalo, Almiscar, Âmbar, Baunilha, Madeira - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Trabalho - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 250-500 - **Descrição:** Jasmine branco violeta sândalo — feminino floral branco noturno elegante. </details> ---
 
 ## BOSS Bottled Beyond
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Bruno Jovanovic, Daphné Bugey, Frank Voelkl
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Bruno Jovanovic, Daphné Bugey, Frank Voelkl
 **Notas de topo:** Gengibre (100)
 **Notas de coração:** Couro (1)
 **Notas de fundo:** Notas Amadeiradas
@@ -23,7 +23,7 @@
 **Notas de topo:** Manjericão, Bergamota, Folha de Violeta
 **Notas de coração:** Cardamomo, Noz-Moscada, Canela, Pimenta Rosa
 **Notas de fundo:** Almíscar, Sândalo, Vetiver, Woody notes
-**Sugestão mais próxima / similares:** Maghateer, Percival, Monarch
+**Sugestão mais próxima / similares:** Maghateer, Percival, Individuel
 *Fontes: scento*
 
 ## Boss Alive
@@ -32,7 +32,7 @@
 **Notas de coração:** Jasmim, Baunilha
 **Notas de fundo:** Madeira de Cedro, Alaskan wood, Sândalo, Olive tree
 **Sugestão mais próxima / similares:** Niswah, Eden Sparkling Lychee 39, Juicy Melange
-**Perfil oposto:** 212 VIP Black, Le Beau Narcisse
+**Perfil oposto:** Morning Chess, 212 VIP Black
 *Fontes: scento*
 
 ## Boss Bottled
@@ -48,7 +48,7 @@
 *Fontes: fragrantica, scento*
 
 ## Boss Bottled Elixir
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Annick Menardo, Suzy Le Helley
+**Ano:** 2023 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Annick Menardo, Suzy Le Helley
 **Notas de topo:** Incenso (olívano) (100), Cardamomo (33)
 **Notas de coração:** Patchouli (56), Vetiver
 **Notas de fundo:** Ládano (39), Cedro (35)
@@ -60,7 +60,7 @@
 *Fontes: fragrantica, scento*
 
 ## Boss Bottled Infinite
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Maçã (89), Canela (29), Sálvia (23), Tangerina (16)
 **Notas de coração:** Lavanda (100), Alecrim (28), Patchouli
 **Notas de fundo:** Sândalo (45), Olive Tree (31)
@@ -84,7 +84,7 @@
 *Fontes: fragrantica, scento*
 
 ## Boss Bottled Parfum
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Annick Menardo, Suzy Le Helley
+**Ano:** 2022 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Annick Menardo, Suzy Le Helley
 **Notas de topo:** Olívano (38), Tangerina
 **Notas de coração:** Fig Tree (69), Íris (raiz) (23)
 **Notas de fundo:** Cedro (100), Couro (96)
@@ -108,7 +108,7 @@
 *Fontes: fragrantica*
 
 ## Boss Bottled Triumph Elixir
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Annick Menardo, Suzy Le Helley
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Annick Menardo, Suzy Le Helley
 **Notas de topo:** Folha de Violeta (55)
 **Notas de coração:** Vetiver
 **Notas de fundo:** Patchouli Leaf (100)
@@ -144,7 +144,7 @@
 **Avaliação da comunidade:** 3.7682/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Melissa Wildflower Kiss, Aura D'Eclat, Gelsomino A Freddo
-**Perfil oposto:** CLEOPATRA, Aqamaar
+**Perfil oposto:** Shalki Yellow, Aristocrat for Her
 *Fontes: fragrantica*
 
 ## Boss Nuit Pour Femme
@@ -196,7 +196,7 @@
 **Avaliação da comunidade:** 3.8442/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Chapter 3, Melted Desire, De Lora
-**Perfil oposto:** Artistic Perfumery PM-02, Oud Laki
+**Perfil oposto:** Yashita, Deserve Women
 *Fontes: fragrantica*
 
 ## Boss The Scent Private Accord
@@ -209,7 +209,7 @@
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Boss The Scent, Chocolate Greedy, Lady Million Privé
-**Perfil oposto:** Desire, Nice Feelings
+**Perfil oposto:** Nice Feelings, Desire
 *Fontes: fragrantica*
 
 ## Hugo
@@ -222,7 +222,7 @@
 **Avaliação da comunidade:** 3.8512/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Eternity for Men, Blue Jeans, Boss Bottled Infinite
-**Perfil oposto:** Solid, Ilham al Oud
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica, scento*
 
 ## Hugo Iced
@@ -235,7 +235,7 @@
 **Avaliação da comunidade:** 3.9027/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Mint Tonic, La Uno Forever Blue, Menthe Fraîche
-**Perfil oposto:** Elysian, Saam
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Hugo Just Different
@@ -251,7 +251,7 @@
 *Fontes: fragrantica*
 
 ## Hugo Woman
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ursula Wandel
+**Ano:** 1997 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ursula Wandel
 **Notas de topo:** Granny Smith apple (100), Melão (92), Pêssego (64), Ciclame (44), Cassis (41), Musgo de Carvalho (40), Papaya (7)
 **Notas de coração:** Water Hyacinth (97), Lírio (48), Jasmim (43), Raiz de Íris (7)
 **Notas de fundo:** Cedro da Virgínia (28), Sândalo (18), Orquídea (18), Baunilha (12), Resin (6), Âmbar
@@ -260,7 +260,7 @@
 **Avaliação da comunidade:** 3.9176/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** L'Eau d'Issey, 3 L'Emperesse, Reaction
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Tag Him Uomo Rosso, Babycat
 *Fontes: fragrantica, scento*
 
 ## The Scent for Her
@@ -268,5 +268,5 @@
 **Notas de topo:** Pêssego
 **Notas de coração:** Osmanthus
 **Notas de fundo:** Almíscar
-**Sugestão mais próxima / similares:** El Dorado, Princess Verte, Aristocrat Coral
+**Sugestão mais próxima / similares:** Princess Verte, Aristocrat Coral, El Dorado
 *Fontes: scento*

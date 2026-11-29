@@ -9,6 +9,6 @@
 **Notas de topo:** Zimbro
 **Notas de coração:** Noz-Moscada, Coentro
 **Notas de fundo:** Almíscar, Madeira de Âmbar, Baunilha
-**Sugestão mais próxima / similares:** Sharaf Blend, Heritage Man, SHARAF CPO
-**Perfil oposto:** Blanc Kogane, Eternity for Men
+**Sugestão mais próxima / similares:** Khanjar, Maghateer, Heritage Man
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*

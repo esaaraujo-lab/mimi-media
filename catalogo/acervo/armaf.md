@@ -71,7 +71,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.76/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Side Effect, Blue Sapphire, Strings Pour Femme
-**Perfil oposto:** Lazuli, Ya'E
+**Perfil oposto:** Turath Malaki, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## ARMAF X Christian Provenzano II
@@ -147,7 +147,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Amber Arabia Oud
-**Família:** Oriental (derivada dos acordes)
+**Ano:** 2022 · **Família:** Oriental (derivada dos acordes)
 **Notas de topo:** Açafrão (100), Noz-Moscada (70), Laranja
 **Notas de coração:** Calêndula (60), Lavanda (20)
 **Notas de fundo:** Agarwood (Oud) (90), Ambroxan (60), Almíscar (50), Patchouli (40)
@@ -227,7 +227,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de fundo:** Almíscar, Íris, Cedro, Âmbar
 **Acordes:** floral branco (100), âmbar (67), almiscarado (33), cítrico (33), animalico (23), fresco (10), especiado suave (7), doce (3)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Chance Eau Tendre, Voyage Intense Man, ASER
+**Sugestão mais próxima / similares:** Chance Eau Tendre, Voyage Intense Man, Mandarino di Amalfi
 *Fontes: fragrantica*
 
 ## Artistic Perfumery FK
@@ -238,7 +238,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Acordes:** floral branco (100), musgoso (25), terroso (20), floral (15), especiado quente (14), metálico (13), couro (10), tabaco (8)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Club de Nuit Untold, Black Saffron
-**Perfil oposto:** Solace, Origami
+**Perfil oposto:** Lara, Aqua
 *Fontes: fragrantica*
 
 ## Artistic Perfumery GIS-01
@@ -259,7 +259,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de fundo:** Patchouli, Âmbar Cinzento, Almíscar Branco
 **Acordes:** floral branco (100), especiado fresco (83), aromático (63), especiado quente (33), rosa (33), patchouli (33), almiscarado (33), cítrico (33)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Club De Nuit Woman Perfume Oil, Lialy Al Andalus, Lady Vengeance
+**Sugestão mais próxima / similares:** Club De Nuit Woman Perfume Oil, Lialy Al Andalus, Dubai Nights Midnight
 *Fontes: fragrantica*
 
 ## Artistic Perfumery GJ-01
@@ -269,7 +269,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de fundo:** Baunilha, Âmbar, Patchouli, Cedro
 **Acordes:** cítrico (100), aromático (60), amadeirado (57), especiado fresco (50), especiado quente (43), baunilha (35), patchouli (33), canela (33)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Bois Nuit, Tag Him Prestige, ATTAR AL WESAL GOLD
+**Sugestão mais próxima / similares:** Bois Nuit, Tag Him Prestige, De La Marque Brune
 *Fontes: fragrantica*
 
 ## Artistic Perfumery GJ-02
@@ -314,7 +314,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Valaya, Delilah Blanc, Captcha 36
-**Perfil oposto:** La Nuit Rose, Fakhar Rose
+**Perfil oposto:** Anamaria Prodan, Love Strings
 *Fontes: fragrantica*
 
 ## Artistic Perfumery SL-01
@@ -335,7 +335,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Acordes:** floral branco (100), almiscarado (24), lavanda (24), aromático (12), floral (11), herbal (10), especiado fresco (10), fresco (7)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Eternity for Men, Beau Acute, Le Parfait Opus
-**Perfil oposto:** Elixir, Gayah
+**Perfil oposto:** Anamaria Prodan, MANAAL
 *Fontes: fragrantica*
 
 ## Artistic Perfumery VT
@@ -346,7 +346,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Acordes:** aromático (100), baunilha (91), lavanda (91), amadeirado (64), terroso (55), atalcado (27), especiado fresco (27), doce (23)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Khumar Born and Roma, Art Du’ Parfum, Phantom Parfum
+**Sugestão mais próxima / similares:** Khumar Born and Roma, Phantom Parfum, All You Need Is Love Pour Homme
 *Fontes: fragrantica*
 
 ## Attitude
@@ -359,11 +359,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.0435/5
 **Sensação e ocasiões (leitura editorial):** doçura macia e cremosa — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Good Girl, Blossom Love, La Rosa
-**Perfil oposto:** Solace, Busaina
+**Perfil oposto:** Alia, Aqua
 *Fontes: fragrantica*
 
 ## Aura
-**Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Rabanne Invictus (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2015 · **Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Rabanne Invictus (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Bergamota (100), Maçã (87), Limão (78), Black Cardamom (74)
 **Notas de coração:** Violeta (100), Íris (83), Lavanda (78), Gerânio (65), Pimenta (57)
 **Notas de fundo:** Almíscar (74), Sândalo (35), Âmbar (26), Vetiver
@@ -375,7 +375,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Aura Fresh
-**Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Versace Man Eau Fraîche (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2023 · **Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Versace Man Eau Fraîche (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Carambola (Star Fruit) (100), Limão (69), Bergamota (52), Cardamomo (23)
 **Notas de coração:** Sálvia (33), Pimenta (21)
 **Notas de fundo:** Notas Amadeiradas (35), Almíscar (33), Cedro (23), Âmbar (10), Açafrão
@@ -383,7 +383,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 250 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.144/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Starwalker, God of Fire, 212 VIP Men
+**Sugestão mais próxima / similares:** Starwalker, God of Fire, Paraty Men
 *Fontes: fragrantica, scento*
 
 ## Baroque Gold
@@ -396,7 +396,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** La Vie Est Belle, Le Parfait Mon Amour, Passion Woman
-**Perfil oposto:** Solace, Butterfly 3
+**Perfil oposto:** Ruh Al Ward, Admire
 *Fontes: fragrantica*
 
 ## Beach Party
@@ -409,7 +409,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.272/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Tropical Vibe, Club De Nuit Milestone Perfume Oil, Millésime Impérial
-**Perfil oposto:** Nuit Royale, Tribute
+**Perfil oposto:** Kayaan Classic, Soir
 *Fontes: fragrantica*
 
 ## Beau Acute
@@ -422,7 +422,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.1803/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Kaaf, Venetian Man, Versace Pour Homme
-**Perfil oposto:** Amber Oud Gold Edition, Banana Bliss
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica, scento*
 
 ## Beau Elegant Woman
@@ -435,7 +435,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.8824/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** L'Extase, Idôle, La Fede Lavish Rouge
-**Perfil oposto:** CLEOPATRA, Fierte
+**Perfil oposto:** CLEOPATRA, Artistic Perfumery GJ-02
 *Fontes: fragrantica*
 
 ## Beau Star
@@ -454,7 +454,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.375/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** J'adore, Anaïs Anaïs, Jardin de Paris
+**Sugestão mais próxima / similares:** J'adore, Anaïs Anaïs, Passion Of New York
 *Fontes: fragrantica*
 
 ## Black Knight
@@ -478,7 +478,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 247 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9271/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kashkha, Kashkha CPO, Safari Homme
+**Sugestão mais próxima / similares:** Kashkha CPO, Kashkha, Safari Homme
 *Fontes: fragrantica*
 
 ## Black Saffron
@@ -489,7 +489,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.0175/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Black Saffron, Erba Pura, Equest Gallop
-**Perfil oposto:** El Cielo Man, Man Eau Fraiche
+**Perfil oposto:** El Cielo Man, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Blue Homme
@@ -502,11 +502,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.1157/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Jorge di Profumo Aqua, Beau Acute, Le Parfait Opus
-**Perfil oposto:** Immortal, Ilham al Oud
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica, scento*
 
 ## Blue Sky
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Cassis (100), Abacaxi (94), Bergamota (82), Tangerina (53), Maçã (53), Limão (35), Pimenta Rosa (6)
 **Notas de coração:** Jasmim Sambac, Patchouli
 **Notas de fundo:** Vanilla Absolute (71), Ambroxan (71), Âmbar (59), Tabaco (29), Madeira de Cedro (24), Orquídea (6), Musgo
@@ -527,7 +527,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.8986/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Fahrenheit Parfum, Vitesse Carbon, Futura La Homme
-**Perfil oposto:** SUPREMACY COLLECTOR'S EDITION POUR HOMME, Y
+**Perfil oposto:** Taraf Black, Le Gemme Tygar
 *Fontes: fragrantica*
 
 ## Bois Nuit
@@ -588,7 +588,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Rosa, Violeta, Patchouli
 **Notas de fundo:** Âmbar, Almíscar
 **Sugestão mais próxima / similares:** Pacific Isles, Bucephalus XV, Club de Nuit Woman
-**Perfil oposto:** 9 PM Elixir, Lunamaris
+**Perfil oposto:** Fille en Aiguilles, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Bucephalus X
@@ -640,7 +640,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## CLUB DE NUIT BLING
-**Género:** Masculino · **Família:** Amadeirado · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Masculino · **Família:** Amadeirado · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cítricos (100)
 **Notas de coração:** Stardust (11), Flower Prism (10)
 **Notas de fundo:** Velvet Woods (36), Baunilha
@@ -652,7 +652,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## CLUB DE NUIT BLUE ICONIC
-**Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Toranja (100), Limão (76), Hortelã (36), Pimenta Rosa (21), Coentro (5)
 **Notas de coração:** Gengibre (52), Melão (20), Jasmim (8), Noz-Moscada (5)
 **Notas de fundo:** Notas Amadeiradas (67), Incenso (48), Sândalo (37), Âmbar (31), Cedro (25), Patchouli (13), Ládano
@@ -664,7 +664,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## CLUB DE NUIT INTENSE MAN LIMITED EDITION PARFUM
-**Género:** Masculino · **Concentração:** Parfum · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2021 · **Género:** Masculino · **Concentração:** Parfum · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Limão (100), Abacaxi (86), Lima (63), Pimenta Preta (55), Bergamota (51), Pimenta Rosa (35)
 **Notas de coração:** Jasmim (16), Rosa (5), Lírio-do-Vale (5), Frésia
 **Notas de fundo:** Almíscar Branco (66), Ambroxan (65), Âmbar Cinzento (46), Cedro (41), Couro (34), Patchouli (29)
@@ -681,11 +681,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Noz-Moscada, Pimenta, Violeta, Caraway
 **Notas de fundo:** Patchouli, Oud, Baunilha, Âmbar
 **Sugestão mais próxima / similares:** Club De Nuit Intense Woman Perfume Oil, Hunter Jungle Man, Club de Nuit Intense
-**Perfil oposto:** Ô de l'Orangerie, Farah
+**Perfil oposto:** Yashita, Hawwa Red
 *Fontes: scento*
 
 ## CLUB DE NUIT MALEKA
-**Género:** Feminino · **Concentração:** eau-de-parfum · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Olivier Cresp
+**Ano:** 2025 · **Género:** Feminino · **Concentração:** eau-de-parfum · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Olivier Cresp
 **Notas de topo:** Lychee (100), Bergamota (36), Pimenta Rosa
 **Notas de coração:** Íris (raiz) (73)
 **Notas de fundo:** Praliné (32), Ambroxan (15), Sândalo (13)
@@ -697,7 +697,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Caballo Pour Homme
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Bvlgari Tygar (~75%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2022 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Bvlgari Tygar (~75%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Graperfuit (100), Limão (36), Bergamota (32)
 **Notas de coração:** Gengibre (36), Violeta (32), Ambrette (9)
 **Notas de fundo:** Ambroxan (36), Almíscar (5), Patchouli (5), Vetiver
@@ -725,7 +725,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Tuberosa, Green leaves
 **Notas de coração:** Figo, Spice
 **Notas de fundo:** Sândalo, Powdery notes
-**Sugestão mais próxima / similares:** Queen, Warda, Chic
+**Sugestão mais próxima / similares:** Queen, Chic, Warda
 *Fontes: scento*
 
 ## Chic
@@ -746,7 +746,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Couro, Fruit
 **Notas de fundo:** Couro, Woody notes
 **Sugestão mais próxima / similares:** Club de Nuit Intense Man, Black Saffron, Lutfah Beyond Forever
-**Perfil oposto:** Le Male Le Parfum, Sauvage Eau Forte
+**Perfil oposto:** Invictus Victory, Buongiorno
 *Fontes: scento*
 
 ## Christian Provenzano II
@@ -755,7 +755,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Oud, Patchouli, Benjoim
 **Notas de fundo:** Patchouli, Couro, Âmbar
 **Sugestão mais próxima / similares:** ARMAF X Christian Provenzano II, SHK II, Azzure Oud
-**Perfil oposto:** MYSLF Eau de Parfum, The Manoeuvres of the Baroness
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Christian Provenzano III
@@ -772,7 +772,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Tuberosa, Ylang-Ylang, Fruit
 **Notas de fundo:** Almíscar, Âmbar, Baunilha, Patchouli, Woody notes
 **Sugestão mais próxima / similares:** J'adore Infinissime, ARMAF X Christian Provenzano IV, La Rosa
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Cloud 9
@@ -797,7 +797,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.2973/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Original Vetiver, Grey Vetiver, Dunescape
-**Perfil oposto:** 1 Million, Hawas Venom
+**Perfil oposto:** 1 Million, La Nuit de L'Homme
 *Fontes: fragrantica*
 
 ## Club De Nuit Intense Man Perfume Oil
@@ -834,11 +834,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.0108/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Noir de Noir, Club de Nuit Intense, CLUB DE NUIT INTENSE WOMAN
-**Perfil oposto:** Drops, Cotton Candy
+**Perfil oposto:** Hawwa Red, Allure of Love Rouge
 *Fontes: fragrantica*
 
 ## Club De Nuit Lionheart Man
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Le Male Elixir (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2025 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Le Male Elixir (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Hortelã (100), Lavanda (45)
 **Notas de coração:** Baunilha (96), Benjoim (22)
 **Notas de fundo:** Mel (40), Fava Tonka (9), Tabaco
@@ -850,7 +850,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Club De Nuit Lionheart Woman
-**Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Burberry Her (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2025 · **Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Burberry Her (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Baunilha (100), Lavanda
 **Notas de coração:** Cacau (82), Gengibre (71)
 **Notas de fundo:** Vanilla Absolute (100)
@@ -883,7 +883,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.0984/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Club de Nuit Milestone, Millésime Impérial, Green Irish Tweed
-**Perfil oposto:** The True Bold, Oud Velvet Mood
+**Perfil oposto:** Oud Madness, Qasr Al Oud
 *Fontes: fragrantica*
 
 ## Club De Nuit Sillage Perfume Oil
@@ -899,7 +899,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Club De Nuit Urban Man Elixir
-**Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Dior Sauvage (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2022 · **Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Dior Sauvage (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Bergamota (93), Pimenta Rosa (70), Jasmim (6), Flor de Laranjeira (5)
 **Notas de coração:** Lavanda (61), Elemi (17), Gerânio (13), Vetiver (11), Açafrão (8), Calêndula
 **Notas de fundo:** Ambroxan (100), Âmbar (46), Cedro (29), Patchouli (23), Ládano (2)
@@ -935,7 +935,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Club de Nuit Iconic
-**Género:** Masculino · **Concentração:** extrait · **Família:** Oriental Amadeirado · **Inspiração:** Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2026 · **Género:** Masculino · **Concentração:** extrait · **Família:** Oriental Amadeirado · **Inspiração:** Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Toranja (100), Pimenta Rosa (58), Limão (47), Hortelã (42), Coentro (16)
 **Notas de coração:** Gengibre (47), Melão (37), Jasmim (16), Noz-Moscada
 **Notas de fundo:** Incenso (100), Notas Amadeiradas (68), Sândalo (42), Âmbar (37), Cedro (26), Patchouli (16), Ládano (5)
@@ -951,8 +951,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Lychee, Bergamota, Noz-Moscada
 **Notas de coração:** Rosa Turca, Peónia, Almíscar, Baunilha
 **Notas de fundo:** Cashmeran, Madeira de Cedro, Incenso, Vetiver
-**Sugestão mais próxima / similares:** Club de Nuit White Imperiale, Niswah, Delina Exclusif
-**Perfil oposto:** PRIVATE KEY TO MY SOUL, Zamurrod
+**Sugestão mais próxima / similares:** Club de Nuit White Imperiale, Niswah, Dallah Turkish
+**Perfil oposto:** Absolute Chill, Ameer Al Arab
 *Fontes: scento*
 
 ## Club de Nuit Intense
@@ -965,11 +965,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.1052/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Noir de Noir, Jean Lowe Matière, Club De Nuit Intense Woman Perfume Oil
-**Perfil oposto:** So Candid, Musk Silk Supreme
+**Perfil oposto:** ODYSSEY BA HA MAS, Millésime Impérial
 *Fontes: fragrantica*
 
 ## Club de Nuit Intense Extrait
-**Género:** Masculino · **Concentração:** Extrait de Parfum · **Família:** Oriental Amadeirado · **Inspiração:** Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2025 · **Género:** Masculino · **Concentração:** Extrait de Parfum · **Família:** Oriental Amadeirado · **Inspiração:** Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Abacaxi (77), Limão (68), Bergamota (49), Cassis (47), Maçã (4)
 **Notas de coração:** Bétula (100), Rosa (40), Jasmim
 **Notas de fundo:** Patchouli (96), Baunilha (63), Âmbar Cinzento (33), Almíscar (22)
@@ -981,7 +981,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Club de Nuit Intense Man
-**Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Amadeirado Frutado · **Inspiração:** Aventus - Creed (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2015 · **Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Amadeirado Frutado · **Inspiração:** Aventus - Creed (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Limão (100), Abacaxi (46), Bergamota (40), Cassis (22), Maçã (10)
 **Notas de coração:** Bétula (63), Jasmim (4), Rosa
 **Notas de fundo:** Almíscar (28), Âmbar Cinzento (20), Patchouli (16), Baunilha (2)
@@ -1017,7 +1017,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Club de Nuit Intense Man Parfum
-**Género:** Masculino · **Concentração:** Parfum · **Família:** Oriental Amadeirado · **Inspiração:** Aventus - Creed (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2022 · **Género:** Masculino · **Concentração:** Parfum · **Família:** Oriental Amadeirado · **Inspiração:** Aventus - Creed (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Limão (100), Abacaxi (61), Bergamota (52), Cassis (29), Maçã (14)
 **Notas de coração:** Bétula (82), Jasmim (10), Rosa
 **Notas de fundo:** Âmbar Cinzento (36), Almíscar (33), Patchouli (22), Baunilha (7)
@@ -1041,7 +1041,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Club de Nuit Milestone
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Millésime Impérial - Creed (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2019 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Millésime Impérial - Creed (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Notas Marinhas (100), Frutas Vermelhas (59), Bergamota (32)
 **Notas de coração:** Violeta (40), White Woods (12), Sândalo (7)
 **Notas de fundo:** Almíscar (33), Ambroxan (29), Vetiver
@@ -1050,7 +1050,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.92/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Millésime Impérial, Club De Nuit Milestone Perfume Oil, Maleficent
-**Perfil oposto:** The True Bold, Oud Velvet Mood
+**Perfil oposto:** Oud Madness, Qasr Al Oud
 *Fontes: fragrantica, scento*
 
 ## Club de Nuit Oud
@@ -1063,7 +1063,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.8819/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Erba Pura, Kirke, Perfume Oasis
-**Perfil oposto:** C Woody Leather, Nuit Étoilée
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Club de Nuit Precieux
@@ -1072,11 +1072,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Anis, Lírio-do-Vale, Jasmim, Musgo de Carvalho, White Woods
 **Notas de fundo:** Âmbar, Madeira de Cedro, Couro, Patchouli, Almíscar, Baunilha, Ambroxan
 **Sugestão mais próxima / similares:** Club de Nuit Precieux I, Irth, Niswah
-**Perfil oposto:** Ocean Deep, Lion
+**Perfil oposto:** Infinite Pour Homme, Solo Pour Homme Blue
 *Fontes: scento*
 
 ## Club de Nuit Precieux I
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Abacaxi (100), Limão (67), Bergamota (53), Caramelo (41), Pimenta Rosa (35), Pera (29), Pimenta Preta (27)
 **Notas de coração:** Musgo de Carvalho (64), White Wood (45), Jasmim (9), Lírio-do-Vale (3), Anis
 **Notas de fundo:** Ambroxan (61), Almíscar Branco (28), Cedro (24), Patchouli (22), Couro (22), Âmbar (21), Baunilha (16)
@@ -1088,7 +1088,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Club de Nuit Precieux IV
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Gaultier Divine (~85%) · **Faixa de preço de referência:** R$130-220 · **Perfumista:** Vanessa Prudent
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Gaultier Divine (~85%) · **Faixa de preço de referência:** R$130-220 · **Perfumista:** Vanessa Prudent
 **Notas de topo:** Sea Salt (100), Bergamota (54), Maçã (23)
 **Notas de coração:** Ylang-Ylang (69), Frutas Vermelhas (23), White Lily (15), Jasmim
 **Notas de fundo:** Chantilly (69), Baunilha (62), Almíscar (38), Fava Tonka (15), Patchouli
@@ -1100,7 +1100,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Club de Nuit Sillage
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Cítrico Amadeirado · **Inspiração:** Silver Mountain Water - Creed (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2020 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Cítrico Amadeirado · **Inspiração:** Silver Mountain Water - Creed (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Bergamota (100), Limão (87), Lima (72), Cassis (51), Folha de Violeta (28), Gengibre (10)
 **Notas de coração:** Rosa (37), Jasmim (13), Íris (13)
 **Notas de fundo:** Ambroxan (67), Almíscar (65), Sândalo (2), Cedro
@@ -1112,7 +1112,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Club de Nuit Untold
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Baccarat Rouge 540 - MFK (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2022 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Baccarat Rouge 540 - MFK (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Açafrão (100), Jasmim
 **Notas de coração:** Madeira de Âmbar (90), Âmbar Cinzento (45)
 **Notas de fundo:** Fir Resin (15), Cedro (10)
@@ -1120,11 +1120,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 3626 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0568/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Baccarat Rouge 540, Instant Crush, Espada Malaki
+**Sugestão mais próxima / similares:** Baccarat Rouge 540, Instant Crush, Is It Me
 *Fontes: fragrantica, scento*
 
 ## Club de Nuit Urban Man
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2017 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Bergamota (100), Hortelã (89), Toranja (61), Cardamomo (11)
 **Notas de coração:** Gengibre (50), Lavanda (50), Cedro (39), Noz-Moscada
 **Notas de fundo:** Vetiver (75), Patchouli (61), Sândalo (36), Musgo de Carvalho (14)
@@ -1136,7 +1136,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Club de Nuit White Imperiale
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Delina Exclusif (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Delina Exclusif (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Lichia (62), Bergamota (18), Noz-Moscada (8)
 **Notas de coração:** Rosa Turca (100), Baunilha (53), Almíscar (39), Peónia (26)
 **Notas de fundo:** Baunilha (53), Incenso (16), Cashmeran (10), Cedro
@@ -1156,8 +1156,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 2978 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0393/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Coco Mademoiselle, Raindrops, Club De Nuit Woman Perfume Oil
-**Perfil oposto:** Miraj Exclusif, Le Parfum Absolu
+**Sugestão mais próxima / similares:** Coco Mademoiselle, Raindrops, Club de Nuit Woman Extreme Edition
+**Perfil oposto:** Miraj Exclusif, Pure Oriental
 *Fontes: fragrantica, scento*
 
 ## Club de Nuit Woman Extreme Edition
@@ -1185,7 +1185,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Connoisseur Man
-**Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** YSL Y Le Parfum (~75%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2024 · **Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** YSL Y Le Parfum (~75%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Maçã Verde (100), Toranja (89), Gengibre (78), Aldeídos (67)
 **Notas de coração:** Gerânio (44), Lavanda, Sálvia
 **Notas de fundo:** Fava Tonka (44), Olívano (44), Patchouli (33), Cedro (33)
@@ -1193,7 +1193,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 91 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.033/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Y Eau de Toilette, Hugo, Orchestra Tempo Tune
+**Sugestão mais próxima / similares:** Y Eau de Toilette, Orchestra Tempo Tune, Hugo
 *Fontes: fragrantica, scento*
 
 ## Connoisseur Woman
@@ -1201,7 +1201,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Bergamota, Tangerina, Pera
 **Notas de coração:** Flor de Laranjeira, Jasmim Sambac, Neroli
 **Notas de fundo:** Almíscar, Baunilha, Benjoim, Âmbar, Fava Tonka
-**Sugestão mais próxima / similares:** Optimystic Paradox, Yellow Diamond Intense, Odyssey Homme
+**Sugestão mais próxima / similares:** Optimystic Paradox, Yellow Diamond Intense, Uniq Effects of Uniq
 *Fontes: scento*
 
 ## Cool Ace
@@ -1213,7 +1213,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Shiyaaka Blue, SAYAAD AL QULOOB, Blue Hawk
+**Sugestão mais próxima / similares:** Shiyaaka Blue, Blue Hawk, SAYAAD AL QULOOB
 *Fontes: fragrantica*
 
 ## Courageux
@@ -1226,7 +1226,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Oajan, Fawah Midnight Edition, Legion
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Craze
@@ -1242,7 +1242,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Craze Bleu
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Ralph Lauren Polo Blue (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2020 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Ralph Lauren Polo Blue (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Cominho (50), Amêndoa (38), Heliotrópio (25)
 **Notas de coração:** Sálvia (100), Lavanda (88), Bergamota (88), Bitter Almond (38)
 **Notas de fundo:** Sândalo (38), Jasmim (25), Âmbar (13), Baunilha
@@ -1251,7 +1251,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.3182/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Polo Blue, Explorer Ultra Blue, PRIVATE KEY TO MY SOUL
-**Perfil oposto:** Tribute, Tabac
+**Perfil oposto:** Almas, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Craze Noir
@@ -1312,7 +1312,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.1111/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Elie Saab Le Parfum Eau de Toilette, VOCE VIVA, Skin Couture Gold
-**Perfil oposto:** Cinderella, Noora Onyx
+**Perfil oposto:** Riqqa Pour Femme, Club De Nuit Woman Perfume Oil
 *Fontes: fragrantica*
 
 ## Delicacy Cotton Candy
@@ -1325,7 +1325,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Opus Femme, Musc Noir Rose for Her, Harmony
-**Perfil oposto:** Saviour Intense, Moonstone Bleu
+**Perfil oposto:** Lelas Chilly Chill, Turath Malaki
 *Fontes: fragrantica*
 
 ## Delights Dubai Delicacy Cotton Candy
@@ -1334,7 +1334,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Jasmim, Rosa
 **Notas de fundo:** Baunilha, Benjoim, Madeira de Cedro
 **Sugestão mais próxima / similares:** Niswah, Delicacy Cotton Candy, Royal Amber Oud pour Homme
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Derby Club House
@@ -1370,7 +1370,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 119 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1681/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Terre d'Hermès, Vetiver and Orange, Three Dimensions
+**Sugestão mais próxima / similares:** Terre d'Hermès, Toro Pour Homme, Vetiver and Orange
 *Fontes: fragrantica*
 
 ## Derby Club House Blanche
@@ -1383,7 +1383,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.0134/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Silver Mountain Water, Silver, Club de Nuit Sillage
-**Perfil oposto:** Shaghaf Oud Elixir, Oud Satin
+**Perfil oposto:** RAA'D, 2000 - The Roots
 *Fontes: fragrantica*
 
 ## Derby Club House Fairmount
@@ -1459,7 +1459,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.0556/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Ombré Leather, Tuscan Leather, Black Afgano
-**Perfil oposto:** Fresh As Citrus, Melted Spell
+**Perfil oposto:** Wicked Noir, Fresh
 *Fontes: fragrantica*
 
 ## Desert Night
@@ -1484,7 +1484,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.9767/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Azzure Oud, SHK II, Mysterium
-**Perfil oposto:** Pacific Blue, Niche Royal Vert
+**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
 *Fontes: fragrantica*
 
 ## Desert Star
@@ -1500,7 +1500,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Dubai Nights Midnight
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Bergamota (46), Lavanda (41)
 **Notas de coração:** Flor de Laranjeira (100), Gerânio (15)
 **Notas de fundo:** Patchouli (57), Notas Amadeiradas
@@ -1512,7 +1512,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Dubai Nights Umbra
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Gengibre (28), Pimenta Rosa (11), Toranja (11), Hortelã, Yuzu
 **Notas de coração:** Violet Leaves (72), Notas Aquáticas (11)
 **Notas de fundo:** Madeira de Guaiaco (100), Madeira de Cedro (39), Âmbar Cinzento (11)
@@ -1524,7 +1524,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Dunescape
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Laranja Sanguínea (100), Bergamota (76), Tangerina (70), Gengibre (43), Limão (43), Sálvia (43), Zimbro (37)
 **Notas de coração:** Maçã (61), Notas Ozónicas (50), Cashmeran (28), Gerânio (26), Rosa
 **Notas de fundo:** Almíscar (28), Sândalo (26), Âmbar (26)
@@ -1532,8 +1532,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 285 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5228/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Odyssey Mega Man, Y Eau de Toilette, AMEER AL ARAB IMPERIUM
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Sugestão mais próxima / similares:** Odyssey Mega, Y Eau de Toilette, AMEER AL ARAB IMPERIUM
+**Perfil oposto:** Evoke Red Edition Him, Bleu Infini
 *Fontes: fragrantica, scento*
 
 ## Dynamic
@@ -1567,7 +1567,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Effects Of Uniq
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pera (47), Tangerina (19)
 **Notas de coração:** Baunilha (100), Flor de Laranjeira (39)
 **Notas de fundo:** Café (72), Caramelo (64), Madeira de Cedro (39), Patchouli (3), Almíscar Branco
@@ -1579,7 +1579,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Ego Exotic
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Creed Wind Flowers (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2023 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Creed Wind Flowers (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Flor de Laranjeira (100), Pêssego
 **Notas de coração:** Jasmim Sambac (75), Tuberosa (72), Rosa (9)
 **Notas de fundo:** Sândalo (50), Almíscar (41), Íris (38), Praliné
@@ -1591,7 +1591,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Ego Panthera
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Limão (80), Pimenta Rosa (60), Olívano (20), Cardamon
 **Notas de coração:** Sálvia Esclareia (60), Lavanda (20)
 **Notas de fundo:** Âmbar (100), Vetiver (40), Couro (40), Sândalo, Madeira de Cedro, Ambroxan
@@ -1615,7 +1615,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Ego Tigre
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Aquatic notes (95), Bergamota (55), Abacaxi (45), Maçã
 **Notas de coração:** Patchouli (100), Rosa (45), Jasmim (10)
 **Notas de fundo:** Musgo de Carvalho (90), Âmbar Cinzento (60), Almíscar (55), Âmbar (35), Baunilha (15)
@@ -1645,8 +1645,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** ODYSSEY TYRANT SPECIAL EDITION, The Warrior Man, Odyssey Tyrant Body Mist
-**Perfil oposto:** Mayar, Tribute
+**Sugestão mais próxima / similares:** The Warrior Man, All You Need is Desire, ODYSSEY TYRANT SPECIAL EDITION
+**Perfil oposto:** Kayaan Classic, Jade
 *Fontes: fragrantica*
 
 ## Elite Women Pink
@@ -1670,7 +1670,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Skin Couture Classic, High Street Midnight, High Street
+**Sugestão mais próxima / similares:** High Street Midnight, Skin Couture Classic, High Street
 *Fontes: fragrantica*
 
 ## Eter Desert Breeze
@@ -1679,7 +1679,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Oud
 **Notas de fundo:** Sândalo, Almíscar
 **Sugestão mais próxima / similares:** Legasi pour Femme, Excellus Woman, Ahl
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Tag Him Uomo Rosso, Babycat
 *Fontes: scento*
 
 ## Eternia Man
@@ -1691,7 +1691,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 62 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.129/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Victory, Evoke Blue Homme, Paradox Vetivier
+**Sugestão mais próxima / similares:** Victory, Evoke Blue Homme, Magnificent Blue
 *Fontes: fragrantica*
 
 ## Eternia Man Limited Edition
@@ -1699,7 +1699,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Pimenta, Toranja, Laranja, Bergamota
 **Notas de coração:** Vetiver, Incenso (olívano), Âmbar
 **Notas de fundo:** Açafrão, Sálvia, Cipreste, Rosa
-**Sugestão mais próxima / similares:** Eternia Man, Aura Fresh, Magnificent Blue
+**Sugestão mais próxima / similares:** Eternia Man, Odyssey Mandarin Sky, Magnificent Blue
 *Fontes: scento*
 
 ## Eternia Woman
@@ -1718,7 +1718,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Excellus Men
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Carolina Herrera CH Men (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2019 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Carolina Herrera CH Men (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Toranja (86), Neroli (71), Bergamota (57)
 **Notas de coração:** Noz-Moscada (86), Notas Amadeiradas (71), Jasmim (57)
 **Notas de fundo:** Couro (100), Vetiver (57), Sândalo (57), Âmbar
@@ -1739,7 +1739,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.8667/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** London, J'adore Parfum d'eau, Twinkle
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Perfil oposto:** Tag Him Uomo Rosso, Evoke Red Edition Him
 *Fontes: fragrantica, scento*
 
 ## Extreme Warrior
@@ -1752,7 +1752,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.0667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Wanted by Night, Voyage Bleu, Tag Him Man
-**Perfil oposto:** Ilham al Oud, Hawas Venom
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Fade Denim Edit
@@ -1772,7 +1772,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Abacaxi, Bergamota, Cardamomo, Davana
 **Notas de coração:** Âmbar, Gerânio, Alecrim
 **Notas de fundo:** Couro, Oud, Âmbar, Almíscar, Patchouli, Vetiver
-**Sugestão mais próxima / similares:** Ego The Falcon, Individuel, Acqua di Nabeel Absolute
+**Sugestão mais próxima / similares:** Ego The Falcon, Individuel, CAFÉ CITADEL
 *Fontes: scento*
 
 ## Feroce
@@ -1812,7 +1812,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Futura La Homme
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Dior Homme (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2010 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Dior Homme (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Lavanda (59), Sálvia (10), Bergamota (1)
 **Notas de coração:** Íris (100), Âmbar (22), Café (21)
 **Notas de fundo:** Vetiver (10), Couro (6), Cedro
@@ -1824,7 +1824,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Futura La Homme Intense
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Montblanc Emblem (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2010 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Montblanc Emblem (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Sálvia (100), Toranja (70), Cardamomo
 **Notas de coração:** Canela (80), Violet Leaves (50), Lavanda (40)
 **Notas de fundo:** Notas Amadeiradas (60), Fava Tonka (50)
@@ -1840,8 +1840,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Tangerina, Pimenta Rosa, Rosa
 **Notas de coração:** Almíscar, Baunilha
 **Notas de fundo:** Damasco, Pêssego
-**Sugestão mais próxima / similares:** Odyssey Pink Pop, Odyssey Marshmallow, Boulevard of New York
-**Perfil oposto:** Eternity for Men, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Odyssey Pink Pop, Odyssey Marshmallow, L'Extase
+**Perfil oposto:** Morning Chess, Wild Aoud
 *Fontes: scento*
 
 ## Gold
@@ -1854,7 +1854,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.7928/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Le Parfum, Seine Amour Belvico, Delicious Bouquet
-**Perfil oposto:** Cinderella, Noora Onyx
+**Perfil oposto:** Riqqa Pour Femme, Club De Nuit Woman Perfume Oil
 *Fontes: fragrantica*
 
 ## Grandeur
@@ -1879,7 +1879,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.6552/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Delina Exclusif, Delina, Wood Sage & Sea Salt
-**Perfil oposto:** Farah, Chic Velvet Vert Secret
+**Perfil oposto:** Butterfly 3, Mihrimah Sultan Elixir
 *Fontes: fragrantica*
 
 ## Heart
@@ -1892,7 +1892,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Kismet for Men, Tuxedo, Faris Al Arab
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## High Street
@@ -1929,7 +1929,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.7941/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Lullaby, Hypnotic Poison Eau de Parfum, COFFEE BLEND
-**Perfil oposto:** Luminescence for Him, Pride Red Moon Men
+**Perfil oposto:** His Highness Victory, Arabia Heroes
 *Fontes: fragrantica*
 
 ## Hunter For Women
@@ -1948,7 +1948,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Hunter Jungle Man
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2023 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Bergamota (67), Lavanda (67), Cominho (67), Notas Verdes (33), Cardamomo (33)
 **Notas de coração:** Jasmim (100), Violeta (67), Noz-Moscada (67), Cominho (67), Canela, Rosa
 **Notas de fundo:** Sândalo (100), Couro (100), Âmbar (100), Oud (100), Cedro (67), Patchouli
@@ -1960,7 +1960,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Hunter Killer Man
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2023 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Incenso (77), Pimenta (60), Noz-Moscada (33), Canela (30), Açafrão (30), Maçã Verde (10)
 **Notas de coração:** Patchouli (100), Jasmim (43), Lavanda (7)
 **Notas de fundo:** Tabaco (60), Vetiver (57), Madeira de Guaiaco (50), Âmbar (27), Baunilha
@@ -1969,7 +1969,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.2143/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Red Tobacco, Carlisle, Signatures No II
-**Perfil oposto:** Libre Vanille Couture, Libre Eau de Toilette
+**Perfil oposto:** Walking on Via Fiori Oscuri, Cassiopea
 *Fontes: fragrantica, scento*
 
 ## Hunter for Man
@@ -1977,8 +1977,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Cardamomo, Madeira de Cedro, Alecrim, Toranja
 **Notas de coração:** Incenso (olívano), Ylang-Ylang, Tuberosa
 **Notas de fundo:** Madeira de Cedro, Sândalo, Vetiver
-**Sugestão mais próxima / similares:** Opus I, Skin Couture Gold Men, Blonde Amber
-**Perfil oposto:** 212 VIP Black, Riflesso
+**Sugestão mais próxima / similares:** Opus I, Blonde Amber, Skin Couture Gold Men
+**Perfil oposto:** Morning Chess, Forever Wanted Elixir
 *Fontes: scento*
 
 ## Hypnotic
@@ -1990,12 +1990,12 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** La Vie Est Belle, Khadlaj 25 Loyalty, Bodacious
-**Perfil oposto:** Fresh As Citrus, Craze Bleu
+**Sugestão mais próxima / similares:** La Vie Est Belle, Khadlaj 25 Loyalty, YUM YUM
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## ISLAND BREEZE
-**Género:** Feminino · **Concentração:** eau-de-parfum · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Concentração:** eau-de-parfum · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pêssego (100), Wild Berries (78)
 **Notas de coração:** Rosa
 **Notas de fundo:** Almíscar Branco (56)
@@ -2003,8 +2003,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 73 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.5205/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Raspberry Woman, Club de Nuit Oud, Arabian Rose
-**Perfil oposto:** Touch Oud, Artistic Perfumery GJ-02
+**Sugestão mais próxima / similares:** Raspberry Woman, Arabian Rose, Club de Nuit Oud
+**Perfil oposto:** Artistic Perfumery GJ-02, Touch Oud
 *Fontes: fragrantica, scento*
 
 ## Imperia
@@ -2029,7 +2029,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.5905/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** It's Essential, Dunescape, Connoisseur Man
-**Perfil oposto:** Solid, Immortal
+**Perfil oposto:** Ghazi Oud, Hawas Venom
 *Fontes: fragrantica*
 
 ## Infinity For Women
@@ -2050,7 +2050,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Flores Brancas, Maçã
 **Notas de coração:** Flores Brancas, Powdery notes
 **Notas de fundo:** Animalic Notes, Almíscar
-**Sugestão mais próxima / similares:** Saadaik, Dunescape, Strawbea
+**Sugestão mais próxima / similares:** Odyssey Pink Pop, Elite Women Pink, Strawbea
 *Fontes: scento*
 
 ## Infinity silver
@@ -2074,7 +2074,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Island Bliss
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
 **Notas de topo:** Wild Berries (40), Notas Verdes
 **Notas de coração:** Coco (100), Flor de Laranjeira (63), Lactones (40), Nenúfar (35)
 **Notas de fundo:** Baunilha (42), Almíscar (29), Fava Tonka (21)
@@ -2083,7 +2083,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.7362/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** ISLAND BREEZE, The Pride of Armaf Rose Oud, Orza
-**Perfil oposto:** Oud for Greatness Neo, Patchouli on Fire
+**Perfil oposto:** Morning Chess, Viking Cologne
 *Fontes: fragrantica, scento*
 
 ## Island Bliss Delights
@@ -2173,8 +2173,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8462/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Fruiteek, Legend Eau de Parfum, Venetian Man
-**Perfil oposto:** Solace, Gayah
+**Sugestão mais próxima / similares:** Fruiteek, Legend Eau de Parfum, Atardecer
+**Perfil oposto:** Shalki Yellow, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## Katarina Leaf
@@ -2186,7 +2186,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 18 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8889/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Fahrenheit Parfum, Night Club Silver, Daisy
+**Sugestão mais próxima / similares:** Night Club Silver, Fahrenheit Parfum, White Lava
 *Fontes: fragrantica*
 
 ## Katarina Light Blue
@@ -2198,11 +2198,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 95 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.4421/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Manifesto, Daarej, Hundred Silent Ways
+**Sugestão mais próxima / similares:** Manifesto, Daarej, Alien Extraintense
 *Fontes: fragrantica*
 
 ## King
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Scandal Absolu Pour Homme (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2024 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Scandal Absolu Pour Homme (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Mirabelle (100), Notas Frutadas (42)
 **Notas de coração:** Chestnut (67), Gourmand Accord (61), Especiarias (12)
 **Notas de fundo:** Sândalo (53), Âmbar (42), Notas Atalcadas (37), Balsamic Notes
@@ -2211,7 +2211,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.5767/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Odyssey Mandarin Sky, Scandal Pour Homme, Scandal pour Homme le Parfum
-**Perfil oposto:** Soryani Pour Homme, Ibreez Pour Homme
+**Perfil oposto:** Solo Pour Homme Blue, Surf
 *Fontes: fragrantica*
 
 ## Kunafa Chocolate
@@ -2224,11 +2224,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.76/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** ODYSSEY DUBAI CHOCOLAT, Dubai Chocolate, La Fede Brown Choco
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: fragrantica*
 
 ## La Rosa
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Lancôme La Vie Est Belle and Viktor & Rolf Flowerbomb (~65%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2016 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Lancôme La Vie Est Belle and Viktor & Rolf Flowerbomb (~65%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Pera (93), Cassis (46), Pimenta Rosa (25), Bergamota
 **Notas de coração:** Flor de Laranjeira (61), Mimosa (18), Jasmim (14), Tuberosa (11), Ylang-Ylang (7)
 **Notas de fundo:** Praliné (100), Avelã (86), Fava Tonka (75), Patchouli (64), Vetiver
@@ -2244,7 +2244,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Bergamota, Tangerina, Aldeídos
 **Notas de coração:** Lavanda, Flor de Laranjeira
 **Notas de fundo:** Baunilha, Cumarina, Âmbar
-**Sugestão mais próxima / similares:** Orchestra Tempo Tune, Masterpiece Safran Mandarin, Iconic Dubai III
+**Sugestão mais próxima / similares:** Orchestra Tempo Tune, Blue Sky, Iconic Dubai III
 *Fontes: scento*
 
 ## Le Femme
@@ -2260,7 +2260,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Le Parfait Adika
-**Família:** Cítrico (derivada dos acordes)
+**Ano:** 2025 · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Damasco (100), Laranja (100), Tangerina (50)
 **Notas de coração:** Nectarine (100), Peónia (100), Rosa (50)
 **Notas de fundo:** Ambroxan (50), Almíscar Branco
@@ -2287,7 +2287,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Le Parfait Mon Amour
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Flor de Laranjeira, Pimenta Rosa, Pera
 **Notas de coração:** Café (100), Jasmim (50), Bitter Almond, Alcaçuz
 **Notas de fundo:** Madeira de Caxemira, Patchouli, Baunilha, Cedro
@@ -2296,11 +2296,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.1538/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Safari La Femme, Opio Noir, Opera Noir
-**Perfil oposto:** Morning Chess, Nuit Étoilée
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Le Parfait Opus
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Tangerina (100), Lavanda (100), Cassis, Petitgrain
 **Notas de coração:** Flor de Laranjeira (100), Lavanda (100), Jasmim (100)
 **Notas de fundo:** Cedro (100), Baunilha, Âmbar, Almíscar
@@ -2321,7 +2321,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.7097/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Philos Centro, Chance Eau Fraîche, La Vie Est Belle Intensément
-**Perfil oposto:** Nuit Étoilée, Oros the Inventor Black
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Le Parfait Panache Deso Roll-on
@@ -2362,8 +2362,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Acordes:** frutado (100), tropical (86), fresco (57), aquático (29)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Eternity Moment, Delicate Rose, Elena
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Eternity Moment, Delicate Rose, Versace Pour Femme
+**Perfil oposto:** Tag Him Uomo Rosso, Babycat
 *Fontes: fragrantica, scento*
 
 ## Legasi pour Femme
@@ -2372,7 +2372,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Jasmim, Canela, Maçã, Lírio-do-Vale
 **Notas de fundo:** Sândalo, Almíscar, Madeira de Cedro
 **Sugestão mais próxima / similares:** Roses de Chloé, Legasi Man, Musk Rose
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Tag Him Uomo Rosso, Babycat
 *Fontes: scento*
 
 ## Legesi Pour Homme
@@ -2385,11 +2385,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.3525/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Beau Acute, Platinum, Risala
-**Perfil oposto:** SUPREMACY COLLECTOR'S EDITION POUR HOMME, Y
+**Perfil oposto:** Le Gemme Tygar, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Let's Move Salsa
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Flor de Laranjeira (100), Neroli (100), Bergamota (40)
 **Notas de coração:** Jasmim (60), Rosa (60), Pistachio (40), Pimenta
 **Notas de fundo:** Baunilha (40), Sândalo (20), Almíscar (20)
@@ -2401,7 +2401,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Let's Move Tango
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2026 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Bergamota (14)
 **Notas de coração:** Solar Notes (100), Amêndoa (57), Cereja (57), Frangipani (43), Peónia
 **Notas de fundo:** Baunilha (43), Notas Amadeiradas, Patchouli, Almíscar
@@ -2413,7 +2413,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Luna
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Bergamota (67), Italian Lemon (50), Maçã (50)
 **Notas de coração:** Flor de Laranjeira (100), Rosa (100), Peónia (67), Frésia (50), Marshmallow (33), Morango (33), Coco (33)
 **Notas de fundo:** Mirabelle (83), Almíscar (50), Chantilly (33), Framboesa (33), Âmbar (33), Baunilha (17), Mel (17), Açúcar (17), Patchouli
@@ -2425,7 +2425,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## MAGNIFIQ
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Tangerina (100), Laranja (75), Bergamota
 **Notas de coração:** Rosa (100), Jasmim (100), Mimosa (25), Ylang-Ylang
 **Notas de fundo:** Almíscar (100), Patchouli (75), Baunilha (75), Vetiver (25), Fava Tonka
@@ -2464,7 +2464,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Magnificent Jardin
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Pistachio (100), Ice cream (60), Cardamomo (40), Avelã (20)
 **Notas de coração:** Framboesa (60), Jasmim (60), Peónia (40), Pera (20), Lírio-do-Vale, Gerânio
 **Notas de fundo:** Chantilly (60), Cotton Candy (60), Marshmallow (60), Sândalo (60), Cacau (40), Fava Tonka (20), Cedro (20)
@@ -2473,7 +2473,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Luscious, INEKAS SOLIS, KHAIR PISTACHIO
-**Perfil oposto:** Morning Chess, Nuit Étoilée
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Magnificent Pour Homme
@@ -2489,7 +2489,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Magnificent Satin
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Jasmim Sambac, Lima
 **Notas de coração:** Flor de Laranjeira (100), Heliotrópio (100), Damasco (100), Vetiver
 **Notas de fundo:** Notas Amadeiradas, Ambroxan
@@ -2509,7 +2509,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 57 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0175/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Royal Amber Oud pour Homme, Empressa, Club de Nuit Woman
+**Sugestão mais próxima / similares:** Royal Amber Oud pour Homme, Club de Nuit Woman, Empressa
 *Fontes: fragrantica, scento*
 
 ## Maison Luxe Elixir
@@ -2521,8 +2521,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 27 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1111/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Loren, Crying of Evil, Godolphin
-**Perfil oposto:** Amber Sogara, Lazuli
+**Sugestão mais próxima / similares:** Loren, Crying of Evil, Cuir Infrarouge
+**Perfil oposto:** Eau Debonaire, Venti Sublime
 *Fontes: fragrantica*
 
 ## Marjan Gold
@@ -2535,7 +2535,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.6842/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Black Saffron, Tuscan Leather, Ombré Leather
-**Perfil oposto:** Zamurrod, Shadow Ice
+**Perfil oposto:** Absolute Chill, Fresh
 *Fontes: fragrantica*
 
 ## Marjan Red
@@ -2547,11 +2547,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8571/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Ventana Marine, Factory Edition: Warm Leather, Ani
+**Sugestão mais próxima / similares:** Ventana Marine, Factory Edition: Warm Leather, The Pride of Armaf Pour Homme
 *Fontes: fragrantica*
 
 ## Marjan Silver
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Chanel Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2016 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Chanel Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Toranja (100), Bergamota (57), Pimenta Rosa
 **Notas de coração:** Limão (71), Hortelã (29), Gengibre (14), Noz-Moscada
 **Notas de fundo:** Sândalo (14), Cedro, Patchouli, Vetiver
@@ -2560,11 +2560,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.1944/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Bleu de Chanel, Tag Him Man, Bois Luxura
-**Perfil oposto:** Ilham al Oud, Hawas Venom
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Match Point
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Abacaxi, Bergamota, Cardamomo
 **Notas de coração:** Lavanda, Gerânio, Canela
 **Notas de fundo:** Patchouli, Cedro, Almíscar
@@ -2585,7 +2585,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.4762/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Jean Lowe Ombre, Oud Noir, Ombre Oud Intense Black
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Mignon Black
@@ -2621,11 +2621,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Mignon Eau de Parfum, Ego Exotic, La Voie
+**Sugestão mais próxima / similares:** Mignon Eau de Parfum, Ego Exotic, My Way
 *Fontes: fragrantica*
 
 ## Mirage Man
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2026 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Especiarias (100), Bergamota (60), Cítricos (40)
 **Notas de coração:** Aromatic Notes (60), Pimenta (60), Lavanda (20)
 **Notas de fundo:** Almíscar (80), Âmbar (60), Notas Amadeiradas (40), Patchouli
@@ -2637,7 +2637,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Mirage Woman
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2026 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Petitgrain (100), Tangerina (80), Cassis (60), Laranja (60)
 **Notas de coração:** Flor de Laranjeira (100), Jasmim Sambac (80), Lavanda (20)
 **Notas de fundo:** Cedro (40), Almíscar (40), Baunilha de Madagáscar (20), Âmbar
@@ -2653,8 +2653,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Amêndoa, Rosa, Jasmim, Bergamota
 **Notas de coração:** Tuberosa, Flor de Laranjeira, Daffodil, Café
 **Notas de fundo:** Baunilha, Fava Tonka, Âmbar, Sândalo, Madeira de Cedro
-**Sugestão mais próxima / similares:** Attitude, Good Girl, Celestial iris
-**Perfil oposto:** Cedrus Blanc, Essence No. 7 Neroli
+**Sugestão mais próxima / similares:** Attitude, Good Girl, The Pride of Armaf pour Femme
+**Perfil oposto:** Khashab Al Oud, Nicocello
 *Fontes: scento*
 
 ## Miss Armaf Catwalk
@@ -2663,7 +2663,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Pêssego, Jasmim, Lírio
 **Notas de fundo:** Baunilha, Almíscar, Ambroxan
 **Sugestão mais próxima / similares:** Miss Armaf Chic, Le Parfait Adika, Orchestra Legato Lux
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Miss Armaf Chic
@@ -2672,7 +2672,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Jasmim, Peónia, Flor de Laranjeira
 **Notas de fundo:** Patchouli, Almíscar, Baunilha, Ambroxan, Madeira de Cedro, Musgo de Carvalho
 **Sugestão mais próxima / similares:** Chic, Mon Paris, Luna
-**Perfil oposto:** Nuit Royale, Tribute
+**Perfil oposto:** Khashab Al Oud, Jade
 *Fontes: scento*
 
 ## Miss Armaf Dazzling
@@ -2689,7 +2689,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Fruit, Pêssego
 **Notas de fundo:** Âmbar, Almíscar, Patchouli
 **Sugestão mais próxima / similares:** Club de Nuit Woman, Profumi D'art 03 Legni Dolci Bruciati, Ego Tigre
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Ormonde Woman, Fille en Aiguilles
 *Fontes: scento*
 
 ## Miss Armaf Magnifiq
@@ -2697,7 +2697,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Tangerina, Laranja, Bergamota
 **Notas de coração:** Rosa, Jasmim, Mimosa, Ylang-Ylang
 **Notas de fundo:** Almíscar, Patchouli, Baunilha, Vetiver, Fava Tonka
-**Sugestão mais próxima / similares:** Miss Armaf Mystique, Coco Blend, Coco Mademoiselle
+**Sugestão mais próxima / similares:** Miss Armaf Mystique, Como Moiselle, Coco Mademoiselle
 *Fontes: scento*
 
 ## Miss Armaf Mystique
@@ -2705,7 +2705,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Bergamota, Laranja, Pera, Tangerina
 **Notas de coração:** Morango, Baunilha, Rosa, Passion fruit, Jasmim, Mimosa, Ylang-Ylang
 **Notas de fundo:** Patchouli, Café, Vetiver, Fava Tonka, Baunilha
-**Sugestão mais próxima / similares:** Miss Armaf Magnifiq, Mystique, One Night in Arabia
+**Sugestão mais próxima / similares:** Miss Armaf Magnifiq, Mystique, Art D' Amour pour Femme
 *Fontes: scento*
 
 ## Miss Armaf Voce Viva
@@ -2713,11 +2713,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Tangerina, Pera, Pimenta Rosa
 **Notas de coração:** Flor de Laranjeira, Jasmim, Heliotrópio
 **Notas de fundo:** Madeira de Cedro, Sândalo, Almíscar
-**Sugestão mais próxima / similares:** Ishq Al Ward, Aira, Lucius
+**Sugestão mais próxima / similares:** Aira, Ishq Al Ward, Lucius
 *Fontes: scento*
 
 ## Momento Fleur Woman
-**Família:** Cítrico (derivada dos acordes)
+**Ano:** 2019 · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Magnólia (78), Neroli (44), Pêssego (44), Tangerina (22), Melão (22)
 **Notas de coração:** Jasmim (44), Narciso (22), Tuberosa (11), Lírio (11)
 **Notas de fundo:** Flores Brancas (100), Almíscar (67), Amora (11), Baunilha
@@ -2729,7 +2729,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Momento Lace Woman
-**Família:** Frutado (derivada dos acordes)
+**Ano:** 2019 · **Família:** Frutado (derivada dos acordes)
 **Notas de topo:** Fruits (63)
 **Notas de coração:** Íris (100), Peónia (88), Jasmim (75), Gerânio (13), Tuberosa
 **Notas de fundo:** Baunilha (63), Vetiver (13), Patchouli (13), Fava Tonka (13)
@@ -2737,7 +2737,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0667/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** La Vie Est Belle Intensément, Fannan Wardi, Black Star Her
+**Sugestão mais próxima / similares:** La Vie Est Belle Intensément, La Vie Est Belle, Ode
 *Fontes: fragrantica, scento*
 
 ## Monarque
@@ -2758,7 +2758,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Rosa, Jasmim, Oud
 **Notas de fundo:** Sândalo, Âmbar, Almíscar
 **Sugestão mais próxima / similares:** Hunter Jungle Man, Niche Black Onyx, Sehr Aleuyun Sawdaa
-**Perfil oposto:** 212 VIP Black, Colonia Il Profumo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Mosaic Topaz Malaky
@@ -2793,7 +2793,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.1569/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** La Nuit Trésor, Modest Pour Femme Deux, Signature True
-**Perfil oposto:** Chic Velvet Vert Secret, Maria
+**Perfil oposto:** Ruh Al Ward, Star Magnolia
 *Fontes: fragrantica*
 
 ## Niche Black Onyx
@@ -2801,8 +2801,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Cardamomo, Limão, Canela
 **Notas de coração:** Mirra, Oud, Rosa
 **Notas de fundo:** Âmbar, Almíscar, Patchouli
-**Sugestão mais próxima / similares:** Mosaic Opal Malaky, Hunter Jungle Man, Sehr Aleuyun Sawdaa
-**Perfil oposto:** 212 VIP Black, Colonia Il Profumo
+**Sugestão mais próxima / similares:** Hunter Jungle Man, Mosaic Opal Malaky, Sehr Aleuyun Sawdaa
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Niche Oud
@@ -2811,7 +2811,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Madeira de Cedro, Íris, Pimenta
 **Notas de fundo:** Couro, Patchouli, Baunilha, Âmbar
 **Sugestão mais próxima / similares:** Niche White Diamond, Oud, Irth
-**Perfil oposto:** Riflesso, Libre Eau de Toilette
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: scento*
 
 ## Niche Pink Coral
@@ -2819,8 +2819,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Laranja, Bergamota
 **Notas de coração:** Rosa, Jasmim
 **Notas de fundo:** Almíscar, Patchouli, Vetiver, Baunilha
-**Sugestão mais próxima / similares:** Venetian Man, Colonia Essenza, Miss Armaf Magnifiq
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Venetian Man, Colonia Essenza, Club de Nuit Woman
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Niche Purple Amethyst
@@ -2829,7 +2829,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Magnólia, Flor de Laranjeira, Rosa, Íris
 **Notas de fundo:** Âmbar, Almíscar, Patchouli
 **Sugestão mais próxima / similares:** Niche Purple Amethyst Fleur, Purple Amethyst, Nomad
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Perfil oposto:** Fille en Aiguilles, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Niche Purple Amethyst Fleur
@@ -2838,7 +2838,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Magnólia, Flor de Laranjeira, Rosa, Íris
 **Notas de fundo:** Âmbar, Almíscar, Patchouli
 **Sugestão mais próxima / similares:** Niche Purple Amethyst, Purple Amethyst, Nomad
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Perfil oposto:** Fille en Aiguilles, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Niche Red Ruby
@@ -2846,8 +2846,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Lírio-do-Vale, Tangerina, Bergamota
 **Notas de coração:** Lychee, Tuberosa
 **Notas de fundo:** Almíscar, Baunilha, Sândalo
-**Sugestão mais próxima / similares:** Neon Star, An Equestrian Series Della, Jardin de Paris
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Neon Star, Passion Of New York, Jardin de Paris
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Niche White Diamond
@@ -2856,11 +2856,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Madeira de Cedro, Íris, Pimenta
 **Notas de fundo:** Couro, Patchouli, Baunilha, Âmbar
 **Sugestão mais próxima / similares:** Niche Oud, Oud, Irth
-**Perfil oposto:** Riflesso, Libre Eau de Toilette
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: scento*
 
 ## Nomad
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2022 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Ameixa (75), Framboesa (50), Maçã (40), Morango (30), Lima (25), Bergamota (20), Gengibre (20), Magnólia (15), Pimenta Preta (15), Açafrão (15)
 **Notas de coração:** Íris (25), Jasmim (20), Lírio-do-Vale (20), Magnólia (15), Gerânio (5)
 **Notas de fundo:** Almíscar (100), Gurjan balsam (40), Patchouli (35), Ládano (30), Sândalo (25), Mel (25), Madeira de Guaiaco (20), Âmbar (20), Vetiver (10), Mirra (5), Couro (5), Cedro, Baunilha, Óleo de Cypriol (Nagarmotha)
@@ -2872,7 +2872,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## ODYSSEY BA HA MAS
-**Género:** Unissex · **Família:** Aromático Aquático · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Aromático Aquático · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Melão (97), Cantaloupe (94), Algae (62), Sal (58), Pera (38), Granny Smith apple (33), Ameixa (20)
 **Notas de coração:** Aquatic notes (100), Nenúfar (20), Musgo de Carvalho (16), Incenso (olívano)
 **Notas de fundo:** Almíscar (37), Âmbar (24), Açúcar (22), Madeira de Cedro (17)
@@ -2884,7 +2884,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## ODYSSEY BLACK FOREST
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Gourmand · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Gourmand · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Caramelo (90), Cereja (76), Canela (43), Lactones (19), White Blossom
 **Notas de coração:** Tâmaras (43), Mel (38), Noz-Moscada (21)
 **Notas de fundo:** Praliné (100), Baunilha (48), Fava Tonka (38), Notas Amadeiradas (12), Almíscar (12)
@@ -2893,11 +2893,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.0559/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Midnight Sin, Amore Caffè, Odyssey Toffee Coffee
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
 *Fontes: fragrantica, scento*
 
 ## ODYSSEY CANDEE
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Morango (100), Framboesa (48), Gerânio (29), Pêssego (19), Bergamota (6)
 **Notas de coração:** Caramelo (52), Jasmim (27), Maracujá
 **Notas de fundo:** Patchouli (77), Almíscar (40), Âmbar (27)
@@ -2906,11 +2906,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.4209/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Odyssey Candee Body Mist, Nomad, Veneno Scarlet
-**Perfil oposto:** SABAH AL WARD GARDEN OF EDEN, Aqua
+**Perfil oposto:** Aqua, Zahrat Alkhulood
 *Fontes: fragrantica*
 
 ## ODYSSEY DUBAI CHOCOLAT
-**Género:** Unissex · **Família:** Gourmand · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Gourmand · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Café (86), Pistachio (74), Avelã (38), Praliné (29), Knafeh (21)
 **Notas de coração:** Chocolate (100), Baunilha (18), Cardamomo
 **Notas de fundo:** Caramelo (22), Madeira de Âmbar (7), Fava Tonka (4)
@@ -2919,11 +2919,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.5115/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Bad Boy Extreme, La Fede Brown Choco, Kunafa Chocolate
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: fragrantica*
 
 ## ODYSSEY EAU DE MONTAGNE
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Amêndoa (100), Lactones (67), Especiarias (11)
 **Notas de coração:** Flores Brancas (20)
 **Notas de fundo:** Baunilha (62), Sândalo (47), Almíscar (29), Cacau
@@ -2932,11 +2932,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** doçura macia e cremosa — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Grecia, Bodacious, Hypnotic Poison
-**Perfil oposto:** Zamurrod, Shadow Ice
+**Perfil oposto:** Fresh, Zamurrod
 *Fontes: fragrantica, scento*
 
 ## ODYSSEY FEMME
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2020 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Ameixa (100), Mel (80), Gardénia (60), Bergamota (40), Tuberosa (40)
 **Notas de coração:** Lírio-do-Vale (60), Jasmim (40), Rosa (20), Açafrão
 **Notas de fundo:** Cacau (80), Almíscar (60), Fava Tonka (40)
@@ -2944,8 +2944,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 21 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Club de Nuit Woman, Tres Altin, Dolce Passione
-**Perfil oposto:** Solace, Oud Laki
+**Sugestão mais próxima / similares:** Club de Nuit Woman, Dolce Passione, Tres Altin
+**Perfil oposto:** Aqua, Solace
 *Fontes: fragrantica*
 
 ## ODYSSEY HOMME BLACK BODY SPRAY
@@ -2955,7 +2955,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Género:** Unissex · **Família:** Desodorante · **Faixa de preço de referência:** R$70-250
 
 ## ODYSSEY LIMONI FRESH
-**Género:** Unissex · **Família:** Fresco · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Fresco · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Limão (100), Sweet Orange (50), Tangerina (39), Bergamota (36)
 **Notas de coração:** Flor de Laranjeira (14), Marine notes (12), Gengibre (11)
 **Notas de fundo:** Chá (55), Almíscar (8), Âmbar
@@ -2975,11 +2975,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Madressilva, Tuberosa, Jasmim
 **Notas de fundo:** Baunilha, Íris, Sândalo
 **Sugestão mais próxima / similares:** Excellus Woman, Le Parfait pour Femme, Christian Provenzano IV
-**Perfil oposto:** Nuit Royale, Tribute
+**Perfil oposto:** Khashab Al Oud, Jade
 *Fontes: scento*
 
 ## ODYSSEY TYRANT SPECIAL EDITION
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Toranja (100), Cítricos (91)
 **Notas de coração:** Pimenta (63), Lavanda (42), Gerânio (19), Elemi
 **Notas de fundo:** Ambroxan (77), Notas Amadeiradas (30), Vetiver (28), Cedro (19)
@@ -2994,7 +2994,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Odyssey Aoud
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Amadeirado Oriental · **Inspiração:** Initio Parfums Oud for Greatness (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2023 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Amadeirado Oriental · **Inspiração:** Initio Parfums Oud for Greatness (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Açafrão (55), Lavanda (10), Noz-Moscada (10)
 **Notas de coração:** Oud (100), Notas Amadeiradas (52)
 **Notas de fundo:** Ambroxan (19), Almíscar (19), Patchouli
@@ -3013,8 +3013,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Acordes:** especiado quente (100), patchouli (74), oud (74), amadeirado (69), especiado fresco (47), almiscarado (40), metálico (37), terroso (37)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Odyssey Aoud, Glorious Oud, Equest Trot
-**Perfil oposto:** Stay Young Forever, Your Touch Amber
+**Sugestão mais próxima / similares:** Odyssey Aoud, Equest Trot, Glorious Oud
+**Perfil oposto:** Charismatic Pour Homme, Adventure Bay
 *Fontes: fragrantica*
 
 ## Odyssey Aoud Edition | Desodorante
@@ -3025,8 +3025,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Laranja, Toranja, Artemísia
 **Notas de coração:** Hortelã, Lavanda
 **Notas de fundo:** Ambroxan, Patchouli, Cipreste
-**Sugestão mais próxima / similares:** Odyssey Aqua Edition, Odyssey Aqua Body Mist, Sedley
-**Perfil oposto:** Evoke Gold For Him, Your Touch Amber
+**Sugestão mais próxima / similares:** Odyssey Aqua Body Mist, Odyssey Aqua Edition, Sedley
+**Perfil oposto:** Stallion, Vie Sol
 *Fontes: scento*
 
 ## Odyssey Aqua Body Mist
@@ -3038,7 +3038,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Odyssey Aqua Edition, Pinnace, Luna Rossa Ocean
+**Sugestão mais próxima / similares:** Odyssey Aqua Edition, Pinnace, Lord Concentrated Perfume Oil
 *Fontes: fragrantica*
 
 ## Odyssey Aqua Edition
@@ -3054,7 +3054,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Odyssey Artisto
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Le Beau (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Le Beau (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Bergamota (52), Nutty Notes (27), Sálvia
 **Notas de coração:** Coco (100), Tropical Fruits (31), Canela (23)
 **Notas de fundo:** Baunilha (56), Fava Tonka (38), Âmbar (35)
@@ -3093,7 +3093,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** ODYSSEY DUBAI CHOCOLAT, Shaghaf Vanilla Toffee, COFFEE BLEND
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: fragrantica*
 
 ## Odyssey Dubai Chocolat Body Spray
@@ -3111,11 +3111,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1905/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Roses Vanille, SH'MALLOW Fluff, Lamsat Harir - Dubai Chocolate
+**Sugestão mais próxima / similares:** Roses Vanille, SH'MALLOW Fluff, Luna
 *Fontes: fragrantica*
 
 ## Odyssey Go Mango
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Limão (22), Gengibre (16), Pimenta Rosa (13), Flores Brancas (13)
 **Notas de coração:** Manga (100), Dry Wood (6), Fava Tonka (3)
 **Notas de fundo:** Âmbar (13), Baunilha (12), Madeira de Guaiaco (7), Almíscar (5), Nutty Notes
@@ -3148,7 +3148,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Odyssey Homme, Noir Extreme, Signature Night
-**Perfil oposto:** Ocean Deep, Agadir
+**Perfil oposto:** Odyssey Mega Body Spray, Orient
 *Fontes: fragrantica*
 
 ## Odyssey Homme Deso Roll-on
@@ -3169,7 +3169,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 1595 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3843/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, Individuel, Intense Gold Pour Femme
+**Sugestão mais próxima / similares:** Emporio Armani Stronger With You Intensely, Individuel, Imperia
 *Fontes: fragrantica, scento*
 
 ## Odyssey Homme White Edition Body Mist
@@ -3184,7 +3184,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Odyssey Li'chi Lush
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Lichia (100), Tangerina (54), Pêssego (54), Framboesa (46)
 **Notas de coração:** Peónia (54), Flor de Laranjeira (54), Magnólia (38), Jasmim (38), Rosa (23), Ylang-Ylang
 **Notas de fundo:** Sândalo (54), Almíscar (38), Âmbar (31), Baunilha, Caramelo
@@ -3211,7 +3211,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Género:** Masculino · **Família:** Desodorante · **Faixa de preço de referência:** R$70-250
 
 ## Odyssey Mandarin Sky
-**Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Scandal Pour Homme (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2023 · **Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Scandal Pour Homme (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Tangerina (93), Laranja (59), Açafrão (9), Sálvia (4)
 **Notas de coração:** Caramelo (100), Fava Tonka (46), Calêndula
 **Notas de fundo:** Ambroxan (25), Cedro (13), Vetiver (5)
@@ -3241,7 +3241,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Género:** Masculino · **Família:** Desodorante · **Faixa de preço de referência:** R$70-250
 
 ## Odyssey Mandarin Sky Elixir
-**Concentração:** elixir · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** elixir · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Tangerina (100), Laranja (73), Lavanda (38), Cardamomo (10), Pimenta Preta
 **Notas de coração:** Caramelo (89), Fava Tonka (54), Patchouli (13), Incenso (11)
 **Notas de fundo:** Baunilha (92), Vetiver (10)
@@ -3261,11 +3261,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 5 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Odyssey Mandarin Sky Elixir, Black Knight, Opus Homme
+**Sugestão mais próxima / similares:** Odyssey Mandarin Sky Elixir, Opus Homme, Black Knight
 *Fontes: fragrantica*
 
 ## Odyssey Mandarin Sky Vintage Edition
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2026 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Tangerina (100), Cítricos (40)
 **Notas de coração:** Especiarias (50), Notas Florais
 **Notas de fundo:** Notas Amadeiradas (100), Âmbar (30)
@@ -3277,7 +3277,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Odyssey Marshmallow
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Kayali Yum Boujee Marshmallow (~85%)
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Kayali Yum Boujee Marshmallow (~85%)
 **Notas de topo:** Coco (27), Maçã (17), Peónia (6), Limão (6), Lírio-do-Vale
 **Notas de coração:** Marshmallow (100), Morango (67), Framboesa (31), Pêssego (16), Damasco (14), Flor de Laranjeira (5)
 **Notas de fundo:** Mascarpone Cheese (75), Baunilha (58), Praliné (50), Almíscar (30), Fava Tonka (19), Âmbar (11)
@@ -3289,7 +3289,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Odyssey Mega
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** YSL Y (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2023 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** YSL Y (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Limão (100), Laranja (97), Bergamota (95), Gengibre (59), Hortelã (44)
 **Notas de coração:** Abacaxi (48), Sálvia (20), Zimbro (12), Gerânio (4)
 **Notas de fundo:** Almíscar (43), Cedro (27), Fava Tonka (18), Vetiver
@@ -3309,14 +3309,14 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 8 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Odyssey Mega Man, Yeah!, Odyssey Mega
+**Sugestão mais próxima / similares:** Odyssey Mega, Yeah!, Odyssey Mega Man
 *Fontes: fragrantica*
 
 ## Odyssey Mega Deso Roll-on
 **Género:** Masculino · **Família:** Desodorante · **Faixa de preço de referência:** R$70-250
 
 ## Odyssey Mega Man
-**Género:** Masculino · **Família:** Amadeirado Aromatico · **Inspiração:** Bleu de Chanel (~70%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2023 · **Género:** Masculino · **Família:** Amadeirado Aromatico · **Inspiração:** Bleu de Chanel (~70%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Limão (100), Laranja (97), Bergamota (95), Gengibre (59), Hortelã (44)
 **Notas de coração:** Abacaxi (48), Sálvia (20), Zimbro (12), Gerânio (4)
 **Notas de fundo:** Almíscar (43), Cedro (27), Fava Tonka (18), Vetiver
@@ -3340,7 +3340,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Odyssey Pink Pop
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Pêssego (57), Morango (43), Tangerina (43), Maçã (43), Abacaxi, Framboesa
 **Notas de coração:** Flor de Laranjeira (100), Magnólia (57), Jasmim (57), Rosa (57), Coco (29), Âmbar (29)
 **Notas de fundo:** Almíscar (43), Sândalo (29), Âmbar (29), Baunilha
@@ -3376,7 +3376,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Odyssey Spectra
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
 **Notas de topo:** Canela (88), Maçã (86), Bergamota (22)
 **Notas de coração:** Lavanda (100), Canela (88), Flor de Laranjeira (13), Lírio-do-Vale
 **Notas de fundo:** Baunilha (97), Âmbar (50), Tabaco (47), Fava Tonka (46), Patchouli (9)
@@ -3388,7 +3388,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Odyssey Spectra Blue Edition
-**Família:** Frutado (derivada dos acordes)
+**Ano:** 2025 · **Família:** Frutado (derivada dos acordes)
 **Notas de topo:** Canela (100), Maçã (62), Bergamota (8)
 **Notas de coração:** Canela (100), Lavanda (77), Flor de Laranjeira (15), Lírio-do-Vale
 **Notas de fundo:** Tabaco (38), Fava Tonka (23), Âmbar (23), Patchouli (15), Baunilha (8)
@@ -3415,7 +3415,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Odyssey Toffee Coffee
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
 **Notas de topo:** Café (100), Dulce de leche (79), Mel (30), Açafrão (27), Bergamota
 **Notas de coração:** Toffee (90), Lactones (48), White Blossom (15), Musgo de Carvalho (15), Rosa Búlgara (7)
 **Notas de fundo:** Baunilha (64), Sugar Cane (60), Âmbar (31), Notas Amadeiradas (22), Almíscar Branco (13)
@@ -3424,7 +3424,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.9949/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Amore Caffè, Tiramisu Coco, COFFEE BLEND
-**Perfil oposto:** Eternity for Men, Venetian Man
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: fragrantica, scento*
 
 ## Odyssey Tyrant 2.02
@@ -3525,7 +3525,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Ombre d’Or
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Matiere Premiere Crystal Saffron (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Matiere Premiere Crystal Saffron (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Almíscar (57), Lima (23)
 **Notas de coração:** Metallic notes (100), Açafrão (89), Íris (3), Rosa
 **Notas de fundo:** Notas Amadeiradas (57), Incenso (40), Âmbar (31)
@@ -3546,7 +3546,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.8372/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** La Vie Est Belle, Coco Mademoiselle, La Rosa
-**Perfil oposto:** Chic Velvet Vert Secret, Maria
+**Perfil oposto:** White Jasmine & Mint, Butterfly 3
 *Fontes: fragrantica*
 
 ## Opus Homme
@@ -3570,7 +3570,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** La Vie Est Belle, La Vivacité, La Rosa
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** Star Magnolia, Deserve Women
 *Fontes: fragrantica*
 
 ## Orchestra Legato Lux
@@ -3582,11 +3582,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Odyssey Li'chi Lush, The One, Vanity Femme Essence Woman
+**Sugestão mais próxima / similares:** Odyssey Li'chi Lush, The One, Q Donna
 *Fontes: fragrantica, scento*
 
 ## Orchestra Tempo Tune
-**Família:** Cítrico (derivada dos acordes)
+**Ano:** 2026 · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Laranja (100), Aldeídos (80)
 **Notas de coração:** Lavanda (20), Gerânio, Mel
 **Notas de fundo:** Patchouli, Âmbar, Almíscar
@@ -3602,8 +3602,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Bergamota, Tangerina, Pera
 **Notas de coração:** Tuberosa, Jasmim, Flor de Laranjeira, Madressilva
 **Notas de fundo:** Patchouli, Vetiver, Baunilha, Almíscar, Âmbar
-**Sugestão mais próxima / similares:** Miss Armaf Magnifiq, Q Essence Woman, Mosaic Topaz Malaky
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Miss Armaf Magnifiq, Q Essence Woman, Miss Armaf Chic
+**Perfil oposto:** Ormonde Woman, Fille en Aiguilles
 *Fontes: scento*
 
 ## Oros Holiday Edition
@@ -3611,7 +3611,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Toranja, Bergamota, Framboesa, Cassis, Pêssego
 **Notas de coração:** Violeta, Madeira de Cedro, Rosa, Jasmim, Canela
 **Notas de fundo:** Âmbar, Almíscar, Baunilha
-**Sugestão mais próxima / similares:** Odyssey Pink Pop, Dulook, Liyali Al Hilmiya
+**Sugestão mais próxima / similares:** Odyssey Pink Pop, Dulook, Halley
 *Fontes: scento*
 
 ## Oros Oud
@@ -3620,7 +3620,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Flor de Laranjeira, Cravo
 **Notas de fundo:** Oud, Patchouli, Âmbar, Almíscar, Baunilha, Sândalo
 **Sugestão mais próxima / similares:** Niswah, Marjan Gold, Royal Amber Oud pour Homme
-**Perfil oposto:** 212 VIP Black, Colonia Il Profumo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Oros Pure Blooming Maguey
@@ -3636,7 +3636,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Bergamota
 **Notas de coração:** Cipreste
 **Notas de fundo:** Couro
-**Sugestão mais próxima / similares:** Brooklyn, Morning Chess, Jimmy Choo Man Blue
+**Sugestão mais próxima / similares:** Brooklyn, Morning Chess, Oud Save The King
 *Fontes: scento*
 
 ## Oros the Inventor Brown
@@ -3644,7 +3644,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Cítricos, Pimenta Rosa
 **Notas de coração:** Bay, Jasmim, Gengibre, Madeira de Cedro
 **Notas de fundo:** Madeira de Guaiaco, Patchouli, Sândalo
-**Sugestão mais próxima / similares:** Dubai Nights Umbra, CLUB DE NUIT BLUE ICONIC, Ventana Marine
+**Sugestão mais próxima / similares:** Dubai Nights Umbra, CLUB DE NUIT BLUE ICONIC, Espada Azul
 *Fontes: scento*
 
 ## Oud
@@ -3657,11 +3657,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.1801/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Grand Soir, Brave Heart, Wild Obsession
-**Perfil oposto:** Amber Sogara, Inflorescence
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## PRIVATE KEY TO MY LOVE
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Ali Asgar Fakhruddin
+**Ano:** 2023 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Ali Asgar Fakhruddin
 **Notas de topo:** Pêssego (100), Pera (89), Maracujá (58), Cassis (47)
 **Notas de coração:** Lírio-do-Vale (42), White Wood (21), Madeira de Âmbar (16)
 **Notas de fundo:** Almíscar (53), Sândalo (47), Patchouli (5), Baunilha
@@ -3673,7 +3673,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## PRIVATE KEY TO MY SOUL
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Alex Lee
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Alex Lee
 **Notas de topo:** Toranja (18), Tangerina
 **Notas de coração:** Sálvia (82), Lavanda (73)
 **Notas de fundo:** Baunilha (100)
@@ -3706,7 +3706,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.9231/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** 212 VIP, 212 VIP Rose, Incanto Charms
-**Perfil oposto:** Adventurous, Ragheeb
+**Perfil oposto:** Ragheeb, Luzane
 *Fontes: fragrantica*
 
 ## Passion Woman
@@ -3719,7 +3719,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** intensidade torrada e adulta — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Opera Noir, Le Parfait Mon Amour, Baroque Gold
-**Perfil oposto:** Miss Dior Rose N'Roses, Niche Purple Amethyst
+**Perfil oposto:** Miss Dior Rose N'Roses, Donna Born in Roma Coral Fantasy
 *Fontes: fragrantica, scento*
 
 ## Patchouli Imperial
@@ -3759,7 +3759,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Perle D'or
-**Família:** Cítrico (derivada dos acordes)
+**Ano:** 2025 · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Bergamota (92), Sálvia Esclareia (33), Pimenta Rosa
 **Notas de coração:** Flor de Laranjeira (58), Coconut Milk (17), Aquatic notes (8), Caramelo
 **Notas de fundo:** Almíscar Branco (100), Baunilha (42), Âmbar (25), Patchouli
@@ -3806,7 +3806,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 174 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2414/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Layton Eau de Parfum, Night Hawk, Wayfarer Infusion
+**Sugestão mais próxima / similares:** Layton, Night Hawk, Wayfarer Infusion
 *Fontes: fragrantica*
 
 ## Private Key To My Life
@@ -3839,7 +3839,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Lavanda, Jasmim, Íris, Rosa
 **Notas de fundo:** Oud, Sândalo, Patchouli, Vetiver, Fava Tonka, Musgo de Carvalho, Âmbar Cinzento
 **Sugestão mais próxima / similares:** Scandal, Quelques Fleurs L'Original, Azzaro Pour Homme
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Profumi D'art 02 Voglie di Mare
@@ -3847,7 +3847,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Maçã
 **Notas de coração:** Neroli
 **Notas de fundo:** Musgo de Carvalho
-**Sugestão mais próxima / similares:** Ego Tigre, Profumi D'art 03 Legni Dolci Bruciati, Blue Sky
+**Sugestão mais próxima / similares:** Ego Tigre, Profumi D'art 03 Legni Dolci Bruciati, Supremacy Silver
 *Fontes: scento*
 
 ## Profumi D'art 03 Legni Dolci Bruciati
@@ -3855,8 +3855,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Maçã, Pêssego, Ameixa, Abacaxi, Morango, Laranja, Bergamota
 **Notas de coração:** Açafrão, Rosa, Íris, Jasmim
 **Notas de fundo:** Baunilha, Sândalo, Cypriol, Oud, Patchouli, Madeira de Guaiaco, Musgo de Carvalho
-**Sugestão mais próxima / similares:** Nomad, One Night in Arabia, Irth
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Nomad, Irth, One Night in Arabia
+**Perfil oposto:** Ormonde Woman, Fille en Aiguilles
 *Fontes: scento*
 
 ## Profumi D'art 10 Belin Ché Cana
@@ -3864,8 +3864,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Toranja
 **Notas de coração:** Jasmim
 **Notas de fundo:** Vetiver
-**Sugestão mais próxima / similares:** Club de Nuit Woman, Oros Donna Woman, Miss Armaf Magnifiq
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Club de Nuit Woman, Colonia Essenza, Chivalry
+**Perfil oposto:** Ormonde Woman, Fille en Aiguilles
 *Fontes: scento*
 
 ## Profumi D'art 12 Per Me Ma
@@ -3874,7 +3874,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Íris, Rosa, Gerânio, Jasmim, Heliotrópio
 **Notas de fundo:** Chocolate, Baunilha, Fava Tonka, Âmbar, Almíscar
 **Sugestão mais próxima / similares:** Oud Cafu, Nomad, Heliotrope
-**Perfil oposto:** Oud for Greatness Neo, Patchouli on Fire
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Purple Amethyst
@@ -3886,8 +3886,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 93 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7742/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** The Pride of Armaf Rose Oud, Neea, Odyssey Li'chi Lush
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Sugestão mais próxima / similares:** The Pride of Armaf Rose Oud, Neea, Excellus Woman
+**Perfil oposto:** Miraj Exclusif, Asaateer
 *Fontes: fragrantica*
 
 ## Q Donna
@@ -3899,7 +3899,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 26 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4231/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para a noite
-**Sugestão mais próxima / similares:** Italiano Donna, Belle Pour Femme, Vanity Femme Essence Woman
+**Sugestão mais próxima / similares:** Italiano Donna, Vanity Femme Essence Woman, Belle Pour Femme
 *Fontes: fragrantica*
 
 ## Q Essence Woman
@@ -3943,7 +3943,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Toranja
 **Notas de coração:** Âmbar
 **Notas de fundo:** Gengibre
-**Sugestão mais próxima / similares:** Club de Nuit Iconic, Club de Nuit Man, CLUB DE NUIT BLUE ICONIC
+**Sugestão mais próxima / similares:** Q Uomo, Club de Nuit Man, Club de Nuit Iconic
 *Fontes: scento*
 
 ## Queen
@@ -3955,7 +3955,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 97 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Scandal Absolu, Blue Lady, Mosaic Topaz Malaky
+**Sugestão mais próxima / similares:** Scandal Absolu, Blue Lady, Paraty Women
 *Fontes: fragrantica*
 
 ## Radical Blue Man
@@ -3971,7 +3971,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Radical Brown Man
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2019 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Canela (76), Pimenta (28), Limão (10)
 **Notas de coração:** Tabaco (100), Incenso (28), Lavanda (18), Gerânio
 **Notas de fundo:** Âmbar (58), Ládano (35), Vetiver (4), Cedro (1)
@@ -3990,8 +3990,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Acordes:** doce (100), frutado (54), lactónico (38), amendoado (23), atalcado (15), âmbar (8)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** ISLAND BREEZE, La Vita Bella Intensa, Strawberry Woman
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Sugestão mais próxima / similares:** ISLAND BREEZE, Odyssey Marshmallow, La Vita Bella Intensa
+**Perfil oposto:** White Jasmine & Mint, Asaateer
 *Fontes: fragrantica*
 
 ## Red Ruby
@@ -4003,7 +4003,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 149 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9933/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** The One, Skin Couture Summer Pink, Voyage Hawaii Pour Femme
+**Sugestão mais próxima / similares:** The One, Skin Couture Summer Pink, Yaqoot
 *Fontes: fragrantica*
 
 ## Red Sky
@@ -4019,7 +4019,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Red Velvet
-**Família:** Cítrico (derivada dos acordes)
+**Ano:** 2026 · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Morango (88), Limão
 **Notas de coração:** Chantilly (100), Açúcar (63), Frangipani (38)
 **Notas de fundo:** Vanilla Bean (88), Âmbar (38), Almíscar (13)
@@ -4027,7 +4027,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 13 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.1538/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Halley, Venus de Milo Nectar, Fifth Avenue of New York
+**Sugestão mais próxima / similares:** Fifth Avenue of New York, Halley, Venus de Milo Nectar
 *Fontes: fragrantica, scento*
 
 ## Relax
@@ -4040,7 +4040,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.8333/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Charuto Mysterious Tobacco, La Yuqawam Homme, Romantic
-**Perfil oposto:** Neroli Portofino, Lazuli
+**Perfil oposto:** Expose Unisexe, Nicocello
 *Fontes: fragrantica*
 
 ## Rixos for Man
@@ -4052,7 +4052,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** 9am Dive, Nomad, Alrehab Grapes
+**Sugestão mais próxima / similares:** 9am Dive, Nomad, Wulong Cha
 *Fontes: fragrantica*
 
 ## Rixos for Woman
@@ -4077,11 +4077,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Club de Nuit Intense Man Extreme Edition, Club de Nuit Intense Extrait, Aventus
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Wicked Noir, Fresh
 *Fontes: fragrantica*
 
 ## Royal Amber Oud pour Homme
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Pimenta Preta (100), Íris (80), Morango (80), Ruibarbo (80), Framboesa (80), Laranja (80), Ameixa (80), Pimenta Rosa (80), Cardamomo (20)
 **Notas de coração:** Cravo (80), Gerânio (80), Rosa (80), Jasmim (20)
 **Notas de fundo:** Patchouli (100), Ládano (100), Olívano (100), Agarwood (Oud) (80), Couro (80), Vetiver (60), Óleo de Cypriol (Nagarmotha) (40), Madeira de Guaiaco (40), Almíscar (20), Mel (20), Baunilha (20), Cedro
@@ -4101,7 +4101,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 139 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0791/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Layton Eau de Parfum, Azure Velvet, North Stag Expressions II Deux
+**Sugestão mais próxima / similares:** Layton, Azure Velvet, Layton Eau de Parfum
 *Fontes: fragrantica*
 
 ## SCENTASY NOIR
@@ -4129,7 +4129,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.5031/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oud Satin Mood, Desert Rose, Night Shadow
-**Perfil oposto:** Chic Velvet Vert Secret, Maria
+**Perfil oposto:** White Jasmine & Mint, Butterfly 3
 *Fontes: fragrantica*
 
 ## SHK III
@@ -4202,11 +4202,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.24/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** L'Interdit, Eternal Potion, Gentleman Réserve Privée
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Dirham
 *Fontes: fragrantica*
 
 ## Seduction pour Homme
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2020 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Toranja (100), Notas Marinhas (80)
 **Notas de coração:** Especiarias (20), Gerânio, Bay Leaf
 **Notas de fundo:** Madeira de Guaiaco (40), Âmbar (20)
@@ -4222,8 +4222,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Bergamota, Cardamomo, Açafrão
 **Notas de coração:** Rosa, Oud, Patchouli
 **Notas de fundo:** Âmbar, Sândalo, Almíscar
-**Sugestão mais próxima / similares:** Mosaic Opal Malaky, Oud Turath, Royal Amber Oud pour Homme
-**Perfil oposto:** 212 VIP Black, Paragon
+**Sugestão mais próxima / similares:** Mosaic Opal Malaky, Hunter Jungle Man, Oud Turath
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Sehr Aleuyun Zarqaa
@@ -4231,7 +4231,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Pera, Bergamota, Cravo-da-Índia, Limão
 **Notas de coração:** Canela, Amyris
 **Notas de fundo:** Patchouli, Sândalo, Fava Tonka, Âmbar
-**Sugestão mais próxima / similares:** Zarqaa Sehr Aleuyun, The Pride of Armaf Pour Homme, Diva Glamorous Girl
+**Sugestão mais próxima / similares:** Zarqaa Sehr Aleuyun, The Pride of Armaf Pour Homme, B.A.D Femme
 *Fontes: scento*
 
 ## Seine Amour Belvico
@@ -4241,11 +4241,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de fundo:** Rosa, Almíscar, Âmbar
 **Acordes:** floral branco (100), atalcado (50), floral (48), rosa (40), mel (40), âmbar (40), doce (32), baunilha (28)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Velvet, Delicious Bouquet, Gold
+**Sugestão mais próxima / similares:** Velvet, Delicious Bouquet, Limitless Shopping Via della Spiga
 *Fontes: fragrantica, scento*
 
 ## Shades Blue
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Chanel Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2016 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Chanel Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Toranja (100), Cardamomo (22), Bergamota, Limão
 **Notas de coração:** Gengibre (22), Pinheiro (22), Alecrim (22), Noz-Moscada (22), Hortelã
 **Notas de fundo:** Vetiver (44), Especiarias (33), Patchouli (33), Cedro (22), Sândalo (22)
@@ -4408,7 +4408,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 6 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Le Parfait pour Femme, Allure Homme Sport, Emblem
+**Sugestão mais próxima / similares:** Le Parfait pour Femme, Allure Homme Sport, Orchestra Tempo Tune
 *Fontes: fragrantica*
 
 ## Skin Couture Summer Pink
@@ -4420,7 +4420,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Miracle, Red Ruby, Yaqoot
+**Sugestão mais próxima / similares:** Miracle, Yaqoot, Red Ruby
 *Fontes: fragrantica*
 
 ## Skin Couture Wood
@@ -4448,7 +4448,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Space Age
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Byredo Space Rage Travx (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Byredo Space Rage Travx (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Lychee (100), Pera (69), Bergamota (56), Laranja (25), Limão
 **Notas de coração:** Jasmim (56), Rosa (38)
 **Notas de fundo:** Almíscar (94), Baunilha (38), Fava Tonka (13), Patchouli
@@ -4460,7 +4460,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Spartacus
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
 **Notas de topo:** Flor de Laranjeira (100), Canela (75), Cardamomo (38), Ameixa (38), Bergamota
 **Notas de coração:** Baunilha Bourbon (100), Davana (75), Candied Almond (50), Lavanda (50), Elemi (38)
 **Notas de fundo:** Praliné (88), Almíscar (75), Fava Tonka (63), Âmbar (63), Ládano (38), Benjoim (38), Patchouli (25), Madeira de Guaiaco (13)
@@ -4472,7 +4472,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Special Amber Oud pour Homme
-**Família:** Floral (derivada dos acordes)
+**Ano:** 2022 · **Família:** Floral (derivada dos acordes)
 **Desempenho (comunidade, 36 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite; Longa duração para eventos longos
@@ -4486,8 +4486,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de fundo:** Âmbar (75)
 **Acordes:** frutado (100), doce (69), âmbar (39), animalico (8), atalcado (6), rosa (5), especiado suave (4), ácido (2)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Raspberry Woman, Rose, Ahasees
-**Perfil oposto:** Noora Onyx, Artistic Perfumery SL-02
+**Sugestão mais próxima / similares:** Raspberry Woman, Ahasees, Rose
+**Perfil oposto:** White Jasmine & Mint, Asaateer
 *Fontes: fragrantica*
 
 ## Studio Fiesta
@@ -4497,8 +4497,8 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 6 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** L'Extase, Coco Mademoiselle, Tommy Girl
-**Perfil oposto:** Queenstown Intense, Mirsaal With Love
+**Sugestão mais próxima / similares:** L'Extase, Coco Mademoiselle, Jardin d'Amalfi
+**Perfil oposto:** MANAAL, Luscious
 *Fontes: fragrantica*
 
 ## Studio Flame The Lipstick
@@ -4511,7 +4511,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.36/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Scandal, Ornament Pour Femme, Magnificent Jardin
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** Rawnaq, Luzane
 *Fontes: fragrantica*
 
 ## Studio Fuschia
@@ -4536,7 +4536,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.5263/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Hugo, Eternity for Men, Fresh As Citrus
-**Perfil oposto:** Azzure Oud, Bussma
+**Perfil oposto:** Stallion, Taraf Black
 *Fontes: fragrantica*
 
 ## THE PRIDE BODY SPRAY
@@ -4551,11 +4551,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 361 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.903/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Soleil de Capri :, Perle D'or, De La Marque Gold
+**Sugestão mais próxima / similares:** Soleil de Capri :, De La Marque Gold, Let's Move Salsa
 *Fontes: fragrantica, scento*
 
 ## Tag Her Donna Colorata
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Petitgrain (100), Cassis (75), Tangerina (50)
 **Notas de coração:** Flor de Laranjeira (100), Jasmim (75), Lavanda
 **Notas de fundo:** Baunilha (75), Âmbar Cinzento (50), Almíscar (25), Cedro
@@ -4567,7 +4567,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Tag Her Donna di Terra
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Pimenta Rosa (100), Cítricos (100)
 **Notas de coração:** Notas Especiadas (75), Rosa
 **Notas de fundo:** Patchouli (75)
@@ -4609,7 +4609,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Tag Him Uomo Nero
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Bergamota (100), Pimenta Preta (62), Lavanda (46), Coentro (31), Limão
 **Notas de coração:** Lírio-do-Vale (31), Folha de Violeta (15), Rosa (8)
 **Notas de fundo:** Patchouli (69), Âmbar Cinzento (69), Baunilha (69)
@@ -4621,7 +4621,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Tag Him Uomo Rosso
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
 **Notas de topo:** Lavanda (31), Cardamomo (25), Aromatic Notes (11)
 **Notas de coração:** Notas Especiadas (28), Pimenta Preta (12)
 **Notas de fundo:** Baunilha (100), Fava Tonka (72), Incenso (8), Patchouli
@@ -4648,7 +4648,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.0543/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Oajan, 1 Million Privé, Ideal Women
-**Perfil oposto:** Artistic Perfumery PM-02, Deserve Women
+**Perfil oposto:** Deserve Women, Femme Sport
 *Fontes: fragrantica*
 
 ## The Lion's Club Majestueux
@@ -4657,7 +4657,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Tabaco, Osmanthus, Incenso, Ládano
 **Notas de fundo:** Baunilha, Madeira de Cedro, Almíscar, Cypriol, Vetiver
 **Sugestão mais próxima / similares:** The Lions Club - Majestueux, Hunter Killer Man, Ramad Louban
-**Perfil oposto:** MYSLF Eau de Parfum, Acqua e Zucchero
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## The Lions Club - Majestueux
@@ -4697,7 +4697,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## The Pride of Armaf Admiral
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
 **Notas de topo:** Cardamomo (76), Pimenta Rosa (60)
 **Notas de coração:** Lavanda (68), Incenso (44)
 **Notas de fundo:** Baunilha (100), Fava Tonka (72), Âmbar (68), Patchouli
@@ -4721,7 +4721,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## The Pride of Armaf Rose Oud
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Abacaxi (42), Lichia (16), Tangerina (5), Limão
 **Notas de coração:** Coco (100), Orquídea (47), Flor de Laranjeira (5)
 **Notas de fundo:** Almíscar (58), Âmbar (47), Baunilha (37)
@@ -4738,7 +4738,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Amêndoa, Café
 **Notas de fundo:** Fava Tonka, Chocolate, Patchouli
 **Sugestão mais próxima / similares:** Miss Armaf Attitude, Uniq Effects of Uniq, Good Girl
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## The Warrior Man
@@ -4750,7 +4750,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 72 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8611/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Bleu de Chanel, Emir Acadia Intenso, Club De Nuit Urban Man Elixir
+**Sugestão mais próxima / similares:** Bleu de Chanel, Emir Acadia Intenso, Magnificent Blue
 *Fontes: fragrantica, scento*
 
 ## Tres Altin
@@ -4787,7 +4787,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.0174/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** L'Incontournable Blue Lady 2, Tres Jour Pour Femme, Flowerhead
-**Perfil oposto:** Esprit d'Amouage, Fakhar Rose
+**Perfil oposto:** Anamaria Prodan, Folklory Al Ward Green
 *Fontes: fragrantica*
 
 ## Tres Jour Pour Femme
@@ -4800,7 +4800,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.0174/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** L'Incontournable Blue Lady 2, Tres Jour, Flowerhead
-**Perfil oposto:** Esprit d'Amouage, Fakhar Rose
+**Perfil oposto:** Anamaria Prodan, Folklory Al Ward Green
 *Fontes: fragrantica*
 
 ## Tres Nuit
@@ -4816,7 +4816,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Tres Nuit Lyric
-**Género:** Unissex · **Família:** Aquático Amadeirado · **Inspiração:** Giorgio Armani Acqua di Giò Profondo (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2020 · **Género:** Unissex · **Família:** Aquático Amadeirado · **Inspiração:** Giorgio Armani Acqua di Giò Profondo (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Notas Aquáticas (100), Bergamota (84), Tangerina (84)
 **Notas de coração:** Alecrim (50), Lavanda (32), Cipreste (32)
 **Notas de fundo:** Almíscar (50), Patchouli, Âmbar
@@ -4825,7 +4825,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.9402/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Acqua Di Giò Profondo, Jorge di Profondo, Paradiso Azzurro
-**Perfil oposto:** Mayar, Tabac
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica, scento*
 
 ## Tres Nuit Valentina
@@ -4845,11 +4845,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de topo:** Pera, Tangerina
 **Notas de coração:** Baunilha, Flor de Laranjeira
 **Notas de fundo:** Café, Caramelo, Madeira de Cedro, Patchouli, Almíscar
-**Sugestão mais próxima / similares:** Effects Of Uniq, Miss Armaf Mystique, Odyssey Pink Pop
+**Sugestão mais próxima / similares:** Effects Of Uniq, Blue Sky, Odyssey Pink Pop
 *Fontes: scento*
 
 ## Uniq Oud Forever
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Cardamomo (53), Açafrão (33), Pimenta Rosa (27), Bergamota (13)
 **Notas de coração:** Cypriol (87), Osmanthus (27), Jasmim
 **Notas de fundo:** Ambrocenide (100), Ambroxan (80), Patchouli (40), Cashmeran (40)
@@ -4861,7 +4861,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## VOCE VIVA
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pêssego (100), Jasmim (67), Flor de Laranjeira (50)
 **Notas de coração:** Tuberosa (67), Maracujá (67), Rosa (17), Íris (17), Notas Florais
 **Notas de fundo:** Almíscar (67), Praliné (67), Âmbar (67), Sândalo (17)
@@ -4870,7 +4870,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.8421/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para a noite
 **Sugestão mais próxima / similares:** Wind Flowers, Voce Viva, Ego Exotic
-**Perfil oposto:** Cinderella, Noora Onyx
+**Perfil oposto:** Club De Nuit Woman Perfume Oil, Mera Gold
 *Fontes: fragrantica*
 
 ## Vanity Femme
@@ -4882,7 +4882,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 70 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9286/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Blue Sky, 212 Sexy, Le Parfait Mon Amour
+**Sugestão mais próxima / similares:** Blue Sky, Le Parfait Mon Amour, Tag Her Donna di Terra
 *Fontes: fragrantica*
 
 ## Vanity Femme Elegance
@@ -4927,7 +4927,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Tuberosa, Flor de Laranjeira
 **Notas de fundo:** Baunilha, Patchouli, Vetiver, Âmbar
 **Sugestão mais próxima / similares:** Venetian Girl Edition Rouge Red, Club De Nuit Urban Man Elixir, Momento Lace Woman
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Venetian Girl Edition Rogue
@@ -4940,7 +4940,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Delina La Rosée, Venetian Girl From Venice With Love, LADY ROZA EAU DE PARFUM
-**Perfil oposto:** Miraj Exclusif, Near
+**Perfil oposto:** Valentino Donna Born in Roma Intense, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Venetian Girl Edition Rouge Red
@@ -4949,11 +4949,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Notas de coração:** Tuberosa, Flor de Laranjeira
 **Notas de fundo:** Baunilha, Patchouli, Vetiver, Âmbar
 **Sugestão mais próxima / similares:** Venetian Ambre Edition Man, Club De Nuit Urban Man Elixir, Momento Lace Woman
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Venetian Girl From Venice With Love
-**Família:** Cítrico (derivada dos acordes)
+**Ano:** 2023 · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Bergamota, Lichia, Pera
 **Notas de coração:** Notas Florais, Peónia, Rosa, Lírio-do-Vale
 **Notas de fundo:** Vetiver, Almíscar
@@ -4962,11 +4962,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Delina, Souvenir Floral Bouquet, Burberry Her
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Evoke Red Edition Him, Tuxedo
 *Fontes: fragrantica, scento*
 
 ## Venetian Gold
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Rosa, Bergamota, Maracujá
 **Notas de coração:** Notas Frutadas, Tomilho, Cedar Leaves
 **Notas de fundo:** Cashmeran, Patchouli, Almíscar, Sândalo
@@ -4987,7 +4987,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.04/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Beau Acute, Kaaf, Cerulean Blue
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Evoke Red Edition Him, Odyssey Toffee Coffee
 *Fontes: fragrantica, scento*
 
 ## Venice
@@ -5004,7 +5004,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Venice Noir Woman
-**Família:** Cítrico (derivada dos acordes)
+**Ano:** 2018 · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Cítricos, Flor de Laranjeira
 **Notas de coração:** Pimenta Rosa, Magnólia, Madressilva
 **Notas de fundo:** Âmbar, Baunilha, Almíscar, Madeira de Caxemira
@@ -5028,7 +5028,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica, scento*
 
 ## Ventana Pour Homme
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Dior Sauvage (~75%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2017 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Dior Sauvage (~75%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Toranja (99), Limão (52), Tangerina (18)
 **Notas de coração:** Lavanda (100), Gerânio (64), Vetiver (9), Patchouli
 **Notas de fundo:** Cedro (31), Âmbar (27), Precious Woods (21)
@@ -5040,7 +5040,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Victory
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Emporio Armani Stronger With You (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2019 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Emporio Armani Stronger With You (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Pera (50), Cardamomo (25), Laranja (13)
 **Notas de coração:** Fruits (100), Pimenta Rosa (75), Lavanda (13)
 **Notas de fundo:** Patchouli (13), Vetiver
@@ -5073,7 +5073,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.1875/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Tres Nuit, Green Irish Tweed, Futura La Homme
-**Perfil oposto:** Honor, Y
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Voyage
@@ -5089,7 +5089,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 *Fontes: fragrantica*
 
 ## Voyage Bleu
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Chanel Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$130-220
+**Ano:** 2015 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Chanel Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$130-220
 **Notas de topo:** Limão (100), Toranja (77), Bergamota (55), Pimenta Rosa (41)
 **Notas de coração:** Gengibre (73), Hortelã (41), Noz-Moscada
 **Notas de fundo:** Cedro (45), Sândalo (18), Vetiver (18), Patchouli (9)
@@ -5155,7 +5155,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 126 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.127/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Skin Couture Gold Men, Mosaic Topaz Malaky, The Library Collection Opus I
+**Sugestão mais próxima / similares:** Mosaic Topaz Malaky, The Library Collection Opus I, Skin Couture Gold Men
 *Fontes: fragrantica*
 
 ## White Knight
@@ -5167,11 +5167,11 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.4/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Blue Sky, Chevalier, Hawwa Red
+**Sugestão mais próxima / similares:** Blue Sky, Dallah Turkish, Chevalier
 *Fontes: fragrantica*
 
 ## YUM YUM
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Wild Berries (100), Cereja (46), Laranja (7), Bergamota
 **Notas de coração:** Rosa (37), Baunilha (29), Flores Brancas (27)
 **Notas de fundo:** Notas Atalcadas (45), Almíscar (22), Âmbar (1)
@@ -5202,7 +5202,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Avaliação da comunidade:** 4.3889/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Armani Code, Le Parfum Eau de Parfum Intense, Hypnôse
-**Perfil oposto:** Mon Gracieuse Parfum Intense, Touch Oud
+**Perfil oposto:** Aqua, Artistic Perfumery GJ-02
 *Fontes: fragrantica*
 
 ## iDiva Noir
@@ -5214,7 +5214,7 @@ Armaf é a marca árabe mais conhecida no ocidente por seus clones precisos. O C
 **Desempenho (comunidade, 47 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8511/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** All You Need Is Love Pour Homme, Noir 7, Eros Flame
+**Sugestão mais próxima / similares:** All You Need Is Love Pour Homme, Des Tentations Flame, Magnificent pour Femme
 *Fontes: fragrantica*
 
 ## iDivo

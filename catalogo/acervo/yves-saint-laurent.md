@@ -9,7 +9,7 @@
 French couture house with iconic fragrances for men and women.
 
 ## Babycat
-**Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes) · **Perfumista:** Claire Liégent, Dominique Ropion
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes) · **Perfumista:** Claire Liégent, Dominique Ropion
 **Notas de topo:** Black and Pink Pepper (36), Pimenta Preta (36), Elemi (21), Pimenta Rosa (16)
 **Notas de coração:** Olívano (40), Açafrão (15)
 **Notas de fundo:** Baunilha Bourbon (100), Camurça (73), Cedro
@@ -21,7 +21,7 @@ French couture house with iconic fragrances for men and women.
 *Fontes: fragrantica, scento*
 
 ## Black Opium Intense
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Honorine Blanc, Marie Salamagne, Nathalie Lorson, Olivier Cresp
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Honorine Blanc, Marie Salamagne, Nathalie Lorson, Olivier Cresp
 **Notas de topo:** Absinthe (100), Boysenberry (36)
 **Notas de coração:** Café (85), Jasmim Sambac (3), Flor de Laranjeira
 **Notas de fundo:** Baunilha (74), Alcaçuz (49), Sândalo (3)
@@ -33,7 +33,7 @@ French couture house with iconic fragrances for men and women.
 *Fontes: fragrantica, scento*
 
 ## Black Opium Le Parfum
-**Concentração:** parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Honorine Blanc, Marie Salamagne, Nathalie Lorson, Olivier Cresp
+**Ano:** 2022 · **Concentração:** parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Honorine Blanc, Marie Salamagne, Nathalie Lorson, Olivier Cresp
 **Notas de topo:** Pera (15), Canela (14), Green Mandarin
 **Notas de coração:** Jasmim Sambac (15), Solar Notes (11), Flor de Laranjeira (10)
 **Notas de fundo:** Baunilha de Madagáscar (100), Baunilha Bourbon (100), Vanilla Absolute (100), Café (46), Vanilla Orchid (10), Patchouli (9)
@@ -45,7 +45,7 @@ French couture house with iconic fragrances for men and women.
 *Fontes: fragrantica, scento*
 
 ## Black Opium Pink Glaze
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Morango (100), Green Mandarin (10), Bergamota
 **Notas de coração:** Jasmim (26), Flor de Laranjeira (24)
 **Notas de fundo:** Vanilla Absolute (70), Café (53), Benjoim (28), Âmbar (26), Patchouli (17)
@@ -57,7 +57,7 @@ French couture house with iconic fragrances for men and women.
 *Fontes: fragrantica, scento*
 
 ## Cinéma
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Jacques Cavallier Belletrud
+**Ano:** 2004 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Jacques Cavallier Belletrud
 **Notas de topo:** Almond Blossom (81), Clementine (79), Ciclame (12)
 **Notas de coração:** Jasmim (24), Peónia (13), Amaryllis
 **Notas de fundo:** Baunilha (100), Âmbar (49), Benjoim (38), Almíscar Branco (7)
@@ -65,11 +65,11 @@ French couture house with iconic fragrances for men and women.
 **Desempenho (comunidade, 10728 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1078/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Signature, Guilty Elixir de Parfum Pour Femme, Dune
+**Sugestão mais próxima / similares:** Dune, Signature, Guilty Elixir de Parfum Pour Femme
 *Fontes: fragrantica, scento*
 
 ## Kouros
-**Concentração:** eau-de-toilette · **Família:** Couro (derivada dos acordes) · **Perfumista:** Pierre Bourdon
+**Ano:** 1981 · **Concentração:** eau-de-toilette · **Família:** Couro (derivada dos acordes) · **Perfumista:** Pierre Bourdon
 **Notas de topo:** Aldeídos (42), Coentro (17), Sálvia Esclareia (15), Artemísia (14), Bergamota (9)
 **Notas de coração:** Patchouli (24), Cravo (19), Vetiver (12), Jasmim (12), Gerânio (11), Raiz de Íris (11), Canela (7), Lavanda
 **Notas de fundo:** Civeta (100), Almíscar (51), Couro (48), Mel (47), Musgo de Carvalho (37), Âmbar (7), Fava Tonka (3), Baunilha (1)
@@ -81,7 +81,7 @@ French couture house with iconic fragrances for men and women.
 *Fontes: fragrantica, scento*
 
 ## Libre Berry Crush
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Framboesa (100), Tangerina
 **Notas de coração:** Flor de Laranjeira (89), Lavanda (75)
 **Notas de fundo:** Baunilha Bourbon (48), Almíscar (32), Coco (1)
@@ -93,7 +93,7 @@ French couture house with iconic fragrances for men and women.
 *Fontes: fragrantica, scento*
 
 ## Libre Eau de Toilette
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Anne Flipo, Carlos Benaïm
+**Ano:** 2021 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Anne Flipo, Carlos Benaïm
 **Notas de topo:** Lavanda (86), Bergamota (32), Tangerina (24)
 **Notas de coração:** Flor de Laranjeira (100), Jasmine Tea (90), Jasmim (67)
 **Notas de fundo:** Almíscar (43), Baunilha (39), Âmbar Cinzento
@@ -105,7 +105,7 @@ French couture house with iconic fragrances for men and women.
 *Fontes: fragrantica, scento*
 
 ## Libre Le Parfum
-**Concentração:** parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Anne Flipo, Carlos Benaïm
+**Ano:** 2022 · **Concentração:** parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Anne Flipo, Carlos Benaïm
 **Notas de topo:** Gengibre (36), Açafrão (33), Tangerina (22), Bergamota (6)
 **Notas de coração:** Flor de Laranjeira (75), Lavanda (73)
 **Notas de fundo:** Baunilha Bourbon (100), Mel (94), Fava Tonka (50), Vetiver
@@ -117,7 +117,7 @@ French couture house with iconic fragrances for men and women.
 *Fontes: fragrantica, scento*
 
 ## Libre Vanille Couture
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas:** Baunilha Bourbon (100), Flor de Laranjeira (60), Vanilla Caviar (47), Lavanda (35), Rum
 **Acordes:** baunilha (100), floral branco (45), lavanda (37), doce (30), cítrico (23), rum (20), atalcado (18), aromático (15)
 **Desempenho (comunidade, 1305 votos):** fixação longa · projecção moderada
@@ -127,7 +127,7 @@ French couture house with iconic fragrances for men and women.
 *Fontes: fragrantica, scento*
 
 ## MYSLF Eau de Parfum
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Antoine Maisondieu, Christophe Raynaud, Daniela Andrier
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Antoine Maisondieu, Christophe Raynaud, Daniela Andrier
 **Notas de topo:** Bergamota da Calábria (68), Bergamota (68)
 **Notas de coração:** Tunisian Orange Blossom (100)
 **Notas de fundo:** Ambrofix™ (38), Patchouli
@@ -139,7 +139,7 @@ French couture house with iconic fragrances for men and women.
 *Fontes: fragrantica, scento*
 
 ## Manifesto
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Loc Dong
+**Ano:** 2012 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Loc Dong
 **Notas de topo:** Cassis (53), Notas Verdes (13), Bergamota (12)
 **Notas de coração:** Jasmim Sambac (18), Lírio-do-Vale
 **Notas de fundo:** Baunilha (100), Fava Tonka (64), Sândalo (35), Cedro (3)
@@ -147,11 +147,11 @@ French couture house with iconic fragrances for men and women.
 **Desempenho (comunidade, 7611 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8924/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Heritage Woman, Sumu Woman, Angélique Noire
+**Sugestão mais próxima / similares:** Heritage Woman, Sumu Woman, Sheikha
 *Fontes: fragrantica, scento*
 
 ## Mon Paris Intensément
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Dora Baghriche, Harry Fremont, Olivier Cresp
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Dora Baghriche, Harry Fremont, Olivier Cresp
 **Notas de topo:** Framboesa (88), Cassis (71), Pera (41), Laranja (5), Bergamota
 **Notas de coração:** May Rose (100), Rosa Búlgara (100), Peónia (46), Datura (11), Frésia (6)
 **Notas de fundo:** Baunilha (49), Patchouli (26), Almíscar Branco (25), Benjoim (11), Cashmeran (6)
@@ -163,7 +163,7 @@ French couture house with iconic fragrances for men and women.
 *Fontes: fragrantica, scento*
 
 ## Muse
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Marie Salamagne
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Marie Salamagne
 **Notas de topo:** Lavanda (16), Incenso (12), Sálvia Esclareia
 **Notas de coração:** Íris (raiz) (100), Baunilha Bourbon (76), Ambrette (37)
 **Notas de fundo:** Ink (90), Madeira de Âmbar (4)
@@ -175,7 +175,7 @@ French couture house with iconic fragrances for men and women.
 *Fontes: fragrantica, scento*
 
 ## Myslf Intense
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Daniela Andrier
+**Ano:** 2026 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Daniela Andrier
 **Notas de topo:** Bergamota (58)
 **Notas de coração:** Flor de Laranjeira (83), Ambrofix™ (71), Patchouli
 **Notas de fundo:** Almíscar Branco (100)
@@ -183,7 +183,7 @@ French couture house with iconic fragrances for men and women.
 **Desempenho (comunidade, 714 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.112/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** MYSLF Eau de Parfum, Pure Poison, Pure Gold
+**Sugestão mais próxima / similares:** MYSLF Eau de Parfum, Pure Poison, 1975
 *Fontes: fragrantica, scento*
 
 ## Paris
@@ -196,11 +196,11 @@ French couture house with iconic fragrances for men and women.
 **Avaliação da comunidade:** 3.8779/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Beautiful, Quelques Fleurs L'Original, The Favourite
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Perfil oposto:** Oros Pure Blooming Maguey, Tag Him Uomo Rosso
 *Fontes: fragrantica, scento*
 
 ## Tuxedo
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Juliette Karagueuzoglou
+**Ano:** 2015 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Juliette Karagueuzoglou
 **Notas de topo:** Folha de Violeta (67), Coentro (25), Bergamota (17)
 **Notas de coração:** Rosa (43), Pimenta Preta (37), Lírio-do-Vale
 **Notas de fundo:** Patchouli (100), Baunilha Bourbon (75), Âmbar Cinzento (70)
@@ -212,7 +212,7 @@ French couture house with iconic fragrances for men and women.
 *Fontes: fragrantica, scento*
 
 ## Y Eau de Toilette
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Claire Liégent, Dominique Ropion
+**Ano:** 2022 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Claire Liégent, Dominique Ropion
 **Notas de topo:** Aldeídos (100), Bergamota (83), Gengibre (25)
 **Notas de coração:** Lavanda (54), Sálvia Esclareia (28), Gerânio (2)
 **Notas de fundo:** Âmbar Cinzento (28), Baunilha (4), Cedro (2), Olívano
@@ -220,5 +220,5 @@ French couture house with iconic fragrances for men and women.
 **Desempenho (comunidade, 2263 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2276/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Odyssey Mega Man, AMEER AL ARAB IMPERIUM, Connoisseur Man
+**Sugestão mais próxima / similares:** Odyssey Mega, AMEER AL ARAB IMPERIUM, Connoisseur Man
 *Fontes: fragrantica, scento*

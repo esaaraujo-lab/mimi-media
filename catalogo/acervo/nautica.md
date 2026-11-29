@@ -13,6 +13,6 @@ Nautica is a designer fragrance house from United States.
 **Notas de topo:** Maçã, Green leaves
 **Notas de coração:** Lótus, Mimosa
 **Notas de fundo:** Âmbar, Madeira de Cedro, Musgo de Carvalho, Almíscar
-**Sugestão mais próxima / similares:** Juicy Melange, Forbidden Love, Poême
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Sugestão mais próxima / similares:** Forbidden Love, Juicy Melange, Poême
+**Perfil oposto:** Cefiro, Legend Red
 *Fontes: scento*

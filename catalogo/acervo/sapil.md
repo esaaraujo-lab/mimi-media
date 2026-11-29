@@ -26,7 +26,7 @@
 **Notas de fundo:** Vetiver, Cedro, Almíscar
 **Acordes:** doce (100), floral branco (93), frutado (88), amadeirado (86), atalcado (65), almiscarado (60), violeta (47), aromático (37)
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Libre Berry Crush, Optimystic Her, Aroma Senora III
+**Sugestão mais próxima / similares:** Libre Berry Crush, Aroma Senora III, Optimystic Her
 *Fontes: fragrantica*
 
 ## Bound For Men
@@ -50,7 +50,7 @@
 **Desempenho (comunidade, 51 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6863/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Halley, Fame Parfum, 212 VIP
+**Sugestão mais próxima / similares:** Halley, Fame Parfum, Hoor
 *Fontes: fragrantica*
 
 ## Caresse
@@ -73,7 +73,7 @@
 **Acordes:** floral branco (100), atalcado (93), baunilha (47), âmbar (33), doce (27), floral (20), aromático (17), especiado quente (13)
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Individuel, Blonde Amber, Alya
+**Sugestão mais próxima / similares:** Alya, Blonde Amber, Individuel
 *Fontes: fragrantica*
 
 ## Challenge For Men
@@ -85,7 +85,7 @@
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Kings & Queens Elixir, De La Marque Brune, Tag Him Prestige
+**Sugestão mais próxima / similares:** Kings & Queens Elixir, De La Marque Brune, RAMAD
 *Fontes: fragrantica*
 
 ## Challenge For Women
@@ -109,8 +109,8 @@
 **Desempenho (comunidade, 1 votos):** fixação moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Solid Black For Men, Nancy, Chichi Crazy Girl
-**Perfil oposto:** Oud Laki, Cinderella
+**Sugestão mais próxima / similares:** Solid Black For Men, Chichi Crazy Girl, Nancy
+**Perfil oposto:** Coco Noir, Asaateer
 *Fontes: fragrantica*
 
 ## Chichi
@@ -135,7 +135,7 @@
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Nancy, Nawty, Danat Al Duniya
-**Perfil oposto:** Touch Oud, Deserve Women
+**Perfil oposto:** Deserve Women, Artistic Perfumery GJ-02
 *Fontes: fragrantica*
 
 ## Dapper
@@ -159,7 +159,7 @@
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Private Key To My Life, Voyage Intense Man, Si Passione
+**Sugestão mais próxima / similares:** Voyage Intense Man, Private Key To My Life, Si Passione
 *Fontes: fragrantica*
 
 ## Disclosure
@@ -219,8 +219,8 @@
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Nancy, Chichi Crazy Girl, Badr
-**Perfil oposto:** Oud Laki, Cinderella
+**Sugestão mais próxima / similares:** Chichi Crazy Girl, Nancy, Super Scent for Women
+**Perfil oposto:** Coco Noir, Asaateer
 *Fontes: fragrantica*
 
 ## Elixir Fusion
@@ -244,8 +244,8 @@
 **Desempenho (comunidade, 18 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Cocktail Intense, Mulhim, Yummy Pistachio Oud
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Cocktail Intense, Yummy Pistachio Oud, Mulhim
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: fragrantica*
 
 ## Ember Blaze
@@ -257,7 +257,7 @@
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Guidance, Bayn Al Asrar, Khumar Zahra
-**Perfil oposto:** Ibreez Pour Homme, Honour
+**Perfil oposto:** Solo Pour Homme Blue, Surf
 *Fontes: fragrantica*
 
 ## Eternal Potion
@@ -281,7 +281,7 @@
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Althaïr, Gladiator's Oath, Khumar Sahara
-**Perfil oposto:** Stay Young Forever, Ocean Deep
+**Perfil oposto:** His Highness Victory, Arabia Heroes
 *Fontes: fragrantica*
 
 ## Inferno Rush
@@ -316,7 +316,7 @@
 **Desempenho (comunidade, 36 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0833/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** My Way, Flowerhead, Wild Spirit
+**Sugestão mais próxima / similares:** My Way, Wild Spirit, Flowerhead
 *Fontes: fragrantica*
 
 ## Jewel
@@ -361,7 +361,7 @@
 **Notas de fundo:** Notas Especiadas, Notas Amadeiradas
 **Acordes:** amadeirado (100), cítrico (100), especiado quente (70), fresco (50), especiado fresco (20), aromático (5)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Under Cover For Men, Universal, Virtual
+**Sugestão mais próxima / similares:** Virtual, Universal, Under Cover For Men
 *Fontes: fragrantica*
 
 ## Lumio
@@ -396,7 +396,7 @@
 **Acordes:** amadeirado (100), almiscarado (91), cítrico (91), âmbar (91), atalcado (68), especiado fresco (45), animalico (32), aromático (27)
 **Desempenho (comunidade, 0 votos):** fixação moderada · projecção enorme
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Himalaya, Infusion, Treasure
+**Sugestão mais próxima / similares:** Infusion, Peak Pulse, Himalaya
 *Fontes: fragrantica*
 
 ## Mystic Elixir
@@ -419,7 +419,7 @@
 **Avaliação da comunidade:** 3.8125/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** L'Eau Couture, Chichi Crazy Girl, Nawty
-**Perfil oposto:** Touch Oud, Deserve Women
+**Perfil oposto:** Deserve Women, Artistic Perfumery GJ-02
 *Fontes: fragrantica*
 
 ## Nice Feelings
@@ -432,7 +432,7 @@
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Ascend, Club De Nuit Milestone Perfume Oil, Millésime Impérial
-**Perfil oposto:** Azzure Oud, Bussma
+**Perfil oposto:** Nuke 2.0, Boss The Scent Private Accord
 *Fontes: fragrantica*
 
 ## Nice Feelings Black
@@ -457,7 +457,7 @@
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** La Vie Est Belle, Good Girl, Black Star Her
-**Perfil oposto:** Adventurous, Ragheeb
+**Perfil oposto:** Ragheeb, Luzane
 *Fontes: fragrantica*
 
 ## Ombre Turquoise
@@ -481,7 +481,7 @@
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Chichi, Seduction pour Homme, Myriad
+**Sugestão mais próxima / similares:** Chichi, Seduction pour Homme, Explorer Ultra Blue
 *Fontes: fragrantica*
 
 ## Pina Colada
@@ -505,7 +505,7 @@
 **Avaliação da comunidade:** 4.0714/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Miracle, 212 VIP Rose, Solid Black For Men
-**Perfil oposto:** Oud Laki, Cinderella
+**Perfil oposto:** Coco Noir, Asaateer
 *Fontes: fragrantica*
 
 ## Promise
@@ -518,7 +518,7 @@
 **Avaliação da comunidade:** 3.6875/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** My Way Intense, Aqua Allegoria Florabloom, Espada Al Jamal
-**Perfil oposto:** Memoir Woman, CLEOPATRA
+**Perfil oposto:** Demure Luxe, Safari La Femme
 *Fontes: fragrantica*
 
 ## Rapido
@@ -530,8 +530,8 @@
 **Desempenho (comunidade, 5 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Romeo, Eau de Rochas, Eau Sauvage
-**Perfil oposto:** Your Touch Amber, Elysian
+**Sugestão mais próxima / similares:** Romeo, Eau Sauvage, Eau de Rochas
+**Perfil oposto:** Chronicles, Ateeq
 *Fontes: fragrantica*
 
 ## Rave For Men
@@ -556,7 +556,7 @@
 **Avaliação da comunidade:** 4.1538/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Casablanca, Golden Sand, Decadence
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** Rawnaq, Luzane
 *Fontes: fragrantica*
 
 ## Royale Flair
@@ -592,8 +592,8 @@
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** La Uno Les Femmes, Naturally Happy, Extravagant Lover
-**Perfil oposto:** Cinderella, Noora Onyx
+**Sugestão mais próxima / similares:** Naturally Happy, La Uno Les Femmes, Extravagant Lover
+**Perfil oposto:** Gharam, Venetian Girl Edition Rogue
 *Fontes: fragrantica*
 
 ## Sarab Sheer
@@ -605,8 +605,8 @@
 **Desempenho (comunidade, 4 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Lelas Fire on Ice, Emarati Musk, Batool
-**Perfil oposto:** Oud Laki, Noora Onyx
+**Sugestão mais próxima / similares:** Lelas Fire on Ice, Batool, Emarati Musk
+**Perfil oposto:** Star Magnolia, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Solid
@@ -618,7 +618,7 @@
 **Desempenho (comunidade, 98 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.949/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Sport Italia, Lumio, Nice Feelings Black
+**Sugestão mais próxima / similares:** Sport Italia, Nice Feelings Black, Lumio
 *Fontes: fragrantica*
 
 ## Solid Black For Men
@@ -630,8 +630,8 @@
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Bound For Men, Nancy, Chichi Crazy Girl
-**Perfil oposto:** Skin Couture Sport, 9pm Elixir
+**Sugestão mais próxima / similares:** Bound For Men, Chichi Crazy Girl, Nancy
+**Perfil oposto:** Cardamom and Apple, Skin Couture Sport
 *Fontes: fragrantica*
 
 ## Solid Oud
@@ -644,7 +644,7 @@
 **Avaliação da comunidade:** 4.2174/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Shaghaf Oud, Shine Despite Everything, Hayaati Oud
-**Perfil oposto:** Pacific Blue, Niche Royal Vert
+**Perfil oposto:** Cotton Candy Musk, Absolute Chill
 *Fontes: fragrantica*
 
 ## Sport Italia
@@ -679,7 +679,7 @@
 **Desempenho (comunidade, 3 votos):** projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Qafiya 4, Cedrat Boise, Godolphin
+**Sugestão mais próxima / similares:** Qafiya 4, Cedrat Boise, Afdak
 *Fontes: fragrantica*
 
 ## Under Cover For Men
@@ -691,7 +691,7 @@
 **Desempenho (comunidade, 4 votos):** fixação fraca · projecção íntima
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Bleu de Chanel, Universal, Virtual
+**Sugestão mais próxima / similares:** Bleu de Chanel, Virtual, Loaded
 *Fontes: fragrantica*
 
 ## Universal
@@ -703,7 +703,7 @@
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Under Cover For Men, Virtual, Loaded
+**Sugestão mais próxima / similares:** Virtual, Loaded, Under Cover For Men
 *Fontes: fragrantica*
 
 ## Veryl For Men
@@ -739,7 +739,7 @@
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Under Cover For Men, Universal, Loaded
+**Sugestão mais próxima / similares:** Loaded, Universal, Under Cover For Men
 *Fontes: fragrantica*
 
 ## Voice
@@ -751,7 +751,7 @@
 **Desempenho (comunidade, 1 votos):** fixação muito fraca · projecção moderada
 **Avaliação da comunidade:** 2.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Under Cover For Men, Universal, Virtual
+**Sugestão mais próxima / similares:** Virtual, Loaded, Universal
 *Fontes: fragrantica*
 
 ## Yummy Pistachio Oud

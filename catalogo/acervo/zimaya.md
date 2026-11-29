@@ -20,7 +20,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.1084/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Ursa, RUMIEL, Halfeti Cedar
-**Perfil oposto:** Amber Sogara, Inflorescence
+**Perfil oposto:** Amber Sogara, Rawaa
 *Fontes: fragrantica*
 
 ## A La Rose
@@ -33,7 +33,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 3.9747/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Kismet for Women, THAHAANI, Wind Flowers
-**Perfil oposto:** CLEOPATRA, Aqamaar
+**Perfil oposto:** Aristocrat for Her, CLEOPATRA
 *Fontes: fragrantica*
 
 ## AL EMBRATUR ELIXIR
@@ -57,7 +57,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.3529/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Invictus Victory, Itqan Gold, Perle D'or
+**Sugestão mais próxima / similares:** Invictus Victory, Itqan Gold, Musc Noir Rose for Her
 *Fontes: fragrantica*
 
 ## AL MAHA GOLD CPO
@@ -81,8 +81,8 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Baroque Rouge 540, Saraya, Velvet Vanilla
-**Perfil oposto:** Fierte Luna, Somow Al Rasasi Lamaan Lavender Oud
+**Sugestão mais próxima / similares:** Saraya, Baroque Rouge 540, Marina Deep & Dark
+**Perfil oposto:** ODYSSEY BA HA MAS, Scentasy Matcha Magix
 *Fontes: fragrantica*
 
 ## AL SAFWAH CPO
@@ -118,7 +118,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 46 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2391/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Sharaf The Club, SUPREMACY COLLECTOR'S EDITION POUR HOMME, Tool Box Silver
+**Sugestão mais próxima / similares:** Sharaf The Club, SUPREMACY COLLECTOR'S EDITION POUR HOMME, Absolu Aventus
 *Fontes: fragrantica*
 
 ## Al Barari Coral
@@ -155,7 +155,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.6406/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Invictus Victory Elixir, Invicto Victorious Absolu, AL EMBRATUR ELIXIR
-**Perfil oposto:** Kick, Italia
+**Perfil oposto:** Kick, Desire
 *Fontes: fragrantica*
 
 ## Al Fouz
@@ -168,7 +168,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 3.8824/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Instant Crush, Club de Nuit Untold
-**Perfil oposto:** Fierte Luna, Somow Al Rasasi Lamaan Lavender Oud
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Al Kaser
@@ -204,7 +204,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Sauvage, Modest Pour Homme Une, Lumio
+**Sugestão mais próxima / similares:** Sauvage, Modest Pour Homme Une, Nice Feelings Black
 *Fontes: fragrantica*
 
 ## Andalusi Pink
@@ -216,7 +216,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Night Attitude, Citrus Floral, Bent Al Ezz Nabah
+**Sugestão mais próxima / similares:** Citrus Floral, Night Attitude, Bent Al Ezz Nabah
 *Fontes: fragrantica*
 
 ## Anhaar Dune
@@ -241,7 +241,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.0794/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Spring Flower, ODYSSEY BA HA MAS, Cascade
-**Perfil oposto:** Nuit Royale, Tribute
+**Perfil oposto:** Kayaan Classic, Soir
 *Fontes: fragrantica*
 
 ## Awatif Pour Femme
@@ -374,7 +374,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.5185/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** Guidance 46, Guidance, Dar es Salaam CPO
-**Perfil oposto:** Farah, Explorer Gold
+**Perfil oposto:** Alluring Dawn, Femme Sport
 *Fontes: fragrantica*
 
 ## Dar es Salaam CPO
@@ -387,7 +387,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.0323/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Guidance 46, Daiman Eden, Guidance
-**Perfil oposto:** Pacific Blue, Porto Neroli
+**Perfil oposto:** Ameer Al Arab, Fresh
 *Fontes: fragrantica*
 
 ## Evolution
@@ -400,7 +400,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Interlude Man, Supremacy Incense, Midnight Oud
-**Perfil oposto:** Kick, Deux Cent Douze VIP Black
+**Perfil oposto:** Nice Feelings, Disclosure Adventure
 *Fontes: fragrantica*
 
 ## Exquisite
@@ -416,7 +416,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 *Fontes: fragrantica*
 
 ## FATIMA PINK
-**Género:** Feminino · **Família:** Floral · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Feminino · **Família:** Floral · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Ruibarbo (55), Bergamota (51), Toranja (49), Noz-Moscada (8)
 **Notas de coração:** Rosa (100), Jasmim (24)
 **Notas de fundo:** Almíscar (44), Baunilha (9), Vetiver (8), Âmbar Cinzento
@@ -425,7 +425,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.1489/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Delina, Delilah, Souvenir Floral Bouquet
-**Perfil oposto:** Miraj Exclusif, Kings & Queens Malika
+**Perfil oposto:** Miraj Exclusif, Safari La Femme
 *Fontes: fragrantica*
 
 ## Farah
@@ -437,7 +437,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** My Way, So Candid, Melted Sugar
+**Sugestão mais próxima / similares:** My Way, Melted Sugar, So Candid
 *Fontes: fragrantica*
 
 ## Fatima Velvet Love
@@ -475,7 +475,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.1875/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Obsidian, Dior Homme Parfum, Noirè
-**Perfil oposto:** Skin Couture Sport, Ocean Deep
+**Perfil oposto:** Skin Couture Sport, Allure Homme Sport
 *Fontes: fragrantica*
 
 ## Ghayath
@@ -515,7 +515,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 *Fontes: fragrantica*
 
 ## Happy Oud
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Rehab - Initio (~70%) · **Faixa de preço de referência:** R$70-130
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Rehab - Initio (~70%) · **Faixa de preço de referência:** R$70-130
 **Notas de topo:** Couro (61), Notas Amadeiradas
 **Notas de coração:** Tabaco (83), Âmbar (28)
 **Notas de fundo:** Oud (100), Patchouli (33)
@@ -524,7 +524,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 3.9697/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oud Is Great, Junoon Leather Pour Femme, Leather and Oud
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Hareem Al Sultan Gold
@@ -540,7 +540,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.1373/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Delina La Rosée, Delina, Taraf White
-**Perfil oposto:** Miraj Exclusif, Aqua
+**Perfil oposto:** Valentino Donna Born in Roma Intense, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Hawwa Red
@@ -564,7 +564,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6842/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Marjaan, Galloway, Andalusi Pink
+**Sugestão mais próxima / similares:** Marjaan, Galloway, Citrus Floral
 *Fontes: fragrantica*
 
 ## INEKAS LUNA
@@ -613,7 +613,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.0887/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Black Aoud, Tuscan Leather, PERSEVIRON
-**Perfil oposto:** Panther Pour Homme, Emir Frenetic Homme Intense
+**Perfil oposto:** Dark Door Intense, Odyssey Mega Body Spray
 *Fontes: fragrantica*
 
 ## Impulse Oud
@@ -626,7 +626,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.145/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Oud Satin Mood, Baroque Satin Oud, Oud Satin
-**Perfil oposto:** Skin Couture Sport, Kick
+**Perfil oposto:** Infinite Pour Homme, Hawas Viper
 *Fontes: fragrantica*
 
 ## Infrad Luxe
@@ -639,7 +639,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 3.9623/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Souvenir Blooming Bliss, Fursan White, Miel Vanille
-**Perfil oposto:** FAIRY TALE, My Secret
+**Perfil oposto:** Star Magnolia, Studio Fiesta
 *Fontes: fragrantica*
 
 ## Infrad Noir
@@ -723,8 +723,8 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 31 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3226/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Pleats Please, My Way, Alien Extraintense
-**Perfil oposto:** Rose Light Pink, Jazebiya
+**Sugestão mais próxima / similares:** Pleats Please, My Way, Historic Doria
+**Perfil oposto:** Jazebiya, Rose Light Pink
 *Fontes: fragrantica*
 
 ## Mazaaj
@@ -737,7 +737,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.0058/5
 **Sensação e ocasiões (leitura editorial):** doçura quente e viciante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Tero, Revolt Uncaged, Portrait Revival
-**Perfil oposto:** Kick, Nice Feelings
+**Perfil oposto:** Infinite Pour Homme, Nice Feelings
 *Fontes: fragrantica*
 
 ## Mazaaj Infused
@@ -761,7 +761,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 209 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2632/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Island Dreams, Now White, Stellar Musk
+**Sugestão mais próxima / similares:** Island Dreams, Now White, Habanera Black
 *Fontes: fragrantica*
 
 ## Modhesh Aura
@@ -798,7 +798,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Escentric 02, Monocline 02, Shiyaaka Snow
-**Perfil oposto:** Fierte Luna, Somow Al Rasasi Lamaan Lavender Oud
+**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
 *Fontes: fragrantica*
 
 ## Musk Is Great
@@ -835,7 +835,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Jean Lowe Noir, Jean Lowe Ombre, Saam
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Noor Jazz
@@ -848,7 +848,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.3/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Club de Nuit Untold, Cloud
-**Perfil oposto:** Fierte Luna, Somow Al Rasasi Lamaan Lavender Oud
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Noor Oud
@@ -860,8 +860,8 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 40 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.275/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Shaghaf Oud, Taraf Black, Noir d'Arabie
-**Perfil oposto:** Agadir, Black Onyx
+**Sugestão mais próxima / similares:** Shaghaf Oud, Taraf Black, Anamaria Prodan
+**Perfil oposto:** Orient, Infinite Pour Homme
 *Fontes: fragrantica*
 
 ## Ode to Rose Bella
@@ -873,8 +873,8 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Chloé Eau de Parfum, Rouge Orchard, Noir 7
-**Perfil oposto:** Noora Onyx, Frost Ice
+**Sugestão mais próxima / similares:** Chloé Eau de Parfum, Rouge Orchard, WILD & SPICY EAU DE PARFUM
+**Perfil oposto:** Star Magnolia, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Ode to Rose Royale
@@ -926,7 +926,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 *Fontes: fragrantica*
 
 ## Oud Is Great
-**Género:** Unissex · **Família:** Amadeirado Especiado · **Inspiração:** Initio Oud For Greatness (~85%) · **Faixa de preço de referência:** R$70-130
+**Ano:** 2023 · **Género:** Unissex · **Família:** Amadeirado Especiado · **Inspiração:** Initio Oud For Greatness (~85%) · **Faixa de preço de referência:** R$70-130
 **Notas de topo:** Açafrão (50), Noz-Moscada (42), Lavanda (4)
 **Notas de coração:** Agarwood (100), Oud (100)
 **Notas de fundo:** Patchouli (8), Almíscar
@@ -970,8 +970,8 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3636/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Enigma Twister, A, My Way Ylang
-**Perfil oposto:** Cedrus Blanc, Rose Bouquet
+**Sugestão mais próxima / similares:** Enigma Twister, A, Qamarain For Her
+**Perfil oposto:** Khashab Al Oud, Patchouli
 *Fontes: fragrantica*
 
 ## Rajwah
@@ -996,7 +996,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.2659/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Eshal Vanilla, Elysia Vanilla, VANILLA SEDUCTION
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** Rawnaq, Luzane
 *Fontes: fragrantica*
 
 ## Ramsh Imperium
@@ -1009,7 +1009,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.2308/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Legend Blue, 9AM, Beau de Jour
-**Perfil oposto:** Honor, Y
+**Perfil oposto:** Le Gemme Tygar, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Red Carpet Paragon
@@ -1034,7 +1034,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.4348/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Fleur Narcotique, Narcotic Flower, Le Fleur Narcotique
-**Perfil oposto:** Lelas Chilly Chill, Incense Ebony
+**Perfil oposto:** Expose Unisexe, Patchouli
 *Fontes: fragrantica*
 
 ## Reserved Black Cedar
@@ -1074,7 +1074,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 *Fontes: fragrantica*
 
 ## Reverie Petals
-**Género:** Unissex · **Família:** Oriental Gourmand · **Inspiração:** Donna Born in Roma - Valentino (~70%) · **Faixa de preço de referência:** R$70-130
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Gourmand · **Inspiração:** Donna Born in Roma - Valentino (~70%) · **Faixa de preço de referência:** R$70-130
 **Notas de topo:** Cassis (29), Bergamota (24), Pimenta Rosa (18)
 **Notas de coração:** Jasmim (100), Almíscar (18)
 **Notas de fundo:** Cashmeran (29), Notas Amadeiradas (24), Baunilha
@@ -1095,7 +1095,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.2933/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Hawas Kobra, Champ De Rose, Gold Calacatta
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Perfil oposto:** Miraj Exclusif, Opio Noir Red Dose
 *Fontes: fragrantica*
 
 ## Roses Are White
@@ -1131,7 +1131,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 213 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3286/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Layton Eau de Parfum, Leyden, North Stag Expressions II Deux
+**Sugestão mais próxima / similares:** Layton, Leyden, Layton Eau de Parfum
 *Fontes: fragrantica*
 
 ## SHARAF CPO
@@ -1144,7 +1144,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Sharaf Blend, Royal Blend Nero, Wameed
-**Perfil oposto:** Inflorescence, Thameen
+**Perfil oposto:** Enigma Trois, Thameen
 *Fontes: fragrantica*
 
 ## Sawalif Helwa
@@ -1157,7 +1157,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** AMNIA, Black Orchid, Scandal
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Sharaf Blend
@@ -1170,7 +1170,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.4207/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Royal Blend Nero, Royal Blend, SHARAF CPO
-**Perfil oposto:** Amber Sogara, Inflorescence
+**Perfil oposto:** Amber Sogara, Rawaa
 *Fontes: fragrantica*
 
 ## Sharaf Divine
@@ -1182,8 +1182,8 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 307 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4691/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Royal Blend Sequoia, Valhalla, La Fede Intoxicate
-**Perfil oposto:** Pacific Blue, Niche Royal Vert
+**Sugestão mais próxima / similares:** Royal Blend Sequoia, Valhalla, Verrano De Maxima
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Sharaf The Club
@@ -1208,7 +1208,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.7975/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Privé Saffron, Oud Wood, Sultani
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Siada Regal
@@ -1257,7 +1257,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 3.84/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** QISSA PINK, Zukhruf Pink, Nuha
-**Perfil oposto:** Moonstone Bleu, Fresh As Citrus
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Taraf Black
@@ -1270,7 +1270,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 3.9/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Arabians Tonka, Turath, Instant Crush
-**Perfil oposto:** Agadir, Black Onyx
+**Perfil oposto:** Dark Door Intense, Deep Blue
 *Fontes: fragrantica*
 
 ## Taraf White
@@ -1283,11 +1283,11 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.0777/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Delina La Rosée, Hawwa Pink, Delina
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Perfil oposto:** Valentino Donna Born in Roma Intense, MANAAL
 *Fontes: fragrantica*
 
 ## Tiramisu Caramel
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Caramelo (100)
 **Notas de coração:** Mel (49), Cumarina (14), Notas Amadeiradas
 **Notas de fundo:** Baunilha (87), Whiskey (28), Almíscar (15)
@@ -1296,11 +1296,11 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.2762/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Bianco Latte, Cream Velvet, Taskeen Caramel Cascade
-**Perfil oposto:** Amber Sogara, Lazuli
+**Perfil oposto:** Absolute Chill, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Tiramisu Coco
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Amaretto (95), Café (67)
 **Notas de coração:** Ice cream (100), Baunilha (91), Biscuit (85)
 **Notas de fundo:** Baunilha (91), Brown sugar (72), Âmbar
@@ -1309,7 +1309,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.094/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Amore Caffè, Caffe Latte, CAFE N' CREAM
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Daring Blue For Life
 *Fontes: fragrantica*
 
 ## Tiramisu S’mores
@@ -1322,7 +1322,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.0549/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** MARSHMALLOW BLUSH, Choco Musk Marshmallow, SHAMS AL EMARAT PINK BLUSH
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** Star Magnolia, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Treasure
@@ -1334,7 +1334,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 91 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3846/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Turathi Blue, Sceptre Bronzite, Mirage Man
+**Sugestão mais próxima / similares:** Turathi Blue, Sceptre Bronzite, Baheej
 *Fontes: fragrantica*
 
 ## Vigour
@@ -1358,12 +1358,12 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 32 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Sharaf Blend, Vigour, Qasr Al Oud
-**Perfil oposto:** Amber Sogara, Florabellio
+**Sugestão mais próxima / similares:** Sharaf Blend, Vigour, Khumar
+**Perfil oposto:** Macaque, Enigma Trois
 *Fontes: fragrantica*
 
 ## Wujood
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Rosendo Mateu Nº 5 (~70%) · **Faixa de preço de referência:** R$70-130
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Rosendo Mateu Nº 5 (~70%) · **Faixa de preço de referência:** R$70-130
 **Notas de topo:** Baunilha (100), Pimenta Preta (15), Elemi (4)
 **Notas de coração:** Almíscar (46), Açafrão (23), Olívano
 **Notas de fundo:** Baunilha (100), Âmbar (23)
@@ -1383,8 +1383,8 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Desempenho (comunidade, 60 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0833/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Eau de Soleil Blanc, Million Gold For Her, Infinity For Women
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Sugestão mais próxima / similares:** Eau de Soleil Blanc, Infinity For Women, Million Gold For Her
+**Perfil oposto:** Oud Luxuria, Saaq Al Oud
 *Fontes: fragrantica*
 
 ## Zahir Cobalt
@@ -1397,7 +1397,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.0769/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Narciso Rodriguez For Him Bleu Noir, Terre d'Hermès, Mukhlat Abiyad
-**Perfil oposto:** Pacific Blue, Porto Neroli
+**Perfil oposto:** Fresh, iS Intense
 *Fontes: fragrantica*
 
 ## Zahir Gold
@@ -1434,7 +1434,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 4.1392/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Lost Cherry, Cherry Bouquet, Lovely Chèrie
-**Perfil oposto:** Amber Sogara, Lazuli
+**Perfil oposto:** Oud Luxuria, Eau Debonaire
 *Fontes: fragrantica*
 
 ## Zukhruf Peach Please
@@ -1447,7 +1447,7 @@ Zimaya é marca árabe em ascensão, com clones muito precisos. Oud Is Great (Ou
 **Avaliação da comunidade:** 3.5472/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Peach Velvet, Khair Peach Delulu, Taskeen
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Daring Blue For Life
 *Fontes: fragrantica*
 
 ## Zukhruf Pink

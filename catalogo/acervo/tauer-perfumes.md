@@ -13,8 +13,8 @@ A Swiss artisan perfume studio in Zurich, founded by a chemist turned self-taugh
 **Notas de topo:** Tangerina, Tangerina, Petitgrain, Alecrim, Sálvia Esclareia, Litsea, Toranja, Bergamota, Limão, Lavanda
 **Notas de coração:** Neroli, Flor de Laranjeira, Gerânio, Rosa, Rosa
 **Notas de fundo:** Cistus Ambrein, Madeira de Cedro, Vetiver, Ládano
-**Sugestão mais próxima / similares:** Oceania, Pour Homme, No.89
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Oceania, No.89, Pour Homme
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Lonestar Memories
@@ -23,7 +23,7 @@ A Swiss artisan perfume studio in Zurich, founded by a chemist turned self-taugh
 **Notas de coração:** Couro, Ládano, Jasmim
 **Notas de fundo:** Mirra, Fava Tonka, Vetiver, Sândalo
 **Sugestão mais próxima / similares:** Kouros, Al Bashiq, Royal Amber Oud pour Homme
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Orange Star
@@ -31,11 +31,11 @@ A Swiss artisan perfume studio in Zurich, founded by a chemist turned self-taugh
 **Notas de topo:** Tangerina, Tangerina, Cítricos
 **Notas de coração:** Lemongrass, Flor de Laranjeira
 **Notas de fundo:** Âmbar Cinzento, Fava Tonka, Baunilha
-**Sugestão mais próxima / similares:** Berry Buzz, Papillon des Vents, Adonis Icarus
+**Sugestão mais próxima / similares:** Berry Buzz, Papillon des Vents, ATHEER
 *Fontes: scento*
 
 ## Phi Une Rose de Kandahar
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Andy Tauer
+**Ano:** 2013 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Andy Tauer
 **Notas de topo:** Amêndoa (68), Damasco (54), Canela (38), Bergamota
 **Notas de coração:** Rosa (100), Tobacco Leaf (59), Gerânio (21)
 **Notas de fundo:** Âmbar Cinzento (30), Patchouli (29), Baunilha (27), Fava Tonka (21), Almíscar (8), Vetiver (6)
@@ -43,5 +43,5 @@ A Swiss artisan perfume studio in Zurich, founded by a chemist turned self-taugh
 **Desempenho (comunidade, 1570 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2739/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Royal Amber Oud pour Homme, Centaurus, Pi
+**Sugestão mais próxima / similares:** Pi, Royal Amber Oud pour Homme, Centaurus
 *Fontes: fragrantica, scento*

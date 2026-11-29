@@ -23,7 +23,7 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Notas de fundo:** Benjoim, Praliné, Almíscar
 **Acordes:** doce (100), baunilha (60), cítrico (48), âmbar (38), almiscarado (34), frutado (34), floral (34), atalcado (28)
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Lemon Soufflé, Halley, Emporio Armani Because It's You
+**Sugestão mais próxima / similares:** Lemon Soufflé, Aurum, Strawberry Daiquiri
 *Fontes: fragrantica*
 
 ## Al Ajhar Imperial Rouge
@@ -34,7 +34,7 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Acordes:** floral branco (100), doce (85), baunilha (65), coco (50), frutado (35), fresco (35), atalcado (25), lactónico (22)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Cabana Sunset, Ifrah, Venus de Milo Nectar
+**Sugestão mais próxima / similares:** Cabana Sunset, Ifrah, Coco Vanille
 *Fontes: fragrantica*
 
 ## Atheer Divine
@@ -52,7 +52,7 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Cotton Abyed
-**Género:** Unissex · **Família:** Floral Oriental · **Inspiração:** Powdery Clean Floral (~70%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2024 · **Género:** Unissex · **Família:** Floral Oriental · **Inspiração:** Powdery Clean Floral (~70%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Ameixa (76), Almíscar (71)
 **Notas de coração:** Íris (raiz) (100), Praliné (10)
 **Notas de fundo:** Baunilha (76), Coco
@@ -61,7 +61,7 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Avaliação da comunidade:** 4.4905/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Khair Felicity, SAHEB EMOTIONS, Orza
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Lelas Chilly Chill, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Cotton Malaki
@@ -73,7 +73,7 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Desempenho (comunidade, 37 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8378/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Lutfah First Love, Forbidden Sugar, Bint Al Amal
+**Sugestão mais próxima / similares:** Lutfah First Love, Call Of The Wild, Bint Al Amal
 *Fontes: fragrantica*
 
 ## Cotton Rouge Royal
@@ -85,7 +85,7 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Club de Nuit White Imperiale, La Charmante Eclatant, Rose Seduction Secret Obsession
+**Sugestão mais próxima / similares:** Club de Nuit White Imperiale, La Charmante Eclatant, Lalibela
 *Fontes: fragrantica*
 
 ## Cotton Wardi Royal
@@ -137,8 +137,8 @@ Mamlakat Al Oud é marca árabe especializada em oud. Cotton Abyed é floral emp
 **Notas de fundo:** Sândalo, Fava Tonka, Baunilha, Almíscar
 **Acordes:** âmbar (100), amadeirado (86), baunilha (63), doce (61), especiado quente (57), almiscarado (54), atalcado (52), balsâmico (39)
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Faris Al Arab, Elixir of Dubai, Sawaar Vanille Blanc
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Sugestão mais próxima / similares:** Elixir of Dubai, Faris Al Arab, Sawaar Vanille Blanc
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Vanilla Madness

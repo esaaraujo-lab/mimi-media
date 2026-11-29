@@ -18,8 +18,8 @@
 **Desempenho (comunidade, 15421 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8758/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Daarej, 212 VIP, Mango Skin
-**Perfil oposto:** Skin Couture Sport, Ala Baali
+**Sugestão mais próxima / similares:** Daarej, 212 VIP, Fame Parfum
+**Perfil oposto:** Morning Chess, Fresh
 *Fontes: fragrantica, scento*
 
 ## Hypnôse Senses
@@ -35,7 +35,7 @@
 *Fontes: fragrantica*
 
 ## Idole Nectar
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
 **Notas de topo:** Grasse Rose (100), Rosa (100), Rosa Turca (100)
 **Notas de coração:** Caramelo (31), Popcorn
 **Notas de fundo:** Baunilha (38)
@@ -44,7 +44,7 @@
 **Avaliação da comunidade:** 4.1178/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Idôle, Idôle Now, Ideal Nectar
-**Perfil oposto:** Oud for Greatness Neo, Azzaro Pour Homme
+**Perfil oposto:** Buongiorno, Viking Cologne
 *Fontes: fragrantica, scento*
 
 ## Idôle
@@ -73,7 +73,7 @@
 **Avaliação da comunidade:** 3.9051/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Idole Nectar, Idôle, Orchidee Celeste
-**Perfil oposto:** Artistic Perfumery PM-02, Oud Laki
+**Perfil oposto:** Asaateer, Mera Gold
 *Fontes: fragrantica*
 
 ## La Nuit Trésor
@@ -86,7 +86,7 @@
 **Avaliação da comunidade:** 4.0763/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Modest Pour Femme Deux, Signature True, La Nuit Pendora
-**Perfil oposto:** Chic Velvet Vert Secret, Artistic Perfumery PM-02
+**Perfil oposto:** Femme Sport, Sueño
 **Na loja MAISON de MiMi:** código #069 · R$ 75 · sob encomenda
 *Fontes: fragrantica, scento*
 
@@ -102,8 +102,8 @@
 **Desempenho (comunidade, 35714 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6453/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Flowerbomb, Immerse, Queen
-**Perfil oposto:** Adventurous, Skin Couture Sport
+**Sugestão mais próxima / similares:** Flowerbomb, Immerse, Dirham Wardi
+**Perfil oposto:** Adventurous, Of Course
 **Na loja MAISON de MiMi:** código #012 · R$ 80 · sob encomenda
 *Fontes: fragrantica, scento*
 
@@ -135,7 +135,7 @@
 **Ano:** 2022 · **Género:** Feminino · **Família:** Floral Frutado Gourmand
 
 ## La vie est belle Iris Absolu
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Dominique Ropion
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Dominique Ropion
 **Notas de topo:** Cassis (27), Figo (12), Flor de Laranjeira (4)
 **Notas de coração:** Flor de Laranjeira (4), Jasmim
 **Notas de fundo:** Íris (100), Gourmand Accord (67), Patchouli (30)
@@ -143,8 +143,8 @@
 **Desempenho (comunidade, 2215 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0203/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** La Vie Est Belle, Attar Al Sheila, Black Star Her
-**Perfil oposto:** Sauvage Eau de Parfum, Morning Chess
+**Sugestão mais próxima / similares:** La Vie Est Belle, Ode, Black Star Her
+**Perfil oposto:** Morning Chess, Amber Arabia Oud
 *Fontes: fragrantica, scento*
 
 ## Magnifique
@@ -154,7 +154,7 @@
 **Desempenho (comunidade, 2696 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8194/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Naseej Al Zafaran, Saffron Hamra, Bling Noir
+**Sugestão mais próxima / similares:** Naseej Al Zafaran, Saffron Hamra, Elle
 *Fontes: fragrantica*
 
 ## Miracle
@@ -186,8 +186,8 @@
 **Notas de topo:** Apricot blossom, Rosa
 **Notas de coração:** Lilás, Íris, Pêssego
 **Notas de fundo:** Âmbar, Sândalo, Almíscar, Baunilha
-**Sugestão mais próxima / similares:** Shaghaf Oud Ahmar, Habanita, Aventus For Her
-**Perfil oposto:** Ô de l'Orangerie, Farah
+**Sugestão mais próxima / similares:** Shaghaf Oud Ahmar, Habanita, Elite Lady
+**Perfil oposto:** Asaateer, Yashita
 *Fontes: scento*
 
 ## Trésor In Love
@@ -224,7 +224,7 @@
 **Avaliação da comunidade:** 3.817/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Eau de Rochas, Eau Sauvage, Eau de Campagne
-**Perfil oposto:** Shaghaf Oud Elixir, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica, scento*
 
 ## Ô de l'Orangerie

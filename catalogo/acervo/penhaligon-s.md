@@ -30,7 +30,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Avaliação da comunidade:** 4.1108/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Rasha, Randa, Karina Rose
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Blenheim Bouquet
@@ -53,7 +53,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Avaliação da comunidade:** 4.1743/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Oud Satin Mood, Shaghaf Oud, The Way Of Roses
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Changing Constance
@@ -69,7 +69,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 *Fontes: fragrantica, scento*
 
 ## Changing Constance Intense
-**Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes)
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes)
 **Notas de topo:** Pimento
 **Notas de coração:** Salted Caramel (60)
 **Notas de fundo:** Açafrão (100)
@@ -77,7 +77,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Desempenho (comunidade, 40 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Changing Constance, Black Saffron, Safranal Ambroxan
+**Sugestão mais próxima / similares:** Changing Constance, Black Saffron, Bussma
 *Fontes: fragrantica, scento*
 
 ## Elisabethan Rose
@@ -89,7 +89,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Desempenho (comunidade, 1131 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9929/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Let's Move Tango, Quatre En Rouge, Hypnotic Poison
+**Sugestão mais próxima / similares:** Let's Move Tango, Acqua di Nabeel, Hypnotic Poison
 *Fontes: fragrantica*
 
 ## Empressa
@@ -117,7 +117,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 *Fontes: fragrantica*
 
 ## Fortuitous Finley
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Caroline Dumur
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Caroline Dumur
 **Notas de topo:** Cardamomo (89), Anis Estrelado (4), Pimenta Preta
 **Notas de coração:** Pistachio (100), Matcha Tea (88), Sal (73)
 **Notas de fundo:** Folha de Violeta (58), Patchouli (47), Couro (37)
@@ -150,7 +150,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Avaliação da comunidade:** 4.2056/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Halfeti, The Blazing Mr Sam, Historic Cedar
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Halfeti Leather
@@ -163,7 +163,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Avaliação da comunidade:** 4.2277/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Halfeti, Brilliant Bronze, Sultan The Conqueror
-**Perfil oposto:** Captcha 36, Amber Sogara
+**Perfil oposto:** Léonie Intense, Royal Oak II
 *Fontes: fragrantica*
 
 ## Iris Prima
@@ -175,12 +175,12 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Desempenho (comunidade, 1169 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.148/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Spirito Ignite, Iris Patchouli, Dior Homme Parfum
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Sugestão mais próxima / similares:** Spirito Ignite, Iris Patchouli, Fugazzi Parfum 3 Rest@Home
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Juniper Sling
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Cresp
+**Ano:** 2011 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Cresp
 **Notas de topo:** Bagas de Zimbro (100), Laranja (30), Angelica (25), Canela (3)
 **Notas de coração:** Pimenta (47), Cardamomo (24), Couro (4), Raiz de Íris (2)
 **Notas de fundo:** Vetiver (36), Açúcar (9), Cereja (1), Âmbar
@@ -200,7 +200,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Desempenho (comunidade, 420 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2548/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Club de Nuit Man, Royal Amber, Kashkha
+**Sugestão mais próxima / similares:** Club de Nuit Man, Kashkha, Royal Amber
 *Fontes: fragrantica*
 
 ## LP No. 9 for Women
@@ -216,7 +216,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Avaliação da comunidade:** 4.0796/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Alfathe, Percival, Beau Acute
-**Perfil oposto:** Miraj Exclusif, Near
+**Perfil oposto:** Funoon Beauty, Valentino Donna Born in Roma Intense
 *Fontes: fragrantica, scento*
 
 ## Much Ado About the Duke
@@ -251,7 +251,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Avaliação da comunidade:** 3.7483/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** CK One, Chrome, 1872 for Women
-**Perfil oposto:** Honor, Majestic Oud
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Sailing Day
@@ -278,7 +278,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Desempenho (comunidade, 676 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1272/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Eau de Minthe, Lyric Woman, Crysta Oud
+**Sugestão mais próxima / similares:** Crysta Oud, Lyric Woman, Eau de Minthe
 *Fontes: fragrantica*
 
 ## The Bewitching Yasmine
@@ -294,7 +294,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 *Fontes: fragrantica*
 
 ## The Blazing Mr Sam
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Cardamomo (100), Canela (59)
 **Notas de coração:** Pimenta Preta (35), Açafrão (18), Cominho
 **Notas de fundo:** Tabaco (94), Baunilha (65), Cedro (36), Patchouli (26)
@@ -306,7 +306,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 *Fontes: fragrantica, scento*
 
 ## The Coveted Duchess Rose Intense
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
 **Notas de topo:** Âmbar (100)
 **Notas de coração:** Rosa (100)
 **Notas de fundo:** Baunilha
@@ -315,11 +315,11 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Avaliação da comunidade:** 4.1053/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Delina Exclusif, Musc Noir Rose for Her, Dame
-**Perfil oposto:** Oud for Greatness Neo, Patchouli on Fire
+**Perfil oposto:** Buongiorno, Azzaro Pour Homme
 *Fontes: fragrantica, scento*
 
 ## The Favourite
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alienor Massenet
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alienor Massenet
 **Notas de topo:** Violeta (100), Frésia (25), Tangerina (5)
 **Notas de coração:** Mimosa (83), Íris (52), Jasmim Sambac (8)
 **Notas de fundo:** Almíscar (77), Ambroxan (12), Sândalo
@@ -327,14 +327,14 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Desempenho (comunidade, 1827 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9037/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Escentric 02, Paris, L'Interdit
+**Sugestão mais próxima / similares:** L'Interdit, Paris, Escentric 02
 *Fontes: fragrantica, scento*
 
 ## The Foxed Circle
 **Ano:** 2017 · **Género:** Unissex · **Família:** Musgo Almiscar Empoeirado · **Faixa de preço de referência:** R$ 1.000-1.600
 
 ## The Manoeuvres of the Baroness
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Cream
 **Notas de coração:** Flor de Laranjeira (100)
 **Notas de fundo:** Sândalo
@@ -342,7 +342,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Desempenho (comunidade, 111 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1892/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Devotion Intense, ., Acqua e Zucchero, La Vie Est Belle Intensément
+**Sugestão mais próxima / similares:** Acqua e Zucchero, Devotion Intense, ., La Vie Est Belle Intensément
 *Fontes: fragrantica, scento*
 
 ## The Revenge of Lady Blanche
@@ -355,7 +355,7 @@ Penhaligon's é casa britânica de perfumaria fundada em 1870 por William Penhal
 **Avaliação da comunidade:** 3.9144/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** The Favourite, XO Femme, Timeless
-**Perfil oposto:** Junoon Leather Pour Femme, Miraj Exclusif
+**Perfil oposto:** Shalki Yellow, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## The Tragedy of Lord George

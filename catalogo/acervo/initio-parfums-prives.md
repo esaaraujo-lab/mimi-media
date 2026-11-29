@@ -9,14 +9,14 @@
 Initio é marca irmã do Parfums de Marly fundada em 2015. Foca em fragrâncias magnéticas e viciantes. Side Effect, Oud for Greatness, Atomic Rose e Rehab são aclamadas mundialmente como algumas das fragrâncias mais sedutoras já criadas.
 
 ## Absolute Aphrodisiac
-**Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes) · **Perfumista:** Alexandra Kosinski
+**Ano:** 2015 · **Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes) · **Perfumista:** Alexandra Kosinski
 **Notas:** Baunilha (100), Âmbar (53), Castóreo (29), Couro (26), Almíscar (20), Flores Brancas
 **Acordes:** baunilha (100), couro (82), âmbar (62), atalcado (57), almiscarado (54), animalico (54), defumado (46), doce (24)
 **Desempenho (comunidade, 4969 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2717/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Material, Leaher Oudh, Bibliothèque
-**Perfil oposto:** Oud for Greatness Neo, Patchouli on Fire
+**Perfil oposto:** Viking Cologne, Fraiche Intense
 *Fontes: fragrantica, scento*
 
 ## Absolute Midnight
@@ -38,14 +38,14 @@ Initio é marca irmã do Parfums de Marly fundada em 2015. Foca em fragrâncias 
 **Ano:** 2015 · **Género:** Unissex · **Família:** Citrico Almiscar · **Faixa de preço de referência:** R$ 1.500-2.300
 
 ## Blessed Baraka
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
+**Ano:** 2015 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
 **Notas:** Âmbar (100), Sândalo (69), Almíscar (61), Baunilha (15), Flores Brancas
 **Acordes:** âmbar (100), atalcado (98), amadeirado (76), almiscarado (69), animalico (35), baunilha (34), especiado quente (30), floral branco (23)
 **Desempenho (comunidade, 2747 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1988/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oajan, La Yuqawam Orchid Prairie, Angélique Noire
-**Perfil oposto:** Nuit Étoilée, Oros the Inventor Black
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Carnal Blend - Addictive Vibration
@@ -58,7 +58,7 @@ Initio é marca irmã do Parfums de Marly fundada em 2015. Foca em fragrâncias 
 **Ano:** 2015 · **Género:** Unissex · **Família:** Oud Especiado · **Faixa de preço de referência:** R$ 1.700-2.500
 
 ## High Frequency
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
 **Notas:** Amêndoa (100), Hedione (94), Magnólia (60), Heliotrópio (15), Baunilha (9), Jasmim (8), Sândalo
 **Acordes:** floral (100), amêndoa (65), fresco (33), amendoado (33), frutado (30), baunilha (28), atalcado (24), doce (23)
 **Desempenho (comunidade, 1450 votos):** fixação longa · projecção forte
@@ -68,14 +68,14 @@ Initio é marca irmã do Parfums de Marly fundada em 2015. Foca em fragrâncias 
 *Fontes: fragrantica, scento*
 
 ## Musk Therapy
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2021 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Almíscar Branco (100), Almíscar (100), Cassis (32), Bergamota (32), Tangerina (13), Magnólia (12), White Sandalwood (7), Hedione
 **Acordes:** cítrico (100), almiscarado (86), floral (80), atalcado (65), frutado (57), amadeirado (53), especiado fresco (29), verde (28)
 **Desempenho (comunidade, 7702 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2106/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Glorious Oud Royal Blanc, Dubai Musk, Infini Musk
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Perfil oposto:** Evoke Red Edition Him, Bleu Infini
 *Fontes: fragrantica, scento*
 
 ## Mystic Experience
@@ -86,11 +86,11 @@ Initio é marca irmã do Parfums de Marly fundada em 2015. Foca em fragrâncias 
 **Avaliação da comunidade:** 3.9405/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Black Afgano, Boulevard of New York, Saudia Blend
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Narcotic Delight
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Cereja (100), Pimenta Rosa (44), Pimenta Preta (38)
 **Notas de coração:** Cognac (97), Hedione (26), Rosa
 **Notas de fundo:** Tabaco (93), Baunilha (78), Fava Tonka (22), Cedro (6), Patchouli
@@ -99,7 +99,7 @@ Initio é marca irmã do Parfums de Marly fundada em 2015. Foca em fragrâncias 
 **Avaliação da comunidade:** 4.1861/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Nudo Exotic Flowers, Elysian, Voyage Titan pour Homme
-**Perfil oposto:** Jour d'Hermès, Niche Purple Amethyst
+**Perfil oposto:** Jour d'Hermès, Donna Born in Roma Coral Fantasy
 *Fontes: fragrantica, scento*
 
 ## Nirvana Bergamot
@@ -118,7 +118,7 @@ Initio é marca irmã do Parfums de Marly fundada em 2015. Foca em fragrâncias 
 *Fontes: fragrantica, scento*
 
 ## Oud for Greatness Neo
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Agarwood (100), Abeto (60), Lavanda (38), Açafrão (18), Bergamota
 **Acordes:** especiado fresco (100), oud (76), aromático (75), lavanda (58), amadeirado (55), cítrico (47), especiado quente (44), coníferas (35)
 **Desempenho (comunidade, 805 votos):** fixação longa · projecção forte
@@ -128,7 +128,7 @@ Initio é marca irmã do Parfums de Marly fundada em 2015. Foca em fragrâncias 
 *Fontes: fragrantica, scento*
 
 ## Paragon
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2022 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Lavanda (54), Sálvia (42), Bergamota (3)
 **Notas de coração:** Ameixa (100), Palo Santo (87), Pimenta Preta (11)
 **Notas de fundo:** Sândalo (48), Agarwood (Oud)
@@ -160,7 +160,7 @@ Initio é marca irmã do Parfums de Marly fundada em 2015. Foca em fragrâncias 
 **Desempenho (comunidade, 5159 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2345/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Spicebomb Extreme, Beau Acute, CK Be
+**Sugestão mais próxima / similares:** Spicebomb Extreme, Beau Acute, Match Point
 *Fontes: fragrantica, scento*
 
 ## Side Effect
@@ -171,22 +171,22 @@ Initio é marca irmã do Parfums de Marly fundada em 2015. Foca em fragrâncias 
 **Avaliação da comunidade:** 4.3271/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** After Effect, Tobacco 01, Farah
-**Perfil oposto:** PRIVATE KEY TO MY SOUL, Zamurrod
+**Perfil oposto:** Absolute Chill, Fresh
 *Fontes: fragrantica, scento*
 
 ## Sugar Blast
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Baunilha (100), Praliné (91), Ambroxan (38), Rum (37), Coco (36), Cashmeran (35), Lavanda
 **Acordes:** doce (100), baunilha (83), âmbar (56), almiscarado (45), atalcado (42), lactónico (39), amadeirado (38), coco (34)
 **Desempenho (comunidade, 365 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7342/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Eilish, Acqua e Zucchero, Shaghaf Vanilla Toffee
-**Perfil oposto:** Jour d'Hermès, Baiser Volé
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: fragrantica, scento*
 
 ## Wild Rush
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Frutas Vermelhas (100), Caramelo (93), Lavanda (77), Bergamota (25), Baunilha (16), Patchouli (9), Sândalo
 **Acordes:** doce (100), frutado (95), caramelo (92), amadeirado (88), lavanda (85), cítrico (61), aromático (57), baunilha (57)
 **Desempenho (comunidade, 537 votos):** fixação longa · projecção forte

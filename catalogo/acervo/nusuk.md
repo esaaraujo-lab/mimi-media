@@ -44,7 +44,7 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.0556/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Versus Ocean Bleu, Daiman Eclipse, Acqua di Giò Elixir
-**Perfil oposto:** Your Touch Amber, Elysian
+**Perfil oposto:** Chronicles, Ateeq
 *Fontes: fragrantica*
 
 ## Ajwaa Turquoise
@@ -69,11 +69,11 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.1333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Velvet Rose & Oud, Rose of No Man's Land, Summer Oud
-**Perfil oposto:** Lion, Kick
+**Perfil oposto:** Infinite Pour Homme, Solo Pour Homme Blue
 *Fontes: fragrantica*
 
 ## Al Mukhtalif Women
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Abacaxi (100), Pera (87), Melão (70), Bergamota (35)
 **Notas de coração:** Jasmim (35), Rosa (35), Lírio
 **Notas de fundo:** Patchouli (43), Almíscar (35), Âmbar (30)
@@ -88,7 +88,7 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Ana Al Awwai Pink
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2021 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lichia (100), Bergamota (40), Ruibarbo (40), Noz-Moscada (20)
 **Notas de coração:** Petalia (60), Rosa Turca (40), Peónia (40), Baunilha (20), Almíscar (20)
 **Notas de fundo:** Cashmeran (40), Cedro (20), Vetiver do Haiti, Incenso
@@ -97,7 +97,7 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Delina, Delilah, Rose 01
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Perfil oposto:** Miraj Exclusif, Opio Noir Red Dose
 *Fontes: fragrantica*
 
 ## Ana Al Awwal Blue
@@ -206,7 +206,7 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.5223/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Matcha Latte, Sugar Me Crème Brulée, Tempt Me Not
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Nicocello, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Faris Al Arab
@@ -218,8 +218,8 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.7/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Glossy, Casablanca, Opus Woman
-**Perfil oposto:** Skin Couture Sport, Amber Alive
+**Sugestão mais próxima / similares:** Glossy, Opus Woman, Casablanca
+**Perfil oposto:** Skin Couture Sport, Qissat Al Najah Kiamichi
 *Fontes: fragrantica*
 
 ## Fawah
@@ -231,7 +231,7 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 20 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1/5
 **Sensação e ocasiões (leitura editorial):** profundidade terrosa e natural — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Panther, Oajan, Odyssey Aoud
+**Sugestão mais próxima / similares:** Panther Pour Homme, Oajan, Odyssey Aoud
 *Fontes: fragrantica*
 
 ## Fawah Midnight Edition
@@ -243,8 +243,8 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 277 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4513/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oajan, 1 Million Privé, Al Bashiq
-**Perfil oposto:** Ocean Deep, Soryani Pour Homme
+**Sugestão mais próxima / similares:** Oajan, 1 Million Privé, Fate Woman
+**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
 *Fontes: fragrantica*
 
 ## Gladius
@@ -257,7 +257,7 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.5736/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Forever Wanted Elixir, Noirè Absolu, Al Barari Shore
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Ishq Al Ward
@@ -309,7 +309,7 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 2.6667/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Lost Cherry, Lush Cherry
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Basil & Neroli, Fresh
 *Fontes: fragrantica*
 
 ## Nukhbat Al Musk
@@ -348,7 +348,7 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 25 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.04/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Al Shariga, Supreme Amber, Cardamom Body Oud
+**Sugestão mais próxima / similares:** Al Shariga, Cardamom Body Oud, Supreme Amber
 *Fontes: fragrantica*
 
 ## Oud Khas
@@ -358,7 +358,7 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0909/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Blue Jeans, Al Maqam Blend, Magnificent Blue
+**Sugestão mais próxima / similares:** Blue Jeans, Al Maqam Blend, Pink Moon
 *Fontes: fragrantica*
 
 ## Oud Wajaha
@@ -371,7 +371,7 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Desert Angel, Khaltat Al Khasa, Taraf Black
-**Perfil oposto:** Pacific Blue, Russe Leather
+**Perfil oposto:** Cotton Candy Musk, Macaque
 *Fontes: fragrantica*
 
 ## Raheeq
@@ -396,7 +396,7 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Zodiac Solmaris, Megara, A Chaos In The Ocean
-**Perfil oposto:** Mayar, Shaghaf Oud Elixir
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Safa
@@ -421,7 +421,7 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.5429/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Elysia Apple Rouge, Narciso Rouge, Reverie Blanc
-**Perfil oposto:** My Glamour, La Petite Robe Noire
+**Perfil oposto:** My Glamour, Libre
 *Fontes: fragrantica*
 
 ## Sama
@@ -434,7 +434,7 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.6588/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** RAVINE ICE, Wood Sage & Sea Salt, Last Swim
-**Perfil oposto:** Mayar, Tribute
+**Perfil oposto:** Almas, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Secret Musk
@@ -459,7 +459,7 @@ Nusuk é uma marca disponível na Maison de MiMi com entrega em todo Brasil.
 **Avaliação da comunidade:** 4.3077/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tuscan Leather, Ombré Leather, La Yuqawam Homme
-**Perfil oposto:** Kick, Al Barari Shore
+**Perfil oposto:** Infinite Pour Homme, Al Barari Shore
 *Fontes: fragrantica*
 
 ## Vision Pour Femme

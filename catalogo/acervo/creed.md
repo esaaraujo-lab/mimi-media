@@ -9,7 +9,7 @@
 Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada em 1760. Fragrâncias icônicas como Aventus, Silver Mountain Water e Green Irish Tweed definem o padrão de luxo masculino. Conhecida por ingredientes raros como ambroxan, iris florentina e musgo de carvalho.
 
 ## Absolu Aventus
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Abacaxi (100), Cassis (47), Toranja (37), Pimenta Rosa (22), Limão (19), Bergamota (15)
 **Notas de coração:** Cardamomo (22), Canela (17), Gengibre
 **Notas de fundo:** Vetiver (29), Patchouli (19)
@@ -29,7 +29,7 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Desempenho (comunidade, 1453 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9677/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Aqua Allegoria Forte Nerolia Vetiver, Rare Reef, Moscow Mule
+**Sugestão mais próxima / similares:** Aqua Allegoria Forte Nerolia Vetiver, Rare Reef, Zeno
 *Fontes: fragrantica, scento*
 
 ## Aventus
@@ -69,7 +69,7 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 *Fontes: fragrantica, scento*
 
 ## Carmina
-**Concentração:** eau-de-parfum · **Família:** Floral (derivada dos acordes)
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Floral (derivada dos acordes)
 **Notas de topo:** Black Cherry (73), Açafrão (42), Pimenta Rosa (15)
 **Notas de coração:** May Rose (100), Peónia (26), Violeta (18), Madeira de Caxemira (15)
 **Notas de fundo:** Almíscar (25), Ambroxan (16), Myrhh (10), Incenso (olívano)
@@ -81,7 +81,7 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 *Fontes: fragrantica, scento*
 
 ## Centaurus
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
 **Notas de topo:** Canela (100), Tabaco (81), Cardamomo (50), Pimenta Rosa (15)
 **Notas de coração:** Sândalo (28), Patchouli (15), Heliotrópio (14), Gerânio (5), Jasmim
 **Notas de fundo:** Baunilha Bourbon (59), Benjoim (46), Bálsamo de Tolu (38), Fava Tonka (33), Ambroxan (15)
@@ -93,7 +93,7 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 *Fontes: fragrantica, scento*
 
 ## Delphinus
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
 **Notas de topo:** Amêndoa (100), Incenso (23), Pimenta Rosa (8), Pimenta Preta (5)
 **Notas de coração:** Íris (raiz) (67), Heliotrópio (42), Orquídea (6)
 **Notas de fundo:** Baunilha Bourbon (92), Fava Tonka (57), Couro (38), Madeira de Âmbar (18), Patchouli
@@ -101,12 +101,12 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Desempenho (comunidade, 1696 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1191/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Pegasus, Bodacious, Heliotrope
-**Perfil oposto:** Invictus Platinum, Viking
+**Sugestão mais próxima / similares:** Pegasus, Bodacious, ODYSSEY EAU DE MONTAGNE
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: fragrantica, scento*
 
 ## Eladaria
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Pimenta Rosa (23), Tangerina (17), Bergamota
 **Notas de coração:** Rosa (100), Notas Atalcadas (64), Peónia (47), Lírio-do-Vale (20)
 **Notas de fundo:** Almíscar (41), Ambroxan (27), Madeira de Caxemira (16), Baunilha (11)
@@ -118,7 +118,7 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 *Fontes: fragrantica, scento*
 
 ## Erolfa
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Creed, Pierre Bourdon
+**Ano:** 1992 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Creed, Pierre Bourdon
 **Notas de topo:** Lima (100), Bergamota (86), Melão (66), Notas Verdes (63), Limão (40), Violeta (28), Caraway (12)
 **Notas de coração:** Notas Herbais (63), Pine Tree (28), Gengibre (22), Pimenta (15), Jasmim (11), Ciclame (9), Nutmeg Flower
 **Notas de fundo:** Âmbar Cinzento (96), Almíscar (41), Sândalo (24), Musgo de Carvalho (17), Cedro (14)
@@ -138,8 +138,8 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Desempenho (comunidade, 843 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0178/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Amour de Leuxe, Femme Sport, Twilly d'Hermès
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Amour de Leuxe, Femme Sport, Figment Woman
+**Perfil oposto:** Myrrhe Mystère, Evoke Red Edition Him
 *Fontes: fragrantica, scento*
 
 ## Green Irish Tweed
@@ -163,11 +163,11 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Desempenho (comunidade, 3377 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0637/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Historic Olmeda, Erolfa, L'Eau Majeure d'Issey
+**Sugestão mais próxima / similares:** Historic Olmeda, L'Eau Majeure d'Issey, Dark Scudo
 *Fontes: fragrantica, scento*
 
 ## Iris Debonair
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Cardamomo (30), Bergamota (17), Pimenta Rosa (7), Wormwood
 **Notas de coração:** Lavanda (71), Folha de Violeta (55), Figo (55)
 **Notas de fundo:** Iris Pallida (100), Madeira de Âmbar (67), Ambrette (52)
@@ -175,7 +175,7 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Desempenho (comunidade, 271 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0074/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Percival, Jimmy Choo Man, Phantom in Red
+**Sugestão mais próxima / similares:** Percival, Jimmy Choo Man, Layton
 *Fontes: fragrantica, scento*
 
 ## Jardin d'Amalfi
@@ -187,7 +187,7 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Desempenho (comunidade, 1060 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3245/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** ARMAF X Christian Provenzano III, Mandarino di Amalfi, Absolu Aventus
+**Sugestão mais próxima / similares:** ARMAF X Christian Provenzano III, Mandarino di Amalfi, Néroli Amara
 *Fontes: fragrantica, scento*
 
 ## Jasmin Imperatrice Eugenie
@@ -199,8 +199,8 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Desempenho (comunidade, 366 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0929/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Lelas Black, Illusion, Ajwad
-**Perfil oposto:** My Glamour, Gharam
+**Sugestão mais próxima / similares:** Illusion, Lelas Black, Ajwad
+**Perfil oposto:** Gharam, My Glamour
 *Fontes: fragrantica*
 
 ## Love in Black
@@ -224,11 +224,11 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Desempenho (comunidade, 3182 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6782/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Love in White for Summer, Pure Moments, La Vie Est Belle Intensément
+**Sugestão mais próxima / similares:** Love in White for Summer, Pure Moments, Safanad
 *Fontes: fragrantica, scento*
 
 ## Love in White for Summer
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Magnólia (79), Bergamota da Calábria (70), Rosa Búlgara (9)
 **Notas de coração:** Rice (82), Tuscan Iris (39), Cedro da Virgínia
 **Notas de fundo:** Maçã (100), Âmbar Cinzento (39), Sândalo (30), Jasmim (15)
@@ -260,11 +260,11 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Desempenho (comunidade, 943 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0817/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Ash'aa Neroli, Mandarino di Amalfi, Star Magnolia
+**Sugestão mais próxima / similares:** Ash'aa Neroli, Star Magnolia, Mandarino di Amalfi
 *Fontes: fragrantica, scento*
 
 ## Original Santal
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Erwin Creed, Olivier Creed, Pierre Bourdon
+**Ano:** 2005 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Erwin Creed, Olivier Creed, Pierre Bourdon
 **Notas de topo:** Bagas de Zimbro (67), Coentro (38), Gengibre (38), Alecrim (29), Bergamota (4), Tangerina (1)
 **Notas de coração:** Sândalo (100), Lavanda (74), Gerânio (2), Flor de Laranjeira (1)
 **Notas de fundo:** Fava Tonka (55), Almíscar (3), Cedro (2), Musgo de Carvalho
@@ -284,11 +284,11 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Desempenho (comunidade, 3610 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2263/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Aristo Splendour, Majesty, Club de Nuit Sillage
+**Sugestão mais próxima / similares:** Aristo Splendour, Club de Nuit Sillage, Majesty
 *Fontes: fragrantica*
 
 ## Oud Zarian
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Especiarias (100), Incenso (olívano) (52), Gengibre (11), Bergamota
 **Notas de coração:** May Rose (20)
 **Notas de fundo:** Alcaçuz (74), Mirra (58), Oud (38), Fava Tonka (31), Sândalo (12), Patchouli (10)
@@ -305,12 +305,12 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Notas de topo:** Bergamota, Limão, Toranja
 **Notas de coração:** Gálbano, Pera, Petitgrain
 **Notas de fundo:** Âmbar Cinzento, Almíscar, Rice Powder
-**Sugestão mais próxima / similares:** Silver Mountain Water, Arabia Hamad, Daisy Eau So Fresh
-**Perfil oposto:** Nuit Royale, Tribute
+**Sugestão mais próxima / similares:** Silver Mountain Water, Imperium, Divin Asylum
+**Perfil oposto:** Kayaan Classic, Khashab Al Oud
 *Fontes: scento*
 
 ## Queen of Silk
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
 **Notas de topo:** Açafrão (100), Osmanthus (51), Magnólia (24)
 **Notas de coração:** Tuberosa (79), Patchouli (59), Maracujá (56), Agarwood (Oud) (27)
 **Notas de fundo:** Baunilha de Madagáscar (78), Ambroxan (60), Mirra (54), Almíscar (25), Incenso (18), Madeira de Cedro
@@ -319,7 +319,7 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Avaliação da comunidade:** 3.8167/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Kiaana Crush, Avant Silk, Venti Silky Princess
-**Perfil oposto:** Colonia Il Profumo, Invictus Platinum
+**Perfil oposto:** Pacific Lime, L'Eau des Hesperides
 *Fontes: fragrantica, scento*
 
 ## Royal Oud
@@ -335,7 +335,7 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 *Fontes: fragrantica, scento*
 
 ## Royal Princess Oud
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Creed
+**Ano:** 2015 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Creed
 **Notas de topo:** Bergamota (100), Violeta (98), Rosa (44)
 **Notas de coração:** Patchouli (90), Tuscan Iris (72), Jasmim (27), Vanilla Absolute
 **Notas de fundo:** Agarwood (Oud) (87), Sândalo (46), Siam Benzoin (28), Estoraque (8)
@@ -355,8 +355,8 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Desempenho (comunidade, 2054 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0798/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** 1872 for Women, Polo Blue, Al Fares
-**Perfil oposto:** Mayar, Tribute
+**Sugestão mais próxima / similares:** 1872 for Women, Al Fares, Polo Blue
+**Perfil oposto:** Almas, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Silver Mountain Water
@@ -369,7 +369,7 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Avaliação da comunidade:** 4.158/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Club de Nuit Sillage, Silver, Al Wisam Day
-**Perfil oposto:** Miss Armaf Attitude, Pride
+**Perfil oposto:** Oud Madness, Veteran Oud
 *Fontes: fragrantica, scento*
 
 ## Spice and Wood
@@ -394,7 +394,7 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Avaliação da comunidade:** 3.5988/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Anhaar Valley, White Lava, Dahliya
-**Perfil oposto:** CLEOPATRA, Jubilation 25 Woman
+**Perfil oposto:** Jubilation 25 Woman, CLEOPATRA
 *Fontes: fragrantica, scento*
 
 ## Sublime Vanille
@@ -406,11 +406,11 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Desempenho (comunidade, 1343 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0372/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Aabinus, Jicky, La Di Da For Him
+**Sugestão mais próxima / similares:** Aabinus, Jicky, Twin Silver 1
 *Fontes: fragrantica, scento*
 
 ## Tabarome Millésime
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Gengibre (78), Toranja (61), Berries (17)
 **Notas de coração:** Chá (56), Cassis (11), Rum (11), Café
 **Notas de fundo:** Tabaco (100), Sândalo (39)
@@ -434,7 +434,7 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 *Fontes: fragrantica*
 
 ## Viking
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Creed
+**Ano:** 2017 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Creed
 **Notas de topo:** Pimenta Rosa (100), Peppermint (96), Bergamota (54), Limão (33), Absinthe (14), Laranja (6)
 **Notas de coração:** Lavanda (61), Cravo-da-Índia (35), Rosa Búlgara (33), Allspice (23), Raiz de Íris (2), Jasmim
 **Notas de fundo:** Vetiver (42), Cedro (12), Almíscar Branco (11), Fava Tonka (4)
@@ -443,11 +443,11 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Avaliação da comunidade:** 3.9642/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Viking Cologne, Abraaj Viking, Magnificent Blue
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Fiamma, Evoke Red Edition Him
 *Fontes: fragrantica, scento*
 
 ## Viking Cologne
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Erwin Creed, Olivier Creed
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Erwin Creed, Olivier Creed
 **Notas de topo:** Tangerina (100), Limão (65), Pimenta Rosa (56), Bergamota (42)
 **Notas de coração:** Lavanda (87), Alecrim (28), Gerânio (27), Sálvia (18), Noz-Moscada
 **Notas de fundo:** Vetiver (56), Cedro (21), Sândalo (17), Olívano (10), Patchouli (1)
@@ -480,11 +480,11 @@ Creed é a casa de nicho mais antiga do mundo em operação contínua, fundada e
 **Avaliação da comunidade:** 3.817/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Shaghaf Amber Infusion, Fame Parfum, La Vie Est Belle Intensément
-**Perfil oposto:** Ibreez Pour Homme, Skin Couture Men
+**Perfil oposto:** Morning Chess, Fresh
 *Fontes: fragrantica*
 
 ## Wind Flowers
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Creed
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Creed
 **Notas de topo:** Jasmim (100), Flor de Laranjeira (71), Pêssego (36)
 **Notas de coração:** Jasmim Sambac (100), Tuberosa (36), Rosa (24)
 **Notas de fundo:** Almíscar (87), Flor de Laranjeira (71), Praliné (33), Íris (25), Sândalo

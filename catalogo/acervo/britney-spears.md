@@ -15,5 +15,5 @@
 **Desempenho (comunidade, 16869 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9417/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Abaan, Ghadeer, Halley
+**Sugestão mais próxima / similares:** Abaan, Eau d'Amouage, Ghadeer
 *Fontes: fragrantica*

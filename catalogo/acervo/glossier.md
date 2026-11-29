@@ -8,7 +8,7 @@
 American beauty brand whose perfume line is built around soft, close-to-skin scents, starting with You.
 
 ## You Doux
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Frank Voelkl
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Frank Voelkl
 **Notas de topo:** Violeta
 **Notas de coração:** Palo Santo (100), Incenso (olívano) (34), Mirra (24)
 **Notas de fundo:** Ambroxan (41), Ambrette (39)
@@ -16,5 +16,5 @@ American beauty brand whose perfume line is built around soft, close-to-skin sce
 **Desempenho (comunidade, 2740 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9712/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Santal 33, Venti Carisma, Ramad Myrrh
+**Sugestão mais próxima / similares:** Santal 33, Ramad Myrrh, Venti Carisma
 *Fontes: fragrantica, scento*

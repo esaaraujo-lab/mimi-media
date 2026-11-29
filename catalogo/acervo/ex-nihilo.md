@@ -8,7 +8,7 @@
 A Paris luxury house focused on personalised, high-concentration perfumery, with fragrances made together with a range of perfumers.
 
 ## Amber Sky
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Pescheux
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Pescheux
 **Notas de topo:** Coentro (29), Bergamota
 **Notas de coração:** Noz-Moscada (59), Gerânio (15)
 **Notas de fundo:** Âmbar (100), Fava Tonka (53), Baunilha (40), Cedro (31), Sândalo (31)
@@ -20,7 +20,7 @@ A Paris luxury house focused on personalised, high-concentration perfumery, with
 *Fontes: fragrantica, scento*
 
 ## Blue Talisman
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jordi Fernández
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jordi Fernández
 **Notas de topo:** Pera (100), Bergamota (50), Tangerina (36), Gengibre (24)
 **Notas de coração:** Flor de Laranjeira (44), Georgywood (6)
 **Notas de fundo:** Almíscar (73), Ambrofix™ (59), Akigalawood (39), Cedro
@@ -36,11 +36,11 @@ A Paris luxury house focused on personalised, high-concentration perfumery, with
 **Notas de topo:** Pera, Bergamota
 **Notas de coração:** Flor de Laranjeira, Jasmim
 **Notas de fundo:** Baunilha, Sândalo, Almíscar, Ambrofix, Madeira de Âmbar
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Demon Dancer
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jordi Fernández
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jordi Fernández
 **Notas de topo:** Ruibarbo (100), Peppermint (42), Laranja (35)
 **Notas de coração:** Flor de Laranjeira (71), Cassis
 **Notas de fundo:** Akigalawood (35), Almíscar (35), Fava Tonka (13), Georgywood (3)
@@ -52,7 +52,7 @@ A Paris luxury house focused on personalised, high-concentration perfumery, with
 *Fontes: fragrantica, scento*
 
 ## Fleur Narcotique
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2014 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas de topo:** Lichia (100), Bergamota (64), Pêssego (59)
 **Notas de coração:** Peónia (93), Flor de Laranjeira (73), Jasmim (55), Petalia
 **Notas de fundo:** Almíscar (63), Musgo (14), Notas Amadeiradas (2)
@@ -60,8 +60,8 @@ A Paris luxury house focused on personalised, high-concentration perfumery, with
 **Desempenho (comunidade, 8227 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6764/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Valaya, Néroli Amara, Le Fleur Narcotique
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Valaya, Néroli Amara, Narcotic Flower
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: fragrantica, scento*
 
 ## Fleur Narcotique Extrait
@@ -69,12 +69,12 @@ A Paris luxury house focused on personalised, high-concentration perfumery, with
 **Notas de topo:** Bergamota, Lychee, Osmanthus
 **Notas de coração:** Peónia, Flor de Laranjeira, Jasmim, Frésia
 **Notas de fundo:** Sândalo, Musgo de Carvalho, Almíscar
-**Sugestão mais próxima / similares:** 1872 for Women, Flower Addiction, Aurum Summer
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** 1872 for Women, Aurum Summer, Flower Addiction
+**Perfil oposto:** Ormonde Woman, Fille en Aiguilles
 *Fontes: scento*
 
 ## Lust in Paradise
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Louise Turner
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Louise Turner
 **Notas de topo:** Pimenta Rosa (27)
 **Notas de coração:** Peónia (100), Lichia (68), Petalia (36)
 **Notas de fundo:** Almíscar (45), White Cedar Extract (4), Âmbar
@@ -86,7 +86,7 @@ A Paris luxury house focused on personalised, high-concentration perfumery, with
 *Fontes: fragrantica, scento*
 
 ## Musc Infini
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Louise Turner
+**Ano:** 2014 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Louise Turner
 **Notas de topo:** Ambrette (38), Bergamota da Calábria (18), Toranja
 **Notas de coração:** Almíscar (100), Patchouli (31), Rosa (23)
 **Notas de fundo:** Almíscar Branco (100), Baunilha (85), Benjoim (82), Fava Tonka (73)
@@ -98,7 +98,7 @@ A Paris luxury house focused on personalised, high-concentration perfumery, with
 *Fontes: fragrantica, scento*
 
 ## Outcast Blue
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jordi Fernández
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jordi Fernández
 **Notas de topo:** Açafrão (100), Pimenta Preta (35), Pimenta Rosa (15)
 **Notas de coração:** Cedro (38), Lírio-do-Vale
 **Notas de fundo:** Tabaco (55), Vetiver (51), Musgo de Carvalho (47), Sândalo (22), Patchouli (2)
@@ -114,11 +114,11 @@ A Paris luxury house focused on personalised, high-concentration perfumery, with
 **Notas de topo:** Bergamota, Tangerina, Pimenta Rosa
 **Notas de coração:** Sálvia Esclareia, Cassis
 **Notas de fundo:** Fava Tonka, Vetiver, Madeira de Âmbar
-**Sugestão mais próxima / similares:** Blue Sky, ATHEER, Zero To Legend
+**Sugestão mais próxima / similares:** Blue Sky, Yeah!, Zero To Legend
 *Fontes: scento*
 
 ## Vetiver Moloko
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Givaudan
+**Ano:** 2014 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Givaudan
 **Notas de topo:** Bergamota (31), Rosa Búlgara
 **Notas de coração:** Cipreste (65), Leite (59)
 **Notas de fundo:** Vetiver (100), Amyris (29), Baunilha de Madagáscar (22)

@@ -9,7 +9,7 @@
 A French fashion house famous for sweet, romantic florals such as Anaïs Anaïs and Amor Amor, aimed at young women.
 
 ## Amor Amor
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Dominique Ropion, Laurent Bruyere
+**Ano:** 2003 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Dominique Ropion, Laurent Bruyere
 **Notas de topo:** Cassis (100), Laranja (59), Tangerina (37), Toranja (33), Cassia (16), Bergamota (16)
 **Notas de coração:** Rosa (53), Damasco (38), Jasmim (15), Lírio (10), Lírio-do-Vale (1)
 **Notas de fundo:** Baunilha (90), Fava Tonka (28), Almíscar (21), Âmbar (16), Cedro da Virgínia
@@ -17,11 +17,11 @@ A French fashion house famous for sweet, romantic florals such as Anaïs Anaïs 
 **Desempenho (comunidade, 15122 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7662/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** The One, Acqua di Nabeel, Si Passione
+**Sugestão mais próxima / similares:** The One, Acqua di Nabeel, Evoke Gold for Her
 *Fontes: fragrantica, scento*
 
 ## Anaïs Anaïs
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Paul Leger, Raymond Chaillan, Robert Gonnon, Roger Pellegrino
+**Ano:** 1978 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Paul Leger, Raymond Chaillan, Robert Gonnon, Roger Pellegrino
 **Notas de topo:** White Lily (100), Hiacynth (78), Madressilva (29), Gálbano (20), Flor de Laranjeira (17), Lavanda (12), Bergamota (1), Limão, Cassis
 **Notas de coração:** Lírio (100), Lírio-do-Vale (55), Moroccan Jasmine (37), Cravo (33), Madressilva (29), Tuberosa (18), Ylang-Ylang (17), Íris (16), Rosa (15), Raiz de Íris (6)
 **Notas de fundo:** Musgo de Carvalho (21), Incenso (20), Almíscar (17), Couro (11), Sândalo (7), Vetiver (5), Cedro (4), Patchouli (2), Âmbar (1)
@@ -30,11 +30,11 @@ A French fashion house famous for sweet, romantic florals such as Anaïs Anaïs 
 **Avaliação da comunidade:** 3.5143/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Beautiful, Escape, Layali Al Hub
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Evoke Red Edition Him, Musc Infini
 *Fontes: fragrantica, scento*
 
 ## Noa
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Cresp
+**Ano:** 1998 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Cresp
 **Notas de topo:** Almíscar Branco (100), Peónia (52), Frésia (34), Notas Verdes (22), Pêssego (12), Ameixa
 **Notas de coração:** Lírio (42), Lírio-do-Vale (32), Green Grass (19), Jasmim (17), Ylang-Ylang (11), Rosa (3)
 **Notas de fundo:** Café (38), Baunilha (25), Sândalo (20), Coentro (17), Incenso (14), Fava Tonka (10), Cedro (4)

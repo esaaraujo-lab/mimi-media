@@ -9,7 +9,7 @@
 Italian niche house making dense, daring perfumes.
 
 ## Black Afgano
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alessandro Gualtieri
+**Ano:** 2009 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alessandro Gualtieri
 **Notas de topo:** cannabis (85), Notas Verdes (28), Davana (3), Açafrão (2), Tomilho
 **Notas de coração:** Resinas (77), Notas Amadeiradas (73), Tabaco (55), Café (24), Framboesa, Canela, Violeta
 **Notas de fundo:** Agarwood (Oud) (100), Incenso (97), Âmbar (7), Animal notes (6), Madeira de Guaiaco (5), Almíscar (4), Cedro (3), Fava Tonka (3), Gurjan balsam (3), Ambroxan (2), Baunilha (1)
@@ -21,29 +21,29 @@ Italian niche house making dense, daring perfumes.
 *Fontes: fragrantica, scento*
 
 ## Blamage
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alessandro Gualtieri
+**Ano:** 2014 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alessandro Gualtieri
 **Notas:** Bétula (100), Almíscar (86), White Woods (71), Couro
 **Acordes:** couro (100), amadeirado (78), defumado (60), almiscarado (58), atalcado (29), animalico (29), doce (6)
 **Desempenho (comunidade, 2721 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0702/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Signatures No I, Meringue, Baha'a
-**Perfil oposto:** Tag Him Uomo Nero, Blue Sapphire
+**Sugestão mais próxima / similares:** Signatures No I, Meringue, Absolute Aphrodisiac
+**Perfil oposto:** Inlé, Tag Him Uomo Nero
 *Fontes: fragrantica, scento*
 
 ## Duro
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alessandro Gualtieri
+**Ano:** 2008 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alessandro Gualtieri
 **Notas:** Notas Amadeiradas (100), Couro (29), Especiarias
 **Acordes:** amadeirado (100), couro (71), especiado quente (41), animalico (35), defumado (21)
 **Desempenho (comunidade, 3167 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1831/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Private Label, Vie Brise, Ignite Spark
-**Perfil oposto:** Orchestra Tempo Tune, Néroli 36
+**Sugestão mais próxima / similares:** Private Label, Ignite Spark, Vie Brise
+**Perfil oposto:** Invictus Victory, Inlé
 *Fontes: fragrantica, scento*
 
 ## Nudiflorum
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alessandro Gualtieri
+**Ano:** 2018 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alessandro Gualtieri
 **Notas de topo:** Ruibarbo (59)
 **Notas de coração:** Framboesa (10), Amyl Salicylate (4), Rosa
 **Notas de fundo:** Couro (100), Animal notes (74), Musgo de Carvalho (22), Cedro (5)
@@ -55,7 +55,7 @@ Italian niche house making dense, daring perfumes.
 *Fontes: fragrantica, scento*
 
 ## Pardon
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alessandro Gualtieri
+**Ano:** 2011 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alessandro Gualtieri
 **Notas de topo:** Magnólia (4), Flowers
 **Notas de coração:** Dark Chocolate (99), Fava Tonka (34), Canela (28)
 **Notas de fundo:** Agarwood (Oud) (100), Sândalo (56)
@@ -64,5 +64,5 @@ Italian niche house making dense, daring perfumes.
 **Avaliação da comunidade:** 4.2621/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Psychédélique, Arcanum, Red Tobacco
-**Perfil oposto:** Morning Chess, Nuit Étoilée
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*

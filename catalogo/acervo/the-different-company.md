@@ -16,7 +16,7 @@ A French niche house known for clean, naturals-led compositions by perfumers suc
 **Desempenho (comunidade, 334 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.015/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Buongiorno Al Bacio, Chrome, CK Be
+**Sugestão mais próxima / similares:** Buongiorno Al Bacio, Chrome, CK One
 *Fontes: fragrantica, scento*
 
 ## Oriental Lounge
@@ -28,7 +28,7 @@ A French niche house known for clean, naturals-led compositions by perfumers suc
 **Desempenho (comunidade, 637 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9812/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Zafferano, Dirham Gold, Noir Extreme
+**Sugestão mais próxima / similares:** Zafferano, Noir Extreme, Dirham Gold
 *Fontes: fragrantica, scento*
 
 ## Sel de Vétiver

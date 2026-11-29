@@ -13,5 +13,5 @@ American clothing brand with a fragrance line of casual, youthful scents.
 **Notas de coração:** Cassis, Apple Blossom, Orquídea
 **Notas de fundo:** Baunilha, Marshmallow, Âmbar
 **Sugestão mais próxima / similares:** Luna, Lovely Latte, Harmony
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*

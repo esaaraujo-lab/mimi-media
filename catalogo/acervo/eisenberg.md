@@ -13,5 +13,5 @@ Eisenberg is a niche fragrance house from France.
 **Notas de topo:** Hortelã, Limão, Bergamota, Jasmim
 **Notas de coração:** Café, Lavanda, Artemísia
 **Notas de fundo:** Sândalo, Âmbar, Patchouli, Musgo de Carvalho, Fava Tonka, Baunilha, Almíscar
-**Sugestão mais próxima / similares:** Individuel, Le Male, Monarch
+**Sugestão mais próxima / similares:** Individuel, Le Male, Iconic Dubai III
 *Fontes: scento*

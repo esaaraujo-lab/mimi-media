@@ -30,7 +30,7 @@ Zoologist é casa indie canadense fundada por Victor Wong em Toronto em 2013, es
 **Avaliação da comunidade:** 3.5054/5
 **Sensação e ocasiões (leitura editorial):** mistério defumado — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Tabac Blond, Baha'a, Mastermind Noir
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Ameer Al Arab, Fresh
 *Fontes: fragrantica*
 
 ## Bee
@@ -43,7 +43,7 @@ Zoologist é casa indie canadense fundada por Victor Wong em Toronto em 2013, es
 **Avaliação da comunidade:** 3.9562/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Pure Musk, Tilia, Velvet Orchid
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Camel
@@ -55,8 +55,8 @@ Zoologist é casa indie canadense fundada por Victor Wong em Toronto em 2013, es
 **Desempenho (comunidade, 1905 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9213/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Irth, Oud Cafu, Niswah
-**Perfil oposto:** Bloom Spectrum, Green Tea
+**Sugestão mais próxima / similares:** Irth, Oud Cafu, Pantheon R
+**Perfil oposto:** Fresh, Green Tea
 *Fontes: fragrantica, scento*
 
 ## Chameleon
@@ -68,7 +68,7 @@ Zoologist é casa indie canadense fundada por Victor Wong em Toronto em 2013, es
 **Desempenho (comunidade, 1524 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7677/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Qamarain For Her, La Nuit de L'Amour, Layali Rouge
+**Sugestão mais próxima / similares:** La Nuit de L'Amour, Qamarain For Her, Layali Rouge
 *Fontes: fragrantica*
 
 ## Civet
@@ -79,7 +79,7 @@ Zoologist é casa indie canadense fundada por Victor Wong em Toronto em 2013, es
 **Avaliação da comunidade:** 3.95/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Irth, Youth Dew, Obsession
-**Perfil oposto:** Khateer Eau De Parfum, ATTAR AL WESAL
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Cockroach
@@ -121,7 +121,7 @@ Zoologist é casa indie canadense fundada por Victor Wong em Toronto em 2013, es
 **Desempenho (comunidade, 2335 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9306/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Le Parfum Eau de Parfum Intense, Limitless Shopping Via della Spiga, iDiva
+**Sugestão mais próxima / similares:** Limitless Shopping Via della Spiga, Le Parfum Eau de Parfum Intense, iDiva
 *Fontes: fragrantica, scento*
 
 ## Hyrax
@@ -134,7 +134,7 @@ Zoologist é casa indie canadense fundada por Victor Wong em Toronto em 2013, es
 **Avaliação da comunidade:** 3.1736/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Maghateer, Heritage Man, Memoir Woman
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Macaque
@@ -146,8 +146,8 @@ Zoologist é casa indie canadense fundada por Victor Wong em Toronto em 2013, es
 **Desempenho (comunidade, 587 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5775/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Eau de Campagne, Venetian Man, Eau de Rochas
-**Perfil oposto:** Shaghaf Oud Elixir, Musk Al Sabah
+**Sugestão mais próxima / similares:** Eau de Campagne, 011 Royal Fidji, Trussardi Uomo
+**Perfil oposto:** 2000 - The Roots, Oud Madness
 *Fontes: fragrantica*
 
 ## Mongoose
@@ -166,7 +166,7 @@ Zoologist é casa indie canadense fundada por Victor Wong em Toronto em 2013, es
 **Avaliação da comunidade:** 3.7957/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Ahla Awqat, Expedition, Royal Princess Oud
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Owl
@@ -181,8 +181,8 @@ Zoologist é casa indie canadense fundada por Victor Wong em Toronto em 2013, es
 **Desempenho (comunidade, 744 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.5444/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Beautiful, Truth, Voce Viva
-**Perfil oposto:** Amber Oud Gold Edition, Kolada
+**Sugestão mais próxima / similares:** Beautiful, Truth, CK One
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Rhinoceros
@@ -233,7 +233,7 @@ Zoologist é casa indie canadense fundada por Victor Wong em Toronto em 2013, es
 **Desempenho (comunidade, 3155 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9661/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Maghateer, Acqua di Nabeel Absolute, Al Bashiq
+**Sugestão mais próxima / similares:** Maghateer, Lost in the Woods, Al Bashiq
 *Fontes: fragrantica, scento*
 
 ## Tapir
@@ -243,7 +243,7 @@ Zoologist é casa indie canadense fundada por Victor Wong em Toronto em 2013, es
 **Ano:** 2018 · **Género:** Unissex · **Família:** Smoky Amadeirado Pimenta · **Faixa de preço de referência:** R$ 1.000-1.500
 
 ## Tyrannosaurus Rex
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Antonio Gardoni
+**Ano:** 2018 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Antonio Gardoni
 **Notas de topo:** Abeto (60), Pimenta Preta (56), Bay Leaf (51), Noz-Moscada (30), Bergamota, Neroli
 **Notas de coração:** Champaca (24), Gerânio (21), Rosa (18), Ylang-Ylang (18), Osmanthus (9), Jasmim (6)
 **Notas de fundo:** Resinas (100), Couro (96), Cade oil (84), Kyara Incense (81), Civeta (63), Cedro (30), Patchouli (26), Sandalowood (20), Baunilha (7)
@@ -251,5 +251,5 @@ Zoologist é casa indie canadense fundada por Victor Wong em Toronto em 2013, es
 **Desempenho (comunidade, 2644 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.607/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Epic Man, Ebony Fume, Alpha
+**Sugestão mais próxima / similares:** Epic Man, Alpha, Ebène Fumé
 *Fontes: fragrantica, scento*

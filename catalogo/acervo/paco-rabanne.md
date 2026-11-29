@@ -11,7 +11,7 @@
 **Notas de topo:** Hortelã, Tangerina
 **Notas de coração:** Canela, Rosa
 **Notas de fundo:** Amberketal, Couro
-**Sugestão mais próxima / similares:** Monarch, Individuel, Darling Point
+**Sugestão mais próxima / similares:** Individuel, Monarch, Darling Point
 *Fontes: scento*
 
 ## Black XS
@@ -31,7 +31,7 @@
 **Notas de coração:** Bay, Jasmim
 **Notas de fundo:** Madeira de Guaiaco, Musgo de Carvalho, Patchouli, Âmbar Cinzento
 **Sugestão mais próxima / similares:** Adorer, Prime Esmerald, Raees
-**Perfil oposto:** Your Touch Amber, Azzure Oud
+**Perfil oposto:** Stallion, Vie Sol
 *Fontes: scento*
 
 ## Invictus Legend
@@ -40,7 +40,7 @@
 **Notas de coração:** Laurel Leaf, Gerânio, Spice
 **Notas de fundo:** Madeira de Guaiaco, Âmbar
 **Sugestão mais próxima / similares:** Seduction pour Homme
-**Perfil oposto:** Classic Collection Numero Due, Presidente
+**Perfil oposto:** Vie Sol, Chronicles
 *Fontes: scento*
 
 ## Lady Million
@@ -52,7 +52,7 @@
 **Notas de coração:** Salty vanilla
 **Notas de fundo:** Madeira de Caxemira, Âmbar Cinzento
 **Sugestão mais próxima / similares:** Vanilla Haze, Marj
-**Perfil oposto:** Chic Velvet Vert Secret, Artistic Perfumery PM-02
+**Perfil oposto:** Alia, Asaateer
 **Na loja MAISON de MiMi:** código #087 · R$ 80 · sob encomenda
 *Fontes: scento*
 

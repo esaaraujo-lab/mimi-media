@@ -9,7 +9,7 @@
 Billie Eilish is a designer fragrance house from United States.
 
 ## Eilish
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Steve DeMercado
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Steve DeMercado
 **Notas de topo:** Açúcar (67), Frutas Vermelhas (23), Tangerina (11)
 **Notas de coração:** Baunilha (100), Cacau (58), Notas Especiadas (46), Rosa
 **Notas de fundo:** Fava Tonka (41), Âmbar (34), Almíscar (32), Notas Amadeiradas (29)
@@ -18,11 +18,11 @@ Billie Eilish is a designer fragrance house from United States.
 **Avaliação da comunidade:** 4.1363/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Sugar Blast, Ophidian Sweet Surrender, Tobacco Vanille
-**Perfil oposto:** Morning Chess, Nuit Étoilée
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Eilish No. 2
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Catherine Selig
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Catherine Selig
 **Notas de topo:** Bergamota (30), Incenso (17), Apple Blossom (8)
 **Notas de coração:** Pimenta Preta (80), Papyrus (45), Poppy (7)
 **Notas de fundo:** Palo Santo (100), Ebony (81), Baunilha (7), Almíscar

@@ -62,7 +62,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 41 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2683/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Evoke Gold For Him, Powder Love, Lelas Bordo
+**Sugestão mais próxima / similares:** Evoke Gold For Him, Lelas Bordo, Powder Love
 *Fontes: fragrantica*
 
 ## Adore Blue
@@ -75,7 +75,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Sandalo, Valero, Centro
-**Perfil oposto:** Y, Immortal
+**Perfil oposto:** 1 Million, La Nuit de L'Homme
 *Fontes: fragrantica*
 
 ## Al Anoud
@@ -85,8 +85,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas de fundo:** Rosa, Almíscar, Oud
 **Acordes:** floral branco (100), rosa (100), oud (100), almiscarado (100), atalcado (50), floral (50), especiado fresco (20), animalico (20)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Kingdom Special, Jabal Al Nour, Al Waseem
-**Perfil oposto:** Shalki Yellow, Oud Laki
+**Sugestão mais próxima / similares:** Kingdom Special, Jabal Al Nour, Dhanal Oudh Ruwah
+**Perfil oposto:** Shalki Yellow, Eclipse Extrait
 *Fontes: fragrantica*
 
 ## Al Fareed
@@ -99,7 +99,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.6184/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Arabian Knight Silver, Jaziyah, Supremacy Gold
-**Perfil oposto:** Skin Couture Sport, Futura La Homme Intense
+**Perfil oposto:** Skin Couture Sport, Al Ibdaa
 *Fontes: fragrantica*
 
 ## Al Fares
@@ -131,7 +131,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.1899/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Tommy Girl, Very Irresistible, Expose Pour Elle
-**Perfil oposto:** CLEOPATRA, Miraj Absolu
+**Perfil oposto:** Eclipse Extrait, Dareen
 *Fontes: fragrantica*
 
 ## Al Hamra Daylight
@@ -141,7 +141,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2308/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Angel, Run Wild, Boss Bottled Infinite
+**Sugestão mais próxima / similares:** Angel, Boss Bottled Infinite, Run Wild
 *Fontes: fragrantica*
 
 ## Al Hamra Midnight
@@ -151,7 +151,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Yadis Blanc, Odyssey Spectra Body Mist, Notes Jazz
+**Sugestão mais próxima / similares:** Yadis Blanc, Notes Jazz, Odyssey Spectra Body Mist
 *Fontes: fragrantica*
 
 ## Al Romansia
@@ -164,7 +164,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.2727/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Madawi, De Lora, Nebula I
-**Perfil oposto:** Cinderella, Noora Onyx
+**Perfil oposto:** Asaateer, Yashita
 *Fontes: fragrantica*
 
 ## Al Rubban
@@ -186,8 +186,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Musk Al Ajeeb, Amber, Qafiya Year Of Zayed
-**Perfil oposto:** Captcha 36, Moonstone Bleu
+**Sugestão mais próxima / similares:** Amber, Musk Al Ajeeb, Sultanah
+**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Alif Laila (One Thousand Nights)
@@ -198,7 +198,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** almiscarado (100), floral (100), cítrico (90), verde (75), especiado fresco (60), atalcado (50), aquático (45), amadeirado (40)
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** 1001 Night, Kashkha 7, Silver
-**Perfil oposto:** Tabac, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Almas
@@ -209,7 +209,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** especiado quente (100), floral branco (77), baunilha (77), rosa (77), patchouli (77), oud (77), canela (77), amadeirado (46)
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Almass, Oud Dinar, Samar
-**Perfil oposto:** Fresh As Citrus, Khateer Eau De Parfum
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Almas Gold
@@ -234,7 +234,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Noora, Mukhallat Al Shiyoukh, Almas
-**Perfil oposto:** Ya'E, Cedrus Blanc
+**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Amiri
@@ -258,7 +258,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Jood, Midnight Oud, Shaghaf Oud Abyad
+**Sugestão mais próxima / similares:** Shaghaf Oud Abyad, Midnight Oud, Jood
 *Fontes: fragrantica*
 
 ## Andalusi
@@ -271,7 +271,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Varakh Gold, Vital Oud, Najd
-**Perfil oposto:** Lion, Kick
+**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
 *Fontes: fragrantica*
 
 ## Arabella
@@ -309,7 +309,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.3636/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Percival, Kaaf, Legend Eau de Parfum
-**Perfil oposto:** Y, Immortal
+**Perfil oposto:** Ilham al Oud, 1 Million
 *Fontes: fragrantica*
 
 ## Arabian Fashion Gold
@@ -326,7 +326,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Navus, Arancia, Passion
+**Sugestão mais próxima / similares:** Navus, Passion, Arancia
 *Fontes: fragrantica*
 
 ## Arabian Fashion Milan
@@ -336,8 +336,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas de fundo:** Cranberry, Violeta
 **Acordes:** ozónico (100), frutado (100), floral (100), aquático (100), violeta (91), atalcado (64), fresco (55), especiado fresco (27)
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Daisy, Emporia, Vicolo Fiori
-**Perfil oposto:** Junoon Leather Pour Femme, Miraj Exclusif
+**Sugestão mais próxima / similares:** Emporia, Daisy, Vicolo Fiori
+**Perfil oposto:** Eclipse Extrait, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## Arabian Fashion New York
@@ -362,7 +362,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Buds Garden Whisper, Alif Laila (One Thousand Nights), Kashkha 7
-**Perfil oposto:** Mayar, Shaghaf Oud Elixir
+**Perfil oposto:** Arabian Prestige Absolute, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Arabian Jewel
@@ -374,7 +374,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** White As Tuberose, Catwalk, Aurum
+**Sugestão mais próxima / similares:** White As Tuberose, Aurum, Momento Fleur Woman
 *Fontes: fragrantica*
 
 ## Arabian Knight
@@ -398,7 +398,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 279 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3835/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Arabian Knight, Layton Eau de Parfum, Ravine Ginger
+**Sugestão mais próxima / similares:** Arabian Knight, Layton, Posh Sirius
 *Fontes: fragrantica*
 
 ## Arabian Leather
@@ -423,7 +423,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.549/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Musk & Leather, Oud 01, Kouros
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Lelas Chilly Chill, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Arabian Legend Men
@@ -447,7 +447,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 51 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3922/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Mukhallat Al Shiyoukh, Lelas Classic Away, Andalusi
+**Sugestão mais próxima / similares:** Mukhallat Al Shiyoukh, Lelas Classic Away, Elle
 *Fontes: fragrantica*
 
 ## Arabian Musk
@@ -457,8 +457,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 40 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.225/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Musk Abyadh, Musky, Asalat Al Musk
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Musk Abyadh, Arabian Prestige Absolute, Kalemat Amber
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Arabian Nights
@@ -483,7 +483,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.4328/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Black Orchid, Oajan, Vanille Absolu :
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** Cotton Candy Musk, Dirham
 *Fontes: fragrantica*
 
 ## Arabian Nights Gold
@@ -530,7 +530,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** verde (100), amadeirado (92), cítrico (83), âmbar (83), aromático (75), especiado fresco (54), atalcado (29), coníferas (25)
 **Desempenho (comunidade, 0 votos):** fixação moderada · projecção forte
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Gentle For Men, Ehsas, Mint Tonic
+**Sugestão mais próxima / similares:** Gentle For Men, Ehsas, Posh Sirius
 *Fontes: fragrantica*
 
 ## Arabian Prestige Classic
@@ -555,7 +555,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Karina Rose, Anfas Al Oud, Nawaf
-**Perfil oposto:** Musk Silk Supreme, Ya'E
+**Perfil oposto:** Turath Malaki, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Arabian Prestige Rose
@@ -580,7 +580,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 3.4231/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** MOON 14 Purple Day, Lailet Umoor, Pure Xs for Her
-**Perfil oposto:** Touch Oud, Femme Sport
+**Perfil oposto:** Artistic Perfumery GJ-02, Femme Sport
 *Fontes: fragrantica*
 
 ## Asalah
@@ -591,7 +591,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** especiado quente (100), amadeirado (80), floral branco (80), rosa (80), atalcado (80), almiscarado (80), metálico (40), floral (40)
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Kashkha 5, Najla, Extreme Aoud
-**Perfil oposto:** Touch Oud, Vogue Night
+**Perfil oposto:** Vogue Night, Girl of Now Lovely
 *Fontes: fragrantica*
 
 ## Asalat Al Musk
@@ -601,8 +601,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 91 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4176/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Body Musk, Musk Tahara, Musky
-**Perfil oposto:** Oud Laki, Cinderella
+**Sugestão mais próxima / similares:** Body Musk, Musk Tahara, Arabian Prestige Absolute
+**Perfil oposto:** Star Magnolia, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Asalat Al Oud
@@ -614,7 +614,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Clio Pour Homme, Jood, Arabian Prestige Classic
+**Sugestão mais próxima / similares:** Syofi Al Arabia, Saudi Mukhallat Silver, Valour Night Iris
 *Fontes: fragrantica*
 
 ## Asalat Al Sharq
@@ -626,8 +626,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0769/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Oud Greatest, Anfas Al Oud, Nawaf
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Oud Greatest, Anfas Al Oud, Abeer Al Sharq
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Asalat Al Ward
@@ -649,7 +649,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas de fundo:** Sândalo, Patchouli
 **Acordes:** floral branco (100), amadeirado (57), tuberosa (36), patchouli (36), especiado quente (32), atalcado (25), frutado (25), fresco (25)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Accord Violet, Vanity Femme Elegance, Arabia Inter Rouge
+**Sugestão mais próxima / similares:** Accord Violet, Vanity Femme Elegance, L’Intense Rouge Addiction
 *Fontes: fragrantica*
 
 ## Asayel Al Sharq
@@ -659,7 +659,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Samar, Almas, Awtar
-**Perfil oposto:** Amber Sogara, Fresh As Citrus
+**Perfil oposto:** Fresh, Royal Water
 *Fontes: fragrantica*
 
 ## Asayel Al Sharq Oud
@@ -683,8 +683,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Kashkha 2, Eternity for Men, Basil & Neroli
-**Perfil oposto:** Gayah, Hawas Diva
+**Sugestão mais próxima / similares:** Kashkha 2, Basil & Neroli, Eternity for Men
+**Perfil oposto:** Anamaria Prodan, MANAAL
 *Fontes: fragrantica*
 
 ## Aseel
@@ -694,8 +694,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 49 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4694/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Arabians Tonka, Aseel Special Edition, Najd
-**Perfil oposto:** Stay Young Forever, Luminescence for Him
+**Sugestão mais próxima / similares:** Arabians Tonka, Aseel Special Edition, Bling Noir
+**Perfil oposto:** A Chaos In The Ocean, Pride Red Moon Men
 *Fontes: fragrantica*
 
 ## Aseel Special Edition
@@ -707,7 +707,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 237 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.481/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Solid, Eshal Vanilla, Jassar
+**Sugestão mais próxima / similares:** Eshal Vanilla, Solid, Jassar
 *Fontes: fragrantica*
 
 ## Asrar
@@ -720,7 +720,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.8095/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** Althaïr, I Will, Le Male Elixir
-**Perfil oposto:** Agadir, Black Onyx
+**Perfil oposto:** Orient, Epic Adventure
 *Fontes: fragrantica*
 
 ## Attractive Woody Intense
@@ -754,7 +754,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 1 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Friendly Lady, Lady Friendly Extreme, Meillure
+**Sugestão mais próxima / similares:** Friendly Lady, Lady Friendly Extreme, Orlina
 *Fontes: fragrantica*
 
 ## Bella
@@ -790,7 +790,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.4271/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oajan, Kismet Angel, Royal Blend
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Absolute Chill
 *Fontes: fragrantica*
 
 ## Blue Oud
@@ -803,7 +803,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.199/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Oud Al Jawhara, Animalique, Wasm Al Oud
-**Perfil oposto:** Kick, Y Le Parfum
+**Perfil oposto:** Kick, Acqua di Giò
 *Fontes: fragrantica*
 
 ## Blues
@@ -820,8 +820,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Bulgarian Rose, Silver Style
-**Perfil oposto:** Lelas Chilly Chill, Lelas Bouquet
+**Sugestão mais próxima / similares:** Bulgarian Rose, Special Arabian Musk, Silver Style
+**Perfil oposto:** Khashab Al Oud, Jade
 *Fontes: fragrantica*
 
 ## Bullet
@@ -846,7 +846,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.6102/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Instant Crush, Club de Nuit Untold
-**Perfil oposto:** Soryani Pour Homme, Kick
+**Perfil oposto:** Solo Pour Homme Blue, Nice Feelings
 *Fontes: fragrantica*
 
 ## Bussma Blue
@@ -858,7 +858,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 25 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.32/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Tribute Blue, Diwan, Glorious Oud
+**Sugestão mais próxima / similares:** Tribute Blue, Diwan, Equest Trot
 *Fontes: fragrantica*
 
 ## Butterfly 1
@@ -870,7 +870,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Royale, Nomad, SAHEBAT AL JAMAL
+**Sugestão mais próxima / similares:** Royale, Nomad, Acqua di Nabeel
 *Fontes: fragrantica*
 
 ## Butterfly 2
@@ -880,7 +880,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas de fundo:** Manjericão, Bergamota
 **Acordes:** especiado fresco (100), aromático (67), oud (39), cítrico (39), herbal (37), amadeirado (35), verde (27), doce (24)
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Suspenso Intense, Aura Feels Right, L'Eau des Hesperides
+**Sugestão mais próxima / similares:** Suspenso Intense, L'Eau des Hesperides, Kalemat Wood
 *Fontes: fragrantica*
 
 ## Butterfly 3
@@ -892,7 +892,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 0 votos):** fixação fraca
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Note Di Colonia I, Black Gold, Melted Spell
-**Perfil oposto:** Junoon Leather Pour Femme, Miraj Exclusif
+**Perfil oposto:** Anamaria Prodan, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Butterfly 4
@@ -905,7 +905,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Arabian Prestige Rose, Glowing Night, Queen
-**Perfil oposto:** Elixir, Zahir Gold
+**Perfil oposto:** MANAAL, Dareen
 *Fontes: fragrantica*
 
 ## Butterfly 5
@@ -915,7 +915,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Rose Seduction Secret, Mukhallat Shorouq, Pink Princess
+**Sugestão mais próxima / similares:** Mukhallat Shorouq, Rose Seduction Secret, Pink Princess
 *Fontes: fragrantica*
 
 ## Cavalier
@@ -927,8 +927,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Aventus, Special Nights Silver, Mirage Woman
-**Perfil oposto:** Your Touch Amber, Ilham al Oud
+**Sugestão mais próxima / similares:** Aventus, Mirage Woman, Jubilant Him
+**Perfil oposto:** Chronicles, Ateeq
 *Fontes: fragrantica*
 
 ## Cavaliere
@@ -938,7 +938,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas de fundo:** Baunilha, Âmbar, Almíscar
 **Acordes:** rosa (100), cítrico (88), floral branco (83), baunilha (83), doce (83), almiscarado (83), frutado (83), âmbar (83)
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Philos Rosso, Odyssey Pink Pop, L'Extase
+**Sugestão mais próxima / similares:** L'Extase, Odyssey Pink Pop, Philos Rosso
 *Fontes: fragrantica*
 
 ## Centro
@@ -951,7 +951,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.6087/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Acqua di Giò Profumo, Versace Pour Homme, Acqua di Giò Absolu
-**Perfil oposto:** Tabac, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, 2000 - The Roots
 *Fontes: fragrantica*
 
 ## Cinderella
@@ -962,7 +962,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** frutado (100), tropical (69), doce (69), floral branco (63), baunilha (63), rosa (63), almiscarado (63), atalcado (50)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Just Lychee, DAI'M, Nadeen
-**Perfil oposto:** Oud Laki, Noora Onyx
+**Perfil oposto:** Mera Gold, Avenue Blanc
 *Fontes: fragrantica*
 
 ## Crazy Moody
@@ -974,7 +974,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Donna Soiree, Reflection 45 Man, Shiyaaka For Men
+**Sugestão mais próxima / similares:** Donna Soiree, Reflection 45 Man, Reflection Man
 *Fontes: fragrantica*
 
 ## Crystal A.O.
@@ -982,7 +982,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas:** Tropical Fruits, Incenso (olívano), Alecrim, Mel
 **Acordes:** especiado fresco (100), aromático (88), tropical (77), mel (77), âmbar (77), frutado (62), amadeirado (54), doce (54)
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** 212 VIP Men, Polo Double Black, Kalemat
+**Sugestão mais próxima / similares:** Polo Double Black, Kalemat, 212 VIP Men
 *Fontes: fragrantica*
 
 ## D/Oud Camboodi
@@ -992,7 +992,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 37 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.7027/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## D/Oud Hindi Muattak
@@ -1003,7 +1003,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.375/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Gucci Guilty Absolute
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dehen Oud Cambodi Muattak
@@ -1013,7 +1013,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dehen Oud Maliki
@@ -1023,7 +1023,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.9091/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dehen Oud Sioufi
@@ -1033,7 +1033,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 10 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Desert Falcon
@@ -1056,7 +1056,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Kalemat Black
-**Perfil oposto:** Skin Couture Sport, Stay Young Forever
+**Perfil oposto:** Dark Door Intense, Chronicles
 *Fontes: fragrantica*
 
 ## Different
@@ -1078,7 +1078,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas de fundo:** Baunilha, Almíscar
 **Acordes:** cítrico (100), frutado (73), doce (56), baunilha (51), rosa (49), atalcado (49), almiscarado (49), especiado fresco (24)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Florence, Twin Gold 1, Club de Nuit Woman Extreme Edition
+**Sugestão mais próxima / similares:** Florence, Club de Nuit Woman Extreme Edition, Twin Gold 1
 *Fontes: fragrantica*
 
 ## Diwan
@@ -1108,7 +1108,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas de fundo:** Patchouli, Baunilha, Caramelo
 **Acordes:** amadeirado (100), floral branco (83), baunilha (83), atalcado (83), patchouli (83), íris (83), frutado (83), cítrico (83)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Immerse, La Vie Est Belle, La Vie Est Belle Intensément
+**Sugestão mais próxima / similares:** La Vie Est Belle, Immerse, La Vie Est Belle Intensément
 *Fontes: fragrantica*
 
 ## Durrat Al Arabia
@@ -1121,7 +1121,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 3.7083/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Beautiful, Tommy Girl, Black O Man
-**Perfil oposto:** Fakhar Rose, Libre Intense
+**Perfil oposto:** Symphony, Johayna Green
 *Fontes: fragrantica*
 
 ## Dynamic
@@ -1137,8 +1137,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 4 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Kashmir Musk, Al Hamra, Jasmine Roses
-**Perfil oposto:** Nuit Royale, Tribute
+**Sugestão mais próxima / similares:** Al Hamra, Kashmir Musk, You Never Know
+**Perfil oposto:** Khashab Al Oud, Bahiya Ruby
 *Fontes: fragrantica*
 
 ## Egyptian Musk
@@ -1148,8 +1148,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** White Musk, Mukhallat Al Fakhama, Adore
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Musk Kaaba, Arabian Prestige Absolute, Only White
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Ehsas
@@ -1161,7 +1161,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 91 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2747/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Boss Bottled, Arabian Prestige Authentic, Coach Blue
+**Sugestão mais próxima / similares:** Boss Bottled, Arabian Prestige Authentic, La Fede Soir de Exclusif Rosa
 *Fontes: fragrantica*
 
 ## Ehsas Khas
@@ -1173,7 +1173,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 36 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6111/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Boss Bottled, Layton Eau de Parfum, Lelas Everlasting
+**Sugestão mais próxima / similares:** Boss Bottled, Layton, Lelas Everlasting
 *Fontes: fragrantica*
 
 ## Elegant Black
@@ -1185,7 +1185,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5556/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Beau Acute, Bergamask, Obsession
+**Sugestão mais próxima / similares:** Beau Acute, Bergamask, Gold 24K
 *Fontes: fragrantica*
 
 ## Elegant Pink
@@ -1197,7 +1197,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Rose Violet, Ibreez Pour Femme, Qafila Torte
+**Sugestão mais próxima / similares:** Rose Violet, Ibreez Pour Femme, Pink Musk
 *Fontes: fragrantica*
 
 ## Elle
@@ -1209,7 +1209,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Carmine, Manal, Club de Nuit Untold
+**Sugestão mais próxima / similares:** Carmine, Manal, Is It Me
 *Fontes: fragrantica*
 
 ## Elysee Oud
@@ -1221,7 +1221,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Obsession, Blue de Chance, Rumz Al Rasasi 9459 Pour Lui
+**Sugestão mais próxima / similares:** Rumz Al Rasasi 9459 Pour Lui, Obsession, Blue de Chance
 *Fontes: fragrantica*
 
 ## Emperor
@@ -1234,7 +1234,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Secret Man, Zahir, Paraty Women
-**Perfil oposto:** Fresh As Citrus, Azure Velvet
+**Perfil oposto:** Fresh, Green Tea
 *Fontes: fragrantica*
 
 ## Fairouz
@@ -1269,7 +1269,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** floral branco (100), frutado (88), cítrico (68), floral (64), fresco (57), patchouli (48), almiscarado (48), verde (43)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Feeling Inn White, X for Women, Yulali
-**Perfil oposto:** Evoke Gold For Him, Your Touch Amber
+**Perfil oposto:** Vie Sol, Chronicles
 *Fontes: fragrantica*
 
 ## Feeling Inn White
@@ -1280,7 +1280,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** floral branco (100), frutado (88), cítrico (68), floral (64), fresco (57), amadeirado (48), verde (43), atalcado (33)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Feeling Inn Black, Yulali, X for Women
-**Perfil oposto:** CLEOPATRA, Senora
+**Perfil oposto:** Anamaria Prodan, Senora
 *Fontes: fragrantica*
 
 ## Feelings
@@ -1292,7 +1292,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 33 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0909/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** La Bomba, Red Velvet, Queen
+**Sugestão mais próxima / similares:** La Bomba, Red Velvet, Prime Collection for Women
 *Fontes: fragrantica*
 
 ## Femme Sport
@@ -1304,8 +1304,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Fleurissimo, Tres Jour, Tres Jour Pour Femme
-**Perfil oposto:** Imperial Belle, Aiyara Pour Femme
+**Sugestão mais próxima / similares:** Fleurissimo, Tres Jour Pour Femme, Twilly d'Hermès
+**Perfil oposto:** Al Taef Rose Nakhb Al Arouss, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## Friday Night
@@ -1337,7 +1337,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.1548/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Amor Amor, Al Hobb Hayat, Miss Beauty
-**Perfil oposto:** Miraj Exclusif, Gayah
+**Perfil oposto:** Anamaria Prodan, Valentino Donna Born in Roma Intense
 *Fontes: fragrantica*
 
 ## Ghazal
@@ -1347,8 +1347,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Dehn el Ood Ghalib, Ghair 3, Nancy
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Sugestão mais próxima / similares:** Crystal, Chichi Crazy Girl, Ghair 3
+**Perfil oposto:** Oud Luxuria, Eau Debonaire
 *Fontes: fragrantica*
 
 ## Ghroob
@@ -1382,7 +1382,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 25 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.28/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Alive Now, Elena, Delina La Rosée
+**Sugestão mais próxima / similares:** Alive Now, Purple Blue, Elena
 *Fontes: fragrantica*
 
 ## Homme Sport
@@ -1400,7 +1400,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.3243/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Attar Mubakhar, Mukhalat Barq, Tuscan Leather
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Ibtehal
@@ -1411,8 +1411,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** especiado quente (100), rosa (73), patchouli (67), canela (67), âmbar (67), amadeirado (60), doce (57), especiado suave (53)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Crimson Rocks, Ciel de Gum, Amazonas Drift
-**Perfil oposto:** Chic Velvet Vert Secret, Maria
+**Sugestão mais próxima / similares:** Crimson Rocks, Ciel de Gum, Vanille Absolu :
+**Perfil oposto:** Gharam, Butterfly 3
 *Fontes: fragrantica*
 
 ## Jabal Al Fil
@@ -1425,7 +1425,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Hawas Elixir, Boss Bottled Infinite, Arancia Di Capri La Riserva
-**Perfil oposto:** Oud Satin, Atomic Rose
+**Perfil oposto:** Oud Madness, Veteran Oud
 *Fontes: fragrantica*
 
 ## Jabal Al Lawz
@@ -1438,7 +1438,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Boccanera, Black Afgano, Oud Afghano
-**Perfil oposto:** Your Touch, Moonstone Bleu
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Jabal Al Nour
@@ -1451,7 +1451,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.32/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Ghaf, Ostoorah, Watch Oudh
-**Perfil oposto:** Khateer Eau De Parfum, ATTAR AL WESAL
+**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Jabal Al Tamya
@@ -1464,7 +1464,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.5238/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** This is Her!, Evoke Red Her, Sugar Blast
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Ameer Al Arab, Saaq Al Oud
 *Fontes: fragrantica*
 
 ## Jabal Al Toubad
@@ -1477,7 +1477,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.5833/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Jubilation XXV, Royal Oud, Ursa
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Jabal Cotton
@@ -1501,7 +1501,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Almas Gold, Anamaria Prodan, Shamokhi
+**Sugestão mais próxima / similares:** Almas Gold, Anamaria Prodan, Aseel
 *Fontes: fragrantica*
 
 ## Jenan Purple
@@ -1511,7 +1511,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Mukhallat Shorouq, Crystal A.O., Tropical Breeze
+**Sugestão mais próxima / similares:** Mukhallat Shorouq, Hayati 5, Crystal A.O.
 *Fontes: fragrantica*
 
 ## Jenan Silver
@@ -1521,8 +1521,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 3 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Distance, Badr, Zahoor Francee
-**Perfil oposto:** Oud Laki, Cinderella
+**Sugestão mais próxima / similares:** Distance, Super Scent for Women, Sultanah
+**Perfil oposto:** Coco Noir, Asaateer
 *Fontes: fragrantica*
 
 ## Jood
@@ -1567,7 +1567,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.386/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Sharina, Kalemat Black, Attractive Woody Intense
-**Perfil oposto:** Khumar Parfum, Ustad
+**Perfil oposto:** Fresh, Peppers Body Oud
 *Fontes: fragrantica*
 
 ## Kalemat Amber
@@ -1577,8 +1577,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 59 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.5424/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Tuwaiq 1727, Zahir Cobalt, Al Attar Al Thameen Al Bahy
-**Perfil oposto:** Pacific Blue, Porto Neroli
+**Sugestão mais próxima / similares:** Tuwaiq 1727, Al Attar Al Thameen Al Bahy, Zahir Cobalt
+**Perfil oposto:** Ameer Al Arab, Saaq Al Oud
 *Fontes: fragrantica*
 
 ## Kalemat Black
@@ -1601,7 +1601,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.4857/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Lamar, Annone, La Nuit Trésor
-**Perfil oposto:** PRIVATE KEY TO MY SOUL, Zamurrod
+**Perfil oposto:** Fresh, Royal Water
 *Fontes: fragrantica*
 
 ## Kalemat Musk
@@ -1611,8 +1611,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 28 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Asalat Al Musk, Facets of Her, Pure Poison
-**Perfil oposto:** Moonstone Bleu, Fresh As Citrus
+**Sugestão mais próxima / similares:** Asalat Al Musk, Facets of Her, Pure Passion
+**Perfil oposto:** Nicocello, Aseer Al Shawq Silver
 *Fontes: fragrantica*
 
 ## Kalemat Wood
@@ -1635,7 +1635,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Verão; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Musc Noir Perfume Enhancer, Escentric 02, Bahar Al Gharam
-**Perfil oposto:** CLEOPATRA, Jubilation 25 Woman
+**Perfil oposto:** Safari La Femme, Jubilation 25 Woman
 *Fontes: fragrantica*
 
 ## Kashkha 1
@@ -1647,7 +1647,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 6 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Min Yashbahak, Iconic Dubai II, Miss Beauty
+**Sugestão mais próxima / similares:** Min Yashbahak, Iconic Dubai II, Bright Crystal Absolu
 *Fontes: fragrantica*
 
 ## Kashkha 2
@@ -1660,7 +1660,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** J'adore, Asdaf, Cotton Candy Musk
-**Perfil oposto:** Gayah, Hawas Diva
+**Perfil oposto:** Anamaria Prodan, MANAAL
 *Fontes: fragrantica*
 
 ## Kashkha 5
@@ -1672,7 +1672,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 31 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.129/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Instant Crush, Asalah, Extreme Aoud
+**Sugestão mais próxima / similares:** Asalah, Instant Crush, Ganymede
 *Fontes: fragrantica*
 
 ## Kashkha 6
@@ -1696,8 +1696,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 26 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.4615/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Alif Laila (One Thousand Nights), Chrome United, Fahrenheit Parfum
-**Perfil oposto:** Miraj Exclusif, Fakhar Rose
+**Sugestão mais próxima / similares:** Alif Laila (One Thousand Nights), Chastity Women, Trust Me
+**Perfil oposto:** Anamaria Prodan, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Kashmir
@@ -1722,7 +1722,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.5153/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Marfa, Ice, Nayel King
-**Perfil oposto:** Nuit Royale, Tribute
+**Perfil oposto:** Amazonas Solstice, Royal Blend Bourbon
 *Fontes: fragrantica*
 
 ## Khaiyyal
@@ -1743,8 +1743,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** almiscarado (100), âmbar (100), atalcado (65), animalico (35), doce (10), especiado suave (10)
 **Avaliação da comunidade:** 2.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Tuwaiq 1727, Kalemat Amber, Mukhallat Al Fakhama
-**Perfil oposto:** Cinderella, Noora Onyx
+**Sugestão mais próxima / similares:** Kalemat Amber, Tuwaiq 1727, Mukhallat Al Fakhama
+**Perfil oposto:** White Jasmine & Mint, Asaateer
 *Fontes: fragrantica*
 
 ## Khaleejiah
@@ -1756,8 +1756,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Teyf, Velvet Vanilla, Cuir Bourbon
-**Perfil oposto:** Oud Laki, Cinderella
+**Sugestão mais próxima / similares:** Teyf, Velvet Vanilla, Desert Leather
+**Perfil oposto:** Yashita, Deserve Women
 *Fontes: fragrantica*
 
 ## King Fahad Blend
@@ -1770,7 +1770,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Hanaa, Oud Noir Intense Parfum, Midnight Oud
-**Perfil oposto:** Stay Young Forever, Lion
+**Perfil oposto:** Infinite Pour Homme, Club De Nuit Intense Man Perfume Oil
 *Fontes: fragrantica*
 
 ## Lamsa
@@ -1782,7 +1782,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 86 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0116/5
 **Sensação e ocasiões (leitura editorial):** doçura dourada e quente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Aventus For Her, Limitless Shopping Via della Spiga, Virgin Musc
+**Sugestão mais próxima / similares:** Aventus For Her, Limitless Shopping Via della Spiga, Royale
 *Fontes: fragrantica*
 
 ## Lara
@@ -1794,7 +1794,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1818/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Individuel, Classic Moment For Women, Khalsat
+**Sugestão mais próxima / similares:** Individuel, Classic Moment For Women, Heritage Woman
 *Fontes: fragrantica*
 
 ## Layal
@@ -1807,7 +1807,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.0625/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tempest, Mehrab, Boundless
-**Perfil oposto:** Pacific Blue, Just Peach
+**Perfil oposto:** Absolute Chill, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Lialy Al Andalus
@@ -1864,7 +1864,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Oriana, Strawberry Pound Cake, Gelato Very Berry Strawberry
+**Sugestão mais próxima / similares:** Oriana, Al Hobb Hayat, Gelato Very Berry Strawberry
 *Fontes: fragrantica*
 
 ## MOON 14 Pink Day
@@ -1894,7 +1894,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 *Fontes: fragrantica*
 
 ## Madawi
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Claire Liégent, Dominique Ropion
+**Ano:** 2017 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Claire Liégent, Dominique Ropion
 **Notas de topo:** Pêssego (100), Apple Blossom
 **Notas de coração:** Pineapple blossom (16)
 **Notas de fundo:** Almíscar (84), Wild Rose (82), Patchouli (16)
@@ -1903,7 +1903,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.4964/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Endless, Inara White, Al Ibdaa Gold
-**Perfil oposto:** Winter Palace, C Woody Leather
+**Perfil oposto:** Winter Palace, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Madawi Gold Edition
@@ -1927,7 +1927,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Madawi, Al Ibdaa Gold, Endless
-**Perfil oposto:** Farah, Touch Oud
+**Perfil oposto:** Femme Sport, Touch Oud
 *Fontes: fragrantica*
 
 ## Madawi White
@@ -1951,7 +1951,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 60 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Shahrazad, Fakhr Al Jammal, Arabella
+**Sugestão mais próxima / similares:** Shahrazad, Fakhr Al Jammal, Silk Noir
 **Perfil oposto:** Zenobia, Opio Noir Red Dose
 *Fontes: fragrantica*
 
@@ -1971,7 +1971,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.4586/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Al Lolo Al-Maknoon, Sultana, Ghroob
-**Perfil oposto:** Fierte Luna, Khateer Eau De Parfum
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Majestic Woody Intense
@@ -1991,8 +1991,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 2.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Romance Forever, Musk, Muheeb
-**Perfil oposto:** Miraj Exclusif, Opus Femme
+**Sugestão mais próxima / similares:** Musk, Romance Forever, Muheeb
+**Perfil oposto:** Anamaria Prodan, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Mazyona
@@ -2012,7 +2012,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas de fundo:** Notas Amadeiradas
 **Acordes:** amadeirado (100), cítrico (100), especiado quente (70), fresco (50), especiado fresco (20), aromático (5)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Mirage Man, Kalan, Imperial
+**Sugestão mais próxima / similares:** Mirage Man, Imperial, Kalan
 *Fontes: fragrantica*
 
 ## Mera Silver
@@ -2024,7 +2024,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 2 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Khalsat, Acqua di Nabeel, Chants Tenderina
+**Sugestão mais próxima / similares:** Khalsat, Acqua di Nabeel, Yadis Black
 *Fontes: fragrantica*
 
 ## Mickey Mouse
@@ -2034,7 +2034,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas de fundo:** Almíscar
 **Acordes:** frutado (100), doce (90), almiscarado (65), âmbar (65), fresco (52), atalcado (42), verde (32), aquático (32)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Pear Inc., Tarteel Silver, Hayaati Royale
+**Sugestão mais próxima / similares:** Pear Inc., God Is A Woman, Hayaati Royale
 *Fontes: fragrantica*
 
 ## Minnie Mouse
@@ -2044,7 +2044,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas de fundo:** Cashmeran, Almíscar
 **Acordes:** cítrico (100), almiscarado (85), floral (68), frutado (65), atalcado (60), floral branco (55), doce (55), ozónico (48)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Omniya, Daisy, Abyan
+**Sugestão mais próxima / similares:** Omniya, Daisy, Strawberry Daiquiri
 *Fontes: fragrantica*
 
 ## Miss Arabian
@@ -2057,7 +2057,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Pearls Attar, Anfas
-**Perfil oposto:** Kashkha 2, Star Magnolia
+**Perfil oposto:** Star Magnolia, Artistic Perfumery GJ-02
 *Fontes: fragrantica*
 
 ## Miss Beauty
@@ -2081,7 +2081,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Rose Arabia White, Palatine, Red Jeans
+**Sugestão mais próxima / similares:** Rose Arabia White, Ode to Rose Royale, Red Jeans
 *Fontes: fragrantica*
 
 ## Miss Lol Purple
@@ -2105,8 +2105,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Deciduous Spring, Oody Woody, Classic Moment For Women
-**Perfil oposto:** Adventurous, Aqua
+**Sugestão mais próxima / similares:** Deciduous Spring, Dirham Wardi, Oody Woody
+**Perfil oposto:** Aqua, Adventurous
 *Fontes: fragrantica*
 
 ## Misty Wood
@@ -2126,7 +2126,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 57 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4912/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Shamsi, TIBYAN, Elysia Lychee Fizz
+**Sugestão mais próxima / similares:** Shamsi, Qafila Choco Dubai, Dubai Milano
 *Fontes: fragrantica*
 
 ## Mukallet Al Molouk
@@ -2145,8 +2145,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.7273/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Rose Oud, The Artist No. 2, Odyssey Aoud Body Mist
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Rose Oud, The Artist No. 2, Kopi Luwak
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Mukhallat Al Dewan
@@ -2167,7 +2167,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** oud (100), almiscarado (100), âmbar (100), atalcado (65), animalico (35), especiado fresco (20), doce (10), especiado suave (10)
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Raghba, Qurashi Blend Royal, Musk Al Ajeeb
-**Perfil oposto:** Nights of New York, Fighting Temptation
+**Perfil oposto:** Macaque, Grecia Rosa Extrait
 *Fontes: fragrantica*
 
 ## Mukhallat Al Qaser
@@ -2179,7 +2179,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Touch Maroon, Traveler, Sumu Man
+**Sugestão mais próxima / similares:** Touch Maroon, Arabian Prestige Classic, Attar Mubakhar
 *Fontes: fragrantica*
 
 ## Mukhallat Al Shiyoukh
@@ -2192,7 +2192,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.1852/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Arabian Legend Women, Jihan, Almass
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Mukhallat Dewan Al Sharq
@@ -2202,7 +2202,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 42 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5476/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para o dia
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Mukhallat Hams Al Layali
@@ -2210,7 +2210,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas:** Cravo, Jasmim, Laranja, Limão, Rosa, Almíscar
 **Acordes:** cítrico (100), floral (63), floral branco (49), rosa (49), almiscarado (49), especiado quente (34), aromático (29), atalcado (24)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Avant Ruby, Bellodgia, Kashkha
+**Sugestão mais próxima / similares:** Avant Ruby, Bellodgia, Abyat
 *Fontes: fragrantica*
 
 ## Mukhallat Hayal
@@ -2220,7 +2220,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas de fundo:** Oud
 **Acordes:** amadeirado (100), cítrico (50), rosa (48), oud (48), atalcado (38), especiado fresco (33), aromático (24), floral (21)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Mukhallath, Al Wisam Day, Saif
+**Sugestão mais próxima / similares:** Al Wisam Day, Saif, Mukhallath
 *Fontes: fragrantica*
 
 ## Mukhallat Nagdy Malaky
@@ -2232,8 +2232,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 19 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6316/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Najd, Aseel, Bling Noir
-**Perfil oposto:** Stay Young Forever, Luminescence for Him
+**Sugestão mais próxima / similares:** Aseel, Najd, Bling Noir
+**Perfil oposto:** His Highness Victory, Arabia Heroes
 *Fontes: fragrantica*
 
 ## Mukhallat Nagham
@@ -2251,7 +2251,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas:** Tropical Fruits, Cranberry, Rosa
 **Acordes:** frutado (100), tropical (63), rosa (63), fresco (25), especiado fresco (19), floral (19), doce (13), ácido (13)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Butterfly 5, Very Good Girl, Hayati 5
+**Sugestão mais próxima / similares:** Butterfly 5, Very Good Girl, Elaf Splendid
 *Fontes: fragrantica*
 
 ## Musk Al Khaleej
@@ -2261,8 +2261,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0417/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Musky, Asalat Al Musk, Madawi White
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Arabian Prestige Absolute, Kalemat Amber, Royal Oud
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Musk Kaaba
@@ -2272,8 +2272,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** White Musk, Mukhallat Al Fakhama, Adore
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Arabian Prestige Absolute, Only White, Musk Al Khaleej
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Musk Mubakhar
@@ -2286,7 +2286,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.4384/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Musk Al Shiokh, Naseem Allyl, Animalique
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Musk Mutasallik
@@ -2298,7 +2298,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5882/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Rose Bouquet, Asalat Al Ward, The Myth
+**Sugestão mais próxima / similares:** Rose Bouquet, Asalat Al Ward, Special Arabian Musk
 *Fontes: fragrantica*
 
 ## Musk Rose
@@ -2311,7 +2311,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.4118/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Flower by Kenzo, English Pear & Freesia, Cotton Candy
-**Perfil oposto:** The True Bold, TONIC MALT
+**Perfil oposto:** Veteran Oud, Caramel Bash
 *Fontes: fragrantica*
 
 ## Musk Tahara
@@ -2321,8 +2321,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 59 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.7119/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Body Musk, Asalat Al Musk, Musky
-**Perfil oposto:** Oud Laki, Cinderella
+**Sugestão mais próxima / similares:** Body Musk, Asalat Al Musk, Arabian Prestige Absolute
+**Perfil oposto:** Star Magnolia, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Musky
@@ -2332,8 +2332,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Asalat Al Musk, Madawi White, Musk Al Khaleej
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Arabian Prestige Absolute, Kalemat Amber, Royal Oud
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Nagham
@@ -2357,8 +2357,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Aseel, Andalusi, Mukhallat Nagdy Malaky
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Aseel, Mukhallat Nagdy Malaky, Andalusi
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Nawaf Gold
@@ -2370,7 +2370,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 4 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Individuel, Così Blu, Hunter Jungle Man
+**Sugestão mais próxima / similares:** Individuel, Hunter Jungle Man, Così Blu
 *Fontes: fragrantica*
 
 ## Naya
@@ -2381,7 +2381,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Kalemat, Pearls Attar, Eshal Vanilla
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Ameer Al Arab, English Leather
 *Fontes: fragrantica*
 
 ## Night Musk
@@ -2413,7 +2413,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.2549/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Reflection Man, Guilty Elixir de Parfum Pour Femme, Individuel
-**Perfil oposto:** Tribute, Marj
+**Perfil oposto:** Expose Unisexe, Hyrax
 *Fontes: fragrantica*
 
 ## Only Blue
@@ -2425,7 +2425,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 43 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2558/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Bleu de Chanel, CLUB DE NUIT BLUE ICONIC, La Rosa
+**Sugestão mais próxima / similares:** Bleu de Chanel, CLUB DE NUIT BLUE ICONIC, Victory
 *Fontes: fragrantica*
 
 ## Only Pink
@@ -2437,8 +2437,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9474/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Pomegranate Musk, Butterfly 1, Million Gold For Her
-**Perfil oposto:** Inflorescence, Khumar Parfum
+**Sugestão mais próxima / similares:** Pomegranate Musk, Infinity For Women, Million Gold For Her
+**Perfil oposto:** Rawaa, Nebras Al Ishq Noor
 *Fontes: fragrantica*
 
 ## Only White
@@ -2450,7 +2450,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 54 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Crystal Noir, Pure Poison, Pure Passion
+**Sugestão mais próxima / similares:** Crystal Noir, Pure Passion, Pure Poison
 *Fontes: fragrantica*
 
 ## Only Yellow
@@ -2474,8 +2474,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Homage, Woody, Highness IV
-**Perfil oposto:** So Candid, Neroli Portofino
+**Sugestão mais próxima / similares:** Woody, Homage, Highness IV
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Oud Al Jawhara
@@ -2486,7 +2486,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.1818/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Blue Oud
-**Perfil oposto:** Skin Couture Sport, Stay Young Forever
+**Perfil oposto:** Dark Door Intense, Chronicles
 *Fontes: fragrantica*
 
 ## Oud El Khaleej
@@ -2494,7 +2494,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas:** Oud
 **Acordes:** oud (100), especiado fresco (20)
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Oud Mokhallat Momayaz
@@ -2506,7 +2506,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 44 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0455/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud Mukallet Special, Shaghaf Oud Abyad, Opus XIV – Royal Tobacco
+**Sugestão mais próxima / similares:** Oud Mukallet Special, Shaghaf Oud Abyad, Jubilation XXV
 *Fontes: fragrantica*
 
 ## Oud Mukallet Special
@@ -2517,7 +2517,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Oud Mokhallat Momayaz
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Oud Special
@@ -2527,8 +2527,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** VII, Dahn Al Oudh Moattaq, Oud Mirage
-**Perfil oposto:** Skin Couture Sport, Kick
+**Sugestão mais próxima / similares:** VII, Musk Makkah, Mukhallat Shams
+**Perfil oposto:** Skin Couture Sport, Aura Silver
 *Fontes: fragrantica*
 
 ## Pink Moon
@@ -2551,7 +2551,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Arabian Legend Men, Yadis Blanc, Florence
+**Sugestão mais próxima / similares:** Arabian Legend Men, Florence, Yadis Blanc
 *Fontes: fragrantica*
 
 ## Prestige Collection White
@@ -2563,8 +2563,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção enorme
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Confetto, Arwa, Musc Noir Rose for Her
-**Perfil oposto:** Solace, Butterfly 3
+**Sugestão mais próxima / similares:** Confetto, Musc Noir Rose for Her, Arwa
+**Perfil oposto:** Enigma For Her, Star Magnolia
 *Fontes: fragrantica*
 
 ## Pretty Lady
@@ -2574,7 +2574,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Roses Vanille, Asalat Al Ward, Oud Cafu
+**Sugestão mais próxima / similares:** Asalat Al Ward, Roses Vanille, Oud Cafu
 *Fontes: fragrantica*
 
 ## Prime Collection for Men
@@ -2598,7 +2598,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Feelings, Red Velvet, Blooming Flower Gardenia
+**Sugestão mais próxima / similares:** Feelings, Blooming Flower Gardenia, Red Velvet
 *Fontes: fragrantica*
 
 ## Prince B Diaminy
@@ -2617,7 +2617,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 5 votos):** projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Shaghaf Oud Abyad, Epic Man, Supremacy Incense
+**Sugestão mais próxima / similares:** Epic Man, Shaghaf Oud Abyad, Black Lacquer
 *Fontes: fragrantica*
 
 ## Princessa Celebration
@@ -2629,7 +2629,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.1667/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Special Nights, Maraseel Al Hub, Very Velvet Rouge
+**Sugestão mais próxima / similares:** Special Nights, Very Velvet Rouge, Maraseel Al Hub
 *Fontes: fragrantica*
 
 ## Princessa Midnight
@@ -2641,7 +2641,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Nomad, Velvet Touch, 2050 - The Beyond
+**Sugestão mais próxima / similares:** Velvet Touch, Nomad, Colonia Essenza
 *Fontes: fragrantica*
 
 ## Queen
@@ -2652,7 +2652,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** floral (100), cítrico (59), rosa (43), almiscarado (43), tropical (35), atalcado (22), fresco (22), lactónico (17)
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Feelings, Neea, Red Velvet
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Perfil oposto:** Miraj Exclusif, Asaateer
 *Fontes: fragrantica*
 
 ## Ramz
@@ -2663,7 +2663,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.2759/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Verão; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Megamare, Aqua Sapphire, Light Blue Eau Intense Pour Homme
-**Perfil oposto:** Mayar, Tabac
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Rare Cambodian Oud
@@ -2671,8 +2671,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas:** Cambodian Oud, Notas Amadeiradas
 **Acordes:** amadeirado (100), animalico (35), especiado quente (20)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Wasm Al Oud, Royal Oud, Rosewood
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Sugestão mais próxima / similares:** Royal Oud, Wasm Al Oud
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Rare Oud
@@ -2682,8 +2682,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.8182/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Superior Oud Wood, Dhaneloudh Combodi, Majestic Special Oud
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Superior Oud Wood, Ghroob, Asalat Al Sharq
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Rawaa
@@ -2694,7 +2694,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** aromático (100), especiado suave (71), rosa (65), herbal (65), cítrico (62), floral branco (59), lavanda (59), floral (50)
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Shadow Ice, Craze Bleu, Viking Cologne
-**Perfil oposto:** Prodigy Noir, Amber Oud Gold Edition
+**Perfil oposto:** Passion Nova, Hyrax
 *Fontes: fragrantica*
 
 ## Relax XY Day
@@ -2718,8 +2718,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 882 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4138/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Shaghaf Oud, La Fede Brown Choco, Kunafa Chocolate
-**Perfil oposto:** Musk Silk Supreme, Lazuli
+**Sugestão mais próxima / similares:** Shaghaf Oud, La Fede Brown Choco, VANILLA ROUGE
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## Rose Istanbuli 1st
@@ -2729,8 +2729,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Rose Istanbuli Fakhar
-**Perfil oposto:** Junoon Leather Pour Femme, Miraj Exclusif
+**Sugestão mais próxima / similares:** Musk Mutasallik
+**Perfil oposto:** Ignite, Funoon Beauty
 *Fontes: fragrantica*
 
 ## Rose Istanbuli Fakhar
@@ -2738,8 +2738,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas:** Rosa Turca
 **Acordes:** rosa (100), floral (30), cítrico (5)
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Rose Istanbuli 1st
-**Perfil oposto:** Lelas Chilly Chill, Lelas Bouquet
+**Sugestão mais próxima / similares:** Musk Mutasallik, Rose Istanbuli 1st
+**Perfil oposto:** Khashab Al Oud, Jade
 *Fontes: fragrantica*
 
 ## Rose Light Pink
@@ -2751,7 +2751,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Tiramisu Speculoos, Ishraq Gold, Decadent Wonder
+**Sugestão mais próxima / similares:** Tiramisu Speculoos, Decadent Wonder, Ishraq Gold
 *Fontes: fragrantica*
 
 ## Rose Pink
@@ -2775,7 +2775,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Elegant Pink, Miss Lol Purple, Endless California
+**Sugestão mais próxima / similares:** Elegant Pink, Miss Lol Purple, Tender Rose
 *Fontes: fragrantica*
 
 ## Rosewood
@@ -2788,7 +2788,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.5129/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Intense Cafe, Roses Vanille, Ristretto Intense Café :
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Royal Amber
@@ -2798,8 +2798,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Mukhallat Al Fakhama, Al-Safa & Al-Marwa, Tuwaiq 1727
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Sugestão mais próxima / similares:** Kalemat Amber, Al-Safa & Al-Marwa, Tuwaiq 1727
+**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Royal Blue
@@ -2810,8 +2810,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** amadeirado (100), atalcado (72), especiado quente (54), floral branco (43), baunilha (43), rosa (43), almiscarado (43), musgoso (43)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Ahla Awqat, Dawn, Ameer Al Oud Arabian Noir
-**Perfil oposto:** Stay Young Forever, Kick
+**Sugestão mais próxima / similares:** Ahla Awqat, Ameer Al Oud Arabian Noir, Dawn
+**Perfil oposto:** Club De Nuit Intense Man Perfume Oil, Surf
 *Fontes: fragrantica*
 
 ## Royal Dark Musk
@@ -2821,8 +2821,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 8 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 4.875/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Musky, Asalat Al Musk, Madawi White
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Arabian Prestige Absolute, Kalemat Amber, Royal Oud
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Royal Musk
@@ -2847,7 +2847,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.7857/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Rose of No Man's Land, Oud Zarian, Special
-**Perfil oposto:** Kick, Ibreez Pour Homme
+**Perfil oposto:** Surf, Downtown Thunder
 *Fontes: fragrantica*
 
 ## Royal Rose
@@ -2856,8 +2856,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** rosa (100), floral (30), cítrico (5)
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Asalat Al Ward, Mukhallat Hayal, Sultani Amberwood
-**Perfil oposto:** Lelas Chilly Chill, Lelas Bouquet
+**Sugestão mais próxima / similares:** Arabian Prestige Rose, Kashkha 6
+**Perfil oposto:** Khashab Al Oud, Jade
 *Fontes: fragrantica*
 
 ## Saffron Oud
@@ -2889,7 +2889,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 3.5556/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Grecia Rosa Extrait, Calèche, Zahrat Alkhulood
-**Perfil oposto:** Elysian, Bawadi
+**Perfil oposto:** Flame Pure Woods, Ghazi Oud
 *Fontes: fragrantica*
 
 ## Saudi Mukhallat Gold
@@ -2907,7 +2907,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas de fundo:** Madeira de Guaiaco, Davana
 **Acordes:** amadeirado (100), aromático (25), verde (20), atalcado (15), balsâmico (15), frutado (13), especiado quente (10), doce (7)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Saudi Mukhallat Gold, Hareem Al Sultan Milky Water, Jubilation 40 Man
+**Sugestão mais próxima / similares:** Saudi Mukhallat Gold, Hareem Al Sultan Milky Water, Imperia
 *Fontes: fragrantica*
 
 ## Seduce
@@ -2919,7 +2919,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8571/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Hummingbird, Qissa Blue, Rare Reef
+**Sugestão mais próxima / similares:** Hummingbird, Rare Reef, Acqua Fiorentina
 *Fontes: fragrantica*
 
 ## Seduce Style
@@ -2942,7 +2942,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.0488/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Pure Poison, Honour Woman, Lynked Forever
-**Perfil oposto:** Mon Gracieuse Parfum Intense, Touch Oud
+**Perfil oposto:** Artistic Perfumery GJ-02, Adventurous
 *Fontes: fragrantica*
 
 ## Shahrayar Men
@@ -2955,7 +2955,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.2653/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Orion, Rumz Al Rasasi 9325 Pour Lui, Prometheus
-**Perfil oposto:** 9PM, Y
+**Perfil oposto:** Le Gemme Tygar, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Shahrazad
@@ -2991,8 +2991,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Solid, VANILLA SEDUCTION, Alora
-**Perfil oposto:** Cinderella, Noora Onyx
+**Sugestão mais próxima / similares:** Solid, Alora, VANILLA SEDUCTION
+**Perfil oposto:** Mera Gold, Aseel
 *Fontes: fragrantica*
 
 ## Shalki White
@@ -3029,7 +3029,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Vicolo Fiori, Arabian Fashion Milan, Spring Flower
-**Perfil oposto:** Lelas Chilly Chill, Tool Box Silver
+**Perfil oposto:** Expose Unisexe, Hyrax
 *Fontes: fragrantica*
 
 ## Signature
@@ -3053,7 +3053,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 1 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Qafila Torte, Celestial iris, Antar
+**Sugestão mais próxima / similares:** Celestial iris, Qafila Torte, Antar
 *Fontes: fragrantica*
 
 ## Silver Style
@@ -3102,7 +3102,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Hypnotic Poison, Ajmal Ehsas Bloom, Fresh Iris
-**Perfil oposto:** Touch Oud, My Glamour
+**Perfil oposto:** Gharam, Luzane
 *Fontes: fragrantica*
 
 ## Solid
@@ -3114,8 +3114,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 123 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3659/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Casablanca, Golden Sand, Shalki Pink
-**Perfil oposto:** Skin Couture Sport, Futura La Homme Intense
+**Sugestão mais próxima / similares:** Casablanca, Golden Sand, Aseel Special Edition
+**Perfil oposto:** Jacques Yves Imaginari, Orient
 *Fontes: fragrantica*
 
 ## Solid Black
@@ -3140,7 +3140,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.6842/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Hundred Silent Ways, Madawi, My Way Intense
-**Perfil oposto:** Moonstone Bleu, Ocean Blue
+**Perfil oposto:** Patchouli, Signature Brown
 *Fontes: fragrantica*
 
 ## Special Arabian Musk
@@ -3188,7 +3188,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** While in Love... Forever, Diva, Cotton Candy
-**Perfil oposto:** Amber Oud Gold Edition, NAIF
+**Perfil oposto:** Date Caramel, Veteran Oud
 *Fontes: fragrantica*
 
 ## Sultan Blend
@@ -3246,8 +3246,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 5 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** White Musk, Mukhallat Al Fakhama, Spanish Musk
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** White Musk, Mukhallat Al Fakhama, Danhal Oud Khalifa
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Syofi Al Arabia
@@ -3255,7 +3255,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas:** Sândalo, Oud
 **Acordes:** amadeirado (100), oud (100), atalcado (50), especiado quente (40), especiado fresco (20), balsâmico (20), aromático (10)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Jood, Oud Wonder, Dark Aoud
+**Sugestão mais próxima / similares:** Oud Wonder, Dark Aoud, Jood
 *Fontes: fragrantica*
 
 ## Taraf
@@ -3291,7 +3291,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 170 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Pantheon R, Althaïr, La Belle
+**Sugestão mais próxima / similares:** Pantheon R, Althaïr, Zahir Gold
 *Fontes: fragrantica*
 
 ## Tender
@@ -3303,7 +3303,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Roses Vanille, Musk Rose, Twinkle
-**Perfil oposto:** The True Bold, Oud Velvet Mood
+**Perfil oposto:** Oud for Greatness, Veteran Oud
 *Fontes: fragrantica*
 
 ## Tender Musk
@@ -3316,7 +3316,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Golden Vanilla, Al Madar pour Femme, Philos Rosso
-**Perfil oposto:** Moonstone Bleu, Ocean Blue
+**Perfil oposto:** Patchouli, Signature Brown
 *Fontes: fragrantica*
 
 ## Tender Rose
@@ -3339,7 +3339,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Yumna, Lost in the Woods, The Library Collection Opus IV
+**Sugestão mais próxima / similares:** Lost in the Woods, Yumna, The Library Collection Opus IV
 *Fontes: fragrantica*
 
 ## Tohfa
@@ -3349,8 +3349,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 59 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1525/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Jaathbia Collection Mukhallat, Mukhallat Tharwaan, Blue Oud
-**Perfil oposto:** Optimystic Paradox, Nagham
+**Sugestão mais próxima / similares:** Mukhallat Tharwaan, Jaathbia Collection Mukhallat, Blue Oud
+**Perfil oposto:** Portrayal Woman, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Tonight
@@ -3360,7 +3360,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Vanilluxe, Vanilla Éclat, This is Her!
-**Perfil oposto:** Ibreez Pour Homme, Skin Couture Men
+**Perfil oposto:** Infinite Pour Homme, Surf
 *Fontes: fragrantica*
 
 ## Tuwaiq
@@ -3373,7 +3373,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.4872/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Supremacy in Oud, Saffron Oud, L’Oudh
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Tuwaiq 1727
@@ -3386,7 +3386,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Arabians Tonka, Aseel Special Edition, Liquid Brun
-**Perfil oposto:** Pacific Blue, Moonstone Bleu
+**Perfil oposto:** Patchouli, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Twin Gold 1
@@ -3398,7 +3398,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Amor Amor, Rihanna, Amber and Apricot
+**Sugestão mais próxima / similares:** Amor Amor, Rihanna, Let's Move Salsa
 *Fontes: fragrantica*
 
 ## Twin Gold 2
@@ -3433,7 +3433,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Monte Leone Legende Gold, Aroma V, Ocean Deep
+**Sugestão mais próxima / similares:** Monte Leone Legende Gold, Aroma V, Phantom Parfum
 *Fontes: fragrantica*
 
 ## Ultimate
@@ -3463,7 +3463,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** The Pride of Armaf Rose Oud, TIBYAN, Haya
+**Sugestão mais próxima / similares:** The Pride of Armaf Rose Oud, Diala, Arabia Haya
 **Perfil oposto:** Femme Sport, Diamonte Heavenly Pour Femme
 *Fontes: fragrantica*
 
@@ -3475,7 +3475,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Acordes:** floral branco (100), patchouli (50), almiscarado (50), cítrico (50), floral (35), amadeirado (30), especiado quente (25), atalcado (25)
 **Desempenho (comunidade, 0 votos):** fixação moderada · projecção moderada
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Al Ghadeer, Touch Maroon, Princessa Midnight
+**Sugestão mais próxima / similares:** Al Ghadeer, Princessa Midnight, Touch Maroon
 *Fontes: fragrantica*
 
 ## Vision
@@ -3487,7 +3487,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 2 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Wisal Dhahab, X for Women, Passion Of New York
+**Sugestão mais próxima / similares:** X for Women, Passion Of New York, Wisal Dhahab
 *Fontes: fragrantica*
 
 ## W
@@ -3499,7 +3499,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5667/5
 **Sensação e ocasiões (leitura editorial):** frescor clássico e sereno — Melhor no Primavera; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Layton Eau de Parfum, Wild Deep, The Most Wanted Eau de Parfum Intense
+**Sugestão mais próxima / similares:** Layton, Wild Deep, The Most Wanted Eau de Parfum Intense
 *Fontes: fragrantica*
 
 ## Wasm Al Musk
@@ -3512,7 +3512,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Classic Collection Numero Uno, OX2, REGENT
-**Perfil oposto:** Mayar, Tabac
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Wasm Al Oud
@@ -3525,7 +3525,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.5263/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Blue Oud, Ambre Pimente, Horoof
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## White Absolu
@@ -3546,8 +3546,8 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 15 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5333/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Mukhallat Al Fakhama, Spanish Musk, Asalat Al Ward
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Mukhallat Al Fakhama, Danhal Oud Khalifa, Eau Plurielle
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Woody
@@ -3560,7 +3560,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.2642/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Woody Intense, Woody Style, Black Aoud
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Woody Black
@@ -3609,7 +3609,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Notas de fundo:** Jacinto
 **Acordes:** baunilha (100), íris (100), atalcado (90), floral (90), verde (70), especiado fresco (60), terroso (60), violeta (50)
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** The Revenge of Lady Blanche, Thunder Extrait, Intense Orris
+**Sugestão mais próxima / similares:** The Revenge of Lady Blanche, Supremacy Gold, La Belle Paradise Garden
 *Fontes: fragrantica*
 
 ## XO Homme
@@ -3634,7 +3634,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.3913/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Salt, Platinum Edition, Ramz
-**Perfil oposto:** 9PM, Y
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Yadis
@@ -3646,7 +3646,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Vanity, Feminite Du Bois, Casabella
+**Sugestão mais próxima / similares:** Vanity, Casabella, Feminite Du Bois
 *Fontes: fragrantica*
 
 ## Yadis Black
@@ -3658,7 +3658,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 4 votos):** fixação muito fraca · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Mera Silver, Bent Al Ezz Nabah, Inara
+**Sugestão mais próxima / similares:** Bent Al Ezz Nabah, Mera Silver, Inara
 *Fontes: fragrantica*
 
 ## Yadis Blanc
@@ -3670,7 +3670,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3571/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Al Hamra Midnight, Arabian Jewel, Prestige Collection Black
+**Sugestão mais próxima / similares:** Al Hamra Midnight, Arabian Jewel, Aurum
 *Fontes: fragrantica*
 
 ## Yaqoot
@@ -3695,7 +3695,7 @@ Arabian Oud is a Gulf fragrance house from Saudi Arabia.
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Eau Sauvage, Butterfly 3, Majestica
-**Perfil oposto:** Nuit Royale, Tribute
+**Perfil oposto:** Almas, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Zumorod

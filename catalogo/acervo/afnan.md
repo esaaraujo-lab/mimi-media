@@ -23,8 +23,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Limão, Pimenta Rosa, Hortelã, Cassis
 **Notas de coração:** Maçã, Incenso, Madeira de Cedro
 **Notas de fundo:** Patchouli, Jasmim, Gengibre, Sândalo
-**Sugestão mais próxima / similares:** Irth, 9am Dive, Crysta Oud
-**Perfil oposto:** 212 VIP Black, Libre Vanille Couture
+**Sugestão mais próxima / similares:** Irth, Crysta Oud, 9am Dive
+**Perfil oposto:** Morning Chess, 212 VIP Black
 *Fontes: scento*
 
 ## 9 PM
@@ -40,12 +40,12 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Noz-Moscada, Elemi, Cardamomo
 **Notas de coração:** Pimento, Lavandin, Couro
 **Notas de fundo:** Ládano, Ládano, Patchouli, Baunilha
-**Sugestão mais próxima / similares:** 9pm Elixir, Maghateer, Al Bashiq
-**Perfil oposto:** Blanc Kogane, MYSLF Eau de Parfum
+**Sugestão mais próxima / similares:** 9pm Elixir, Maghateer, Al Noor
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## 9 PM Night Out
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Imran Fazlani, Quentin Roussel
+**Ano:** 2026 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Imran Fazlani, Quentin Roussel
 **Notas de topo:** Pitahaya (100), Cognac (51), Lavanda (48), Maçã (35), Bergamota (18)
 **Notas de coração:** Toffee (71), Camurça (34), Cardamomo (31), Cedro (25), Mahonial
 **Notas de fundo:** Fava Tonka (56), Akigalawood (23), Ambrofix™ (22), Patchouli (16)
@@ -57,7 +57,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica, scento*
 
 ## 9 PM Rebel
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Gaël Montero
+**Ano:** 2024 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Gaël Montero
 **Notas de topo:** Abacaxi (100), Granny Smith apple (6), Tangerina
 **Notas de coração:** Musgo de Carvalho (19), Madeira de Cedro (9), Baunilha (5)
 **Notas de fundo:** Dry Wood (26), Âmbar Cinzento (14), Caramelo (12), Almíscar (3)
@@ -77,11 +77,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 457 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6652/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Kafu, Azzaro Pour Homme, Monte Leone Legende Blanc
+**Sugestão mais próxima / similares:** Kafu, Monte Leone Legende Blanc, Azzaro Pour Homme
 *Fontes: fragrantica*
 
 ## 9AM POUR FEMME
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Toranja (6), Bergamota (3), Tangerina
 **Notas de coração:** Framboesa (100), Cassis (29)
 **Notas de fundo:** Almíscar (87), Âmbar (68), Laranja (16)
@@ -89,11 +89,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 341 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9941/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** My Way, Ameerat Al Arab, Auriano Pour Femme
+**Sugestão mais próxima / similares:** My Way, Ameerat Al Arab, Oriana
 *Fontes: fragrantica*
 
 ## 9PM
-**Género:** Masculino · **Família:** Oriental Gourmand · **Inspiração:** Ultra Male - JPG (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2020 · **Género:** Masculino · **Família:** Oriental Gourmand · **Inspiração:** Ultra Male - JPG (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Maçã (59), Canela (40), Wild Lavender (37), Bergamota (16)
 **Notas de coração:** Flor de Laranjeira (10), Lírio-do-Vale
 **Notas de fundo:** Baunilha (100), Fava Tonka (37), Âmbar (30), Patchouli (6)
@@ -108,7 +108,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## 9am Dive
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Y (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** YSL Y (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Limão (100), Hortelã (80), Cassis (32), Pimenta Rosa (18)
 **Notas de coração:** Maçã (93), Cedro (25), Incenso (11)
 **Notas de fundo:** Gengibre (42), Sândalo (17), Patchouli (3), Jasmim
@@ -117,11 +117,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.1554/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** CLUB DE NUIT BLUE ICONIC, Odyssey Aqua Edition, Emir Acadia Intenso
-**Perfil oposto:** Oud Satin, NIGHT IN PARIS
+**Perfil oposto:** RAA'D, 2000 - The Roots
 *Fontes: fragrantica*
 
 ## 9pm Elixir
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Le Male Elixir Absolu (very similar) (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2025 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier Le Male Elixir Absolu (very similar) (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Cardamomo (73), Noz-Moscada (47), Elemi (12)
 **Notas de coração:** Pimento (61), Couro (49), Lavanda (39)
 **Notas de fundo:** Baunilha (100), Patchouli (25), Ládano (4), Rock rose
@@ -133,7 +133,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica*
 
 ## 9pm Pour Femme
-**Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Ramon Monegal Flamenco (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2022 · **Género:** Feminino · **Família:** Oriental Amadeirado · **Inspiração:** Ramon Monegal Flamenco (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Framboesa (100), Violeta (70), Maçã (30), Laranja
 **Notas de coração:** Rosa (85), Peónia (30), Íris (24), Jasmim (24)
 **Notas de fundo:** Cipreste (58), Pinheiro (55), Cedro (33), Âmbar (33)
@@ -142,7 +142,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 3.5021/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Angel Nova, Atomic Rose, Zan
-**Perfil oposto:** Miraj Exclusif, Venus de Milo
+**Perfil oposto:** Miraj Exclusif, Opio Noir Red Dose
 *Fontes: fragrantica*
 
 ## AFNAN 9PM REBEL EDP 100ML
@@ -158,18 +158,18 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8333/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Omniya Silver, Arjowaan, Reyaam
+**Sugestão mais próxima / similares:** Omniya Silver, Tribute Black
 *Fontes: fragrantica*
 
 ## Adwaa Al Sharq
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Maison Francis Kurkdjian Baccarat Rouge 540 (~75%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2019 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Maison Francis Kurkdjian Baccarat Rouge 540 (~75%) · **Faixa de preço de referência:** R$120-200
 **Notas:** Âmbar (100), Especiarias
 **Acordes:** âmbar (100), especiado quente (49), animalico (20), atalcado (15), especiado suave (10)
 **Desempenho (comunidade, 214 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.243/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Violet Bouquet, Mirsaal With Love
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica, scento*
 
 ## Afzal Abeer
@@ -185,7 +185,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 32 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9688/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para a noite
-**Sugestão mais próxima / similares:** Delina, Souvenir Desert Rose, Halley
+**Sugestão mais próxima / similares:** Delina, Souvenir Desert Rose, Layali Rouge
 *Fontes: fragrantica*
 
 ## Al Fustan Gold
@@ -195,8 +195,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 4 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Woody Oud, Al Fustan Silver, Hatkora Wood
-**Perfil oposto:** Captcha 36, Amber Sogara
+**Sugestão mais próxima / similares:** Woody Oud, Al Fustan Silver, Dhaneloudh Al Zahab
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Al Fustan Silver
@@ -207,7 +207,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Al Fustan Gold, VII, Musk Abiyad
-**Perfil oposto:** Inflorescence, Fierte Luna
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Al Joud
@@ -226,7 +226,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 2.5/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Red Sugar, High End Delicious Peach, Tender Rose
+**Sugestão mais próxima / similares:** Tender Rose, High End Delicious Peach, Red Sugar
 **Perfil oposto:** Luzane, Sabaya
 *Fontes: fragrantica*
 
@@ -240,7 +240,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.3303/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Arabians Tonka, Instant Crush
-**Perfil oposto:** Neroli Portofino, Amber Sogara
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Arabian Gems
@@ -262,8 +262,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 33 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8788/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Saat Safa, Nancy, Crystal
-**Perfil oposto:** Musk Silk Supreme, Existence
+**Sugestão mais próxima / similares:** Saat Safa, Crystal, Chichi Crazy Girl
+**Perfil oposto:** Oud Luxuria, Eau Debonaire
 *Fontes: fragrantica*
 
 ## Balquis
@@ -281,7 +281,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica*
 
 ## Cherry Bouquet
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Lost Cherry (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Lost Cherry (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Black Cherry (100), Cherry Liqueur (80), Sour Cherry (71), Amêndoa (65)
 **Notas de coração:** Ameixa (26), Framboesa (17), Rosa Damascena (10), Jasmim Sambac
 **Notas de fundo:** Baunilha (32), Cravo-da-Índia (11), Vetiver (8), Cedro (7), Patchouli (4)
@@ -290,7 +290,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.0762/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Lost Cherry, Lovely Chèrie, Lush Cherry
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Eau Debonaire, Venti Sublime
 *Fontes: fragrantica*
 
 ## Dehn al Oudh Abiyad
@@ -300,11 +300,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 210 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.919/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Sultan, Tuscany, White Musk
+**Sugestão mais próxima / similares:** Sultan, White Musk, Tuscany
 *Fontes: fragrantica*
 
 ## Delicious Bouquet
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dolce & Gabbana Devotion (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Dolce & Gabbana Devotion (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Limão (100), Baunilha (68), Bergamota (23), Flores Brancas (12)
 **Notas de coração:** Açúcar (41), Mel (35), Rum (29), Chantilly (20), Flor de Laranjeira (8)
 **Notas de fundo:** Caramelo (80), Baunilha (68), Almíscar (23), Fava Tonka
@@ -329,7 +329,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de coração:** Açafrão, Jasmim, Baunilha
 **Notas de fundo:** Sândalo, Madeira de Cedro, Âmbar Cinzento
 **Sugestão mais próxima / similares:** Amberythme, Marj, Pantheon R
-**Perfil oposto:** Riflesso, Jour d'Hermès
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: scento*
 
 ## Edict Musctique
@@ -337,8 +337,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Almíscar, Cardamomo, Açafrão
 **Notas de coração:** Lírio-do-Vale, Baunilha
 **Notas de fundo:** Hortelã, Almíscar, Oud
-**Sugestão mais próxima / similares:** Ocean, Hawas Exotic, Irth
-**Perfil oposto:** Colonia Il Profumo, Paragon
+**Sugestão mais próxima / similares:** Ocean, Irth, Hawas Exotic
+**Perfil oposto:** Morning Chess, Riviera Sunrise
 *Fontes: scento*
 
 ## Fakhr Al Jammal
@@ -359,7 +359,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Miss Dior Absolutely Blooming, Supremacy Pink, Randa Concentrated Perfume Oil
-**Perfil oposto:** Moonstone Bleu, SULTAN AL LAIL
+**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Gold Wood
@@ -379,7 +379,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 15 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Halley, Odyssey Soda Pop, Magic Pearl
+**Sugestão mais próxima / similares:** Halley, The Pride of Armaf Rose Oud, Cyan Oud
 *Fontes: fragrantica*
 
 ## Highness III
@@ -391,7 +391,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 154 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2013/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Polo, Royal Oud, Azzaro Pour Homme
+**Sugestão mais próxima / similares:** Polo, Royal Oud, Trussardi Uomo
 *Fontes: fragrantica*
 
 ## Highness IV
@@ -404,7 +404,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Si, Souvenir Desert Rose, DURRAT AL AROOS
-**Perfil oposto:** Farah, Prohibit Intense
+**Perfil oposto:** Portrayal Woman, Alluring Dawn
 *Fontes: fragrantica*
 
 ## Highness IX
@@ -417,7 +417,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 3.4375/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Madawi, Baccarat Rouge 540, Arabians Tonka
-**Perfil oposto:** Your Touch, Kunouz
+**Perfil oposto:** Lelas Chilly Chill, Eternal Meadows
 *Fontes: fragrantica*
 
 ## Highness V
@@ -430,7 +430,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.52/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Marfa, Minerva, Le Parfum Lumière
-**Perfil oposto:** Butterfly 3, Mon Gracieuse Parfum Intense
+**Perfil oposto:** Ruh Al Ward, Butterfly 3
 *Fontes: fragrantica*
 
 ## Highness VI
@@ -470,7 +470,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica*
 
 ## Historic Doria
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier So Scandal (~75%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Jean Paul Gaultier So Scandal (~75%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Framboesa (97), Lemon Zest (67), Flor de Laranjeira (21)
 **Notas de coração:** Tuberosa (30), Ambroxan (30), Tangerina (12), Jasmim
 **Notas de fundo:** Notas Amadeiradas (100), Almíscar (70), Jasmim Sambac
@@ -482,7 +482,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica*
 
 ## Historic Olmeda
-**Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Chanel Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2022 · **Género:** Masculino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Chanel Bleu de Chanel (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Toranja (72), Pimenta Rosa (63), Zimbro (54), Cardamomo (22)
 **Notas de coração:** Bergamota da Calábria (59), Cedro (37), Noz-Moscada (28), Jasmim
 **Notas de fundo:** Âmbar Cinzento (100), Maçã (43), Almíscar (39), Patchouli (4)
@@ -494,7 +494,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica, scento*
 
 ## Historic Sahara
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Althaïr (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Althaïr (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Cardamomo (100), Canela (91), Bergamota
 **Notas de coração:** Baunilha (80), Elemi (47), Açúcar (44)
 **Notas de fundo:** Praliné (63), Amêndoa (51), Fava Tonka (32), Almíscar (21), Ambroxan (20)
@@ -518,7 +518,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica*
 
 ## Inara White
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2022 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Fruits (28), Jasmim (17)
 **Notas de coração:** Baunilha (100), Cedro
 **Notas de fundo:** Notas Amadeiradas (94), Âmbar (89)
@@ -527,7 +527,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.0609/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Madawi, Endless, Illusion
-**Perfil oposto:** C Woody Leather, Nuit Étoilée
+**Perfil oposto:** Donna Born in Roma Coral Fantasy, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## KIT AFNAN TURATHI BLUE 3/IN1
@@ -553,11 +553,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 3.8571/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Dark Purple, Roses Musk, Nadhra
-**Perfil oposto:** Amber Oud Gold Edition, NAIF
+**Perfil oposto:** Veteran Oud, Tonquin Giza
 *Fontes: fragrantica*
 
 ## Kiaana Angel
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Kayali Yum Pistachio Gelato (~85%)
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Kayali Yum Pistachio Gelato (~85%)
 **Notas de topo:** Ice cream (100), Pistachio (89), Bergamota
 **Notas de coração:** Pera (39), White Peach (36), Jasmim (31), Framboesa (28)
 **Notas de fundo:** Sândalo (47), Fava Tonka (47), Madeira de Cedro (31)
@@ -569,7 +569,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica*
 
 ## Kiaana Crush
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Creed Queen of Silk (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Creed Queen of Silk (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Açafrão (81)
 **Notas de coração:** Maracujá (100), Patchouli (46), Agarwood (8)
 **Notas de fundo:** Baunilha de Madagáscar (50), Almíscar (50), Incenso (27), Ambroxan (8), Madeira de Cedro
@@ -578,7 +578,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.0385/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Queen of Silk, Venti Silky Princess, La Nuit Trésor
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica, scento*
 
 ## Kiaana Vibes
@@ -594,7 +594,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica*
 
 ## La Fleur Bouquet
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Ex Nihilo Fleur Narcotique (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2021 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Ex Nihilo Fleur Narcotique (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Flores Brancas (100), Flowers (98)
 **Notas de coração:** Fruits (88), Cítricos (49), Almíscar (39)
 **Notas de fundo:** Notas Doces (69), Notas Atalcadas (49), Rosa (24), Exotic Woods
@@ -614,11 +614,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 23 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3478/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Honour Woman, Black, Haya
+**Sugestão mais próxima / similares:** Honour Woman, Black, Mosaic Topaz Malaky
 *Fontes: fragrantica*
 
 ## Lynked Forever
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Valentino Donna Born In Roma The Gold (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Jean-Louis Sieuzac
+**Ano:** 2025 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Valentino Donna Born In Roma The Gold (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Jean-Louis Sieuzac
 **Notas de topo:** Tangerina (47), Berries
 **Notas de coração:** Gardénia (100), Tuberosa (86), Ylang-Ylang (64)
 **Notas de fundo:** Coco (56), Almíscar (46), Dry Wood (20), Sândalo (19)
@@ -630,7 +630,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica, scento*
 
 ## Lynked Freedom
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Azzaro The Most Wanted (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Azzaro The Most Wanted (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Bergamota (96), Toranja (59), Sálvia (25)
 **Notas de coração:** Lavanda (99), Cardamomo (79), juniper berry
 **Notas de fundo:** Caramelo (100), Oriental notes (71), Vetiver (8)
@@ -680,7 +680,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.2083/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Oudi, Shuhrah Pour Homme, Fougère D'Argent
-**Perfil oposto:** Skin Couture Sport, Soryani Pour Homme
+**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
 *Fontes: fragrantica*
 
 ## Majestic Oud
@@ -691,7 +691,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Amber Oudh, Khasab & Oud, Oudh Al Aswad
-**Perfil oposto:** Panther Pour Homme, Agadir
+**Perfil oposto:** Dark Door Intense, Deep Blue
 *Fontes: fragrantica*
 
 ## Majestic Sport
@@ -707,7 +707,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de coração:** Almíscar, Coco, Flor de Laranjeira
 **Notas de fundo:** Âmbar, Baunilha, Açúcar
 **Sugestão mais próxima / similares:** Luna, Strawberry Daiquiri, Odyssey Pink Pop
-**Perfil oposto:** Oud for Greatness Neo, Patchouli on Fire
+**Perfil oposto:** Morning Chess, Viking Cologne
 *Fontes: scento*
 
 ## Mirsaal With Love
@@ -720,11 +720,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 3.8261/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Adwaa Al Sharq, Instant Crush
-**Perfil oposto:** Butterfly 3, SABAH AL WARD GARDEN OF EDEN
+**Perfil oposto:** Ruh Al Ward, Studio Fiesta
 *Fontes: fragrantica*
 
 ## Mirsaal of Trust
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Ombré Leather (~75%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2020 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Ombré Leather (~75%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Vetiver (72), Ambroxan (72)
 **Notas de coração:** Framboesa (100), Açafrão (78)
 **Notas de fundo:** Madeira de Caxemira (75), Âmbar (36), Cravo
@@ -736,7 +736,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica, scento*
 
 ## Modest Pour Femme Deux
-**Género:** Feminino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Lancôme La Nuit Trésor (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2019 · **Género:** Feminino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Lancôme La Nuit Trésor (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Framboesa (100), Dark Chocolate (90), Morango (82), Cereja (80)
 **Notas de coração:** Baunilha (92), Especiarias (25)
 **Notas de fundo:** Patchouli (95), Almíscar (22), Gardénia
@@ -744,12 +744,12 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 696 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1509/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** La Nuit Trésor, Signature True, Black Orchid
-**Perfil oposto:** Chic Velvet Vert Secret, Artistic Perfumery PM-02
+**Sugestão mais próxima / similares:** La Nuit Trésor, Signature True, Alya
+**Perfil oposto:** Aqua, Deserve Women
 *Fontes: fragrantica, scento*
 
 ## Modest Pour Homme Une
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Sauvage - Dior (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2019 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Sauvage - Dior (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Pimenta (93), Lavanda (66), Hortelã (23), Noz-Moscada
 **Notas de coração:** Cítricos (100), Âmbar (37), Eucalipto (13)
 **Notas de fundo:** Almíscar (29), Vetiver (20), Cedro (12)
@@ -768,7 +768,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 3.4578/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Crazy In Love :, Inara Black, Zahir Cobalt
-**Perfil oposto:** Pacific Blue, Porto Neroli
+**Perfil oposto:** Fresh, iS Intense
 *Fontes: fragrantica*
 
 ## Musctique
@@ -791,11 +791,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.1284/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Musk Al Aroosah, Pure Musk, Ajmal II
-**Perfil oposto:** Fresh As Citrus, Khateer Eau De Parfum
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Mystique Bouquet
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Valaya (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2024 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Valaya (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** White Peach (88), Tangerina (51), Bergamota (50), Lichia (29)
 **Notas de coração:** Flor de Laranjeira (56), Peónia (48), Vetiver (9), Mahonia
 **Notas de fundo:** Almíscar (100), Ambroxan (58), Musgo de Carvalho (17), Baunilha (14)
@@ -815,8 +815,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1111/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** A La Rose, Twilly d'Hermès, Fleurissimo
-**Perfil oposto:** Amber Oud Gold Edition, NAIF
+**Sugestão mais próxima / similares:** A La Rose, Ricci Ricci, Twilly d'Hermès
+**Perfil oposto:** Oud for Greatness, Veteran Oud
 *Fontes: fragrantica*
 
 ## Naema Black
@@ -833,7 +833,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 5 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Erolfa, AMEERATI, L'Incontournable Blue 2 for Men
+**Sugestão mais próxima / similares:** AMEERATI, Erolfa, Khaliji
 *Fontes: fragrantica*
 
 ## Naseej Al Ehsaas
@@ -846,7 +846,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Nudiflorum
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Naseej Al Khuzama
@@ -858,8 +858,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 7 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Tuscan Leather, Amethyst Love, Infrad Noir
-**Perfil oposto:** Fierte Luna, Moonstone Bleu
+**Sugestão mais próxima / similares:** Tuscan Leather, Amethyst Love, Qamar Alzeyan
+**Perfil oposto:** ODYSSEY BA HA MAS, Scentasy Matcha Magix
 *Fontes: fragrantica*
 
 ## Naseej Al Kiswah
@@ -871,8 +871,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção íntima
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Rare Carbon, Majestic Gold, Bavaria Onyx
-**Perfil oposto:** Neroli Portofino, Amber Sogara
+**Sugestão mais próxima / similares:** Rare Carbon, Majestic Gold, Mouj
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Naseej Al Oud
@@ -885,7 +885,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Faqat Lil Rijal, Oud Rising, Smoke Show
-**Perfil oposto:** Captcha 36, Niche Royal Vert
+**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
 *Fontes: fragrantica*
 
 ## Naseej Al Ward
@@ -898,7 +898,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 2.6/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Kashaf, Khawla, Nasaem
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Naseej Al Zafaran
@@ -920,7 +920,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Bodacious, Nuha Cherry Blush, Rubi Avri
+**Sugestão mais próxima / similares:** Rubi Avri, Nuha Cherry Blush, Bodacious
 *Fontes: fragrantica*
 
 ## Omniya Silver
@@ -934,7 +934,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica*
 
 ## Ornament Pour Femme
-**Género:** Feminino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Rabanne Olympéa Intense (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2014 · **Género:** Feminino · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Rabanne Olympéa Intense (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Fruits (23), Coco (17)
 **Notas de coração:** Flor de Laranjeira (23), Notas Florais (3)
 **Notas de fundo:** Âmbar (100), Baunilha (77), Almíscar
@@ -943,7 +943,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 3.8343/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Mignon Black, Evoke Silver Edition, Island Bliss
-**Perfil oposto:** Cinderella, Noora Onyx
+**Perfil oposto:** Riqqa Pour Femme, Club De Nuit Woman Perfume Oil
 *Fontes: fragrantica, scento*
 
 ## Ornament Purple
@@ -951,7 +951,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de topo:** Tangerina, Framboesa, Toranja
 **Notas de coração:** Toffee, Flores Brancas, Anis, Cardamomo
 **Notas de fundo:** Almíscar, Baunilha, Patchouli
-**Sugestão mais próxima / similares:** Ornament Purple Allure, Confident, Tool Box Silver
+**Sugestão mais próxima / similares:** Ornament Purple Allure, Confident, Terra
 *Fontes: scento*
 
 ## Ornament Purple Allure
@@ -967,7 +967,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica*
 
 ## Ornament pour Homme
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2014 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Maçã (100), Cardamomo (39), Cravo-da-Índia (25), Noz-Moscada (11)
 **Notas de coração:** Açafrão (32), Gerânio (4), Pimenta
 **Notas de fundo:** Âmbar (29), Patchouli (25), Cedro (25), Sândalo (21)
@@ -979,7 +979,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica, scento*
 
 ## Oud Rising
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Imran Fazlani
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Imran Fazlani
 **Notas de topo:** Flor de Laranjeira (78), Agarwood (78), Cipreste (22)
 **Notas de coração:** Brazilian Rosewood (100), Âmbar (33), Cardamomo
 **Notas de fundo:** Almíscar (78), Fava Tonka (33), Vetiver (22)
@@ -997,7 +997,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Ouddiction
@@ -1018,7 +1018,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Acordes:** oud (100), especiado fresco (20)
 **Avaliação da comunidade:** 2.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Oudh al Bahar
@@ -1028,12 +1028,12 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 15 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Kalemat, Portrait Revival, Magma Ember Dusk
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Kalemat, ODYSSEY BLACK FOREST, Portrait Revival
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: fragrantica*
 
 ## Paris Oud
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2023 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Laranja (75), Limão (38), Cassis (13)
 **Notas de coração:** Âmbar (100), Notas Amadeiradas (75), Ylang-Ylang
 **Notas de fundo:** Fava Tonka (88), Notas Atalcadas (50), Almíscar
@@ -1045,7 +1045,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica, scento*
 
 ## Patchouli on Fire
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Imran Fazlani
+**Ano:** 2022 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Imran Fazlani
 **Notas de topo:** Notas Especiadas (70), Notas Amadeiradas (67), Aromatic Notes (56)
 **Notas de coração:** Patchouli (100), Lavanda (52), Cítricos
 **Notas de fundo:** Patchouli (100), Exotic Spices (70)
@@ -1057,7 +1057,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica, scento*
 
 ## Portrait Abstract
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Marc-Antoine Barrois Encelade (~75%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Marc-Antoine Barrois Encelade (~75%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Incenso (73), Ruibarbo (27), Vetiver (21)
 **Notas de coração:** Fava Tonka (24), Rosa (3)
 **Notas de fundo:** Couro (100), Âmbar (61), Sândalo (30), Cedro
@@ -1069,7 +1069,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica, scento*
 
 ## Portrait Revival
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2023 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Canela (100), Mel (70), Açafrão (15), Incenso (15)
 **Notas de coração:** Carvalho (40), Praliné (25), Fava Tonka (15)
 **Notas de fundo:** Tâmaras (100), Caramelo (20), Dark Chocolate (10), Sândalo
@@ -1078,7 +1078,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.2889/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Sharaf Blend, ODYSSEY BLACK FOREST, Kismet Angel
-**Perfil oposto:** Jour d'Hermès, Baiser Volé
+**Perfil oposto:** Morning Chess, Miss Dior Rose N'Roses
 *Fontes: fragrantica, scento*
 
 ## Precious Black
@@ -1096,8 +1096,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Dehn al Oudh Abiyad, 9AM POUR FEMME, Pure Musk
-**Perfil oposto:** Oud Laki, Cinderella
+**Sugestão mais próxima / similares:** Kaan Ya Makaan, Dehn al Oudh Abiyad, Pure Musk
+**Perfil oposto:** Star Magnolia, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Precious Oudh
@@ -1108,7 +1108,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 3.7692/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Red Aoud, The Other Side of Oud, Almass
-**Perfil oposto:** Agadir, Kick
+**Perfil oposto:** Deep Blue, Quercus
 *Fontes: fragrantica*
 
 ## Precious Pink
@@ -1119,7 +1119,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Le Femme, Womanity, Arjowaan
-**Perfil oposto:** Chic Velvet Vert Secret, Artistic Perfumery PM-02
+**Perfil oposto:** Alia, D'light
 *Fontes: fragrantica*
 
 ## Provoke Black
@@ -1147,8 +1147,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 528 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9527/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Violet Musc, Musk 74 Poudre, Areej Al Musk
-**Perfil oposto:** Your Touch, Moonstone Bleu
+**Sugestão mais próxima / similares:** Violet Musc, Musk 74 Poudre, Sultanah
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Rahaal
@@ -1162,7 +1162,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica*
 
 ## Rare Carbon
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Ombré Leather - Tom Ford (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2020 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Ombré Leather - Tom Ford (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Couro (100), Folha de Violeta (56), Noz-Moscada (14), Canela
 **Notas de coração:** Violeta (48), Agarwood (Oud) (40), Rosa (33), Cedro (12)
 **Notas de fundo:** Vetiver (19), Sândalo (16), Âmbar (10)
@@ -1174,7 +1174,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica, scento*
 
 ## Rare Passion
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Rosa (88), Almíscar (81), Laranja (38)
 **Notas de coração:** Baunilha (100), Âmbar (13), Notas Amadeiradas
 **Notas de fundo:** Rosa (88), Almíscar (81), Flor de Laranjeira (75)
@@ -1186,7 +1186,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica, scento*
 
 ## Rare Reef
-**Género:** Unissex · **Concentração:** extrait · **Família:** Oriental Amadeirado · **Inspiração:** Pacific Chill (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Lucas Sieuzac
+**Ano:** 2025 · **Género:** Unissex · **Concentração:** extrait · **Família:** Oriental Amadeirado · **Inspiração:** Pacific Chill (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Lucas Sieuzac
 **Notas de topo:** Laranja (100), Hortelã (96), Cidra (65), Toranja (44), Cassis (23), Coentro (4)
 **Notas de coração:** Damasco (63), Manjericão (36), Folha de Violeta (14), Rosa
 **Notas de fundo:** Figo (23), Ambrette (21), Madeira de Âmbar (20), Tâmaras (7)
@@ -1207,7 +1207,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 3.8916/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Idylle, White Misk, Midnight Love
-**Perfil oposto:** Artistic Perfumery GJ-02, Mon Paris
+**Perfil oposto:** Artistic Perfumery GJ-02, Libre
 *Fontes: fragrantica*
 
 ## Reyaam
@@ -1217,8 +1217,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 8 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.375/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Black Afgano, Karima, Bushra
-**Perfil oposto:** Rania, Farah
+**Sugestão mais próxima / similares:** Black Afgano, Sahar, Crystal
+**Perfil oposto:** Andira, Aqua
 *Fontes: fragrantica*
 
 ## Riwayat El Misk
@@ -1234,7 +1234,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica*
 
 ## SUPREMACY COLLECTOR'S EDITION POUR HOMME
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Imran Fazlani
+**Ano:** 2024 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Abacaxi (100), Bergamota (48), Flores Brancas (22), Maçã
 **Notas de coração:** Flor de Laranjeira (25), Bétula (17), Âmbar (8)
 **Notas de fundo:** Musgo de Carvalho (40), Almíscar (20), Âmbar Cinzento (7)
@@ -1255,11 +1255,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 3.8909/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Musk Abiyad, Roses Vanille, Dehn Al Oudh Nibraas
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Souvenir Blooming Bliss
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Matiere Premiere Vanilla Powder (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2024 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Matiere Premiere Vanilla Powder (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Baunilha (100)
 **Notas de coração:** Coco (66), Caramelo (66), Palo Santo (45)
 **Notas de fundo:** Almíscar Branco (34), Sândalo
@@ -1268,11 +1268,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.0449/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Fursan White, Infrad Luxe, Sugar Me Crème Brulée
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Ameer Al Arab, Saaq Al Oud
 *Fontes: fragrantica, scento*
 
 ## Souvenir Desert Rose
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tiziana Terenzi Kirké (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2020 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tiziana Terenzi Kirké (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Notas Frutadas (100), Almíscar (65)
 **Notas de coração:** Tropical Fruits (96), Notas Atalcadas (46)
 **Notas de fundo:** Âmbar (27), Cítricos (19), Sândalo
@@ -1284,7 +1284,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica, scento*
 
 ## Souvenir Floral Bouquet
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Delina (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2020 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Parfums de Marly Delina (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Lichia (48), Ruibarbo (47), Bergamota (17)
 **Notas de coração:** Rosa (100), Peónia (33), Baunilha (25), Lírio-do-Vale (5)
 **Notas de fundo:** Almíscar (73), Âmbar (25), Madeira de Caxemira
@@ -1304,8 +1304,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.8636/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Jewel, Qafiya Year Of Zayed, Ahasees
-**Perfil oposto:** Moonstone Bleu, SULTAN AL LAIL
+**Sugestão mais próxima / similares:** Jewel, Ahasees, Musc Supreme
+**Perfil oposto:** Patchouli, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Supremacy Collectors Edition
@@ -1314,11 +1314,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Notas de coração:** Flor de Laranjeira, Bétula, Âmbar
 **Notas de fundo:** Musgo de Carvalho, Almíscar, Âmbar Cinzento
 **Sugestão mais próxima / similares:** SUPREMACY COLLECTOR'S EDITION POUR HOMME, Supremacy Silver, Ego Tigre
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Supremacy Gala
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
 **Notas de topo:** Pear Blossom (19), Tangerina (6), Frutas Vermelhas
 **Notas de coração:** Gardénia (100), Frangipani (69), Madressilva (6)
 **Notas de fundo:** Caramelo (100), Patchouli (56), Brown sugar (31), Baunilha (19), Praliné (13)
@@ -1327,11 +1327,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 3.7207/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Flora Gorgeous Gardenia, Tribute Pink, Blooming Flower Gardenia
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Buongiorno, Note Di Colonia Ii
 *Fontes: fragrantica, scento*
 
 ## Supremacy Gold
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
+**Ano:** 2013 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
 **Notas de topo:** Noz-Moscada (91), Violeta (64), Peach Blossom (49), Cominho (2)
 **Notas de coração:** Íris (67), Patchouli
 **Notas de fundo:** Âmbar (100), Baunilha (82), Agarwood (Oud) (67), Benjoim (44)
@@ -1339,12 +1339,12 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 267 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7865/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Bitter Peach, Royal Princess Oud, Rouge Assassin
-**Perfil oposto:** Patchouli on Fire, Sel Marin
+**Sugestão mais próxima / similares:** Bitter Peach, Rouge Assassin, Royal Princess Oud
+**Perfil oposto:** Patchouli on Fire, Boss Bottled Triumph Elixir
 *Fontes: fragrantica, scento*
 
 ## Supremacy In Heaven
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Creed Silver Mountain Water (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2018 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Creed Silver Mountain Water (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Bergamota (79), Tangerina (28)
 **Notas de coração:** Chá Verde (100), Cassis (78)
 **Notas de fundo:** Almíscar (51), Notas Amadeiradas (18), Sândalo
@@ -1353,11 +1353,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 3.9627/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Silver Mountain Water, Club de Nuit Sillage, Al Wisam Day
-**Perfil oposto:** Miss Armaf Attitude, Pride
+**Perfil oposto:** Oud Madness, Veteran Oud
 *Fontes: fragrantica, scento*
 
 ## Supremacy Incense
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Interlude Man - Amouage (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2020 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Interlude Man - Amouage (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Oregano (62), Especiarias (56), Notas Herbais (9), Bergamota
 **Notas de coração:** Opoponax (49), Âmbar (36), Ládano (25)
 **Notas de fundo:** Fumaça (100), Agarwood (Oud) (48), Couro (31), Patchouli (22)
@@ -1369,7 +1369,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica, scento*
 
 ## Supremacy Noir
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Bottega Veneta Pour Homme Extrême (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2015 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Bottega Veneta Pour Homme Extrême (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Spruce (83), Bergamota (17), Violeta (1)
 **Notas de coração:** Pine Tree (100), Couro (31), Lavanda
 **Notas de fundo:** Patchouli (13), Ládano (9)
@@ -1377,11 +1377,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 526 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0323/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Private Label, Russe Leather, Vitesse
+**Sugestão mais próxima / similares:** Private Label, Russe Leather, Morning Chess
 *Fontes: fragrantica*
 
 ## Supremacy Not Only Intense
-**Género:** Masculino · **Família:** Amadeirado Chipre · **Inspiração:** Hacivat - Nishane (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2021 · **Género:** Masculino · **Família:** Amadeirado Chipre · **Inspiração:** Hacivat - Nishane (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Cassis (94), Bergamota (66), Maçã (18)
 **Notas de coração:** Musgo de Carvalho (100), Patchouli (23), Lavanda
 **Notas de fundo:** Âmbar Cinzento (38), Almíscar (22), Açafrão (3)
@@ -1420,7 +1420,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica, scento*
 
 ## Supremacy Silver
-**Género:** Masculino · **Família:** Amadeirado Frutado · **Inspiração:** Aventus - Creed (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2013 · **Género:** Masculino · **Família:** Amadeirado Frutado · **Inspiração:** Aventus - Creed (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Abacaxi (100), Bergamota (59), Cassis (58), Maçã (25)
 **Notas de coração:** Bétula (95), Patchouli (19), Moroccan Jasmine (10), Rosa
 **Notas de fundo:** Almíscar (53), Musgo de Carvalho (50), Âmbar Cinzento (31), Baunilha (2)
@@ -1440,11 +1440,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 156 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9615/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Mystique Bouquet, Valaya, Chloé Eau de Parfum
+**Sugestão mais próxima / similares:** Mystique Bouquet, Valaya, Angel Nova
 *Fontes: fragrantica*
 
 ## Supremacy in Oud
-**Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Oud for Greatness - Initio (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2021 · **Género:** Unissex · **Família:** Amadeirado Oriental · **Inspiração:** Oud for Greatness - Initio (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Açafrão (79), Noz-Moscada (42), Lavanda (3)
 **Notas de coração:** Agarwood (Oud) (100), Notas Doces (68)
 **Notas de fundo:** Patchouli (20), Almíscar
@@ -1462,8 +1462,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Starry Nights, Riqqa Pour Femme, Mokhalat Al Rehab
-**Perfil oposto:** Captcha 36, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Starry Nights, Riqqa Pour Femme, Musk Al Ajeeb
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Supreme Musk
@@ -1488,7 +1488,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica*
 
 ## Tobacco Rush
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Mystery Tobacco - Carolina Herrera (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Mystery Tobacco - Carolina Herrera (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Tabaco (100), Notas Especiadas (68), Notas Amadeiradas (45)
 **Notas de coração:** Notas Especiadas (68), Lavanda (3), Notas Doces
 **Notas de fundo:** Agarwood (Oud) (23), Âmbar (8), Cedro (5)
@@ -1496,7 +1496,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 321 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1931/5
 **Sensação e ocasiões (leitura editorial):** elegância clássica e madura — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Red Tobacco, Phantom in Red, Proud of You Tobacco
+**Sugestão mais próxima / similares:** Red Tobacco, Phantom in Red, Ouddiction
 *Fontes: fragrantica*
 
 ## Tribute Black
@@ -1509,11 +1509,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.0952/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Black Aoud, Gold Rose Oudh, Oud Satin Mood
-**Perfil oposto:** Khateer Eau De Parfum, ATTAR AL WESAL
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Tribute Blue
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Imran Fazlani
+**Ano:** 2016 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Imran Fazlani
 **Notas de topo:** Noz-Moscada (100), Pimento Seeds (60), Bergamota
 **Notas de coração:** Âmbar (46), Madeira de Caxemira (43)
 **Notas de fundo:** Incenso (60), Almíscar (57), White Wood (49), Vetiver (23)
@@ -1521,8 +1521,8 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 374 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1818/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Desert Star, Highness VI, Abraaj Revere
-**Perfil oposto:** Eau de Soleil Blanc, Jour d'Hermès
+**Sugestão mais próxima / similares:** Desert Star, Highness VI, Spicy Amber
+**Perfil oposto:** Jour d'Hermès, Eau de Soleil Blanc
 *Fontes: fragrantica, scento*
 
 ## Tribute Pink
@@ -1550,7 +1550,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica*
 
 ## Turathi Blue
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Tygar - Bvlgari (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2021 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Tygar - Bvlgari (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Cítricos (100)
 **Notas de coração:** Notas Amadeiradas (18), Âmbar (16)
 **Notas de fundo:** Almíscar (48), Especiarias (5), Patchouli
@@ -1562,7 +1562,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica, scento*
 
 ## Turathi Brown Homme
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** YSL Tuxedo (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2023 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** YSL Tuxedo (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Âmbar (99), Patchouli (82), Notas Amadeiradas (70), Notas Ozónicas (36)
 **Notas de coração:** Notas Especiadas (100), Aromatic Spices (100), Baunilha (87)
 **Notas de fundo:** Balsamic Notes (67), Rosa (49), Aquatic notes
@@ -1574,7 +1574,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: fragrantica*
 
 ## Turathi Electric
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Ex Nihilo Blue Talisman (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
+**Ano:** 2025 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Oriental Amadeirado · **Inspiração:** Ex Nihilo Blue Talisman (~85%) · **Faixa de preço de referência:** R$120-200 · **Perfumista:** Imran Fazlani
 **Notas de topo:** Pera (100), Pink Grapefruit (50), Tangerina (42), Bergamota (34)
 **Notas de coração:** Flor de Laranjeira (36), Maçã (30), Madeira de Cedro
 **Notas de fundo:** Almíscar (63), Âmbar (8), Baunilha
@@ -1594,7 +1594,7 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 *Fontes: scento*
 
 ## Turathi Purple
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2023 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Cardamomo (78), Frutas Vermelhas (48), Pimenta Preta (33)
 **Notas de coração:** Abacaxi (22), Jasmim (7)
 **Notas de fundo:** Patchouli (100), Musgo (37), Baunilha
@@ -1602,12 +1602,12 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Desempenho (comunidade, 79 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3165/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** La Vie Est Belle, Aqua Sapphire, Quercia
-**Perfil oposto:** Jour d'Hermès, Niche Purple Amethyst
+**Sugestão mais próxima / similares:** La Vie Est Belle, Quercia, Aqua Sapphire
+**Perfil oposto:** Jour d'Hermès, Donna Born in Roma Coral Fantasy
 *Fontes: fragrantica, scento*
 
 ## Turathi Red
-**Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2023 · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Rosa (100), Almíscar (50), Notas Florais (20)
 **Notas de coração:** Rosa (100), Jasmim (40), Notas Amadeiradas (20)
 **Notas de fundo:** Peónia (70), Almíscar (50), Damasco
@@ -1616,11 +1616,11 @@ Afnan é uma das marcas árabes com maior reputação de qualidade. Famosa pelo 
 **Avaliação da comunidade:** 4.05/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** La Fille de Berlin, Roses Greedy, Al Hamra
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Perfil oposto:** Oros Pure Blooming Maguey, Tag Him Uomo Rosso
 *Fontes: fragrantica, scento*
 
 ## Violet Bouquet
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Maison Francis Kurkdjian Baccarat Rouge 540 (~85%) · **Faixa de preço de referência:** R$120-200
+**Ano:** 2020 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Maison Francis Kurkdjian Baccarat Rouge 540 (~85%) · **Faixa de preço de referência:** R$120-200
 **Notas de topo:** Notas Doces (100), Açafrão (69), Notas Amadeiradas (44), Cítricos (15)
 **Notas de coração:** Âmbar (69), Laranja (13), Lemon Zest (10), Notas Herbais
 **Notas de fundo:** Âmbar Cinzento (92), Especiarias (52), Notas Amadeiradas (44), Musgo de Carvalho (23)

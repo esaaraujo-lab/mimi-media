@@ -21,8 +21,8 @@ A London family perfumer in business since 1730, known for classic English colog
 **Notas de topo:** Bergamota, Laranja, Pimenta Rosa
 **Notas de coração:** Cherry Blossom, Osmanthus, Peónia, Rosa, Cereja
 **Notas de fundo:** Almíscar, Sândalo
-**Sugestão mais próxima / similares:** Florenza, Flora by Flora, Aurum Summer
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Flora by Flora, Florenza, Aurum Summer
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Jermyn Street
@@ -30,8 +30,8 @@ A London family perfumer in business since 1730, known for classic English colog
 **Notas de topo:** Bergamota, Tangerina, Vetiver, Violeta
 **Notas de coração:** Coentro, Vetiver, Artemísia, Zimbro
 **Notas de fundo:** Âmbar, Madeira de Cedro, Almíscar, Vetiver
-**Sugestão mais próxima / similares:** Oceania, Man Ice, Noora Onyx
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Oceania, Man Ice, Blue Sky
+**Perfil oposto:** Eilish, Blessed Baraka
 *Fontes: scento*
 
 ## No.89
@@ -39,8 +39,8 @@ A London family perfumer in business since 1730, known for classic English colog
 **Notas de topo:** Bergamota, Lavanda, Neroli, Noz-Moscada, Laranja, Petitgrain
 **Notas de coração:** Gerânio, Rosa, Ylang-Ylang
 **Notas de fundo:** Madeira de Cedro, Almíscar, Musgo de Carvalho, Sândalo, Vetiver
-**Sugestão mais próxima / similares:** Jorge di Profumo Aqua, Calèche, Venetian Man
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Madhawi, Calèche, Venetian Man
+**Perfil oposto:** Tag Him Uomo Rosso, Babycat
 *Fontes: scento*
 
 ## Santal
@@ -48,7 +48,7 @@ A London family perfumer in business since 1730, known for classic English colog
 **Notas de topo:** Bergamota, Pimenta, Cardamomo, Cut Grass, Limão
 **Notas de coração:** Cravo-da-Índia, Lavanda, Noz-Moscada
 **Notas de fundo:** Âmbar, Madeira de Cedro, Incenso (olívano), Almíscar, Sândalo, Baunilha, Vetiver
-**Sugestão mais próxima / similares:** Tool Box Silver, Faris, Zenith Deep
+**Sugestão mais próxima / similares:** Zenith Deep, Faris, Tool Box Silver
 *Fontes: scento*
 
 ## Vert Fougère
@@ -56,5 +56,5 @@ A London family perfumer in business since 1730, known for classic English colog
 **Notas de topo:** Toranja
 **Notas de coração:** Lavanda
 **Notas de fundo:** Âmbar
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Eilish, Blessed Baraka
 *Fontes: scento*

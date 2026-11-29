@@ -7,7 +7,7 @@
 <details> <summary>📖 Detalhes olfativos completos — Versace</summary> #### 81. Eros (Versace) - **Marca:** Versace - **Ano de lançamento:** 2012 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Aromático - **Notas de Topo:** Menta, Limão, Maçã Verde, Mandarina - **Notas de Coração:** Feijão Tonka, Ambroxan, Gerânio - **Notas de Fundo:** Baunilha, Vetiver, Musgo de Carvalho, Cedro - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Balada - **Fixação:** 10-12h - **Faixa de preço (BRL):** R$ 400-800 - **Descrição:** Menta baunilha maçã verde — masculino Versace marcante sedutor. #### 82. Bright Crystal (Versace) - **Marca:** Versace - **Ano de lançamento:** 2006 - **Gênero:** Feminino - **Família Olfativa:** Floral Frutado - **Notas de Topo:** Pomegranate, Yuzu, Gelo - **Notas de Coração:** Peônia, Magnólia, Flor de Lótus - **Notas de Fundo:** Almiscar, Mahogany, Âmbar - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 350-700 - **Descrição:** Pomegranate peônia magnólia — feminino Versace floral fresco elegante. #### 83. Crystal Noir (Versace) - **Marca:** Versace - **Ano de lançamento:** 2004 - **Gênero:** Feminino - **Família Olfativa:** Floral Oriental - **Notas de Topo:** Pimenta, Gengibre, Cardamomo - **Notas de Coração:** Flor de Laranjeira, Coco, Tuberose, Rosa - **Notas de Fundo:** Sândalo, Almiscar, Âmbar - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Sedução, Eventos - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 350-700 - **Descrição:** Tuberose coco pimenta — feminino Versace sedutor noturno. #### 84. Dylan Blue (Versace) - **Marca:** Versace - **Ano de lançamento:** 2016 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Aromático - **Notas de Topo:** Bergamota, Toranja, Figo, Bergamota, Pimenta Rosa - **Notas de Coração:** Violeta, Papiro, Patchouli, Pimenta Preta - **Notas de Fundo:** Tonka, Mussk, Sândalo - **Melhor estação:** Outono, Primavera - **Ocasião ideal:** Dia, Noite, Trabalho - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 400-800 - **Descrição:** Figo violeta papiro — masculino Versace moderno elegante. #### 85. Eros Flame (Versace) - **Marca:** Versace - **Ano de lançamento:** 2018 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Especiado - **Notas de Topo:** Menta, Pimenta Rosa, Limão, Tangerina - **Notas de Coração:** Pimenta Preta, Rosemary, Pimenta, Gerânio, Patchouli - **Notas de Fundo:** Tonka, Baunilha, Sândalo, Cedro - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Sedução - **Fixação:** 10-12h - **Faixa de preço (BRL):** R$ 450-900 - **Descrição:** Menta pimenta baunilha — versão flamejante do Eros. #### 86. Versace Pour Femme (Versace) - **Marca:** Versace - **Ano de lançamento:** 2007 - **Gênero:** Feminino - **Família Olfativa:** Floral - **Notas de Topo:** Goiaba, Flor de Laranjeira, Limão, Bergamota - **Notas de Coração:** Tuberosa, Flor de Lótus, Jasmine - **Notas de Fundo:** Sândalo, Cedro, Almiscar, Âmbar - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 300-600 - **Descrição:** Goiaba tuberosa floral — feminino Versace elegante fresco. #### 87. Versace Crystal Noir EDP (Versace) - **Marca:** Versace - **Ano de lançamento:** 2004 - **Gênero:** Feminino - **Família Olfativa:** Oriental Floral - **Notas de Topo:** Pimenta, Gengibre, Cardamomo - **Notas de Coração:** Flor de Laranjeira, Coco, Tuberose, Rosa - **Notas de Fundo:** Sândalo, Almiscar, Âmbar - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Sedução, Eventos - **Fixação:** 10-12h - **Faixa de preço (BRL):** R$ 400-800 - **Descrição:** Versão EDP do Crystal Noir — tuberose coco intensificado. #### 88. Versace Pour Homme (Versace) - **Marca:** Versace - **Ano de lançamento:** 2008 - **Gênero:** Masculino - **Família Olfativa:** Citrico Aromático - **Notas de Topo:** Limão, Bergamota, Neroli, Folhas de Violeta, Rosa de Mai - **Notas de Coração:** Cedro, Clary Sage, Lavanda, Pimenta Preta - **Notas de Fundo:** Almiscar, Tonka, Âmbar - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 350-700 - **Descrição:** Citrico aromático masculino elegante — Versace moderno discreto. #### 156. Eros Parfum (Versace) - **Marca:** Versace - **Ano de lançamento:** 2020 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Aromático Especiado - **Notas de Topo:** Menta, Maçã Verde, Limão, Mandarina, Pimenta Rosa - **Notas de Coração:** Sálvia, Gerânio, Ambroxan - **Notas de Fundo:** Baunilha, Feijão Tonka, Vetiver, Madeira de Cedro, Sândalo - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Sedução - **Fixação:** 12h+ - **Faixa de preço (BRL):** R$ 600-1.100 - **Descrição:** Versão parfum do Eros — intensa, doce e amadeirada, mais profunda que o EDT original. #### 157. Bright Crystal Absolu (Versace) - **Marca:** Versace - **Ano de lançamento:** 2013 - **Gênero:** Feminino - **Família Olfativa:** Floral Frutado - **Notas de Topo:** Romã, Yuzu, Gelo, Framboesa - **Notas de Coração:** Peônia, Magnólia, Flor de Lótus - **Notas de Fundo:** Almiscar, Mahogany, Âmbar, Acaju - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 400-800 - **Descrição:** Versão concentrada do Bright Crystal — frutado floral mais intenso e duradouro. #### 158. Dylan Blue Pour Femme (Versace) - **Marca:** Versace - **Ano de lançamento:** 2017 - **Gênero:** Feminino - **Família Olfativa:** Floral Frutado - **Notas de Topo:** Pêra, Cassis, Bergamota, Folhas de Figueira - **Notas de Coração:** Peônia, Rosa, Magnólia, Flor de Lótus - **Notas de Fundo:** Almiscar, Pau-rosa, Sândalo, Patchouli - **Melhor estação:** Primavera, Verão, Outono - **Ocasião ideal:** Dia, Noite, Trabalho - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 400-800 - **Descrição:** Contrapartida feminina do Dylan Blue — floral frutado moderno elegante. #### 159. Oud Noir (Versace) - **Marca:** Versace - **Ano de lançamento:** 2013 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Oud - **Notas de Topo:** Pimenta Preta, Açafrão, Pimenta Rosa, Cardamomo - **Notas de Coração:** Oud, Madeira Agar, Patchouli, Sândalo - **Notas de Fundo:** Couro, Âmbar, Almiscar, Âmbar Cinza - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Sedução - **Fixação:** 10-12h - **Faixa de preço (BRL):** R$ 600-1.200 - **Descrição:** Oud couro pimenta — masculino oriental amadeirado sedutor noturno. #### 160. Yellow Diamond Intense (Versace) - **Marca:** Versace - **Ano de lançamento:** 2017 - **Gênero:** Feminino - **Família Olfativa:** Floral Cítrico - **Notas de Topo:** Bergamota, Neroli, Pêra, Laranja, Limão - **Notas de Coração:** Freesia, Mimosa, Flor de Laranjeira, Ylang-Ylang - **Notas de Fundo:** Âmbar, Almiscar, Madeira Branca, Cedro - **Melhor estação:** Primavera, Verão - **Ocasião ideal:** Dia, Trabalho, Casual - **Fixação:** 6-8h - **Faixa de preço (BRL):** R$ 400-800 - **Descrição:** Versão intensa do Yellow Diamond — cítrico floral brilhante feminino. </details> ---
 
 ## Blue Jeans
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jean-Pierre Bethouart
+**Ano:** 1994 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jean-Pierre Bethouart
 **Notas de topo:** Cítricos (99), Bergamota (46), Zimbro (28), Anis (20), Brazilian Rosewood (15), Manjericão (11)
 **Notas de coração:** Lavanda (100), Rosa (24), Cravo (15), Jasmim (7), Heliotrópio (5), Gerânio (5), Sálvia (5), Abeto (3), Lírio-do-Vale
 **Notas de fundo:** Baunilha (74), Fava Tonka (30), Sândalo (26), Íris (20), Almíscar (19), Cedro (11), Âmbar (9), Patchouli (4), Vetiver (4)
@@ -28,7 +28,7 @@
 **Avaliação da comunidade:** 3.7415/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Bright Crystal Absolu, Versus Bright Crystal, Versencia Crystal
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Perfil oposto:** Funoon Beauty, Valentino Donna Born in Roma Intense
 *Fontes: fragrantica*
 
 ## Bright Crystal Absolu
@@ -60,8 +60,8 @@
 **Notas de topo:** Zimbro, Artemísia, Tarragon
 **Notas de coração:** Aerial flower, Amber lily, Íris
 **Notas de fundo:** Tobacco flower, Âmbar
-**Sugestão mais próxima / similares:** Blue Jeans, Quelques Fleurs L'Original, Gelsomino A Freddo
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Sugestão mais próxima / similares:** Blue Jeans, Gelsomino A Freddo, Quelques Fleurs L'Original
+**Perfil oposto:** Oros Pure Blooming Maguey, Angel Stellar
 *Fontes: scento*
 
 ## Dylan Blue
@@ -81,8 +81,8 @@
 **Notas de topo:** Tangerina, Limão, Pimenta Rosa
 **Notas de coração:** Cassis, Jasmim, Frésia, Guava
 **Notas de fundo:** Madeira de Cedro, Almíscar, Clearwood
-**Sugestão mais próxima / similares:** Belgravia, DECIDUOUS WINTER, Blue Sky
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Belgravia, Blue Sky, DECIDUOUS WINTER
+**Perfil oposto:** Tag Him Uomo Rosso, Babycat
 *Fontes: scento*
 
 ## Eros
@@ -110,7 +110,7 @@
 *Fontes: fragrantica*
 
 ## Eros Najim
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Caramelo (100), Italian Mandarin (82)
 **Notas de coração:** Cardamomo (70), Oud (43)
 **Notas de fundo:** Incenso (48), Patchouli (19), Vetiver
@@ -138,8 +138,8 @@
 **Notas de topo:** Limão, Rosa, Carambola
 **Notas de coração:** Tarragon, Sálvia Esclareia, Madeira de Cedro
 **Notas de fundo:** Sycamore wood, Âmbar, Almíscar
-**Sugestão mais próxima / similares:** Ego Panthera, Debonair, Pour Homme
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Debonair, Ego Panthera, Genius Event
+**Perfil oposto:** Black Opium Intense, Fiamma
 *Fontes: scento*
 
 ## Oud Noir
@@ -151,11 +151,11 @@
 **Notas de coração:** Gerânio, Sálvia Esclareia, Jacinto, Madeira de Cedro
 **Notas de fundo:** Âmbar, Fava Tonka, Almíscar
 **Sugestão mais próxima / similares:** Versace Pour Homme, Cologne du Maghreb, No.89
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Red Jeans
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jean-Pierre Bethouart
+**Ano:** 1994 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jean-Pierre Bethouart
 **Notas de topo:** Pêssego (100), Damasco (80), Frésia (38), Cassis (2)
 **Notas de coração:** Rosa (78), Violeta (57), Lírio-do-Vale (22), Nenúfar (21), Ylang-Ylang
 **Notas de fundo:** Almíscar (25), Baunilha (11), Sândalo (8)
@@ -179,7 +179,7 @@
 **Avaliação da comunidade:** 3.9508/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** J'adore, Eternity Moment, Village of New York
-**Perfil oposto:** CLEOPATRA, Aqamaar
+**Perfil oposto:** Anamaria Prodan, Tiramisu S’mores
 *Fontes: fragrantica*
 
 ## Versace Pour Homme
@@ -192,11 +192,11 @@
 **Avaliação da comunidade:** 4.2651/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Allure Homme Sport, Alpine Homme Sport, Chrome
-**Perfil oposto:** Azzure Oud, Bussma
+**Perfil oposto:** Spectre, Galactic Men Intense
 *Fontes: fragrantica*
 
 ## Versense
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2009 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Bergamota (100), Cítricos (78), Green Mandarin (46), Figo (13), Pera
 **Notas de coração:** Cardamomo (25), Lírio (17), Jasmim (16), Narciso (2)
 **Notas de fundo:** Cedro da Virgínia (47), Almíscar (23), Olive Tree (21), Sândalo (13)
@@ -204,11 +204,11 @@
 **Desempenho (comunidade, 12154 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0286/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Chance Eau Fraîche, Versencia Essence, 1872 for Women
+**Sugestão mais próxima / similares:** Chance Eau Fraîche, Versencia Essence, CK One
 *Fontes: fragrantica, scento*
 
 ## Yellow Diamond
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2011 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Limão de Amalfi (100), Pera (49), Bergamota (45), Neroli (28)
 **Notas de coração:** Mimosa (92), Frésia (40), Nenúfar (34), African Orange Flower (29)
 **Notas de fundo:** Almíscar (23), Madeira de Guaiaco (3), Âmbar
@@ -216,7 +216,7 @@
 **Desempenho (comunidade, 7384 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6777/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Yellow Diamond Intense, Daisy, La Rosa
+**Sugestão mais próxima / similares:** Yellow Diamond Intense, Daisy, Beautiful
 *Fontes: fragrantica, scento*
 
 ## Yellow Diamond Intense

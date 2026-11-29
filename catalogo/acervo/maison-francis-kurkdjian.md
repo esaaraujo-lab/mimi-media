@@ -17,8 +17,8 @@ MFK é casa francesa fundada pelo perfumista Francis Kurkdjian (criador do Le M�
 **Desempenho (comunidade, 1860 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8774/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Barakkat Aqua Stellar, Club de Nuit Sillage, CK Be
-**Perfil oposto:** Tribute, Marj
+**Sugestão mais próxima / similares:** Barakkat Aqua Stellar, Club de Nuit Sillage, Romantic
+**Perfil oposto:** Almas, Boulevard of New York
 *Fontes: fragrantica*
 
 ## Aqua Universalis
@@ -29,7 +29,7 @@ MFK é casa francesa fundada pelo perfumista Francis Kurkdjian (criador do Le M�
 **Avaliação da comunidade:** 3.9277/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Aqua Universalis Forte, Buongiorno Al Bacio, Eternity for Men
-**Perfil oposto:** Amber Oud Gold Edition, Zukhruf Peach Please
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica, scento*
 
 ## Aqua Universalis Forte
@@ -42,7 +42,7 @@ MFK é casa francesa fundada pelo perfumista Francis Kurkdjian (criador do Le M�
 **Avaliação da comunidade:** 3.9799/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Aqua Universalis, Hatem, Private Key To My Life
-**Perfil oposto:** Mayar, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, White Saffron
 *Fontes: fragrantica*
 
 ## Aqua Vitae
@@ -83,7 +83,7 @@ MFK é casa francesa fundada pelo perfumista Francis Kurkdjian (criador do Le M�
 **Avaliação da comunidade:** 4.0651/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Bahar Al Gharam, Oriental Lounge, Emporio Armani Stronger With You Intensely
-**Perfil oposto:** Moonstone Bleu, Somow Al Rasasi Lamaan Lavender Oud
+**Perfil oposto:** ODYSSEY BA HA MAS, Daring Blue For Life
 *Fontes: fragrantica*
 
 ## Cœur Féminin
@@ -117,7 +117,7 @@ MFK é casa francesa fundada pelo perfumista Francis Kurkdjian (criador do Le M�
 **Avaliação da comunidade:** 4.1995/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Velvet Rose & Oud, Oud Satin, Baroque Satin Oud
-**Perfil oposto:** Moonstone Bleu, Ocean Blue
+**Perfil oposto:** Cotton Candy Musk, Absolute Chill
 *Fontes: fragrantica, scento*
 
 ## Oud Silk Mood
@@ -139,8 +139,8 @@ MFK é casa francesa fundada pelo perfumista Francis Kurkdjian (criador do Le M�
 **Desempenho (comunidade, 471 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud for Greatness, Nawaf, Oud Crush
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Oud for Greatness, Oud Crush, Nawaf
+**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Petits Matins
@@ -161,6 +161,6 @@ MFK é casa francesa fundada pelo perfumista Francis Kurkdjian (criador do Le M�
 **Desempenho (comunidade, 3728 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0038/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Palatine, Glam, Man Black Edition
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Sugestão mais próxima / similares:** Glam, Palatine, Man Black Edition
+**Perfil oposto:** Miraj Exclusif, Mezmar Women
 *Fontes: fragrantica, scento*

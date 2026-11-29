@@ -18,11 +18,11 @@ Paris niche house working with rare, striking natural raw materials.
 **Avaliação da comunidade:** 4.3196/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Sequence, Habanita, London
-**Perfil oposto:** Nuit Étoilée, Oros the Inventor Black
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Musc Nurasana
-**Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Gaël Montero
+**Ano:** 2026 · **Concentração:** extrait · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Gaël Montero
 **Notas de topo:** Bergamota (40), Gengibre (30), Cardamomo (1)
 **Notas de coração:** Rosa Damascena (100), Incenso (olívano) (97)
 **Notas de fundo:** Almíscar (76), Ládano (6), Fava Tonka (1), Abeto

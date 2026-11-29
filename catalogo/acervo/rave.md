@@ -31,7 +31,7 @@ Rave é marca árabe emergente. Valhalla (collab com Aldo Ragnar) é dupe aclama
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1053/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Mahd Al Dhahab, Hawas Private Luceo, Shades Blue
+**Sugestão mais próxima / similares:** Mahd Al Dhahab, Hawas Private Luceo, Avant
 *Fontes: fragrantica*
 
 ## Nardo Red
@@ -43,7 +43,7 @@ Rave é marca árabe emergente. Valhalla (collab com Aldo Ragnar) é dupe aclama
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0833/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Polo Red, Obsidian, Imperial Tiara
+**Sugestão mais próxima / similares:** Polo Red, Obsidian, L'Interdit
 *Fontes: fragrantica*
 
 ## Now
@@ -86,7 +86,7 @@ Rave é marca árabe emergente. Valhalla (collab com Aldo Ragnar) é dupe aclama
 *Fontes: fragrantica*
 
 ## Now White
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Toranja (100), Bergamota (76)
 **Notas de coração:** Maçã Verde (69), Patchouli (5)
 **Notas de fundo:** Almíscar (93), Cashmeran (29), Âmbar

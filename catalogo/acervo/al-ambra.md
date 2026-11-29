@@ -41,7 +41,7 @@
 **Desempenho (comunidade, 48 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8542/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Hema, Marhaba Million, Espada Prime
+**Sugestão mais próxima / similares:** Hema, Espada Prime, Marhaba Million
 *Fontes: fragrantica*
 
 ## Arosa
@@ -89,7 +89,7 @@
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.3571/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Ganymede, Minérale, Khumar Velare
+**Sugestão mais próxima / similares:** Ganymede, Minérale, Celestial
 *Fontes: fragrantica*
 
 ## Cecil
@@ -101,7 +101,7 @@
 **Desempenho (comunidade, 50 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.98/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Rose of No Man's Land, Miss Charming, Red Jeans
+**Sugestão mais próxima / similares:** Rose of No Man's Land, Miss Charming, Esabella
 *Fontes: fragrantica*
 
 ## Challenging Game
@@ -111,7 +111,7 @@
 **Notas de fundo:** Cedro, Vetiver, Benjoim
 **Acordes:** especiado fresco (100), cítrico (100), aromático (100), amadeirado (77), especiado quente (55), patchouli (33), terroso (33), âmbar (33)
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Derby Club House Belmont, Aroma IX, Three Dimensions
+**Sugestão mais próxima / similares:** Toro Pour Homme, Aroma IX, Derby Club House Belmont
 *Fontes: fragrantica*
 
 ## Dawn
@@ -123,7 +123,7 @@
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Starry Nights, Luxe Street, Moscow Mule
+**Sugestão mais próxima / similares:** Starry Nights, Luxe Street, Halley
 *Fontes: fragrantica*
 
 ## De Lora
@@ -134,8 +134,8 @@
 **Acordes:** frutado (100), floral branco (78), doce (71), floral (57), íris (39), lactónico (27), especiado suave (25), atalcado (24)
 **Desempenho (comunidade, 0 votos):** projecção enorme
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** La Vita Bella Intensa, La Vie Est Belle, Fannan Wardi
-**Perfil oposto:** Oud Laki, Cinderella
+**Sugestão mais próxima / similares:** La Vie Est Belle, La Vita Bella Intensa, Dirham Wardi
+**Perfil oposto:** Coco Noir, Riqqa Pour Femme
 *Fontes: fragrantica*
 
 ## Dubai Musk
@@ -148,7 +148,7 @@
 **Avaliação da comunidade:** 4.5727/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Musk Therapy, Infini Musk, Glorious Oud Royal Blanc
-**Perfil oposto:** Pride, Intoxicated
+**Perfil oposto:** Oud Madness, Veteran Oud
 *Fontes: fragrantica*
 
 ## Exclusive Jeon
@@ -161,7 +161,7 @@
 **Avaliação da comunidade:** 3.7778/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Blessed Baraka, Al Hajjar Al'Aswad, Al Anoud
-**Perfil oposto:** Your Touch, Kunouz
+**Perfil oposto:** Lelas Chilly Chill, Eternal Meadows
 *Fontes: fragrantica*
 
 ## Green Forest
@@ -185,7 +185,7 @@
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8421/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Boss Bottled, Layton Eau de Parfum, Safranal Ambroxan
+**Sugestão mais próxima / similares:** Boss Bottled, Layton, Qafila Pure Gold
 *Fontes: fragrantica*
 
 ## Hexa Modkilla
@@ -197,8 +197,8 @@
 **Desempenho (comunidade, 42 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0714/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Excellus Woman, Divine, Versense
-**Perfil oposto:** Lutfah The Seventh Heaven, Yumna
+**Sugestão mais próxima / similares:** Excellus Woman, Divine, Twinkle
+**Perfil oposto:** Oud Madness, Oud for Greatness
 *Fontes: fragrantica*
 
 ## Irish Ferre
@@ -246,7 +246,7 @@
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5625/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Tysir, Oriana, Vanity Femme Essence Woman
+**Sugestão mais próxima / similares:** Tysir, Oriana, Aurum
 *Fontes: fragrantica*
 
 ## Loren
@@ -259,7 +259,7 @@
 **Avaliação da comunidade:** 4.0769/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Maison Luxe Elixir, Angel Muse, Crying of Evil
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Musk Ambra
@@ -271,8 +271,8 @@
 **Desempenho (comunidade, 53 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6038/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** This is Her!, Jabal Al Tamya, MILKY WAY
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Jabal Al Tamya, MILKY WAY, This is Her!
+**Perfil oposto:** Absolute Chill, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## My Breeze
@@ -285,7 +285,7 @@
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Guidance, Roses Musk, II
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Perfil oposto:** Ameer Al Arab, English Leather
 *Fontes: fragrantica*
 
 ## One-Off
@@ -309,7 +309,7 @@
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Imperial, Lutfah The Seventh Heaven, Precious Moments
+**Sugestão mais próxima / similares:** Lutfah The Seventh Heaven, Imperial, Precious Moments
 *Fontes: fragrantica*
 
 ## Orlina
@@ -333,8 +333,8 @@
 **Desempenho (comunidade, 2 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** London Black Edition, Marina Deep & Dark, Evoke Midnight Edition
-**Perfil oposto:** Moonstone Bleu, Fresh As Citrus
+**Sugestão mais próxima / similares:** London Black Edition, Marina Deep & Dark, Aroma Senora III
+**Perfil oposto:** Lelas Chilly Chill, Macaque
 *Fontes: fragrantica*
 
 ## Precious Jewel
@@ -347,7 +347,7 @@
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Pegasus, Guilty Elixir de Parfum Pour Femme, Night Club Silky
-**Perfil oposto:** Fierte Luna, Somow Al Rasasi Lamaan Lavender Oud
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Ravenna
@@ -359,7 +359,7 @@
 **Desempenho (comunidade, 36 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5556/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Awesome Pour Homme, Infini Absolute, 212 VIP Men
+**Sugestão mais próxima / similares:** Awesome Pour Homme, Paraty Men, Vulcan Feu
 *Fontes: fragrantica*
 
 ## Reeman
@@ -408,7 +408,7 @@
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Boss Bottled, Blessed Baraka, RAA'D
-**Perfil oposto:** Moonstone Bleu, Khateer Eau De Parfum
+**Perfil oposto:** ODYSSEY BA HA MAS, Scentasy Matcha Magix
 *Fontes: fragrantica*
 
 ## Shadow Of Rose
@@ -457,7 +457,7 @@
 **Avaliação da comunidade:** 3.8966/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Animalique, Bibliothèque, Arabia Khashab
-**Perfil oposto:** Neroli Portofino, Amber Sogara
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## The Spark
@@ -469,8 +469,8 @@
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Oud Moza, Dehn El Oud Mubarak, Irish Ferre
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Sugestão mais próxima / similares:** Irish Ferre, Secret Adventure, Dehn El Oud Mubarak
+**Perfil oposto:** Khashab Al Oud, Léonie Intense
 *Fontes: fragrantica*
 
 ## The True Bold
@@ -483,7 +483,7 @@
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Red Tobacco, Wild and Tobacco, Signatures No II
-**Perfil oposto:** Amber Sogara, Niche Royal Vert
+**Perfil oposto:** Hawas Dreams, Macaque
 *Fontes: fragrantica*
 
 ## Tysir

@@ -31,7 +31,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7647/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** HANEEN, Sugar Mallow, Tarteel Silver
+**Sugestão mais próxima / similares:** HANEEN, Sugar Mallow, Amorous Intense
 *Fontes: fragrantica*
 
 ## Caffe Aroma Chai
@@ -55,7 +55,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Just Choco, Qissa Delicious, Tiramisu S’mores
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Lelas Chilly Chill, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Echelon Soleil
@@ -71,7 +71,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 *Fontes: fragrantica*
 
 ## Entangle
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Emporio Armani Power Of You (~70%) · **Faixa de preço de referência:** R$80-140
+**Ano:** 2026 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Emporio Armani Power Of You (~70%) · **Faixa de preço de referência:** R$80-140
 **Notas de topo:** Maracujá (100), Toranja (18), Limão (12), Pimenta Rosa (6)
 **Notas de coração:** Flores Brancas (6), Benjoim
 **Notas de fundo:** Baunilha (76), Almíscar (35), Sândalo (18), Ambroxan (18), Âmbar
@@ -79,7 +79,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 44 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2727/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Halley, 212 VIP, The Pride of Armaf Rose Oud
+**Sugestão mais próxima / similares:** Halley, The Pride of Armaf Rose Oud, 212 VIP
 *Fontes: fragrantica*
 
 ## Ginger Babe
@@ -91,7 +91,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 60 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9333/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** ODYSSEY BLACK FOREST, Hawas Pink for Her, Odyssey Dubai Chocolat Body Mist
+**Sugestão mais próxima / similares:** ODYSSEY BLACK FOREST, Kismet Angel, Hawas Pink for Her
 *Fontes: fragrantica*
 
 ## Golden Layal
@@ -149,7 +149,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Miami Shake, Nuha Bon Bon, Cotton Candy
-**Perfil oposto:** Amber Oud Gold Edition, Oud Al Shams
+**Perfil oposto:** Date Caramel, Oud for Greatness
 *Fontes: fragrantica*
 
 ## Rubi Avri
@@ -161,7 +161,7 @@ Aroma Concepts é marca árabe emergente. Entangle é dupe aclamado do Emporio A
 **Desempenho (comunidade, 45 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8889/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Sexy Ruby, Riche & Royale Femme, Q by Dolce & Gabbana
+**Sugestão mais próxima / similares:** Sexy Ruby, Q by Dolce & Gabbana, Riche & Royale Femme
 **Perfil oposto:** Ragheeb, Luzane
 *Fontes: fragrantica*
 

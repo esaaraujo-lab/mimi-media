@@ -21,8 +21,8 @@ Modern perfume brand focused on rich, layered gourmand and floral compositions w
 **Notas de topo:** Cassis, Limão, Lychee, Maçã
 **Notas de coração:** Rosa, Lilás, Jasmim Sambac
 **Notas de fundo:** Âmbar, Madeira de Cedro, Almíscar, Baunilha, Sândalo
-**Sugestão mais próxima / similares:** Roses de Chloé, Eden Juicy Apple, Elite Lady
-**Perfil oposto:** 212 VIP Black, Le Beau Narcisse
+**Sugestão mais próxima / similares:** Roses de Chloé, Blue Sky, Elite Lady
+**Perfil oposto:** Morning Chess, 212 VIP Black
 *Fontes: scento*
 
 ## Elixir 11
@@ -30,8 +30,8 @@ Modern perfume brand focused on rich, layered gourmand and floral compositions w
 **Notas de topo:** Maçã, Rosa
 **Notas de coração:** Rosa, Jasmim Sambac
 **Notas de fundo:** Patchouli, Baunilha, Âmbar
-**Sugestão mais próxima / similares:** Eden Sparkling Lychee 39, Lamar, Noho of New York
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Blue Sky, Lamar, Noho of New York
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Love Fest Burning Cherry 48
@@ -39,7 +39,7 @@ Modern perfume brand focused on rich, layered gourmand and floral compositions w
 **Notas de topo:** Bergamota, Cereja, Framboesa
 **Notas de coração:** Rosa, Jasmim Sambac, Heliotrópio, Praliné
 **Notas de fundo:** Palo Santo, Madeira de Guaiaco, Patchouli
-**Sugestão mais próxima / similares:** La Vie Est Belle Intensément, Mmmm..., Niswah
+**Sugestão mais próxima / similares:** La Vie Est Belle Intensément, Mmmm..., Bodacious
 *Fontes: scento*
 
 ## Oudgasm Rose Oud
@@ -55,8 +55,8 @@ Modern perfume brand focused on rich, layered gourmand and floral compositions w
 **Notas de topo:** Pera, Praliné, Açafrão
 **Notas de coração:** Rosa
 **Notas de fundo:** Madeira de Caxemira, Baunilha, Almíscar, Musgo de Carvalho, Oud
-**Sugestão mais próxima / similares:** Darling Point, Niswah, Oudgasm Rose Oud
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Darling Point, Oudgasm Rose Oud, Niswah
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Utopia Vanilla Coco 21
@@ -64,13 +64,13 @@ Modern perfume brand focused on rich, layered gourmand and floral compositions w
 **Notas de topo:** Madressilva, Pear blossom, Limão, Coco
 **Notas de coração:** Jasmim, Gardénia, Tuberosa, Ambrette
 **Notas de fundo:** Sândalo, Patchouli, Baunilha, Almíscar
-**Sugestão mais próxima / similares:** Niswah, Saadaik, Magma Love
-**Perfil oposto:** Le Male Le Parfum, Jimmy Choo Man Blue
+**Sugestão mais próxima / similares:** Niswah, Leylak, Magma Love
+**Perfil oposto:** Morning Chess, Explorer Extreme
 *Fontes: scento*
 
 ## Vanilla 28
 **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
-**Perfil oposto:** Eternity for Men, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Wild Aoud
 *Fontes: scento*
 
 ## Vanilla Royale Sugared Patchouli
@@ -78,6 +78,6 @@ Modern perfume brand focused on rich, layered gourmand and floral compositions w
 **Notas de topo:** Baunilha, Jasmim, Rum
 **Notas de coração:** Baunilha, Baunilha, Fava Tonka
 **Notas de fundo:** Almíscar, Brown Sugar, Patchouli, Âmbar, Oud
-**Sugestão mais próxima / similares:** Phi Une Rose de Kandahar, New York, Momento Lace Woman
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** New York, L'Interdit, Momento Lace Woman
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*

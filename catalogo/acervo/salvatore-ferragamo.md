@@ -15,14 +15,14 @@
 **Desempenho (comunidade, 762 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.689/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Le Parfum Essentiel, Village of New York, Yearn
+**Sugestão mais próxima / similares:** Le Parfum Essentiel, Yearn, Versace Pour Femme
 *Fontes: fragrantica, scento*
 
 ## Ferragamo Incanto
 **Ano:** 2003 · **Género:** Feminino · **Família:** Floral Amadeirado
 
 ## Fiamma
-**Concentração:** eau-de-parfum · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Clement Gavarry
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Clement Gavarry
 **Notas de topo:** White Pear
 **Notas de coração:** Gardénia (77), Especiarias (68)
 **Notas de fundo:** Âmbar (100)
@@ -45,7 +45,7 @@
 **Desempenho (comunidade, 1973 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.9154/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Chloé Eau de Parfum, Eternity Moment, Violet Sapphire
+**Sugestão mais próxima / similares:** Chloé Eau de Parfum, Eternity Moment, Miss Charming
 *Fontes: fragrantica*
 
 ## Incanto Dreams
@@ -60,7 +60,7 @@
 **Desempenho (comunidade, 2603 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7968/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Emotion, Club de Nuit Oud, Halley
+**Sugestão mais próxima / similares:** Emotion, Club de Nuit Oud, Maya
 *Fontes: fragrantica*
 
 ## Salvatore Ferragamo Pour Femme
@@ -72,8 +72,8 @@
 **Desempenho (comunidade, 1325 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.846/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Acqua di Nabeel, Salvatore Ferragamo Pour Homme, Anaïs Anaïs
-**Perfil oposto:** Miraj Exclusif, Near
+**Sugestão mais próxima / similares:** Acqua di Nabeel, Salvatore Ferragamo Pour Homme, Blue Jeans
+**Perfil oposto:** Anamaria Prodan, Valentino Donna Born in Roma Intense
 *Fontes: fragrantica*
 
 ## Salvatore Ferragamo Pour Homme
@@ -85,7 +85,7 @@
 **Desempenho (comunidade, 1231 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1324/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** CK One, Salvatore Ferragamo Pour Femme, Chrome
+**Sugestão mais próxima / similares:** CK One, Salvatore Ferragamo Pour Femme, Trussardi Uomo
 *Fontes: fragrantica*
 
 ## Salvatore Ferragamo Uomo
@@ -100,7 +100,7 @@
 **Desempenho (comunidade, 4373 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8212/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Lust in Paradise, Symphony, Dallachaï :
+**Sugestão mais próxima / similares:** Lust in Paradise, Dallachaï :, Symphony
 *Fontes: fragrantica, scento*
 
 ## Signorina Eleganza
@@ -116,7 +116,7 @@
 *Fontes: fragrantica*
 
 ## Signorina Libera
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Jérôme Epinette
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Jérôme Epinette
 **Notas de topo:** Pera (92), Bergamota (78), Elemi (29)
 **Notas de coração:** Íris (raiz) (22), Ameixa (13), Rosa
 **Notas de fundo:** Açúcar (100), Ambroxan (62), Cashmeran (23)
@@ -128,7 +128,7 @@
 *Fontes: fragrantica, scento*
 
 ## Signorina Misteriosa
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Juliette Karagueuzoglou, Nicolas Beaulieu, Sophie Labbé
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Juliette Karagueuzoglou, Nicolas Beaulieu, Sophie Labbé
 **Notas de topo:** Amora (94), Neroli
 **Notas de coração:** Tuberosa (16), Flor de Laranjeira (3)
 **Notas de fundo:** Milk Mousse (100), Black Vanilla Husk (62), Patchouli (16)
@@ -136,8 +136,8 @@
 **Desempenho (comunidade, 3446 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8622/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Mmmm..., Mélodie de l'Amour, La Fede Soir de Exclusif Curtis
-**Perfil oposto:** Oud for Greatness Neo, Sauville pour Homme
+**Sugestão mais próxima / similares:** Mmmm..., Mélodie de l'Amour, Grecia
+**Perfil oposto:** Buongiorno, Coach Blue
 *Fontes: fragrantica, scento*
 
 ## Signorina Mistero

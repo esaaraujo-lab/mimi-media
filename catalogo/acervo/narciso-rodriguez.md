@@ -11,12 +11,12 @@
 **Notas de topo:** Bergamota, Frésia, Flor de Laranjeira
 **Notas de coração:** Rosa, Jasmim, Almíscar
 **Notas de fundo:** Madeira de Cedro, Madeira de Caxemira, Benjoim
-**Sugestão mais próxima / similares:** Dulook, Musk Rose, Hawas Exotic
+**Sugestão mais próxima / similares:** Musk Rose, Dulook, Hawas Exotic
 *Fontes: scento*
 
 ## For Her
 **Concentração:** eau-de-toilette · **Família:** Floral (derivada dos acordes)
-**Perfil oposto:** Oud for Greatness Neo, Patchouli on Fire
+**Perfil oposto:** Morning Chess, Legend Red
 *Fontes: scento*
 
 ## For Her Eau de Parfum
@@ -24,7 +24,7 @@
 **Notas de topo:** Pêssego, Rosa
 **Notas de coração:** Almíscar
 **Notas de fundo:** Patchouli, Âmbar
-**Sugestão mais próxima / similares:** Madawi, Kirke, Dark Purple
+**Sugestão mais próxima / similares:** Kirke, Madawi, Dark Purple
 *Fontes: scento*
 
 ## For Her Intense
@@ -32,12 +32,12 @@
 **Notas de topo:** Pêssego, Bergamota
 **Notas de coração:** Flores Brancas, Almíscar
 **Notas de fundo:** Baunilha, Vetiver
-**Sugestão mais próxima / similares:** Cotton Candy, Momento Fleur Woman, La Fede Aura Crisp Flower
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Momento Fleur Woman, Cotton Candy, X for Women
+**Perfil oposto:** Ormonde Woman, Fille en Aiguilles
 *Fontes: scento*
 
 ## For Her Pure Musc
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Sonia Constant
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Sonia Constant
 **Notas de topo:** Almíscar (100)
 **Notas de coração:** Jasmim (5), Ylang-Ylang (1), Flor de Laranjeira
 **Notas de fundo:** Cashmeran (56)
@@ -46,7 +46,7 @@
 **Avaliação da comunidade:** 4.0642/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Blanc Kogane, Mosaic Topaz Malaky, Cashmere Musk
-**Perfil oposto:** Riflesso, C Woody Leather
+**Perfil oposto:** Riflesso, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## For Him Bleu Noir
@@ -54,12 +54,12 @@
 **Notas de topo:** Noz-Moscada, Cardamomo
 **Notas de coração:** Almíscar
 **Notas de fundo:** Ebony Wood, Madeira de Cedro
-**Sugestão mais próxima / similares:** Narciso Rodriguez For Him Bleu Noir, Gladius, Mousuf Ramadi
-**Perfil oposto:** Libre Vanille Couture, Riflesso
+**Sugestão mais próxima / similares:** Narciso Rodriguez For Him Bleu Noir, Gladius, Confidential
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: scento*
 
 ## Musc Noir
-**Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes) · **Perfumista:** Sonia Constant
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes) · **Perfumista:** Sonia Constant
 **Notas de topo:** Ameixa (66)
 **Notas de coração:** Almíscar (100), Heliotrópio
 **Notas de fundo:** Camurça (20)
@@ -68,11 +68,11 @@
 **Avaliação da comunidade:** 4.0878/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Musc Noir Rose for Her, Meringue, Cuir Béluga
-**Perfil oposto:** Oud for Greatness Neo, Patchouli on Fire
+**Perfil oposto:** Coach Blue, Boss Bottled Elixir
 *Fontes: fragrantica, scento*
 
 ## Musc Noir Rose for Her
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Sonia Constant
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Sonia Constant
 **Notas de topo:** Ameixa (90), Pimenta Rosa (30), Bergamota
 **Notas de coração:** Almíscar (100), Rosa (67), Tuberosa (36)
 **Notas de fundo:** Baunilha (76)
@@ -84,7 +84,7 @@
 *Fontes: fragrantica, scento*
 
 ## Narciso
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aurélien Guichard
+**Ano:** 2014 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aurélien Guichard
 **Notas de topo:** Gardénia (97), White Rose
 **Notas de coração:** Almíscar (100)
 **Notas de fundo:** White Cedar Extract (55), Cedro (55), Vetiver (24)
@@ -93,7 +93,7 @@
 **Avaliação da comunidade:** 4.06/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Narciso Poudree, Pure Poison, Fikree wa Roohi
-**Perfil oposto:** 9 PM Elixir, Oros Pure Blooming Maguey
+**Perfil oposto:** Oros Pure Blooming Maguey, Evoke Red Edition Him
 *Fontes: fragrantica, scento*
 
 ## Narciso Poudree
@@ -120,11 +120,11 @@
 **Desempenho (comunidade, 2831 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1028/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Terre d'Hermès, Redriguez Azure Pour Homme, The One and Only Golden Nights
+**Sugestão mais próxima / similares:** Terre d'Hermès, Redriguez Azure Pour Homme, The One & Only Secret Nights
 *Fontes: fragrantica*
 
 ## Narciso Rouge
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Nadège Le Garlantezec, Sonia Constant
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Nadège Le Garlantezec, Sonia Constant
 **Notas de topo:** Íris (86), Rosa Búlgara (73)
 **Notas de coração:** Almíscar (100), Tuberosa (5), Flor de Laranjeira
 **Notas de fundo:** Fava Tonka (54), Baunilha (44), White Cedar Extract (14), Cedro (14), Sândalo (8), Vetiver
@@ -133,11 +133,11 @@
 **Avaliação da comunidade:** 4.0266/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Narciso Poudree, Narissa Rouge, Redriguez Rouge
-**Perfil oposto:** Morning Chess, C Woody Leather
+**Perfil oposto:** Morning Chess, Oros Pure Blooming Maguey
 *Fontes: fragrantica, scento*
 
 ## all of me
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Daphné Bugey, Dora Baghriche
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Daphné Bugey, Dora Baghriche
 **Notas de topo:** Magnólia (53)
 **Notas de coração:** Rosa (91), Bourbon Geranium
 **Notas de fundo:** Almíscar (100), Sândalo (33)
@@ -149,7 +149,7 @@
 *Fontes: fragrantica, scento*
 
 ## all of me intense
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Black Iris (25), Jasmim Sambac (9)
 **Notas de coração:** Rosa (100), Tuberosa (50), Rose Geranium (37)
 **Notas de fundo:** Almíscar (67), Australian Sandalwood (29), Baunilha

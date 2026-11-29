@@ -7,7 +7,7 @@
 Maison Noir is a niche fragrance house.
 
 ## Icarus 347
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Michel Almairac
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Michel Almairac
 **Notas de topo:** Maçã Verde (100), Melão (27)
 **Notas de coração:** Maçã Vermelha (58), Patchouli (33), Framboesa (25)
 **Notas de fundo:** Ambroxan (50), Musgo (21), Fava Tonka
@@ -15,5 +15,5 @@ Maison Noir is a niche fragrance house.
 **Desempenho (comunidade, 128 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0938/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Greenley, Blush Noir, Turn Up The Volume
+**Sugestão mais próxima / similares:** Greenley, Blush Noir, Blue Sky
 *Fontes: fragrantica, scento*

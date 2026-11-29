@@ -31,12 +31,12 @@
 **Notas de topo:** Petitgrain
 **Notas de coração:** Fern, Flor de Laranjeira
 **Notas de fundo:** Cumarina
-**Sugestão mais próxima / similares:** Buongiorno Al Bacio, Mirage Woman, Eau d'Oud
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Mirage Woman, Buongiorno Al Bacio, Colonia Essenza
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Gaultier Divine
-**Concentração:** eau-de-parfum · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas de topo:** Calypsone (71), Bergamota (9), Frutas Vermelhas (5)
 **Notas de coração:** Lírio (51), Ylang-Ylang (40), Jasmim (24)
 **Notas de fundo:** Meringue (91), Almíscar (22), Patchouli
@@ -67,12 +67,12 @@
 **Notas de topo:** Pera
 **Notas de coração:** Baunilha
 **Notas de fundo:** Fava Tonka
-**Sugestão mais próxima / similares:** La Vita Bella Intensa, Fannan Wardi, Art D' Amour pour Femme
-**Perfil oposto:** Blanc Kogane, Eternity for Men
+**Sugestão mais próxima / similares:** La Yuqawam Jasmine Wisp, Art D' Amour pour Femme, La Vita Bella Intensa
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## La Belle Paradise Garden
-**Concentração:** eau-de-parfum · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas de topo:** Blue Lotus (100)
 **Notas de coração:** Íris
 **Notas de fundo:** Baunilha (44)
@@ -84,7 +84,7 @@
 *Fontes: fragrantica, scento*
 
 ## La Favorite
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Amelie Jacquin, Quentin Bisch
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Amelie Jacquin, Quentin Bisch
 **Notas de topo:** Ylang-Ylang (50), Canela (44), Laranja Amarga (34), Bergamota (10), Lemon Peel (9)
 **Notas de coração:** Queen of the Night Flower (88), Jasmim (51), Gerânio (8), Rosa (7), Zimbro
 **Notas de fundo:** Benjoim (100), Baunilha (68), Fava Tonka (64), Virginian Cedar (13), Almíscar Branco (10)
@@ -96,7 +96,7 @@
 *Fontes: fragrantica, scento*
 
 ## Le Beau
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Quentin Bisch, Sonia Constant
+**Ano:** 2019 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Quentin Bisch, Sonia Constant
 **Notas de topo:** Bergamota
 **Notas de coração:** Coco (100)
 **Notas de fundo:** Fava Tonka (38)
@@ -109,7 +109,7 @@
 *Fontes: fragrantica, scento*
 
 ## Le Beau Le Parfum
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas de topo:** Abacaxi (58), Íris (23), Gengibre (2), Cipreste
 **Notas de coração:** Coco (100), Notas Amadeiradas (39)
 **Notas de fundo:** Fava Tonka (46), Sândalo (25), Âmbar (20), Âmbar Cinzento
@@ -121,7 +121,7 @@
 *Fontes: fragrantica, scento*
 
 ## Le Beau Narcisse
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas de topo:** Bergamota (31), Coco (25)
 **Notas de coração:** Almíscar (100), Flor de Laranjeira (62)
 **Notas de fundo:** Baunilha (55), Fava Tonka (52), Vetiver
@@ -133,7 +133,7 @@
 *Fontes: fragrantica, scento*
 
 ## Le Beau Paradise Garden
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas de topo:** Notas Verdes (77), Notas Aquáticas (43), Hortelã (36), Gengibre
 **Notas de coração:** Coco (100), Figo (49), Sal (11)
 **Notas de fundo:** Fava Tonka (30), Sândalo (26)
@@ -169,7 +169,7 @@
 *Fontes: fragrantica, scento*
 
 ## Le Male Elixir Absolu
-**Concentração:** elixir · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Quentin Bisch
+**Ano:** 2025 · **Concentração:** elixir · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Quentin Bisch
 **Notas de topo:** Ameixa (100), Canela (50), Cardamomo (40), Bergamota (6)
 **Notas de coração:** Lavanda (63), Davana (5), Artemísia
 **Notas de fundo:** Fava Tonka (99), Benjoim (35), Ambrette (19), Patchouli (14), Ládano (8)
@@ -181,7 +181,7 @@
 *Fontes: fragrantica, scento*
 
 ## Le Male Le Parfum
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Natalie Gracia-Cetto, Quentin Bisch
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Natalie Gracia-Cetto, Quentin Bisch
 **Notas de topo:** Cardamomo (70)
 **Notas de coração:** Lavanda (51), Íris (42)
 **Notas de fundo:** Baunilha (100), Oriental notes (22), Notas Amadeiradas
@@ -205,7 +205,7 @@
 *Fontes: fragrantica, scento*
 
 ## Scandal Absolu
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ane Ayo, Daphné Bugey, Fabrice Pellegrin
+**Ano:** 2024 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Ane Ayo, Daphné Bugey, Fabrice Pellegrin
 **Notas de topo:** Tuberosa (100)
 **Notas de coração:** black fig (72)
 **Notas de fundo:** Sândalo
@@ -214,11 +214,11 @@
 **Avaliação da comunidade:** 4.2013/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Queen, Scandal, Mosaic Topaz Malaky
-**Perfil oposto:** Nuit Étoilée, Musc Ravageur
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Scandal Le Parfum
-**Concentração:** eau-de-parfum · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Ane Ayo, Daphné Bugey, Fabrice Pellegrin
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Ane Ayo, Daphné Bugey, Fabrice Pellegrin
 **Notas de topo:** Jasmim (46)
 **Notas de coração:** Caramelo (100), Sal
 **Notas de fundo:** Baunilha (91)
@@ -230,7 +230,7 @@
 *Fontes: fragrantica, scento*
 
 ## Scandal Pour Homme
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Christophe Raynaud, Natalie Gracia-Cetto, Quentin Bisch
+**Ano:** 2021 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Christophe Raynaud, Natalie Gracia-Cetto, Quentin Bisch
 **Notas de topo:** Tangerina (30), Sálvia Esclareia (11)
 **Notas de coração:** Caramelo (100), Fava Tonka (46)
 **Notas de fundo:** Vetiver
@@ -242,7 +242,7 @@
 *Fontes: fragrantica, scento*
 
 ## Scandal pour Homme Intense
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Christophe Raynaud, Natalie Gracia-Cetto, Quentin Bisch
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Christophe Raynaud, Natalie Gracia-Cetto, Quentin Bisch
 **Notas de topo:** Sálvia Esclareia (100)
 **Notas de coração:** Vetiver
 **Notas de fundo:** Couro (40)
@@ -254,7 +254,7 @@
 *Fontes: fragrantica, scento*
 
 ## Scandal pour Homme le Parfum
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Christophe Raynaud, Natalie Gracia-Cetto, Quentin Bisch
+**Ano:** 2022 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Christophe Raynaud, Natalie Gracia-Cetto, Quentin Bisch
 **Notas de topo:** Gerânio
 **Notas de coração:** Fava Tonka (100)
 **Notas de fundo:** Sândalo (22)

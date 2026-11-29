@@ -56,7 +56,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.1548/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Hundred Silent Ways, Prisca, Panache Angel Dust
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Perfil oposto:** Oud Luxuria, Saaq Al Oud
 *Fontes: fragrantica*
 
 ## Affogato al Caffè
@@ -69,7 +69,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.0893/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** COFFEE BLEND, Caffe Latte, Tiramisu Coco
-**Perfil oposto:** Amber Sogara, Fresh As Citrus
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## Aira
@@ -117,8 +117,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Royal, Vital Oud, Khaltat Al Khasa
-**Perfil oposto:** So Candid, Neroli Portofino
+**Sugestão mais próxima / similares:** Royal, Vital Oud, Oud Intense Saffron
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Arcana
@@ -143,7 +143,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Idole Nectar, Fleuriche Bisou Rose, Kings & Queens Malika
-**Perfil oposto:** Pacific Blue, Niche Royal Vert
+**Perfil oposto:** Ameer Al Arab, Venti Sublime
 *Fontes: fragrantica*
 
 ## Atoof
@@ -156,7 +156,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.2813/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Babycat, Rifaaqat, SHK II
-**Perfil oposto:** Emir Frenetic Homme Intense, Agadir
+**Perfil oposto:** Dark Door Intense, Al Wisam Evening
 *Fontes: fragrantica*
 
 ## Banana Bliss
@@ -169,11 +169,11 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.4743/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Creamy Biscuit, Banana Rush, Venus de Milo Nectar
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Khashab Al Oud, Patchouli
 *Fontes: fragrantica*
 
 ## Bayn Al Asrar
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Guidance - Amouage (~85%) · **Faixa de preço de referência:** R$100-180
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Guidance - Amouage (~85%) · **Faixa de preço de referência:** R$100-180
 **Notas de topo:** Avelã (100), Pera (98), Olívano (56)
 **Notas de coração:** Rosa (47), Osmanthus (18), Açafrão (16), Jasmim Sambac
 **Notas de fundo:** Baunilha (48), Sândalo (43), Ládano (29), Âmbar Cinzento (21), Akigalawood (7)
@@ -182,7 +182,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.5337/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Guidance, Guidance 46, Decadent Dream
-**Perfil oposto:** Pacific Blue, Niche Royal Vert
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Brooch
@@ -195,7 +195,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Khair Peach Delulu, Vanille Absolu :, Feminite Du Bois
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Cafe Intense
@@ -208,7 +208,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.1538/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Intense Cafe, Roses Vanille, Fugazzi Parfum 4 Workaholic
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Cake Temptations
@@ -220,7 +220,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 162 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 2.821/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Fruit Punch, Maraseel Al Hub, Princessa Celebration
+**Sugestão mais próxima / similares:** Fruit Punch, Royale, Princessa Celebration
 *Fontes: fragrantica*
 
 ## Caramel Bash
@@ -232,7 +232,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.25/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Caffe Latte, COFFEE BLEND, Cheirosa 62
+**Sugestão mais próxima / similares:** COFFEE BLEND, Caffe Latte, Cheirosa 62
 *Fontes: fragrantica*
 
 ## Celestial
@@ -267,7 +267,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.0833/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Opera Rouge, Opio Noir Red Dose, Asmira
-**Perfil oposto:** Amber Sogara, Lazuli
+**Perfil oposto:** Lelas Chilly Chill, Turath Malaki
 *Fontes: fragrantica*
 
 ## Choco Cult
@@ -279,7 +279,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 101 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.2475/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Chocolat Parfum, La Fede Brown Choco, Just Choco
+**Sugestão mais próxima / similares:** Chocolat Parfum, La Fede Brown Choco, Ophidian Sweet Surrender
 *Fontes: fragrantica*
 
 ## Chocolait
@@ -291,8 +291,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 86 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9767/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Dark As Wood, Abraaj Revere, Fawah Midnight Edition
-**Perfil oposto:** Butterfly 3, SABAH AL WARD GARDEN OF EDEN
+**Sugestão mais próxima / similares:** Dark As Wood, Niswah, Fawah Midnight Edition
+**Perfil oposto:** Ruh Al Ward, Studio Fiesta
 *Fontes: fragrantica*
 
 ## Ciao Citrus
@@ -332,7 +332,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 *Fontes: fragrantica*
 
 ## Cosmic Giardino
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** La Belle Paradise Garden - JPG (~85%) · **Faixa de preço de referência:** R$100-180
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** La Belle Paradise Garden - JPG (~85%) · **Faixa de preço de referência:** R$100-180
 **Notas de topo:** Figo (100), Coco (82), Sea Salt (39)
 **Notas de coração:** Lavanda (89), Violeta (76), Gerânio
 **Notas de fundo:** Fava Tonka (50), Sândalo (47), Ambroxan (29)
@@ -352,8 +352,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 212 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4811/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Banana Bliss, Venus de Milo Nectar, Creme of Clouds
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Banana Bliss, Creme of Clouds, Venus de Milo Nectar
+**Perfil oposto:** Nicocello, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Daar Al Oud
@@ -365,7 +365,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Oud for Greatness Neo, Eminence Oud, Infini Oud
+**Sugestão mais próxima / similares:** Oud for Greatness Neo, Eminence Oud, Shaghaf Oud Royale
 *Fontes: fragrantica*
 
 ## Date Caramel
@@ -378,7 +378,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.7459/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Shaghaf Vanilla Toffee, Biscotti Date Toffee, The Only One EDP
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Daring Blue For Life
 *Fontes: fragrantica*
 
 ## December Ambar
@@ -391,7 +391,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.188/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Prodigy Noir, Niswah, Sharaf Divine
-**Perfil oposto:** Pacific Blue, Just Peach
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## December Rose
@@ -415,8 +415,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 1080 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8556/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Elysia Sugar Patchouli, Colosseum, Elysia Vanilla
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Elysia Sugar Patchouli, Colosseum, Halfeti Cedar
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: fragrantica*
 
 ## Dulzura
@@ -428,8 +428,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 572 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2238/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Empire Victor, Fifth Avenue of New York, Luna Bella Amara
-**Perfil oposto:** Hope Women, Rose Seduction Secret Night
+**Sugestão mais próxima / similares:** Empire Victor, Luna Bella Amara, Fifth Avenue of New York
+**Perfil oposto:** Asaateer, Venetian Girl Edition Rogue
 *Fontes: fragrantica*
 
 ## Dulzura Vanilla Envie
@@ -441,8 +441,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 101 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.198/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Fursan White, Confetto, Oriano
-**Perfil oposto:** Moonstone Bleu, Fresh As Citrus
+**Sugestão mais próxima / similares:** Fursan White, Confetto, Swar Al Dahab
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Emir Acadia Intenso
@@ -485,7 +485,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Sceptre Amazonite, Bavaria The Gemstone Hawk, Potion
-**Perfil oposto:** So Candid, Inflorescence
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Emir Cosmopolitan London
@@ -497,8 +497,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Blue Oud, Suede Intense, Signatures No I
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Blue Oud, Signatures No I, Suede Intense
+**Perfil oposto:** Ameer Al Arab, Fresh
 *Fontes: fragrantica*
 
 ## Emir Cosmopolitan New York
@@ -548,7 +548,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 *Fontes: fragrantica*
 
 ## Emir Frenetic Homme Intense
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Dior Homme Intense (~85%) · **Faixa de preço de referência:** R$100-180
+**Ano:** 2021 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Dior Homme Intense (~85%) · **Faixa de preço de referência:** R$100-180
 **Notas de topo:** Lavanda (100)
 **Notas de coração:** Íris (100), Ambrette, Pera
 **Notas de fundo:** Vetiver (100), Cedro da Virgínia
@@ -557,7 +557,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.4324/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Kayaan Classic, Camaro Homme Intense, Gentleman Réserve Privée
-**Perfil oposto:** Honor, Y
+**Perfil oposto:** Le Gemme Tygar, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Emir Frenetic Men
@@ -594,7 +594,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.2623/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tabac, Zenith Tobacco, Veneno
-**Perfil oposto:** Emir Frenetic Homme Intense, Risala
+**Perfil oposto:** Dark Door Intense, Al Wisam Evening
 *Fontes: fragrantica*
 
 ## Emir Just Bergamot
@@ -612,7 +612,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Millésime Impérial, Attar Al Mohabba Male, MILENA
+**Sugestão mais próxima / similares:** Millésime Impérial, MILENA, Attar Al Mohabba Male
 *Fontes: fragrantica*
 
 ## Emir Oud and Vanille
@@ -624,8 +624,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 96 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3958/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Rifaaqat, Varakh Gold, DURRAT AL AROOS LOVE
-**Perfil oposto:** Explorer Gold, Nagham
+**Sugestão mais próxima / similares:** Rifaaqat, Varakh Gold, Naseej Al Zafaran
+**Perfil oposto:** Zahrat Alkhulood, Honour Woman
 *Fontes: fragrantica*
 
 ## Emir Smoky Leather
@@ -637,8 +637,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 97 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1649/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Paradox Azuree, Saffron Extrait, Titan Dusk
-**Perfil oposto:** Inflorescence, Fierte Luna
+**Sugestão mais próxima / similares:** Saffron Extrait, Paradox Azuree, Titan Dusk
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Emir Super Crush
@@ -688,7 +688,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 *Fontes: fragrantica*
 
 ## Emir You're Drugged
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Intoxicated - Kilian (~85%) · **Faixa de preço de referência:** R$100-180
+**Ano:** 2022 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Intoxicated - Kilian (~85%) · **Faixa de preço de referência:** R$100-180
 **Notas de topo:** Canela (30), Whiskey
 **Notas de coração:** Cardamomo (100), Noz-Moscada (43)
 **Notas de fundo:** Café (67), Baunilha (14)
@@ -721,7 +721,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.242/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Elysia Vanilla, Ramsh Diva, VANILLA SEDUCTION
-**Perfil oposto:** Oud Laki, Noora Onyx
+**Perfil oposto:** Mera Gold, Avenue Blanc
 *Fontes: fragrantica*
 
 ## Eternal Coffee
@@ -734,7 +734,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.4653/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** French Coffee, Affogato, Tiramisu S’mores
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Lelas Chilly Chill, Turath Malaki
 *Fontes: fragrantica*
 
 ## Eternal Meadows
@@ -795,7 +795,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.1905/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Bergamote 22, Buongiorno Al Bacio, Imperium Intense
-**Perfil oposto:** Mayar, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Factory Edition: Rich Santal
@@ -820,7 +820,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.8667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Neroli Sauvage, Fresh As Citrus, Polo Earth
-**Perfil oposto:** Mayar, Shaghaf Oud Elixir
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Factory Edition: Warm Leather
@@ -845,7 +845,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.3442/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Side Effect, After Effect, Aftermath
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## Fatal Embrace
@@ -881,8 +881,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 160 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8813/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Scandal, Invicto Intense, Cotton Malaki
-**Perfil oposto:** Oud Laki, Cinderella
+**Sugestão mais próxima / similares:** Scandal, Invicto Intense, Call Of The Wild
+**Perfil oposto:** Riqqa Pour Femme, Club De Nuit Woman Perfume Oil
 *Fontes: fragrantica*
 
 ## Gladiator's Oath
@@ -931,8 +931,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5294/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Flowerhead, Floral Bloom, Attar Al Boruzz Jazeebiyat Musk Tabriz
-**Perfil oposto:** Gayah, Libre Intense
+**Sugestão mais próxima / similares:** Flowerhead, Attar Al Boruzz Jazeebiyat Musk Tabriz, Floral Bloom
+**Perfil oposto:** Anamaria Prodan, Alhayah Helwa
 *Fontes: fragrantica*
 
 ## Hurriya
@@ -944,8 +944,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 38 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.2632/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Azzure Oud, Oud Madness, ARMAF X Christian Provenzano II
-**Perfil oposto:** Amber Sogara, Niche Royal Vert
+**Sugestão mais próxima / similares:** Azzure Oud, Oud Madness, Shaheen Oud
+**Perfil oposto:** Hawas Dreams, Jannet El Naeem
 *Fontes: fragrantica*
 
 ## Ibisco Nirvana
@@ -981,7 +981,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 42 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7619/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Shades Wood, La Yuqawam Ambergris Showers, Polo
+**Sugestão mais próxima / similares:** Shades Wood, La Yuqawam Ambergris Showers, Galatea
 *Fontes: fragrantica*
 
 ## Identity Unique Portrait
@@ -994,7 +994,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.2143/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** French Portrait, The Artist No.1, Rose Origami
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** HADI, Fresh
 *Fontes: fragrantica*
 
 ## Indomitable
@@ -1034,7 +1034,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 *Fontes: fragrantica*
 
 ## KHAIR
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Davana (92), Bergamota (88), Pimenta Rosa (24)
 **Notas de coração:** Agarwood (100), Oud (100), Âmbar (36), Alecrim
 **Notas de fundo:** Couro (80), Vetiver (32), Almíscar (24)
@@ -1046,7 +1046,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 *Fontes: fragrantica*
 
 ## KHAIR CONFECTION
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pera (100), Chantilly (59)
 **Notas de coração:** Cashmeran (25), Jasmim (9), Ylang-Ylang
 **Notas de fundo:** Marshmallow (68), Baunilha (68), Sândalo (13)
@@ -1058,7 +1058,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 *Fontes: fragrantica*
 
 ## KHAIR FUSION
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lichia (100), Maçã Vermelha (85), Cassis (53), Italian Lemon (37)
 **Notas de coração:** Jasmim Sambac (17), Taif Rose (15), Pansy (12)
 **Notas de fundo:** Baunilha (43), Baunilha (43), Almíscar (25), Sandal (11), Cedro
@@ -1070,7 +1070,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 *Fontes: fragrantica*
 
 ## KHAIR PISTACHIO
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pistachio (100), Ice cream (74), Bergamota (45), Avelã (39), Cardamomo (27), Rum (13)
 **Notas de coração:** Pera (14), Jasmim (11), Peónia (9), Gerânio (3), White Peach, Framboesa
 **Notas de fundo:** Chantilly (71), Marshmallow (55), Cotton Candy (32), Fava Tonka (30), Madeira de Cedro (13)
@@ -1106,7 +1106,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 *Fontes: fragrantica*
 
 ## Khair Felicity
-**Género:** Unissex · **Família:** Floral Oriental · **Inspiração:** The Wedding Silk Santal - Kayali (~85%) · **Faixa de preço de referência:** R$100-180
+**Ano:** 2025 · **Género:** Unissex · **Família:** Floral Oriental · **Inspiração:** The Wedding Silk Santal - Kayali (~85%) · **Faixa de preço de referência:** R$100-180
 **Notas de topo:** Champagne (73), Frésia (51), Cassis (29)
 **Notas de coração:** Almíscar (64), Jasmim (24), May Rose
 **Notas de fundo:** Açúcar (100), Baunilha (98), Almíscar (64)
@@ -1114,8 +1114,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 1371 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2604/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Cotton Abyed, Dulzura Vanilla Envie, Le Paon
-**Perfil oposto:** Moonstone Bleu, Fresh As Citrus
+**Sugestão mais próxima / similares:** Cotton Abyed, Dulzura Vanilla Envie, Swar Al Dahab
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Khair Peach Delulu
@@ -1153,7 +1153,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.4103/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Jean Lowe Ombre, Jean Lowe Noir, Ombre Oud Intense Black
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** HADI, Fierte Luna
 *Fontes: fragrantica*
 
 ## Lueur d'Espoir Arena
@@ -1165,8 +1165,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 46 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3478/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Jean Lowe Noir, Azzure Oud, Poise
-**Perfil oposto:** Cedrus Blanc, Moonstone Bleu
+**Sugestão mais próxima / similares:** Jean Lowe Noir, Azzure Oud, Smoke Show
+**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Lueur d'Espoir Arena Intense
@@ -1190,7 +1190,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 112 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1518/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Island Dreams, DXB, Himalaya
+**Sugestão mais próxima / similares:** Island Dreams, DXB, Mazaaj Rhythm
 *Fontes: fragrantica*
 
 ## Lueur d'Espoir Serene Grove
@@ -1213,7 +1213,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.1/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Jean Lowe Nouveau, Jacques Yves Imaginari, Flame Pure Woods
-**Perfil oposto:** So Candid, Inflorescence
+**Perfil oposto:** ODYSSEY BA HA MAS, Parfum 5 Thirsty
 *Fontes: fragrantica*
 
 ## Lueur d’Espoir Silhouette
@@ -1229,7 +1229,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 *Fontes: fragrantica*
 
 ## MARSHMALLOW BLUSH
-**Género:** Unissex · **Família:** Gourmand · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Gourmand · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Morango (81), Framboesa (19), Limão (3)
 **Notas de coração:** Ambroxan (9), Flor de Laranjeira
 **Notas de fundo:** Marshmallow (100), Almíscar (23)
@@ -1250,7 +1250,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.32/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Azzure Oud, Oud Madness, Sequence
-**Perfil oposto:** Chic Velvet Vert Secret, Imperial Tiara
+**Perfil oposto:** Yashita, Hayaz Pearl
 *Fontes: fragrantica*
 
 ## Manaal
@@ -1287,7 +1287,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.6541/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Mango Skin, La Fede Aura Manga Splash, Love Hibiscus
-**Perfil oposto:** Existence, Garnet
+**Perfil oposto:** Iconic Dubai I, Hawas Fire
 *Fontes: fragrantica*
 
 ## Mawj Appletini
@@ -1324,7 +1324,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.108/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Atmosphere, Kismet Lunar Magic, Desert Angel Blue Night
-**Perfil oposto:** Mayar, Shaghaf Oud Elixir
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Mehwish
@@ -1349,7 +1349,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.8476/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** ODYSSEY BLACK FOREST, Modest Pour Femme Deux, Venom of Love
-**Perfil oposto:** Amber Sogara, Fresh As Citrus
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## Miel Obscura
@@ -1374,11 +1374,11 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.5402/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Fursan White, Infrad Luxe, Aura Gold
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** White Jasmine & Mint, Gharam
 *Fontes: fragrantica*
 
 ## Minya
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Bitter Peach (~70%) · **Faixa de preço de referência:** R$100-180
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Tom Ford Bitter Peach (~70%) · **Faixa de preço de referência:** R$100-180
 **Notas de topo:** Amêndoa (100), Pistachio (80)
 **Notas de coração:** Heliotrópio (21), Jasmim (1)
 **Notas de fundo:** Baunilha (83), Salted Caramel (71), Sândalo
@@ -1387,7 +1387,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.2484/5
 **Sensação e ocasiões (leitura editorial):** doçura macia e cremosa — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Cheirosa 62, Anhaar Dune, Bodacious
-**Perfil oposto:** Existence, Fresh As Citrus
+**Perfil oposto:** Oud Luxuria, Eau Debonaire
 *Fontes: fragrantica*
 
 ## Minya Caramel Dulce
@@ -1400,7 +1400,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.8165/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Biscotti Caramel Pop, Molten Caramel, Tempt Me Not
-**Perfil oposto:** Chic Velvet Vert Secret, Maria
+**Perfil oposto:** Ruh Al Ward, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Minya Coco Lush
@@ -1412,8 +1412,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 193 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7513/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Emporio Armani She, Heat, Wonderstruck
-**Perfil oposto:** Moonstone Bleu, Ocean Blue
+**Sugestão mais próxima / similares:** Heat, Emporio Armani She, Wonderstruck
+**Perfil oposto:** Patchouli, Signature Brown
 *Fontes: fragrantica*
 
 ## Misty Dawn Musk Collection
@@ -1438,7 +1438,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.1295/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Caramello, Chocolate Queen, Minya Caramel Dulce
-**Perfil oposto:** Amber Sogara, Lazuli
+**Perfil oposto:** Nicocello, Turath Malaki
 *Fontes: fragrantica*
 
 ## Mysterium
@@ -1451,7 +1451,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.2148/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Desert Rose, Itqan Gold, Fate Woman
-**Perfil oposto:** Ocean Deep, Soryani Pour Homme
+**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
 *Fontes: fragrantica*
 
 ## NOUF
@@ -1475,7 +1475,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3636/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Eladaria, Nada Whimsical, Katarina Leaf
+**Sugestão mais próxima / similares:** Eladaria, Katarina Leaf, Nada Whimsical
 *Fontes: fragrantica*
 
 ## Nada Whimsical
@@ -1500,7 +1500,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.2105/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Lust For Sun, Lynked Forever, Goddess
-**Perfil oposto:** Tribute, Lelas Chilly Chill
+**Perfil oposto:** Expose Unisexe, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Nile Whispers
@@ -1512,8 +1512,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 36 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.3611/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Eyes Closed, Cocoa Morado, Kouros
-**Perfil oposto:** Butterfly 3, Cinderella
+**Sugestão mais próxima / similares:** Eyes Closed, Cocoa Morado, Atoof
+**Perfil oposto:** Ruh Al Ward, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## North Stag Expressions I Un
@@ -1537,7 +1537,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 166 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.512/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Layton Eau de Parfum, Royal Paragon, Azure Velvet
+**Sugestão mais próxima / similares:** Layton, Royal Paragon, Azure Velvet
 *Fontes: fragrantica*
 
 ## North Stag Expressions III Trois
@@ -1573,7 +1573,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 314 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9777/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Lovely Chèrie, Spartacus, Royal Amber Oud pour Homme
+**Sugestão mais próxima / similares:** Lovely Chèrie, Tardes, Spartacus
 *Fontes: fragrantica*
 
 ## Ophidian Mango Bliss
@@ -1610,7 +1610,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.4/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** Silver Mountain Water, Club de Nuit Sillage, Supremacy In Heaven
-**Perfil oposto:** Miss Armaf Attitude, Pride
+**Perfil oposto:** Oud Madness, Veteran Oud
 *Fontes: fragrantica*
 
 ## Oravéa
@@ -1647,7 +1647,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.0638/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oud for Greatness, Haltane, Supremacy in Oud
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Oud Indonesian
@@ -1659,7 +1659,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 102 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1471/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Gold Rose Oudh, Oud Noir Intense Parfum, Mukhalat Barq
+**Sugestão mais próxima / similares:** Gold Rose Oudh, Oud Noir Intense Parfum, Attar Mubakhar
 *Fontes: fragrantica*
 
 ## Oud Royal
@@ -1684,7 +1684,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.1453/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oud Satin Mood, Baroque Satin Oud, Velvet Rose & Oud
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Oud Wahaaj
@@ -1696,7 +1696,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Wafa, Harrods Exclusive, African Leather
+**Sugestão mais próxima / similares:** Wafa, African Leather, Harrods Exclusive
 *Fontes: fragrantica*
 
 ## Overdose Killer Oud
@@ -1747,7 +1747,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 711 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.128/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** SHAMS AL EMARAT KHUSUSI GLAZE & GLOW, Amorous Intense, Infamy
+**Sugestão mais próxima / similares:** Amorous Intense, SHAMS AL EMARAT KHUSUSI GLAZE & GLOW, Alora
 *Fontes: fragrantica*
 
 ## Perseviron Fig Hug
@@ -1766,7 +1766,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Género:** Unissex · **Família:** Oriental Gourmand · **Inspiração:** Yum Boujee Marshmallow (~85%)
 
 ## Pinkling
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Sirène - Fragrance du Bois (~85%) · **Faixa de preço de referência:** R$100-180
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Sirène - Fragrance du Bois (~85%) · **Faixa de preço de referência:** R$100-180
 **Notas de topo:** Cereja (100), Açafrão (52), Leite (38)
 **Notas de coração:** Fumaça (96), Benjoim (62), Flores Brancas
 **Notas de fundo:** Nagarmotha (74), Âmbar (52), Almíscar (32)
@@ -1774,8 +1774,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 167 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8144/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Just Anabi, Acqua di Nabeel Absolute, Cherry Gossip
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Just Anabi, Emir Frenetic Delicieuse, Cherry Gossip
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: fragrantica*
 
 ## Plum Liquor
@@ -1812,7 +1812,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Armani Code, Halfeti Cedar, Joop Homme
-**Perfil oposto:** Amber Sogara, Craze Bleu
+**Perfil oposto:** Absolute Chill, Fresh
 *Fontes: fragrantica*
 
 ## Prodigy Noir
@@ -1825,11 +1825,11 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.2655/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Changing Constance, December Ambar, SHAMS AL EMARAT KHUSUSI ICED PETAL
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## QISSA PINK
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Coco (76), Maçã (47)
 **Notas de coração:** Jasmim (50), Rosa (42), Violeta (38)
 **Notas de fundo:** Baunilha (100), Açúcar (89), Sândalo (9), Madeira de Cedro (6), Patchouli
@@ -1838,7 +1838,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.0485/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Zukhruf Pink, Nuha, Nyla
-**Perfil oposto:** Adventurous, Gharam
+**Perfil oposto:** Gharam, Adventurous
 *Fontes: fragrantica*
 
 ## Qawafi
@@ -1893,7 +1893,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## REHAM VANILLA MOOD
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Ambrette (100), Notas Ozónicas (25), Gengibre (10)
 **Notas de coração:** Mirra (65), Benjoim (40), Íris (raiz)
 **Notas de fundo:** Baunilha (100), Couro (50), Almíscar (50)
@@ -1902,7 +1902,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.1967/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Sensual Vanilla, Sensual Vanilla, Junoon Velvet Pour Homme
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## RUA
@@ -1978,7 +1978,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 *Fontes: fragrantica*
 
 ## Rifaaqat Adorn
-**Género:** Unissex · **Família:** Oriental Gourmand · **Inspiração:** Tuxedo - YSL (~85%) · **Faixa de preço de referência:** R$100-180
+**Ano:** 2024 · **Género:** Unissex · **Família:** Oriental Gourmand · **Inspiração:** Tuxedo - YSL (~85%) · **Faixa de preço de referência:** R$100-180
 **Notas de topo:** Pimenta Rosa (38), Coentro (14), Tangerina, Violeta
 **Notas de coração:** Patchouli (100), Cedro (73), Musgo de Carvalho (25)
 **Notas de fundo:** Âmbar Cinzento (41), Benjoim (28), Baunilha (17)
@@ -1987,7 +1987,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.057/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tuxedo, The Tux, Turathi Brown Homme
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, HADI
 *Fontes: fragrantica*
 
 ## Romance Reverie
@@ -2024,7 +2024,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.8214/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Another 13, CK One, After Dark
-**Perfil oposto:** Somow Al Rasasi Lamaan Lavender Oud, Oud Lavender
+**Perfil oposto:** ODYSSEY BA HA MAS, Aubade
 *Fontes: fragrantica*
 
 ## Strawberry Pound Cake
@@ -2048,8 +2048,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 85 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.4588/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** The Artist No. 2, Al Mas, Shams Al Doha
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** The Artist No. 2, Shams Al Doha, Al Mas
+**Perfil oposto:** ODYSSEY BA HA MAS, Millésime Impérial
 *Fontes: fragrantica*
 
 ## Sunrise Killer Oud
@@ -2071,8 +2071,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 389 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8252/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Salvatore Ferragamo Pour Femme, Tommy Girl, Mandarino di Amalfi
-**Perfil oposto:** Tribute, Prodigy Noir
+**Sugestão mais próxima / similares:** Salvatore Ferragamo Pour Femme, Mandarino di Amalfi, Tommy Girl
+**Perfil oposto:** Hyrax, Baroque Rouge Extrait
 *Fontes: fragrantica*
 
 ## Taskeen
@@ -2097,7 +2097,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.3405/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Bianco Latte, Tiramisu Caramel, Cream Velvet
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Taskeen Lactéa Divina
@@ -2110,7 +2110,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.9215/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Grecia, Good Girl, Coconut Leche
-**Perfil oposto:** Amber Sogara, Cedrus Blanc
+**Perfil oposto:** Absolute Chill, Daring Blue For Life
 *Fontes: fragrantica*
 
 ## Taskeen Wowie
@@ -2122,7 +2122,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 352 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9688/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** PERSEVIRON, V, Minya Caramel Dulce
+**Sugestão mais próxima / similares:** V, PERSEVIRON, Minya Caramel Dulce
 *Fontes: fragrantica*
 
 ## Thailand Oud in Cairo
@@ -2134,8 +2134,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 102 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.951/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Overdose Killer Oud, Al Bashiq, Sultan The Conqueror
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Sugestão mais próxima / similares:** Al Bashiq, Overdose Killer Oud, Sultan The Conqueror
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## The Show Magnifique
@@ -2147,7 +2147,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 73 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0548/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Oriana, MARSHMALLOW BLUSH, Strawberry Pound Cake
+**Sugestão mais próxima / similares:** Oriana, MARSHMALLOW BLUSH, Strawberry Daiquiri
 *Fontes: fragrantica*
 
 ## Tiramisu Speculoos
@@ -2160,7 +2160,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.0444/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Sugar Me Carrot Cake, Rose Light Pink, Black Elixir
-**Perfil oposto:** Oud Laki, Cinderella
+**Perfil oposto:** Star Magnolia, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Tranquil Night Musk Collection
@@ -2188,22 +2188,22 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.0833/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Faten White, Dame, Luxe Journey
-**Perfil oposto:** Moonstone Bleu, SULTAN AL LAIL
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## VOUX BLUE OUD
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas:** Agarwood (100), Oud (100), Oriental notes (71), Notas Frutadas (57), Notas Florais (43), Notas Amadeiradas (29), Ládano (29), Olívano (14), Âmbar Cinzento
 **Acordes:** âmbar (100), especiado quente (41), oud (39), amadeirado (38), frutado (31), floral (28), almiscarado (20), especiado fresco (19)
 **Desempenho (comunidade, 25 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.12/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** More Than Words, Rouge Lights, Thaqaf
-**Perfil oposto:** So Candid, Melted Sugar
+**Perfil oposto:** NAJME, RAFEEF
 *Fontes: fragrantica*
 
 ## VOUX PATISSERIE
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cardamomo (98), Tangerina (93), Açafrão (54)
 **Notas de coração:** Maçã (16), Rosa
 **Notas de fundo:** Baunilha (100), Sândalo (61)
@@ -2215,7 +2215,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 *Fontes: fragrantica*
 
 ## VOUX SPICES
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas:** Sândalo (100), Notas Especiadas (67), Patchouli, Allspice, Manjericão
 **Acordes:** amadeirado (100), especiado quente (95), especiado fresco (69), atalcado (38), patchouli (38), aromático (35), balsâmico (27), herbal (23)
 **Desempenho (comunidade, 23 votos):** fixação longa · projecção forte
@@ -2228,7 +2228,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Género:** Unissex · **Família:** Âmbar · **Faixa de preço de referência:** R$70-250
 
 ## VOUX VIOLETTE
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Abacaxi (90), Jacinto (60)
 **Notas de coração:** Íris (100), Pimenta Rosa, Jasmim
 **Notas de fundo:** Almíscar (100), Patchouli (50), Baunilha (20), Vetiver (10), Âmbar
@@ -2237,11 +2237,11 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.9355/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Philos Centro, Rabab Gems, Lelas Joya
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Perfil oposto:** Oud Luxuria, Fresh
 *Fontes: fragrantica*
 
 ## VOUX ZINGY
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Manjericão (100), Limão (67), Cidra (54), Bergamota (53)
 **Notas de coração:** Verbena (74), Jasmim (21), Ambrettolide
 **Notas de fundo:** Almíscar (38)
@@ -2250,7 +2250,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.0474/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Hawas Verde, Factory Edition: Ultra Citrus, Basil & Neroli
-**Perfil oposto:** Mayar, Tribute
+**Perfil oposto:** Kayaan Classic, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Vibrant Orange & Neroli
@@ -2290,7 +2290,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 *Fontes: fragrantica*
 
 ## Vibrant Vetiver Delight
-**Género:** Unissex · **Família:** Cítrico Amadeirado · **Inspiração:** Bal d'Afrique - Byredo (~85%) · **Faixa de preço de referência:** R$100-180
+**Ano:** 2022 · **Género:** Unissex · **Família:** Cítrico Amadeirado · **Inspiração:** Bal d'Afrique - Byredo (~85%) · **Faixa de preço de referência:** R$100-180
 **Notas de topo:** Limão de Amalfi (100), Bergamota (76), Cassis (59), African Orange Flower (48)
 **Notas de coração:** Ciclame (32), Violeta (9), Jasmim (6)
 **Notas de fundo:** Vetiver (68), Almíscar (42), Cedro da Virgínia (28), Âmbar
@@ -2299,7 +2299,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.2404/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Bal d'Afrique, 1872 for Women, Silver Concentrated Perfume Oil
-**Perfil oposto:** The True Bold, Oud Velvet Mood
+**Perfil oposto:** Oud Madness, Veteran Oud
 *Fontes: fragrantica*
 
 ## Virilis
@@ -2371,8 +2371,8 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Erba Pura, Habiba, Fame Parfum
-**Perfil oposto:** Moonstone Bleu, Fresh As Citrus
+**Sugestão mais próxima / similares:** Erba Pura, Fame Parfum, Habiba
+**Perfil oposto:** Lelas Chilly Chill, Wow Oud 53
 *Fontes: fragrantica*
 
 ## Wayfarer
@@ -2397,7 +2397,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.537/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Voux Elegante, Supremacy Gala, Melted Sugar
-**Perfil oposto:** Amber Sogara, Ya'E
+**Perfil oposto:** Khashab Al Oud, Nicocello
 *Fontes: fragrantica*
 
 ## Wild and Tobacco
@@ -2410,7 +2410,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.3462/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Red Tobacco, Signatures No II, Farah
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## ZAMAN AL ULA
@@ -2423,7 +2423,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.3158/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Date Caramel, Affogato al Caffè, Biscotti Date Toffee
-**Perfil oposto:** Amber Sogara, Lazuli
+**Perfil oposto:** Absolute Chill, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Zahi
@@ -2447,7 +2447,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Desempenho (comunidade, 114 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7018/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Bake Me Happy, Italiano Vivo, FASIO POUR FEMME
+**Sugestão mais próxima / similares:** Bake Me Happy, Italiano Vivo, Secret Musk
 *Fontes: fragrantica*
 
 ## Zariya
@@ -2484,7 +2484,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 3.8378/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Cocoa Morado, Swar Seduire, Overdose Killer Oud
-**Perfil oposto:** So Candid, Inflorescence
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Zodiac Solmaris
@@ -2497,7 +2497,7 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.4394/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** ODYSSEY BA HA MAS, Imperial Ocean, Raqm
-**Perfil oposto:** Mayar, Shaghaf Oud Elixir
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Zodiac Stratos
@@ -2510,5 +2510,5 @@ Paris Corner (linha Emir) é uma das marcas árabes com melhor relação custo-b
 **Avaliação da comunidade:** 4.0192/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Abadi Opulent, Ripple, Blue Hawk
-**Perfil oposto:** Mayar, Tabac
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*

@@ -9,7 +9,7 @@
 Arabiyat Prestige é linha premium árabe com clones sofisticados. Fahad Regal (Vanille Antique Byredo) e Marwa (Imagination LV) são aclamados.
 
 ## Fahad Regal
-**Género:** Unissex · **Família:** Oriental Gourmand · **Inspiração:** Vanille Antique - Byredo (~85%) · **Faixa de preço de referência:** R$90-150 · **Perfumista:** Mustafa Firoz
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Gourmand · **Inspiração:** Vanille Antique - Byredo (~85%) · **Faixa de preço de referência:** R$90-150 · **Perfumista:** Mustafa Firoz
 **Notas de topo:** Ciclame (55)
 **Notas de coração:** Ládano
 **Notas de fundo:** Baunilha (100), Madeira de Cedro (64), Almíscar (27)
@@ -21,7 +21,7 @@ Arabiyat Prestige é linha premium árabe com clones sofisticados. Fahad Regal (
 *Fontes: fragrantica*
 
 ## Marwa
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Imagination - Louis Vuitton (~70%) · **Faixa de preço de referência:** R$90-150
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Imagination - Louis Vuitton (~70%) · **Faixa de preço de referência:** R$90-150
 **Notas de topo:** Bergamota da Calábria (32), Limão (19), Sicilian Orange
 **Notas de coração:** Nigerian Ginger (100), Ceylon Cinnamon (41), Tunisian Neroli (23)
 **Notas de fundo:** Ambroxan (75), Chinese Black Tea (67), Olívano (44), Madeira de Guaiaco (43)

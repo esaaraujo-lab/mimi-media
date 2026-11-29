@@ -13,7 +13,7 @@ British car maker whose fragrance line carries its name.
 **Notas de coração:** Gengibre, Flor de Laranjeira, Lótus
 **Notas de fundo:** Sândalo, Benjoim, Almíscar
 **Sugestão mais próxima / similares:** Blue Jeans, Oceania, Dunescape
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Classic Black
@@ -21,5 +21,5 @@ British car maker whose fragrance line carries its name.
 **Notas de topo:** Laranja, Tangerina, Maçã
 **Notas de coração:** Chá, Noz-Moscada, Cardamomo
 **Notas de fundo:** Madeira de Cedro, Almíscar, Sândalo
-**Sugestão mais próxima / similares:** Cefiro, Sacrifice for Him, Faris
+**Sugestão mais próxima / similares:** Cefiro, Sacrifice for Him, Historic Olmeda
 *Fontes: scento*

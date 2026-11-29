@@ -11,7 +11,7 @@
 Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (Stronger With You Leather) e Divine (Attrape-Rêves LV) são aclamados.
 
 ## AYKA
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Tangerina (100), Cítricos (100), Peónia (100)
 **Notas de coração:** Rosa (100), Osmanthus
 **Notas de fundo:** Sândalo (100), Patchouli (100), Pimenta Rosa
@@ -35,7 +35,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 *Fontes: fragrantica*
 
 ## Aquatica
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Virgin Island Water - Creed (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Virgin Island Water - Creed (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Lima (100), Coconut Milk (69), Bergamota (28), Tangerina (13)
 **Notas de coração:** Sugar Cane (33), Jasmim (7), Hibiscus (3), Gardénia (2)
 **Notas de fundo:** Almíscar (20), Rum (20), Fava Tonka (11), Patchouli
@@ -56,7 +56,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Avaliação da comunidade:** 4.1572/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** For Men, Acqua di Giò Elixir, Radical Blue Man
-**Perfil oposto:** Immortal, Ilham al Oud
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Cadiz
@@ -81,7 +81,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Avaliação da comunidade:** 4.2139/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Noble Cedar, Bal d'Afrique, Soothing Zephyr
-**Perfil oposto:** Mayar, Tabac
+**Perfil oposto:** Amazonas Solstice, 2000 - The Roots
 *Fontes: fragrantica*
 
 ## Cordova
@@ -93,11 +93,11 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 114 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8158/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Absolute Pour Homme, Secret Adventure
+**Sugestão mais próxima / similares:** Gucci Guilty Absolute, Secret Adventure, Absolute Pour Homme
 *Fontes: fragrantica*
 
 ## Corium
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Stronger With You Leather - Armani (~70%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Stronger With You Leather - Armani (~70%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Chestnut (80), Especiarias (34), Elemi (12)
 **Notas de coração:** Sálvia
 **Notas de fundo:** Baunilha (100), Couro (83), Oud (1)
@@ -121,7 +121,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 *Fontes: fragrantica*
 
 ## Dahliya
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Magnólia (80), Melão (80), Tangerina (60), Bergamota (60), Pêssego (60), Pera (60)
 **Notas de coração:** Frésia (100), Lírio-do-Vale (80), Jasmim (60), Violeta (60), Orquídea (60), Rosa (60), Ameixa (20), Tuberosa
 **Notas de fundo:** Cedro (80), Almíscar (80), Baunilha (60), Amora (20)
@@ -130,7 +130,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** J'adore, J'adore Parfum d'eau, Valaya
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Perfil oposto:** Anamaria Prodan, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Dark Leather
@@ -164,7 +164,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Avaliação da comunidade:** 4.1765/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Gucci Guilty Absolute, Ghayath, Dedicate
-**Perfil oposto:** 9PM, Y
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Fresh Wave
@@ -180,7 +180,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 *Fontes: fragrantica*
 
 ## Granada
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Hawas - Rasasi (~70%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Hawas - Rasasi (~70%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Limão (29), Bergamota (14), Maçã (14), Canela
 **Notas de coração:** Aquatic notes (100), Cardamomo (43), Ameixa (29), Flor de Laranjeira (14)
 **Notas de fundo:** Almíscar (29), Patchouli (14), Âmbar Cinzento (14), Driftwood
@@ -192,7 +192,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 *Fontes: fragrantica*
 
 ## Imperia
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota (100), Maçã (41), Hortelã (23), Elemi (18)
 **Notas de coração:** Patchouli (23), Jasmim (9), Rosa (5), Sândalo
 **Notas de fundo:** Musgo de Carvalho (91), Cedro (82), Âmbar (9), Almíscar (5)
@@ -201,7 +201,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Avaliação da comunidade:** 3.8253/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Aventus, Club de Nuit Intense Man, Supremacy Not Only Intense
-**Perfil oposto:** 9PM, Y
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Imperia Legacy
@@ -229,7 +229,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 *Fontes: fragrantica*
 
 ## Jungle Vibe
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Santal Greenery - Dries Van Noten (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Santal Greenery - Dries Van Noten (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Figo (57), Toranja (12), Bergamota
 **Notas de coração:** Notas Verdes (100), Aquatic notes (3)
 **Notas de fundo:** Sândalo (15)
@@ -244,7 +244,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Kiss
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Morango (100), Coco (79), Praliné (50), Framboesa (37)
 **Notas de coração:** Condensed Milk (100), Caramelo (54), Flor de Laranjeira (1), White Blossom
 **Notas de fundo:** Baunilha (68), Fava Tonka (28), Sândalo (10), Almíscar (10)
@@ -253,11 +253,11 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Avaliação da comunidade:** 3.8351/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Miami Shake, Infrad Luxe, Molten Caramel
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** Star Magnolia, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Lion
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Ultra Male - JPG (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2024 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Ultra Male - JPG (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Lavanda (76), Pera (69), Hortelã (36), Bergamota (11)
 **Notas de coração:** Canela (46), Sálvia Esclareia (12), Cominho (1)
 **Notas de fundo:** Baunilha (100), Âmbar (40), Cedro (8), Patchouli
@@ -302,7 +302,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Avaliação da comunidade:** 4.0961/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** Bleu de Chanel Parfum, Icon, Risala
-**Perfil oposto:** Y, 1 Million
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Obsidian
@@ -318,7 +318,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 *Fontes: fragrantica*
 
 ## Ocean Rush
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cascalone (100), Aquozone (94), Bergamota (75), Green Mandarin (19)
 **Notas de coração:** Lavanda (31), Cipreste (19), Alecrim (13)
 **Notas de fundo:** Âmbar (31), Almíscar (31), Patchouli
@@ -327,11 +327,11 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Avaliação da comunidade:** 3.4328/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Versace Pour Homme, Pacific Aura, Light Blue Eau Intense Pour Homme
-**Perfil oposto:** Elysian, Immortal
+**Perfil oposto:** Ilham al Oud, ASQ Intense for Men
 *Fontes: fragrantica*
 
 ## PACIFIC ALOHA
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Laranja Sanguínea (16), Melão (16), Limão (7)
 **Notas de coração:** Melancia (100), Coco (63)
 **Notas de fundo:** Marine notes (37), Madeira de Âmbar (13), Cacau
@@ -355,7 +355,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 *Fontes: fragrantica*
 
 ## Pacific Aura
-**Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Cítrico Amadeirado · **Inspiração:** Pacific Chill - Louis Vuitton (~85%) · **Faixa de preço de referência:** R$90-160
+**Ano:** 2025 · **Género:** Unissex · **Concentração:** eau-de-parfum · **Família:** Cítrico Amadeirado · **Inspiração:** Pacific Chill - Louis Vuitton (~85%) · **Faixa de preço de referência:** R$90-160
 **Notas de topo:** Tangerina (100), Hortelã (94), Cidra (87), Bergamota (69), Cassis (32), Coentro
 **Notas de coração:** Manjericão (23), Carrot (14), Rosa (2)
 **Notas de fundo:** Figo (34), Ambroxan (28), Âmbar (6)
@@ -367,7 +367,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 *Fontes: fragrantica, scento*
 
 ## Pharaoh
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Açafrão (50), Cardamomo (38), Boozy Notes (17), Cade oil (13)
 **Notas de coração:** Camurça (100), Benjoim (35), Café (15)
 **Notas de fundo:** Baunilha (69), Madeira de Guaiaco (33), Fava Tonka (33), Madeira de Âmbar (19), Ládano
@@ -391,7 +391,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## RAYHAAN ELIXIR
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Hortelã (46), Bergamota
 **Notas de coração:** Lavanda (44), Benjoim (38)
 **Notas de fundo:** Baunilha (100), Fava Tonka (56)
@@ -427,7 +427,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Avaliação da comunidade:** 4.0899/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Coco Mademoiselle, Club de Nuit Woman, Infinity For Men
-**Perfil oposto:** Miraj Exclusif, Aqua
+**Perfil oposto:** Valentino Donna Born in Roma Intense, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Royal Wood
@@ -467,7 +467,7 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 *Fontes: fragrantica*
 
 ## Tiger
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Noz-Moscada (100), Cravo-da-Índia (97), Limão
 **Notas de coração:** Leite (38), Rosa (30), Davana (18)
 **Notas de fundo:** Âmbar (87), Patchouli (47), Incenso (olívano) (45), Ládano (27)
@@ -476,11 +476,11 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Avaliação da comunidade:** 4.197/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Halfeti, The Blazing Mr Sam, Apex
-**Perfil oposto:** Al Barari Shore, Deux Cent Douze VIP Black
+**Perfil oposto:** Infinite Pour Homme, Disclosure Adventure
 *Fontes: fragrantica*
 
 ## Tonquin Giza
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Especiarias (38), Cacau
 **Notas de coração:** Bitter Almond (97), Cumarina (65)
 **Notas de fundo:** Fava Tonka (100), Baunilha (97)
@@ -500,8 +500,8 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Desempenho (comunidade, 824 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0789/5
 **Sensação e ocasiões (leitura editorial):** clima de verão e férias — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Beach Party, Gelato Mango Tango, Guava Colada
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Sugestão mais próxima / similares:** Beach Party, Gelato Mango Tango, Aiman
+**Perfil oposto:** Saaq Al Oud, Fresh
 *Fontes: fragrantica*
 
 ## Tropical Vibes
@@ -517,11 +517,11 @@ Rayhaan é marca árabe em ascensão. Aquatica (Virgin Island Water), Corium (St
 **Avaliação da comunidade:** 4.382/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Royal Blend Sequoia, Sharaf Divine, Kismet Magic
-**Perfil oposto:** Ibreez Pour Homme, Skin Couture Men
+**Perfil oposto:** Solo Pour Homme Blue, Surf
 *Fontes: fragrantica*
 
 ## Wolf
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cardamomo (25)
 **Notas de coração:** Toffee (100)
 **Notas de fundo:** Madeira de Âmbar

@@ -7,7 +7,7 @@
 <details> <summary>📖 Detalhes olfativos completos — Guerlain</summary> #### 75. Mon Guerlain (Guerlain) - **Marca:** Guerlain - **Ano de lançamento:** 2017 - **Gênero:** Feminino - **Família Olfativa:** Oriental Gourmand Lavanda - **Notas de Topo:** Lavanda, Bergamota - **Notas de Coração:** Iris, Jasmim Sambac, Rosa - **Notas de Fundo:** Baunilha de Taiti, Cumarina, Sândalo, Tonka - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Dia, Noite, Trabalho - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 500-1.000 - **Descrição:** Lavanda baunilha Guerlain — elegância feminina moderna clássica. #### 76. Shalimar (Guerlain) - **Marca:** Guerlain - **Ano de lançamento:** 1925 - **Gênero:** Feminino - **Família Olfativa:** Oriental Amadeirado - **Notas de Topo:** Bergamota, Limão, Mandarina - **Notas de Coração:** Iris, Jasmim, Rosa - **Notas de Fundo:** Baunilha, Incenso, Opopanax, Sândalo, Almiscar - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Sedução - **Fixação:** 12h+ - **Faixa de preço (BRL):** R$ 600-1.200 - **Descrição:** O lendário — primeiro oriental da história. Baunilha bergamota ícone Guerlain. #### 77. La Petite Robe Noire (Guerlain) - **Marca:** Guerlain - **Ano de lançamento:** 2009 - **Gênero:** Feminino - **Família Olfativa:** Frutado Gourmand - **Notas de Topo:** Ameixa, Amêndoa, Bergamota, Limão - **Notas de Coração:** Rosa, Peônia, Flor de Cerejeira - **Notas de Fundo:** Almiscar, Chá Verde, Madeira, Âmbar - **Melhor estação:** Primavera, Outono - **Ocasião ideal:** Dia, Noite, Trabalho - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 400-800 - **Descrição:** Ameixa rosa chá verde — feminino Guerlain moderno doce. #### 78. L'Homme Idéal (Guerlain) - **Marca:** Guerlain - **Ano de lançamento:** 2014 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Aromático - **Notas de Topo:** Laranja Amarga, Bergamota, Toranja - **Notas de Coração:** Amêndoa, Rosa, Sálvia - **Notas de Fundo:** Couro, Vetiver, Cedro, Almiscar - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Dia, Noite, Trabalho - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 450-900 - **Descrição:** Amêndoa couro masculino — homem ideal Guerlain clássico moderno. #### 79. Vetiver (Guerlain) - **Marca:** Guerlain - **Ano de lançamento:** 1959 - **Gênero:** Masculino - **Família Olfativa:** Vetiver Aromático - **Notas de Topo:** Bergamota, Limão, Pimenta, Noz-Moscada - **Notas de Coração:** Vetiver, Tabaco, Rosa - **Notas de Fundo:** Couro, Almiscar, Sândalo, Cedro - **Melhor estação:** Primavera, Outono - **Ocasião ideal:** Dia, Trabalho, Eventos - **Fixação:** 8-10h - **Faixa de preço (BRL):** R$ 400-800 - **Descrição:** Vetiver clássico masculino — pioneiro vetiver Guerlain histórico. #### 80. L'Homme Idéal EDP (Guerlain) - **Marca:** Guerlain - **Ano de lançamento:** 2016 - **Gênero:** Masculino - **Família Olfativa:** Amadeirado Aromático - **Notas de Topo:** Ameixa, Bergamota, Folhas de Violeta - **Notas de Coração:** Amêndoa, Rosa, Sálvia - **Notas de Fundo:** Couro, Sândalo, Almiscar Branco - **Melhor estação:** Outono, Inverno - **Ocasião ideal:** Noite, Eventos, Trabalho - **Fixação:** 10-12h - **Faixa de preço (BRL):** R$ 500-900 - **Descrição:** Versão EDP do Ideal — amêndoa couro intensificado. </details> ---
 
 ## Angélique Noire
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Daniela Andrier
+**Ano:** 2005 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Daniela Andrier
 **Notas de topo:** Angelica (100), Pera (33), Pimenta Rosa
 **Notas de coração:** Jasmim (18), Caraway (4)
 **Notas de fundo:** Angelica (100), Baunilha (97), Cedro (7)
@@ -15,11 +15,11 @@
 **Desempenho (comunidade, 5070 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.403/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Boulevard of New York, Le Parfait Mon Amour, Fame Parfum
+**Sugestão mais próxima / similares:** Le Parfait Mon Amour, Boulevard of New York, Fame Parfum
 *Fontes: fragrantica, scento*
 
 ## Aqua Allegoria Bergamote Calabria
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Delphine Jelk, Thierry Wasser
+**Ano:** 2017 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Delphine Jelk, Thierry Wasser
 **Notas de topo:** Bergamota da Calábria (100), Petitgrain (35)
 **Notas de coração:** Gengibre (32), Cardamomo (7)
 **Notas de fundo:** Almíscar Branco (4), Notas Amadeiradas
@@ -31,7 +31,7 @@
 *Fontes: fragrantica, scento*
 
 ## Aqua Allegoria Florabloom
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Delphine Jelk
+**Ano:** 2024 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Delphine Jelk
 **Notas de topo:** Manga (44), Bergamota (9), Lima
 **Notas de coração:** Tuberosa (100), Violeta (40), Rosa (37), Íris (26)
 **Notas de fundo:** Coco (67), Almíscar (63), Sândalo (16)
@@ -39,11 +39,11 @@
 **Desempenho (comunidade, 871 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6969/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Virgin Island Water, A, Feather Bloom
+**Sugestão mais próxima / similares:** Virgin Island Water, Special Nights, A
 *Fontes: fragrantica, scento*
 
 ## Aqua Allegoria Forte Mandarine Basilic
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Delphine Jelk
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Delphine Jelk
 **Notas de topo:** Tangerina (100), Manjericão (48), Cassis (12)
 **Notas de coração:** Flor de Laranjeira (33), Mel (33), Rosa Búlgara (2), Anis
 **Notas de fundo:** Baunilha (28), Sândalo (12)
@@ -55,7 +55,7 @@
 *Fontes: fragrantica, scento*
 
 ## Aqua Allegoria Forte Nerolia Vetiver
-**Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Delphine Jelk
+**Ano:** 2023 · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Delphine Jelk
 **Notas de topo:** Fig Leaf (57), Bergamota (46), Petitgrain (35)
 **Notas de coração:** Neroli (100), Figo (38), Rosa
 **Notas de fundo:** Vetiver (65), Cedro (16), Fava Tonka
@@ -63,11 +63,11 @@
 **Desempenho (comunidade, 1153 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0052/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Chrome, Parfum 5 Thirsty, Mirage Woman
+**Sugestão mais próxima / similares:** Chrome, Mirage Woman, Parfum 5 Thirsty
 *Fontes: fragrantica, scento*
 
 ## Aqua Allegoria Herba Fresca
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Jean-Paul Guerlain, Mathilde Laurent
+**Ano:** 1999 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Jean-Paul Guerlain, Mathilde Laurent
 **Notas de topo:** Limão (57), Clover (22)
 **Notas de coração:** Hortelã (100), Chá Verde (61)
 **Notas de fundo:** Lírio-do-Vale (7), Ciclame
@@ -75,11 +75,11 @@
 **Desempenho (comunidade, 6545 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0822/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Menthe Fraîche, Chrome, Aqua Allegoria Forte Mandarine Basilic
+**Sugestão mais próxima / similares:** Menthe Fraîche, Chrome, CK One
 *Fontes: fragrantica, scento*
 
 ## Aqua Allegoria Mandarine Basilic
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Marie Salamagne
+**Ano:** 2007 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Marie Salamagne
 **Notas de topo:** Clementine (100), Laranja Amarga (63), Flor de Laranjeira (32), Chá Verde (29), Ivy (7)
 **Notas de coração:** Tangerina (97), Manjericão (84), Camomila (13), Peónia
 **Notas de fundo:** Sândalo (2), Âmbar
@@ -96,11 +96,11 @@
 **Notas de coração:** Figo, Flor de Laranjeira, Rosa
 **Notas de fundo:** Neroli, Vetiver, Almíscar
 **Sugestão mais próxima / similares:** Aqua Allegoria Forte Nerolia Vetiver, Salvatore Ferragamo Pour Femme, Rare Reef
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Aqua Allegoria Pera Granita
-**Concentração:** eau-de-toilette · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Thierry Wasser
+**Ano:** 2016 · **Concentração:** eau-de-toilette · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Thierry Wasser
 **Notas de topo:** Toranja (100), Limão (50), Bergamota (42)
 **Notas de coração:** Pera (88), Flor de Laranjeira (31), Osmanthus (22), Hedione (8)
 **Notas de fundo:** Almíscar Branco (28), Cedro (10), Musgo
@@ -112,7 +112,7 @@
 *Fontes: fragrantica, scento*
 
 ## Cruel Gardénia
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Randa Hammami, Sylvaine Delacourte
+**Ano:** 2008 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Randa Hammami, Sylvaine Delacourte
 **Notas de topo:** Neroli (19), Rosa (12), Pêssego (7)
 **Notas de coração:** Gardénia (100), Violeta (45), Ylang-Ylang (27)
 **Notas de fundo:** Almíscar (97), Fava Tonka (11), Sândalo (4), Baunilha
@@ -120,12 +120,12 @@
 **Desempenho (comunidade, 1530 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1046/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** White As Tuberose, The Library Collection Opus III, Fatenah
-**Perfil oposto:** Morning Chess, C Woody Leather
+**Sugestão mais próxima / similares:** White As Tuberose, Fatenah, The Library Collection Opus III
+**Perfil oposto:** Morning Chess, Oros Pure Blooming Maguey
 *Fontes: fragrantica, scento*
 
 ## Cuir Béluga
-**Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes) · **Perfumista:** Olivier Polge
+**Ano:** 2005 · **Concentração:** eau-de-parfum · **Família:** Couro (derivada dos acordes) · **Perfumista:** Olivier Polge
 **Notas de topo:** Tangerina (18), Aldeídos
 **Notas de coração:** Sempre-Viva (59), Patchouli (6)
 **Notas de fundo:** Baunilha (100), Camurça (81), Heliotrópio (73), Âmbar (35)
@@ -133,7 +133,7 @@
 **Desempenho (comunidade, 4444 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.324/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Musc Noir, Catch You Back, Nayel Queen
+**Sugestão mais próxima / similares:** Musc Noir, Catch You Back, Notes Jazz
 *Fontes: fragrantica, scento*
 
 ## Habit Rouge
@@ -141,11 +141,11 @@
 **Notas de topo:** Bitter orange
 **Notas de coração:** Neroli, Spice
 **Notas de fundo:** Couro, Oud, Baunilha, Âmbar
-**Sugestão mais próxima / similares:** Santal Royal, Patchouli Immortals, Jasmin Rouge
+**Sugestão mais próxima / similares:** Santal Royal, Patchouli Immortals, Le Parfum Royal
 *Fontes: scento*
 
 ## Idylle
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Thierry Wasser
+**Ano:** 2009 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Thierry Wasser
 **Notas de topo:** Tincture of Rose (64), Frésia (21), Lichia (14), Framboesa
 **Notas de coração:** Lírio-do-Vale (100), Jasmim (52), Lilás (49), Peónia (32), Lírio (28)
 **Notas de fundo:** Almíscar (56), Patchouli (16)
@@ -153,12 +153,12 @@
 **Desempenho (comunidade, 6818 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7944/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Luna, Feeling Inn Black, Souvenir Floral Bouquet
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Luna, Feeling Inn Black, X for Women
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: fragrantica, scento*
 
 ## Jicky
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aime Guerlain
+**Ano:** 1889 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Aime Guerlain
 **Notas de topo:** Alecrim (56), Bergamota (52), Limão (39), Tangerina (19)
 **Notas de coração:** Lavanda (100), Fava Tonka (38), Raiz de Íris (26), Manjericão (22), Jasmim (13), Ethylvanillin
 **Notas de fundo:** Baunilha (60), Couro (35), Especiarias (29), Benjoim (26), Sândalo (25), Âmbar (24), Brazilian Rosewood (16)
@@ -182,7 +182,7 @@
 **Desempenho (comunidade, 6517 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1786/5
 **Sensação e ocasiões (leitura editorial):** doçura macia e cremosa — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Pi, Supreme L'Homme, Poison Girl
+**Sugestão mais próxima / similares:** Pi, Supreme L'Homme, Tardes
 *Fontes: fragrantica*
 
 ## L'Homme Idéal EDP
@@ -193,7 +193,7 @@
 **Notas de topo:** Bergamota, Cereja
 **Notas de coração:** Rosa, Amêndoa
 **Notas de fundo:** Patchouli, Smoked tea, Fava Tonka, Liquorice
-**Sugestão mais próxima / similares:** Heliotrope, Girl of Now, Mehwish
+**Sugestão mais próxima / similares:** Heliotrope, Mehwish, Girl of Now
 *Fontes: scento*
 
 ## Mitsouko
@@ -217,7 +217,7 @@
 *Fontes: fragrantica, scento*
 
 ## Mon Guerlain Intense
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Delphine Jelk, Thierry Wasser
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Delphine Jelk, Thierry Wasser
 **Notas de topo:** Lavanda (95), Tangerina (2), Bergamota
 **Notas de coração:** Tahitian Vanilla (100), Baunilha de Madagáscar (100), Íris (37), Jasmim Sambac (4), Rosa (1)
 **Notas de fundo:** Cumarina (60), Patchouli (32), Alcaçuz (31), Benjoim (24), Australian Sandalwood (19), Almíscar Branco (12)
@@ -241,8 +241,8 @@
 **Notas de topo:** Madressilva
 **Notas de coração:** Jasmim, Ylang-Ylang
 **Notas de fundo:** Sândalo, Íris, Fava Tonka, Baunilha
-**Sugestão mais próxima / similares:** Heliotrope, L'Interdit, 24, Faubourg
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Heliotrope, L'Interdit, Shalimar
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Santal Royal
@@ -250,8 +250,8 @@
 **Notas de topo:** Neroli, Jasmim
 **Notas de coração:** Pêssego, Rosa, Canela
 **Notas de fundo:** Sândalo, Couro, Âmbar, Oud, Almíscar
-**Sugestão mais próxima / similares:** Niswah, Irth, Acqua di Nabeel Absolute
-**Perfil oposto:** 212 VIP Black, Colonia Il Profumo
+**Sugestão mais próxima / similares:** Irth, Niswah, High End Delicious Peach
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Shalimar
@@ -259,8 +259,8 @@
 **Notas de topo:** Floral notes, Bergamota
 **Notas de coração:** Íris, Jasmim, Rosa
 **Notas de fundo:** Baunilha, Opoponax, Fava Tonka
-**Sugestão mais próxima / similares:** Heliotrope, Profumi D'art 12 Per Me Ma, Oud Cafu
-**Perfil oposto:** Artistic Perfumery PM-02, Cinderella
+**Sugestão mais próxima / similares:** Oud Cafu, Heliotrope, Profumi D'art 12 Per Me Ma
+**Perfil oposto:** Asaateer, Yashita
 *Fontes: scento*
 
 ## Spiritueuse Double Vanille
@@ -269,11 +269,11 @@
 **Notas de coração:** Rosa, Jasmim, Ylang-Ylang
 **Notas de fundo:** Baunilha, Benjoim, Rum, Madeira de Cedro
 **Sugestão mais próxima / similares:** Delights Dubai Delicacy Cotton Candy, Vanilla So Sweet, Soleil Blanc
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Terracotta
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Thierry Wasser
+**Ano:** 2024 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Thierry Wasser
 **Notas de topo:** Coco (56), Bergamota (10)
 **Notas de coração:** Tiare (100), Ylang-Ylang (73), Jasmim (52), Flor de Laranjeira (31)
 **Notas de fundo:** Baunilha (25), Almíscar
@@ -289,5 +289,5 @@
 **Notas de topo:** Laranja, Bergamota, Limão
 **Notas de coração:** Noz-Moscada, Pimenta
 **Notas de fundo:** Vetiver, Tabaco, Fava Tonka
-**Sugestão mais próxima / similares:** Faris, Santal, L'Eau d'Issey Pour Homme
+**Sugestão mais próxima / similares:** Faris, Santal, Zenith Deep
 *Fontes: scento*

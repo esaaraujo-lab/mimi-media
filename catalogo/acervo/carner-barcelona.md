@@ -8,7 +8,7 @@
 Barcelona niche house making distinctive, resin- and spice-rich perfumes.
 
 ## El Born
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2014 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Mel (100), Angelica (55), Bergamota da Calábria (5), Sicilian Lemon
 **Notas de coração:** Benjoim (85), Figo (37), Heliotrópio (35), Egyptian Jasmine (8)
 **Notas de fundo:** Baunilha de Madagáscar (96), Bálsamo do Peru (84), Australian Sandalwood (47), Almíscar (21)
@@ -20,7 +20,7 @@ Barcelona niche house making distinctive, resin- and spice-rich perfumes.
 *Fontes: fragrantica, scento*
 
 ## Tardes
-**Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Daniela Andrier
+**Ano:** 2010 · **Concentração:** parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Daniela Andrier
 **Notas de topo:** Amêndoa (100), Brazilian Rosewood (14), Rosa (3), Gerânio (1)
 **Notas de coração:** Ameixa (22), Cedro da Virgínia (5), Celery
 **Notas de fundo:** Heliotrópio (83), Fava Tonka (60), Almíscar (43)

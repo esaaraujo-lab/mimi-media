@@ -11,8 +11,8 @@
 **Notas de topo:** Gardénia
 **Notas de coração:** Baunilha
 **Notas de fundo:** Âmbar
-**Sugestão mais próxima / similares:** 24, Faubourg, Black Origami, Niswah
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Aurum, Kenzo Jungle, Black Origami
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Allegra Chill & Sole
@@ -20,8 +20,8 @@
 **Notas de topo:** Limão
 **Notas de coração:** Neroli
 **Notas de fundo:** Petitgrain
-**Sugestão mais próxima / similares:** Pour Homme, Cologne du Maghreb, Acqua della Regina
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Cologne du Maghreb, Pour Homme, Aqua Allegoria Forte Nerolia Vetiver
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Bvlgari Aqva Pour Homme
@@ -37,7 +37,7 @@
 **Ano:** 2018 · **Género:** Masculino · **Família:** Citrico Amadeirado
 
 ## Eau Parfumee the Imperial
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Jacques Cavallier Belletrud
+**Ano:** 2026 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Jacques Cavallier Belletrud
 **Notas de topo:** Cítricos (100)
 **Notas de coração:** Chá Preto (38)
 **Notas de fundo:** Almíscar
@@ -46,7 +46,7 @@
 **Avaliação da comunidade:** 4.1489/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** White Tea, Chrome United, Pour Homme
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Perfil oposto:** Black Opium Intense, Dangerous Complicity
 *Fontes: fragrantica, scento*
 
 ## Le Gemme Kobraa
@@ -54,7 +54,7 @@
 **Notas de topo:** Gerânio
 **Notas de coração:** Incenso
 **Notas de fundo:** Oud
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Man Extreme
@@ -62,8 +62,8 @@
 **Notas de topo:** Bergamota, Cactus
 **Notas de coração:** Frésia, Cardamomo, Âmbar
 **Notas de fundo:** Benjoim, Vetiver, Wood
-**Sugestão mais próxima / similares:** Hawas Exotic, Esprit d'Amouage, Ocean
-**Perfil oposto:** 212 VIP Black, Colonia Il Profumo
+**Sugestão mais próxima / similares:** Esprit d'Amouage, Hawas Exotic, Ocean
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Man Glacial Essence
@@ -71,8 +71,8 @@
 **Notas de topo:** Zimbro, Gengibre
 **Notas de coração:** Íris, Sândalo
 **Notas de fundo:** Madeira de Cedro, Almíscar
-**Sugestão mais próxima / similares:** Nomad, Acqua di Nabeel Absolute, Black Marquina
-**Perfil oposto:** Orchestra Tempo Tune, Néroli 36
+**Sugestão mais próxima / similares:** Club de Nuit Sillage, MURADE, Nomad
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: scento*
 
 ## Man In Black
@@ -80,8 +80,8 @@
 **Notas de topo:** Spice, Rum
 **Notas de coração:** Tuberosa, Couro
 **Notas de fundo:** Benjoim, Madeira de Guaiaco
-**Sugestão mais próxima / similares:** Porpora, Venti Silky Princess, Acqua di Nabeel Absolute
-**Perfil oposto:** Colonia Il Profumo, Paragon
+**Sugestão mais próxima / similares:** Venti Silky Princess, Maghateer, Identity Unique Portrait
+**Perfil oposto:** Buongiorno, Riviera Sunrise
 *Fontes: scento*
 
 ## Man Wood Essence
@@ -89,11 +89,11 @@
 **Notas de topo:** Coentro, Cítricos
 **Notas de coração:** Cipreste, Vetiver
 **Notas de fundo:** Benjoim, Madeira de Cedro
-**Sugestão mais próxima / similares:** French Lover, Vetiver Moloko, Half Moon
+**Sugestão mais próxima / similares:** Vetiver Moloko, Half Moon, Escape
 *Fontes: scento*
 
 ## Pour Homme
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jacques Cavallier Belletrud
+**Ano:** 2024 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jacques Cavallier Belletrud
 **Notas de topo:** Darjeeling Tea (100), Gengibre (8)
 **Notas de coração:** Chá Preto (100), Madeira de Guaiaco
 **Notas de fundo:** Almíscar Branco (29), Ambrette (1)
@@ -101,5 +101,5 @@
 **Desempenho (comunidade, 736 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3533/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Chrome United, Radical Blue Man, Dubai Nights Umbra
+**Sugestão mais próxima / similares:** Chrome United, Radical Blue Man, Aqua Allegoria Bergamote Calabria
 *Fontes: fragrantica, scento*

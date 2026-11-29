@@ -9,7 +9,7 @@
 French jeweller whose fragrances translate its jewellery icons into florals and woods.
 
 ## Baiser Volé
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Mathilde Laurent
+**Ano:** 2011 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Mathilde Laurent
 **Notas de topo:** Lírio (100), Cítricos
 **Notas de coração:** Lírio (100)
 **Notas de fundo:** Green Lily (100), Notas Verdes (46)
@@ -17,8 +17,8 @@ French jeweller whose fragrances translate its jewellery icons into florals and 
 **Desempenho (comunidade, 6103 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0654/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Mandarino di Amalfi, Eternity, Neroli Sauvage
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Mandarino di Amalfi, Neroli Sauvage, Eternity
+**Perfil oposto:** Evoke Red Edition Him, Not a Perfume
 *Fontes: fragrantica, scento*
 
 ## Cartier Roadster
@@ -26,12 +26,12 @@ French jeweller whose fragrances translate its jewellery icons into florals and 
 **Notas de topo:** Bergamota, Cítricos, Notas Marinhas
 **Notas de coração:** Hortelã, Patchouli
 **Notas de fundo:** Wood, Baunilha
-**Sugestão mais próxima / similares:** Half Moon, 90°, Tag Him Man
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Half Moon, Tag Him Man, Atlas Canyon
+**Perfil oposto:** Eilish, Blessed Baraka
 *Fontes: scento*
 
 ## Le Baiser du Dragon
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
+**Ano:** 2003 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas
 **Notas de topo:** Amaretto (100), Bitter Almond (86), Gardénia (13), Neroli (9)
 **Notas de coração:** Cedro (38), Íris (20), Almíscar (15), Jasmim (2), Rosa
 **Notas de fundo:** Vetiver (74), Patchouli (64), Benjoim (50), Âmbar (43), Cedro (38), Dark Chocolate (35), Caramelo (20)
@@ -39,12 +39,12 @@ French jeweller whose fragrances translate its jewellery icons into florals and 
 **Desempenho (comunidade, 4351 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0901/5
 **Sensação e ocasiões (leitura editorial):** doçura macia e cremosa — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Black Orchid, Royal Cherry, Lost Cherry
-**Perfil oposto:** Nuit Étoilée, Oros the Inventor Black
+**Sugestão mais próxima / similares:** Black Orchid, Royal Cherry, Royal Amber Oud pour Homme
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Must de Cartier
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jean-Jacques Diener
+**Ano:** 1981 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jean-Jacques Diener
 **Notas de topo:** Gálbano (95), Brazilian Rosewood (82), Aldeídos (33), Bergamota (17), Limão (13), Green Mandarin (12), Pêssego (7), Abacaxi
 **Notas de coração:** Couro (48), Cravo (29), Vetiver (26), Raiz de Íris (22), Ylang-Ylang (20), Almíscar (19), Yellow Narcissus (11), Neroli (3), Rosa (2), Jasmim (1), Orquídea
 **Notas de fundo:** Âmbar (100), Baunilha (80), Sândalo (74), Fava Tonka (67), Civeta (40), Vetiver (26)
@@ -52,7 +52,7 @@ French jeweller whose fragrances translate its jewellery icons into florals and 
 **Desempenho (comunidade, 2546 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2121/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Obsession, Quelques Fleurs L'Original, Liyali Al Hilmiya
+**Sugestão mais próxima / similares:** Obsession, Quelques Fleurs L'Original, L'Air du Temps
 *Fontes: fragrantica, scento*
 
 ## Pasha Edition Noire
@@ -60,5 +60,5 @@ French jeweller whose fragrances translate its jewellery icons into florals and 
 **Notas de topo:** Cítricos
 **Notas de coração:** Âmbar
 **Notas de fundo:** Madeira de Cedro
-**Sugestão mais próxima / similares:** Hawas Highness, Espada Azul, Odyssey Tyrant 2.02
+**Sugestão mais próxima / similares:** Hawas Highness, Iqra, Espada Azul
 *Fontes: scento*

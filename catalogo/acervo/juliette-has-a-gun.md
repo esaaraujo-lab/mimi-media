@@ -9,7 +9,7 @@
 A modern French niche perfume house with a playful, bold tone, offering mainly eau de parfum with distinctive floral and woody accords.
 
 ## Anyway
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Romano Ricci
+**Ano:** 2013 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Romano Ricci
 **Notas de topo:** Lima (100), Neroli (56)
 **Notas de coração:** Jasmim (4)
 **Notas de fundo:** Ambroxan (84), Almíscar (59), Notas Amadeiradas (13), Hedione
@@ -21,7 +21,7 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 *Fontes: fragrantica, scento*
 
 ## Banana Rush
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Maple syrup (100), Banana (72)
 **Notas de coração:** Frangipani (9), Coco (5)
 **Notas de fundo:** Baunilha (39), Sândalo
@@ -29,12 +29,12 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 **Desempenho (comunidade, 1143 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.2782/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Banana Bliss, A, Le Beau Le Parfum
-**Perfil oposto:** Morning Chess, C Woody Leather
+**Sugestão mais próxima / similares:** Banana Bliss, Le Beau Le Parfum, The Pride of Armaf Rose Oud
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Gentlewoman
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Romano Ricci
+**Ano:** 2015 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Romano Ricci
 **Notas de topo:** Neroli (100), Bergamota (56), Bitter Orange Blossom (47)
 **Notas de coração:** Lavanda (57), Flor de Laranjeira (45), Amêndoa (38), Cumarina
 **Notas de fundo:** Almíscar (32), Ambroxan (19), Notas Amadeiradas (8)
@@ -54,12 +54,12 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 **Desempenho (comunidade, 2453 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5683/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Burberry Her, Valentino Donna Born in Roma, Bella Vita
-**Perfil oposto:** Morning Chess, C Woody Leather
+**Sugestão mais próxima / similares:** Valentino Donna Born in Roma, Burberry Her, Ahubbak Love In Paris
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Lady Vengeance
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Francis Kurkdjian
+**Ano:** 2006 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Francis Kurkdjian
 **Notas de topo:** Lavanda (15), Bergamota (1)
 **Notas de coração:** Rosa Búlgara (100), Moroccan Rose (100), Patchouli (55), Iso E Super (13), Gerânio
 **Notas de fundo:** Almíscar Branco (31), Ambroxan (14), Baunilha (3)
@@ -67,11 +67,11 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 **Desempenho (comunidade, 5627 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9227/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Midnight Oud, Club De Nuit Urban Man Elixir, Rose Prick
+**Sugestão mais próxima / similares:** Midnight Oud, Club De Nuit Urban Man Elixir, Percival
 *Fontes: fragrantica, scento*
 
 ## Lili Fantasy
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
 **Notas de topo:** Bubble Gum (50)
 **Notas de coração:** Tuberosa (100), Jasmim (66)
 **Notas de fundo:** Ambroxan (80), Âmbar
@@ -83,7 +83,7 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 *Fontes: fragrantica, scento*
 
 ## Lust For Sun
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Coco (43), Frésia (38), Bergamota (16)
 **Notas de coração:** Gardénia (100), Jasmim (89), Ylang-Ylang (87), Flor de Laranjeira (25)
 **Notas de fundo:** Almíscar Branco (16), Ambroxan (1), Baunilha
@@ -95,7 +95,7 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 *Fontes: fragrantica, scento*
 
 ## Miami Shake
-**Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Frutado (derivada dos acordes)
 **Notas de topo:** Morango (83)
 **Notas de coração:** Ice cream (100)
 **Notas de fundo:** Vanilla Absolute
@@ -107,7 +107,7 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 *Fontes: fragrantica, scento*
 
 ## Midnight Oud
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2009 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Rosa Damascena (86), Açafrão (45), Papyrus (4), Bergamota
 **Notas de coração:** Agarwood (Oud) (100), Moroccan Rose (86), Castóreo (26), Gerânio (21)
 **Notas de fundo:** Patchouli (38), Almíscar (21), Âmbar (14), Sândalo (8)
@@ -116,21 +116,21 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 **Avaliação da comunidade:** 3.7438/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Shaghaf Oud Aswad, Aoud Queen Roses, Lady Vengeance
-**Perfil oposto:** Le Beau, Nuit Étoilée
+**Perfil oposto:** Le Beau, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Miss Charming
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Francis Kurkdjian
+**Ano:** 2006 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Francis Kurkdjian
 **Notas:** Moroccan Rose (100), Lichia (41), Wild Berries (17), Almíscar (14), Morango
 **Acordes:** frutado (100), rosa (83), almiscarado (39), tropical (32), doce (26), floral (25), fresco (21), amadeirado (20)
 **Desempenho (comunidade, 2294 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7655/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Lamar, Delina Exclusif, Ana Al Awwai Pink
+**Sugestão mais próxima / similares:** Lamar, Ana Al Awwai Pink, Delina Exclusif
 *Fontes: fragrantica, scento*
 
 ## Mmmm...
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2016 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Framboesa (94), Gerânio (5), Neroli (3)
 **Notas de coração:** Tuberosa (42), Íris (25), Jasmim Sambac (5), Flor de Laranjeira (4)
 **Notas de fundo:** Baunilha (100), Caramelo (85), Sândalo (42), Heliotrópio (31), Almíscar Branco (22), Patchouli
@@ -139,11 +139,11 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 **Avaliação da comunidade:** 3.691/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Hypnotic Poison, Scandal Le Parfum, Viva La Juicy Gold Couture
-**Perfil oposto:** Sauvage Eau de Parfum, Morning Chess
+**Perfil oposto:** Morning Chess, Amber Arabia Oud
 *Fontes: fragrantica, scento*
 
 ## Moscow Mule
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Romano Ricci
+**Ano:** 2017 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Romano Ricci
 **Notas de topo:** Bergamota (100), Lima (87), Limão (40)
 **Notas de coração:** Gengibre (48), Hedione (31), Maçã (6)
 **Notas de fundo:** Almíscar Branco (90), Notas Amadeiradas (30), Madeira de Âmbar (1), Ambrette
@@ -152,11 +152,11 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 **Avaliação da comunidade:** 3.5705/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Not a Perfume, Dunescape, Musk Therapy
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Evoke Red Edition Him, Odyssey Toffee Coffee
 *Fontes: fragrantica, scento*
 
 ## Musc Invisible
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes)
 **Notas de topo:** Jasmim
 **Notas de coração:** Cotton Flower (71)
 **Notas de fundo:** Almíscar Branco (100)
@@ -164,22 +164,22 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 **Desempenho (comunidade, 2297 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8372/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Jasmin Musk, Clio Pour Femme, Jasmine
+**Sugestão mais próxima / similares:** Jasmin Musk, Pure Musk, Clio Pour Femme
 *Fontes: fragrantica, scento*
 
 ## Not a Perfume
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Romano Ricci
+**Ano:** 2010 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Romano Ricci
 **Notas:** Cetalox
 **Acordes:** âmbar (100), amadeirado (70), almiscarado (60), balsâmico (50), especiado quente (30)
 **Desempenho (comunidade, 15100 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7525/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Another 13, Amber Musk :, Ode to Dullness
-**Perfil oposto:** Libre Vanille Couture, Riflesso
+**Perfil oposto:** Inlé, Baiser Volé
 *Fontes: fragrantica, scento*
 
 ## Ode to Dullness
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Anis Estrelado (67), Frésia
 **Notas de coração:** Madeira de Caxemira (100), Sândalo (76)
 **Notas de fundo:** Fava Tonka (42), Almíscar (1)
@@ -188,7 +188,7 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 **Avaliação da comunidade:** 3.7941/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Attractive Woody Intense, Classique, Vanilla Skin
-**Perfil oposto:** Riflesso, Nuit Étoilée
+**Perfil oposto:** Riflesso, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Pear Inc.
@@ -204,7 +204,7 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 *Fontes: fragrantica, scento*
 
 ## Powder Love
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Romano Ricci
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Romano Ricci
 **Notas de topo:** Cotton Candy (100), Marshmallow (98)
 **Notas de coração:** Flor de Laranjeira (69), Candied Almond (23)
 **Notas de fundo:** Almíscar (71), Ambroxan (29), Fava Tonka
@@ -216,7 +216,7 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 *Fontes: fragrantica, scento*
 
 ## Romantina
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2011 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Rosa Turca (89), Bergamota (16)
 **Notas de coração:** Íris (45), Patchouli (42), Flor de Laranjeira (38), Vetiver (37), Tuberosa (6)
 **Notas de fundo:** Almíscar (100), Cetalox (32), Castóreo (24), Baunilha (4), Benjoim (3), Fava Tonka
@@ -228,7 +228,7 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 *Fontes: fragrantica, scento*
 
 ## Vanilla Vibes
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Sal (95)
 **Notas de coração:** Vanilla Absolute (100), Orquídea (10)
 **Notas de fundo:** Almíscar (21), Fava Tonka (17), Sândalo (14), Benjoim
@@ -236,5 +236,5 @@ A modern French niche perfume house with a playful, bold tone, offering mainly e
 **Desempenho (comunidade, 7114 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6366/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Alien Goddess, Scandal Le Parfum, Kind Intentions
+**Sugestão mais próxima / similares:** Alien Goddess, Scandal Le Parfum, Yaa Umree
 *Fontes: fragrantica, scento*

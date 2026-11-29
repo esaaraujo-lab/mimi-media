@@ -11,12 +11,12 @@
 **Notas de topo:** Cardamomo, Champagne, Laranja, Tangerina
 **Notas de coração:** Rosa, Lírio, Pêssego
 **Notas de fundo:** Incenso (olívano), Madeira de Caxemira, Sândalo, Baunilha
-**Sugestão mais próxima / similares:** Harmony, Dulook, Hayati
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Harmony, Paradiso Azzurro, Le Parfait Azure Femme
+**Perfil oposto:** Tag Him Uomo Rosso, Babycat
 *Fontes: scento*
 
 ## Azzaro Pour Homme
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Gerard Anthony, Richard Wirtz
+**Ano:** 1978 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Gerard Anthony, Richard Wirtz
 **Notas de topo:** Lavanda (100), Limão (28), Caraway (20), Manjericão (14), Bergamota (10), Sálvia Esclareia (10), Íris (4), Anis Estrelado (1)
 **Notas de coração:** Vetiver (34), Patchouli (19), Cedro (19), Sândalo (18), Bagas de Zimbro (13), Cardamomo (5)
 **Notas de fundo:** Musgo de Carvalho (83), Couro (63), Âmbar (22), Almíscar (15), Fava Tonka
@@ -34,7 +34,7 @@
 **Ano:** 2016 · **Género:** Masculino · **Família:** Amadeirado Especiado
 
 ## Chrome
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Gerard Haury
+**Ano:** 1996 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Gerard Haury
 **Notas de topo:** Limão (100), Alecrim (74), Bergamota (71), Neroli (63), Abacaxi (42)
 **Notas de coração:** Jasmim (36), Musgo de Carvalho (27), Ciclame (19), Coentro (9)
 **Notas de fundo:** Almíscar (46), Musgo de Carvalho (27), Cedro (21), Sândalo (11), Cardamomo (7), Brazilian Rosewood (2), Fava Tonka
@@ -51,11 +51,11 @@
 **Notas de coração:** Notas Marinhas, Zimbro
 **Notas de fundo:** Âmbar, Madeira de Caxemira
 **Sugestão mais próxima / similares:** Apex Pour Homme
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Eilish, Blessed Baraka
 *Fontes: scento*
 
 ## Chrome Legend
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Christophe Raynaud, Olivier Pescheux
+**Ano:** 2007 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Christophe Raynaud, Olivier Pescheux
 **Notas:** Maçã Verde (100), Chá (84), Laranja Amarga (63), Almíscar (32), Fava Tonka (17), Vetiver (12), Musgo de Carvalho (11), Cedro (8), Âmbar
 **Acordes:** verde (100), fresco (98), frutado (79), amadeirado (77), cítrico (73), almiscarado (52), âmbar (51), terroso (49)
 **Desempenho (comunidade, 2129 votos):** fixação longa · projecção forte
@@ -65,7 +65,7 @@
 *Fontes: fragrantica, scento*
 
 ## Chrome United
-**Concentração:** eau-de-toilette · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Richard Ibanez
+**Ano:** 2013 · **Concentração:** eau-de-toilette · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Richard Ibanez
 **Notas de topo:** Bergamota (100), Coentro (38), Sichuan Pepper (21)
 **Notas de coração:** Folha de Violeta (100), Chá Preto (90)
 **Notas de fundo:** Almíscar Branco (45), Cedro
@@ -77,7 +77,7 @@
 *Fontes: fragrantica, scento*
 
 ## Forever Wanted Elixir
-**Concentração:** elixir · **Família:** Couro (derivada dos acordes) · **Perfumista:** Clement Gavarry, Honorine Blanc, Sophie Labbé
+**Ano:** 2025 · **Concentração:** elixir · **Família:** Couro (derivada dos acordes) · **Perfumista:** Clement Gavarry, Honorine Blanc, Sophie Labbé
 **Notas de topo:** Framboesa (90), Green Mandarin (10), Bergamota (1)
 **Notas de coração:** Cardamomo (24), Lavanda (15), Sálvia Esclareia
 **Notas de fundo:** Couro (100), Wolfwood (11), Vetiver (1)
@@ -89,7 +89,7 @@
 *Fontes: fragrantica, scento*
 
 ## The Most Wanted Eau de Parfum Intense
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Honorine Blanc, Nicolas Bonneville
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Honorine Blanc, Nicolas Bonneville
 **Notas de topo:** Bergamota (59)
 **Notas de coração:** Lavanda (100)
 **Notas de fundo:** Liquor (54), Musgo
@@ -113,7 +113,7 @@
 *Fontes: fragrantica, scento*
 
 ## Wanted Eau de Parfum
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Bagas de Zimbro (100)
 **Notas de coração:** Sálvia (12)
 **Notas de fundo:** Vetiver
@@ -122,11 +122,11 @@
 **Avaliação da comunidade:** 3.7699/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Bad Boy, Magnificent Blue, Viking Cologne
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Oros Pure Blooming Maguey, Fiamma
 *Fontes: fragrantica, scento*
 
 ## Wanted by Night
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Michel Girard, Quentin Bisch
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Michel Girard, Quentin Bisch
 **Notas de topo:** Canela (100), Tangerina (55), Lavanda (9), Limão (6)
 **Notas de coração:** Notas Frutadas (75), Incenso (26), Cominho (7), Red Cedar (3)
 **Notas de fundo:** Tabaco (48), Baunilha (31), Cedro (16), Couro (13), Benjoim (8), Iso E Super (4), Cipreste (1), Patchouli
@@ -134,6 +134,6 @@
 **Desempenho (comunidade, 7757 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2689/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** The Most Wanted Parfum, Red Tobacco, Wild and Tobacco
+**Sugestão mais próxima / similares:** The Most Wanted Parfum, Wild and Tobacco, Red Tobacco
 **Na loja MAISON de MiMi:** código #386 · R$ 99 · sob encomenda
 *Fontes: fragrantica, scento*

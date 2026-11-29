@@ -9,7 +9,7 @@
 Lalique is a heritage fragrance house from France.
 
 ## Amethyst
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Nathalie Lorson
+**Ano:** 2007 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Nathalie Lorson
 **Notas de topo:** Cassis (100), Amora (71), Blueberry (48), mulberry (35), Big Strawberry
 **Notas de coração:** Peónia (24), Pimenta (23), Rosa (18), Ylang-Ylang (1)
 **Notas de fundo:** Almíscar (32), Notas Amadeiradas (20), Baunilha Bourbon (2)
@@ -21,7 +21,7 @@ Lalique is a heritage fragrance house from France.
 *Fontes: fragrantica, scento*
 
 ## Perles de Lalique
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Nathalie Lorson
+**Ano:** 2006 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Nathalie Lorson
 **Notas de topo:** Rosa (79)
 **Notas de coração:** Pimenta (72), Íris (16), Notas Atalcadas (7)
 **Notas de fundo:** Patchouli (100), Musgo de Carvalho (51), Vetiver (28), Raiz de Íris (9), Cashmirwood
@@ -30,7 +30,7 @@ Lalique is a heritage fragrance house from France.
 **Avaliação da comunidade:** 4.0049/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Red Aoud, Dalaa, The Haunting Blend
-**Perfil oposto:** Le Beau, Nuit Étoilée
+**Perfil oposto:** Le Beau, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Pour Homme Lion
@@ -38,6 +38,6 @@ Lalique is a heritage fragrance house from France.
 **Notas de topo:** Alecrim, Toranja, Bergamota, Tangerina, Lavanda
 **Notas de coração:** Jasmim, Íris, Madeira de Cedro
 **Notas de fundo:** Âmbar, Musgo de Carvalho, Patchouli, Sândalo, Baunilha
-**Sugestão mais próxima / similares:** Oceania, Blue Homme, Jorge di Profumo Aqua
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Oceania, Blue Homme, Habanera Black
+**Perfil oposto:** Black Opium Intense, Fiamma
 *Fontes: scento*

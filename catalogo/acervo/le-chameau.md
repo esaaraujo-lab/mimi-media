@@ -23,14 +23,14 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 *Fontes: fragrantica*
 
 ## ARABIA MALAAK
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas:** Sândalo, Baunilha, Praliné
 **Acordes:** doce (100), amadeirado (83), baunilha (83), atalcado (67), especiado quente (33), lactónico (33), balsâmico (29), amendoado (25)
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Molten Caramel, Chocolate Queen, This is Her!
-**Perfil oposto:** Amber Sogara, Lazuli
+**Sugestão mais próxima / similares:** Molten Caramel, Chocolate Queen, Dusky Vanilla
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## Al Jamal
@@ -43,7 +43,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Verão; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Versense, Kiaana Crush, Espada Al Jamal
-**Perfil oposto:** Fakhar Rose, Libre Intense
+**Perfil oposto:** CLEOPATRA, Symphony
 *Fontes: fragrantica*
 
 ## Arabia Al Oud
@@ -59,7 +59,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 *Fontes: fragrantica*
 
 ## Arabia Black Aromato
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2021 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** cannabis (67), Notas Verdes
 **Notas de coração:** Notas Amadeiradas (83), Resin (42), Tabaco (33), Café (33)
 **Notas de fundo:** Agarwood (100), Incenso
@@ -107,7 +107,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 *Fontes: fragrantica*
 
 ## Arabia Explorer
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2021 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Abacaxi (38), Cassis (25), Maçã Verde (17), Bergamota (17), Pimenta Rosa
 **Notas de coração:** Couro (100), Patchouli (33), Jasmim (25)
 **Notas de fundo:** Musgo de Carvalho (50), Almíscar Branco (46), Âmbar (42)
@@ -116,11 +116,11 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 4.0896/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Explorer, Aventus, Ombré Leather
-**Perfil oposto:** Skin Couture Sport, Hatem Ruh Al Mughamarah
+**Perfil oposto:** Craze Noir, Skin Couture Sport
 *Fontes: fragrantica*
 
 ## Arabia Hamad
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Gálbano (82), Bergamota (73), Toranja (64), Tomilho (64), Lima (64), Artemísia (55), Limão (45)
 **Notas de coração:** Cypriol Oil (100), Nagarmotha (100), Maçã (82), Vetiver (73), Cassis (55), Cedro (55), Pimenta Rosa (36), Jasmim (36), Bagas de Zimbro (27), Rosa (9), Lírio-do-Vale
 **Notas de fundo:** Âmbar Cinzento (100), Ládano (18), Baunilha (18), Couro (18), Benjoim (9)
@@ -132,7 +132,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 *Fontes: fragrantica*
 
 ## Arabia Haya
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Heliotrópio (25), Orquídea (25), Tangerina (8)
 **Notas de coração:** Gourmand Accord (100), Tropical Fruits (25)
 **Notas de fundo:** Baunilha (67), Sândalo (8), Almíscar
@@ -144,7 +144,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 *Fontes: fragrantica*
 
 ## Arabia Haya Crush
-**Género:** Feminino · **Família:** Frutal Doce · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Frutal Doce · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Tangerina (90), Framboesa (90), Sour Cherry (80), Daim
 **Notas de coração:** Marshmallow (100), Gardénia (80), Baunilha (80), Orquídea (70)
 **Notas de fundo:** White Suede (80), Carvalho (60), Almíscar (40), Sândalo (10)
@@ -179,7 +179,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Emir Fire Your Desire, Kismet Magic, Safeer
+**Sugestão mais próxima / similares:** Emir Fire Your Desire, Vanilla Muse, Heritage Al Emarat
 *Fontes: fragrantica*
 
 ## Arabia Inter Rouge
@@ -192,7 +192,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 4.5714/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** L'Interdit Rouge, Psychedelic Love, L’Intense Rouge Addiction
-**Perfil oposto:** Fierte Luna, Fresh As Citrus
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Arabia Khashab
@@ -208,7 +208,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 *Fontes: fragrantica*
 
 ## Arabia Madame
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2021 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Laranja (33), Bergamota (17), Limão
 **Notas de coração:** Patchouli (100), Jasmim (100), Rosa (67)
 **Notas de fundo:** Vetiver (83), Baunilha (17)
@@ -238,7 +238,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 *Fontes: fragrantica*
 
 ## Arabia Orchid
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2021 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Truffle (100), Ameixa
 **Notas de coração:** Rum (67), Black Orchid (50), Ylang-Ylang (50)
 **Notas de fundo:** Patchouli (83)
@@ -247,7 +247,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 3.8947/5
 **Sensação e ocasiões (leitura editorial):** profundidade terrosa e natural — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Black Orchid, Oud 24 Hours, Black Origami
-**Perfil oposto:** Chic Velvet Vert Secret, Artistic Perfumery PM-02
+**Perfil oposto:** Aqua, Deserve Women
 *Fontes: fragrantica*
 
 ## Arabia Pour Femme
@@ -259,7 +259,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.1429/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Beyond Romance, Saga Pink, Giza Of Arabia
+**Sugestão mais próxima / similares:** Giza Of Arabia, Beyond Romance, Saga Pink
 **Perfil oposto:** Femme Sport, Rimin Modern
 *Fontes: fragrantica*
 
@@ -272,8 +272,8 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Red Tobacco, Passion Woman, Vicuña LTHR
-**Perfil oposto:** Hatem Ruh Al Mughamarah, Ibreez Pour Homme
+**Sugestão mais próxima / similares:** Red Tobacco, Passion Woman, Arabia Inter Rouge
+**Perfil oposto:** Solo Pour Homme Blue, Allure Homme Sport
 *Fontes: fragrantica*
 
 ## Arabia Silver Vetiver
@@ -285,7 +285,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 32 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0625/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Grey Vetiver, Paradox Vetivier, Sweet Amber
+**Sugestão mais próxima / similares:** Grey Vetiver, Paradox Vetivier, Asaateer
 *Fontes: fragrantica*
 
 ## Arabia the Beauty
@@ -298,7 +298,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 4.1613/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Le Beau Le Parfum, Le Beau, Hawas Malibu
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Venti Sublime, Saaq Al Oud
 *Fontes: fragrantica*
 
 ## Arabia the Beauty Le
@@ -329,7 +329,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Notas de fundo:** Notas Frutadas (100), Baunilha (100)
 **Acordes:** frutado (100), floral branco (77), baunilha (77), floral (77), doce (59), almiscarado (51), atalcado (49), fresco (38)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Berry Blast, Strawbea, Doris Pink
+**Sugestão mais próxima / similares:** Berry Blast, Strawbea, Tresor In Heart
 *Fontes: fragrantica*
 
 ## Berry Blast
@@ -339,7 +339,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Notas de fundo:** Almíscar
 **Acordes:** doce (100), frutado (71), floral branco (59), almiscarado (59), floral (59), atalcado (29), fresco (29), baunilha (24)
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Beloved Cherry, Strawberry Daiquiri, Doris Pink
+**Sugestão mais próxima / similares:** Beloved Cherry, Strawberry Daiquiri, Tresor In Heart
 *Fontes: fragrantica*
 
 ## Big Ben London Azul
@@ -355,7 +355,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 *Fontes: fragrantica*
 
 ## Big Ben London Blanc
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas:** Cedro da Virgínia, Sândalo, Cardamomo, Couro, Papyrus, Violeta, Âmbar, Íris
 **Acordes:** amadeirado (100), atalcado (66), violeta (46), especiado quente (43), couro (43), íris (31), âmbar (31), aromático (22)
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção moderada
@@ -373,7 +373,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Endless, Blooming Peach, Madawi
+**Sugestão mais próxima / similares:** Endless, Blooming Peach, Al Ibdaa Gold
 *Fontes: fragrantica*
 
 ## Bing Ben London Azul
@@ -401,11 +401,11 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Ghadeer, Lady Presidente, Mango Jugoso
-**Perfil oposto:** Miraj Exclusif, Gayah
+**Perfil oposto:** Anamaria Prodan, Wahaj
 *Fontes: fragrantica*
 
 ## Boulevard of New York
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pimenta Rosa, Açafrão, Jasmim, Pêssego, Pera
 **Notas de coração:** Flores Brancas, Framboesa, Âmbar Cinzento, Madeira de Âmbar, Jasmim, Hedione, Rosa
 **Notas de fundo:** Cedro da Virgínia, Siam Benzoin, Patchouli, Fir Resin, Ambroxan, Baunilha, Musgo de Carvalho, Caramelo, Cedro, Âmbar, Açúcar, Almíscar
@@ -413,7 +413,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 0 votos):** projecção íntima
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Boulevard of New York, Baccarat Rouge 540, High End Delicious Peach
-**Perfil oposto:** Nebras, Green Tea
+**Perfil oposto:** Fresh, Green Tea
 *Fontes: fragrantica*
 
 ## Buds Delicate Essence
@@ -448,7 +448,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Ameerat Al Arab, Arabian Fashion Paris, Silver
-**Perfil oposto:** Mayar, Shaghaf Oud Elixir
+**Perfil oposto:** Arabian Prestige Absolute, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Buds Night Petals
@@ -482,11 +482,11 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 1 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Haya, Arabia Haya, Qafila Choco Dubai
+**Sugestão mais próxima / similares:** Arabia Haya, Haya, Qafila Choco Dubai
 *Fontes: fragrantica*
 
 ## Burj Al Shiekh
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2021 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Incenso (100)
 **Notas de coração:** Agarwood (100), Baunilha (100)
 **Notas de fundo:** Açúcar (100), Sândalo, Almíscar
@@ -495,11 +495,11 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Black Oud, Wood and Spices, Encens Suave
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Burj Dubai
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2021 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pêssego (33), Cherry Blossom (17)
 **Notas de coração:** Abacaxi
 **Notas de fundo:** Almíscar (100), Patchouli (67)
@@ -507,8 +507,8 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 20 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Kirke, Madawi, X for Women
-**Perfil oposto:** Fresh As Citrus, Bloom Spectrum
+**Sugestão mais próxima / similares:** Kirke, Madawi, Save Age Elixir
+**Perfil oposto:** Fresh, Green Tea
 *Fontes: fragrantica*
 
 ## Burj Dubai Arina
@@ -532,8 +532,8 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Delina, Aisha, Ana Al Awwai Pink
-**Perfil oposto:** Miraj Exclusif, Venus de Milo
+**Sugestão mais próxima / similares:** Delina, Ana Al Awwai Pink, Aisha
+**Perfil oposto:** Miraj Exclusif, Opio Noir Red Dose
 *Fontes: fragrantica*
 
 ## Burj Dubai Pure Oud
@@ -543,8 +543,8 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Notas de fundo:** Sândalo, Agarwood, Cedro, Oud
 **Acordes:** amadeirado (100), especiado quente (60), rosa (34), patchouli (34), oud (34), âmbar (34), atalcado (24), balsâmico (24)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Al Mukhtalif Signature, L’Oudh, Epic Oud
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Al Mukhtalif Signature, L’Oudh, Homage
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Casabella Al Hub
@@ -565,7 +565,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Wonderstruck, WATANI, Le Chameau Swano
+**Sugestão mais próxima / similares:** Wonderstruck, Le Chameau Swano, Escape
 *Fontes: fragrantica*
 
 ## Charm of New York
@@ -590,7 +590,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Ombré Leather, Amber & Leather, Tobacco Oud
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Clio Pour Femme
@@ -600,7 +600,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Acordes:** floral branco (100), rosa (100), almiscarado (100), atalcado (50), floral (50), animalico (20), doce (10), fresco (10)
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Al Hamra, INTENSE Roses Musk :, Roses Musk
+**Sugestão mais próxima / similares:** Al Hamra, Turathi Red, Roses Musk
 *Fontes: fragrantica*
 
 ## Clio Pour Homme
@@ -612,7 +612,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Roadster Sport, Dark Door Sport, Shades Blue
+**Sugestão mais próxima / similares:** Roadster Sport, Dark Door Sport, The Lions Club - Valer
 *Fontes: fragrantica*
 
 ## Clio Touch Leather
@@ -624,8 +624,8 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** La Yuqawam Homme, Iconic Dubai IV, Antar
-**Perfil oposto:** Fierte Luna, Somow Al Rasasi Lamaan Lavender Oud
+**Sugestão mais próxima / similares:** La Yuqawam Homme, Antar, Iconic Dubai IV
+**Perfil oposto:** Fierte Luna, Fresh
 *Fontes: fragrantica*
 
 ## Cotton Candy
@@ -637,8 +637,8 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 2 votos):** projecção enorme
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** L'Extase, Sweet Candy, Boulevard of New York
-**Perfil oposto:** Aqua, CLEOPATRA
+**Sugestão mais próxima / similares:** L'Extase, Sweet Candy, Arabia Haya Crush
+**Perfil oposto:** Tiramisu S’mores, CLEOPATRA
 *Fontes: fragrantica*
 
 ## Countryside Boulevard
@@ -661,11 +661,11 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Cairo, Lustre, Double Espresso
+**Sugestão mais próxima / similares:** Cairo, Lustre, Vicuña LTHR
 *Fontes: fragrantica*
 
 ## Craft Aura
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Heliotrópio, Amêndoa
 **Notas de coração:** Dark Chocolate, Rum
 **Notas de fundo:** Sândalo, Sugar Cane, Caramelo, Café
@@ -674,7 +674,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 3.5714/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Le Parfum in White, PHANTOM MY HERO, PHANTOM MY HERO IN NEW YORK
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** Star Magnolia, Gharam
 *Fontes: fragrantica*
 
 ## Dallah Arabica
@@ -686,7 +686,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Musc Noir Rose for Her, Tooty Musk, Jewel Avri
+**Sugestão mais próxima / similares:** Musc Noir Rose for Her, Tooty Musk, Confidence
 *Fontes: fragrantica*
 
 ## Dallah Cuba
@@ -722,7 +722,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Enigma Deux, Desert Angel Romance, Oud Wajaha
-**Perfil oposto:** My Glamour, Vogue Night
+**Perfil oposto:** DUHA, Allure of Love Rouge
 *Fontes: fragrantica*
 
 ## Desert Angel Blue Night
@@ -734,7 +734,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 17 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.6471/5
 **Sensação e ocasiões (leitura editorial):** leveza limpa e revigorante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Mawj Moscow Mule, Iconic Dubai I, Chrome United
+**Sugestão mais próxima / similares:** Mawj Moscow Mule, Iconic Dubai I, Radical Blue Man
 *Fontes: fragrantica*
 
 ## Desert Angel Pearl
@@ -759,7 +759,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Desert Breeze, Desert Angel, Bidun Esam
-**Perfil oposto:** My Glamour, Vogue Night
+**Perfil oposto:** DUHA, Allure of Love Rouge
 *Fontes: fragrantica*
 
 ## Epitome Imagination
@@ -778,7 +778,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** L'Extase, Al Jamal, Promise
-**Perfil oposto:** CLEOPATRA, Jubilation 25 Woman
+**Perfil oposto:** Safari La Femme, Jubilation 25 Woman
 *Fontes: fragrantica*
 
 ## Espada Azul
@@ -814,7 +814,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Club de Nuit Untold, Baccarat Rouge 540, Baroque Rouge 540
-**Perfil oposto:** Amber Sogara, Fierte Luna
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Espada Prime
@@ -840,7 +840,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 *Fontes: fragrantica*
 
 ## Fifth Avenue of New York
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bitter Almond, Maracujá, Framboesa, Bergamota, Cassis, Pêssego, Pera, Sand
 **Notas de coração:** Lírio-do-Vale, Ylang-Ylang, Peónia
 **Notas de fundo:** Sândalo, Heliotrópio, Patchouli, Cumarina, Baunilha, Almíscar
@@ -868,8 +868,8 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 8 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** La Vie Est Belle, Moonlit, Excellus Woman
-**Perfil oposto:** Skin Couture Sport, Stay Young Forever
+**Sugestão mais próxima / similares:** La Vie Est Belle, Moonlit, Wind Flowers
+**Perfil oposto:** Morning Chess, Pure Power
 *Fontes: fragrantica*
 
 ## Genesis Gold
@@ -881,7 +881,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Aurum Summer, Le Parfait Adika, Mon Paris Intensément
+**Sugestão mais próxima / similares:** Aurum Summer, Mon Paris Intensément, Le Parfait Adika
 *Fontes: fragrantica*
 
 ## Genesis Homme
@@ -894,7 +894,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 4.5789/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Oath for Him, Al Qubah, Jubilant Vitality
-**Perfil oposto:** 9PM, Y
+**Perfil oposto:** Le Gemme Tygar, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Genesis Noir
@@ -906,7 +906,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Oath for Him, Obsession, Soir de Lune
+**Sugestão mais próxima / similares:** Oath for Him, Soir de Lune, Al Qubah
 *Fontes: fragrantica*
 
 ## Genesis Oud Malaki
@@ -919,7 +919,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 3.3/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Gold Rose Oudh, Amir Two, Midnight Oud
-**Perfil oposto:** So Candid, Melted Sugar
+**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
 *Fontes: fragrantica*
 
 ## Giza Of Arabia
@@ -931,8 +931,8 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Arabia Pour Femme, Musk Taher Rumman, Floretta Hiba
-**Perfil oposto:** Moonstone Bleu, Ocean Blue
+**Sugestão mais próxima / similares:** Arabia Pour Femme, Musk Taher Rumman, Odyssey Pink Pop
+**Perfil oposto:** Patchouli, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Giza Of Arabia Oud
@@ -944,7 +944,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 14 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.3571/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Cuir Infrarouge, Brave Heart, Untold Love of Leather
+**Sugestão mais próxima / similares:** Cuir Infrarouge, Untold Love of Leather, Brave Heart
 *Fontes: fragrantica*
 
 ## Giza Roman Empire
@@ -991,7 +991,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Notas de fundo:** Fava Tonka, Balsam Fir, Âmbar Cinzento, Baunilha, Vetiver, Incenso, Cedro, Âmbar, Camurça, Almíscar
 **Acordes:** aromático (100), especiado fresco (79), amadeirado (58), âmbar (57), fresco (50), doce (47), atalcado (38), cítrico (37)
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Masterpiece Safran Mandarin, Odyssey Mega Body Spray, Individuel
+**Sugestão mais próxima / similares:** Masterpiece Safran Mandarin, Individuel, Odyssey Mega Body Spray
 *Fontes: fragrantica*
 
 ## Iconic Dubai IV
@@ -1001,7 +1001,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Notas de fundo:** Notas Amadeiradas, Sândalo, Ládano, Couro, Âmbar, Camurça, Almíscar
 **Acordes:** aromático (100), amadeirado (86), âmbar (55), especiado fresco (51), couro (34), almiscarado (30), frutado (28), especiado quente (27)
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Nights Of New York, Antar, Qafila Journey In Heaven
+**Sugestão mais próxima / similares:** Nights Of New York, Antar, La Yuqawam Homme
 *Fontes: fragrantica*
 
 ## JUMAN
@@ -1016,7 +1016,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Al Basel, Kings & Queens Excellence, Smart Black
+**Sugestão mais próxima / similares:** Kings & Queens Excellence, Al Basel, Smart Black
 *Fontes: fragrantica*
 
 ## LE CHAMEAU ARABIA KHASHAB
@@ -1065,7 +1065,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Nuha Bon Bon, Hawas Addiction, Venus de Milo Nectar
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Patchouli, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Lush Melody
@@ -1075,7 +1075,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Notas de fundo:** Almíscar (100), Âmbar
 **Acordes:** frutado (100), doce (74), almiscarado (53), verde (35), âmbar (35), fresco (33), atalcado (32), tropical (26)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Halley, Lamar, Souvenir Desert Rose
+**Sugestão mais próxima / similares:** Halley, Souvenir Desert Rose, Lamar
 *Fontes: fragrantica*
 
 ## Magical Melon
@@ -1085,7 +1085,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Notas de fundo:** Almíscar, Âmbar
 **Acordes:** ozónico (100), aquático (88), almiscarado (62), âmbar (62), atalcado (41), verde (25), fresco (25), animalico (22)
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Polo Blue, Chrome United, Vicolo Fiori
+**Sugestão mais próxima / similares:** Polo Blue, Vicolo Fiori, Chrome United
 *Fontes: fragrantica*
 
 ## Magical Moment Desert
@@ -1113,7 +1113,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Arabia Hamad, Absolu Aventus, Rose in Wonderland
-**Perfil oposto:** Oud Satin, Musk Mubakhar
+**Perfil oposto:** RAA'D, 2000 - The Roots
 *Fontes: fragrantica*
 
 ## Melissa Amber Nectar
@@ -1149,7 +1149,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Boss Ma Vie, Orchestra Beats, Whispers of New York
-**Perfil oposto:** Memoir Woman, CLEOPATRA
+**Perfil oposto:** Demure Luxe, Jubilation 25 Woman
 *Fontes: fragrantica*
 
 ## Navigator Paris
@@ -1177,7 +1177,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 *Fontes: fragrantica*
 
 ## Noho of New York
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lavanda, Rosa, Pera
 **Notas de coração:** Ylang-Ylang, Jasmim
 **Notas de fundo:** Baunilha, Almíscar, Musgo
@@ -1197,7 +1197,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Devotion, Melissa Wildflower Kiss, Whispers of New York
-**Perfil oposto:** Amber Oud Gold Edition, NAIF
+**Perfil oposto:** Oud for Greatness, Veteran Oud
 *Fontes: fragrantica*
 
 ## Orchestra Harmony
@@ -1219,14 +1219,14 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Acordes:** amadeirado (100), baunilha (81), doce (74), âmbar (71), almiscarado (62), cítrico (57), atalcado (50), floral branco (48)
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Odyssey Go Mango, Acqua di Nabeel Absolute, Boulevard of New York
+**Sugestão mais próxima / similares:** Odyssey Go Mango, Acqua di Nabeel Absolute, Kafu
 *Fontes: fragrantica*
 
 ## Parisian Dream
 **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Parisian in Love
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Amora (100), Morango (20)
 **Notas de coração:** Jasmim
 **Notas de fundo:** Baunilha (40), Sândalo, Âmbar
@@ -1258,7 +1258,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Acordes:** patchouli (100), especiado quente (92), amadeirado (67), floral (62), frutado (50), balsâmico (47), terroso (43), cítrico (35)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Patchouli of New York, Seduce Style, Madawi
+**Sugestão mais próxima / similares:** Patchouli of New York, Seduce Style, Madawi Hair Mist
 *Fontes: fragrantica*
 
 ## Places Of New York
@@ -1269,7 +1269,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Acordes:** cítrico (100), floral branco (70), amadeirado (37), fresco (30), tuberosa (29), especiado fresco (28), aromático (19), atalcado (17)
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Places of New York, Malaki Secret, Twilly d'Hermès
-**Perfil oposto:** Mayar, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Portia
@@ -1293,7 +1293,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Royal Amber Oud pour Homme, Dahn Al Oud Hindi, Ramad Louban
+**Sugestão mais próxima / similares:** Royal Amber Oud pour Homme, Dahn Al Oud Hindi, Iconic Dubai IV
 *Fontes: fragrantica*
 
 ## Qafila 40 Miles
@@ -1315,7 +1315,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Notas de fundo:** Sândalo, Almíscar Branco, Baunilha
 **Acordes:** doce (100), atalcado (76), baunilha (75), amadeirado (48), floral (40), frutado (37), cítrico (33), tropical (31)
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Arabia Haya, Haya, TIBYAN
+**Sugestão mais próxima / similares:** Arabia Haya, Haya, Buds Zahra
 *Fontes: fragrantica*
 
 ## Qafila Choco Latte
@@ -1338,7 +1338,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Nights Of New York, Iconic Dubai IV, Antar
+**Sugestão mais próxima / similares:** Iconic Dubai IV, Nights Of New York, Antar
 *Fontes: fragrantica*
 
 ## Qafila Pure Gold
@@ -1365,7 +1365,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 *Fontes: fragrantica*
 
 ## Roamer of New York
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cassis, Notas Amadeiradas, Açafrão, Quince, Rosa, Pera
 **Notas de coração:** Violet Leaves, Agarwood, Âmbar, Íris (raiz), Rosa, Almíscar, Oud
 **Notas de fundo:** Sândalo, Baunilha, Âmbar
@@ -1395,12 +1395,12 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Notas de fundo:** Cedro da Virgínia, Patchouli, Baunilha, Musgo de Carvalho, Caramelo, Âmbar, Camurça, Almíscar
 **Acordes:** frutado (100), amadeirado (94), aromático (85), floral branco (75), verde (60), almiscarado (57), atalcado (55), terroso (51)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Arabia Hamad, Liyali Al Hilmiya, Blackberry Wish
-**Perfil oposto:** The True Bold, Oud Velvet Mood
+**Sugestão mais próxima / similares:** Arabia Hamad, Liyali Al Hilmiya, Skin Couture Signature
+**Perfil oposto:** Oud Madness, Qasr Al Oud
 *Fontes: fragrantica*
 
 ## Shines of New York
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Sicilian Bergamot, Pimenta Rosa, Davana, Rosa, Oud
 **Notas de coração:** White Amber, Alecrim, Agarwood, Fava Tonka, Oud
 **Notas de fundo:** Vetiver do Haiti, Couro, Almíscar
@@ -1411,7 +1411,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 *Fontes: fragrantica*
 
 ## Streets Of New York
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Toranja, Coentro, Bergamota, Flowers, Gengibre, Grass, Wheat
 **Notas de coração:** Bagas de Zimbro, Sea water, Ambroxan, Baunilha, Maçã
 **Notas de fundo:** Cedro da Virgínia, Notas Amadeiradas, Fava Tonka, Âmbar Cinzento, Âmbar, Almíscar
@@ -1427,8 +1427,8 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Notas de fundo:** Damasco, Almíscar
 **Acordes:** frutado (100), ozónico (97), aquático (82), fresco (65), floral branco (59), almiscarado (59), cítrico (59), atalcado (47)
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Spring Flower, Vicolo Fiori, White Lava
-**Perfil oposto:** Gayah, Libre Intense
+**Sugestão mais próxima / similares:** Spring Flower, Reaction, Vicolo Fiori
+**Perfil oposto:** Anamaria Prodan, Love Strings
 *Fontes: fragrantica*
 
 ## Swano Salasil Al Dhahab
@@ -1443,7 +1443,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Vanilla So Sweet, Intense Gold Pour Femme, Ace
+**Sugestão mais próxima / similares:** Vanilla So Sweet, Intense Gold Pour Femme, Rifaaqat Adorn
 *Fontes: fragrantica*
 
 ## Tropical Breeze
@@ -1460,7 +1460,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Venus de Milo Nectar
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Abacaxi (50), Framboesa (50), Coco (50), Morango (25)
 **Notas de coração:** Chantilly (100), Burnt Sugar (75), Baunilha (75)
 **Notas de fundo:** Fava Tonka, Âmbar, Almíscar
@@ -1504,14 +1504,14 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 *Fontes: fragrantica*
 
 ## Whispers of New York
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Flor de Laranjeira (100), Cactus Flower (100), Bergamota (100), Tangerina (75), Cucumber (75)
 **Notas de coração:** Lírio-do-Vale (100), White Camelia (100), Marine notes (100), Jasmim (100), Peónia (100), Rosa (100), Lírio (100), Gardénia (75), Frésia (75), Lavanda
 **Notas de fundo:** Âmbar Cinzento (75), Almíscar (75), Sândalo, Vetiver
 **Acordes:** floral branco (100), floral (71), cítrico (48), verde (36), rosa (33), fresco (32), animalico (23), marinho (22)
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Whispers of New York, Melissa Wildflower Kiss, Orchestra Beats
-**Perfil oposto:** Prodigy Noir, Amber Oud Gold Edition
+**Perfil oposto:** Khashab Al Oud, Soir
 *Fontes: fragrantica*
 
 ## Zuhur Al Ward
@@ -1524,7 +1524,7 @@ Le Chameau é uma marca disponível na Maison de MiMi com entrega em todo Brasil
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** III L’Impressio, L'Eau d'Issey, Spring Flower
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Perfil oposto:** Miraj Exclusif, Opio Noir Red Dose
 *Fontes: fragrantica*
 
 ## Zuhur Hamrah

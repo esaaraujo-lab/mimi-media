@@ -8,7 +8,7 @@
 Atelier des Ors is a niche fragrance house from France.
 
 ## Iris Fauve
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Marie Salamagne
+**Ano:** 2017 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Marie Salamagne
 **Notas de topo:** Íris (100), Canela (77), Bergamota
 **Notas de coração:** Vetiver do Haiti (44), Patchouli (42), Óleo de Cypriol (Nagarmotha) (33)
 **Notas de fundo:** Mirra (100), Ládano (70), Almíscar (22), Liatris (14)
@@ -16,11 +16,11 @@ Atelier des Ors is a niche fragrance house from France.
 **Desempenho (comunidade, 777 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9279/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Eyes Closed, Via Verri, Elixir
+**Sugestão mais próxima / similares:** Eyes Closed, Via Verri, Roadster Intense
 *Fontes: fragrantica, scento*
 
 ## Lune Feline
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Marie Salamagne
+**Ano:** 2015 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Marie Salamagne
 **Notas de topo:** Cardamomo (79), Canela (44), Pimenta Rosa (22)
 **Notas de coração:** Notas Amadeiradas (51), Âmbar Cinzento (38), Estoraque (36), Cedro (23), Notas Verdes
 **Notas de fundo:** Tahitian Vanilla (100), Bálsamo do Peru (72), Almíscar (17)
@@ -28,11 +28,11 @@ Atelier des Ors is a niche fragrance house from France.
 **Desempenho (comunidade, 3879 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0567/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Babycat, I, Amberythme
+**Sugestão mais próxima / similares:** Babycat, I, Lutfah Light in the Heart
 *Fontes: fragrantica, scento*
 
 ## Pink Me Up
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Marie Salamagne
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Marie Salamagne
 **Notas de topo:** Bergamota (23), Flor de Laranjeira
 **Notas de coração:** Amora (100), Rosa (81), Champagne (76)
 **Notas de fundo:** Almíscar (42), Patchouli (24), Íris
@@ -44,7 +44,7 @@ Atelier des Ors is a niche fragrance house from France.
 *Fontes: fragrantica, scento*
 
 ## Riviera Lazuli
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Marie Salamagne
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Marie Salamagne
 **Notas de topo:** Cipreste (100), Limão (89), Bergamota (52)
 **Notas de coração:** Sálvia (39), Cedro (14), Madeira de Guaiaco (5)
 **Notas de fundo:** Balsam Fir (40), Sempre-Viva (15), Incenso
@@ -56,7 +56,7 @@ Atelier des Ors is a niche fragrance house from France.
 *Fontes: fragrantica, scento*
 
 ## Riviera Sunrise
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Marie Salamagne
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Marie Salamagne
 **Notas de topo:** Italian Mandarin (100), Laranja (90), Limão (61)
 **Notas de coração:** Tunisian Orange Blossom (88), Fig Leaf (55), Manjericão (18)
 **Notas de fundo:** Almíscar (19), Cedro da Virgínia (11), Java vetiver oil

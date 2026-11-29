@@ -18,7 +18,7 @@
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Shamokhi, Noir d'Arabie, Jazebiya
-**Perfil oposto:** Chic Velvet Vert Secret, Maria
+**Perfil oposto:** Star Magnolia, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Bayrak
@@ -31,7 +31,7 @@
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Fleur Narcotique, Valaya, Lelas Niche Flower
-**Perfil oposto:** Amber Oud Gold Edition, NAIF
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Le Rose De Rose
@@ -43,7 +43,7 @@
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Monarch, Black Saffron, Godolphin
+**Sugestão mais próxima / similares:** Monarch, Black Saffron, Cedrat Boise
 *Fontes: fragrantica*
 
 ## Lelas Amber
@@ -55,7 +55,7 @@
 **Desempenho (comunidade, 3 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Spicebomb Extreme, CLUB DE NUIT BLUE ICONIC, Black Gold
+**Sugestão mais próxima / similares:** Spicebomb Extreme, CLUB DE NUIT BLUE ICONIC, Faris
 *Fontes: fragrantica*
 
 ## Lelas Artistic
@@ -78,7 +78,7 @@
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Pegasus, High Frequency, Lelas Bordo
-**Perfil oposto:** Amber Sogara, Somow Al Rasasi Lamaan Lavender Oud
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Lelas Bordo
@@ -91,7 +91,7 @@
 **Avaliação da comunidade:** 4.5455/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Good Girl, Moonlit, Signorina
-**Perfil oposto:** Azure Velvet, Florabellio
+**Perfil oposto:** Fresh, Green Tea
 *Fontes: fragrantica*
 
 ## Lelas Bouquet
@@ -115,7 +115,7 @@
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 2.3333/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Black Afgano, Arabia Black Aromato, Immortal
+**Sugestão mais próxima / similares:** Black Afgano, Arabia Black Aromato, Dark Magic
 *Fontes: fragrantica*
 
 ## Lelas Classic Away
@@ -127,7 +127,7 @@
 **Desempenho (comunidade, 0 votos):** fixação longa · projecção forte
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Arabian Legend Women, Siada Nova, Rose Bourbon
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Lelas Eau Soire
@@ -175,8 +175,8 @@
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Erba Pura, Nebras Al Ishq Shorouk, MUSK ABIYEDH
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Sugestão mais próxima / similares:** Erba Pura, Rabab Blue, Nebras Al Ishq Shorouk
+**Perfil oposto:** Cotton Candy Musk, Signature Brown
 *Fontes: fragrantica*
 
 ## Lelas Furious
@@ -188,7 +188,7 @@
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Lelas Zain Oud, Dahn Al Oud Hindi, Al Mas
+**Sugestão mais próxima / similares:** Lelas Zain Oud, Believe Forever, Dahn Al Oud Hindi
 *Fontes: fragrantica*
 
 ## Lelas Joya
@@ -200,8 +200,8 @@
 **Desempenho (comunidade, 1 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** profundidade terrosa e natural — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** VOUX VIOLETTE, Philos Centro, Rabab Gems
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Sugestão mais próxima / similares:** VOUX VIOLETTE, Narciso Poudree, Rabab Gems
+**Perfil oposto:** Oud Luxuria, Fresh
 *Fontes: fragrantica*
 
 ## Lelas Just Lelas
@@ -212,7 +212,7 @@
 **Acordes:** amadeirado (100), baunilha (63), tabaco (63), atalcado (63), patchouli (63), almiscarado (63), verde (63), doce (50)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Notes Jazz, Saadaik, X for Women
+**Sugestão mais próxima / similares:** Notes Jazz, X for Women, Saadaik
 *Fontes: fragrantica*
 
 ## Lelas Kamilia
@@ -223,7 +223,7 @@
 **Acordes:** amadeirado (100), doce (84), cítrico (82), especiado quente (65), terroso (55), frutado (53), baunilha (44), couro (39)
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Habanita, Cedrat Boise, Eragon
+**Sugestão mais próxima / similares:** Habanita, Eragon, Cedrat Boise
 *Fontes: fragrantica*
 
 ## Lelas Leather Blend
@@ -257,8 +257,8 @@
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Mihrimah Sultan Elixir, Musk Kaaba, Pure Musk
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Musk Kaaba, Lelas Fire on Ice, Pure Musk
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Lelas Musk
@@ -295,7 +295,7 @@
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Noir de Noir, Lelas Classic Away, Rose Bourbon
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Lelas Noir Premier
@@ -308,7 +308,7 @@
 **Avaliação da comunidade:** 4.0833/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tobacco Vanille, The Most Wanted Parfum, Charuto Tobacco Vanille
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Eau Debonaire, Venti Sublime
 *Fontes: fragrantica*
 
 ## Lelas Once Upon Aday
@@ -343,7 +343,7 @@
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Silver Mountain Water, Musk Khususi, Sailor Silver
-**Perfil oposto:** Miss Armaf Attitude, Pride
+**Perfil oposto:** Oud Madness, Veteran Oud
 *Fontes: fragrantica*
 
 ## Lelas Straight to Heaven
@@ -355,8 +355,8 @@
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Oud Satin Mood, Dahan Al Ood Muattaq, Cocoa Wood
-**Perfil oposto:** Musk Silk Supreme, Ya'E
+**Sugestão mais próxima / similares:** Oud Satin Mood, Dahan Al Ood Muattaq, Resala
+**Perfil oposto:** Lelas Chilly Chill, Hawas Dreams
 *Fontes: fragrantica*
 
 ## Lelas Zain Oud
@@ -381,7 +381,7 @@
 **Avaliação da comunidade:** 4.1538/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Erba Pura, Beezer Silver Pour Femme, Saadaik
-**Perfil oposto:** Your Touch, Moonstone Bleu
+**Perfil oposto:** Patchouli, Lelas Chilly Chill
 *Fontes: fragrantica*
 
 ## Mihrimah Sultan Elixir
@@ -391,7 +391,7 @@
 **Notas de fundo:** Sicilian Lemon
 **Acordes:** almiscarado (100), floral (100), cítrico (100), atalcado (50), aromático (30), fresco (20), animalico (15), doce (10)
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** White Oud, Mazaaj, Lovely
+**Sugestão mais próxima / similares:** Mazaaj, White Oud, Lovely
 *Fontes: fragrantica*
 
 ## Motif
@@ -403,8 +403,8 @@
 **Desempenho (comunidade, 28 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Honour Woman, Paradiso, Prime Lely
-**Perfil oposto:** Imperial Belle, Blossom Love
+**Sugestão mais próxima / similares:** Honour Woman, Prime Lely, Paradiso
+**Perfil oposto:** Al Taef Rose Nakhb Al Arouss, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## Navy
@@ -441,7 +441,7 @@
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Safari La Femme, Le Parfait Mon Amour, Opera Noir
-**Perfil oposto:** Chic Velvet Vert Secret, Maria
+**Perfil oposto:** Ruh Al Ward, Star Magnolia
 *Fontes: fragrantica*
 
 ## Prime Esmerald
@@ -478,5 +478,5 @@
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Paradiso, Motif, Mint Tonic
-**Perfil oposto:** Imperial Belle, Fakhar Rose
+**Perfil oposto:** Al Taef Rose Nakhb Al Arouss, Anamaria Prodan
 *Fontes: fragrantica*

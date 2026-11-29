@@ -8,7 +8,7 @@
 American fashion brand with a fragrance line of approachable, mainstream perfumes.
 
 ## Bella Vita
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Sour Cherry (48), Cassis (19), Italian Lemon (16)
 **Notas de coração:** Tuberosa (27), Vanilla Orchid (7), Jasmim
 **Notas de fundo:** Praliné (100), Fava Tonka (65), Madeira de Âmbar (35), Almíscar (16)
@@ -17,7 +17,7 @@ American fashion brand with a fragrance line of approachable, mainstream perfume
 **Avaliação da comunidade:** 4.1826/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Good Girl, I Want Choo Forever, Bodacious
-**Perfil oposto:** Morning Chess, C Woody Leather
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Seductive
@@ -33,6 +33,6 @@ American fashion brand with a fragrance line of approachable, mainstream perfume
 **Notas de topo:** Tangerina, Cardamomo, Pimenta Rosa
 **Notas de coração:** Violeta, Vetiver
 **Notas de fundo:** Âmbar, Orquídea, Sândalo, Almíscar, Patchouli
-**Sugestão mais próxima / similares:** Zaffiro Collection Crafted Oud, Irth, Bin Shaikh
-**Perfil oposto:** MYSLF Eau de Parfum, Eternity for Men
+**Sugestão mais próxima / similares:** Zaffiro Collection Crafted Oud, Irth, Ambassador for Men
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*

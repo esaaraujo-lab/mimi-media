@@ -9,7 +9,7 @@
 Milan fashion house with a fragrance line of Italian florals, woods and musks, from Heliotrope to Via Verri.
 
 ## Heliotrope
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 1989 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Amêndoa (100), Flor de Laranjeira (8), Petitgrain (5), Bergamota
 **Notas de coração:** Heliotrópio (64), Íris (19), Ylang-Ylang (9), Jasmim (4), Rosa (2)
 **Notas de fundo:** Baunilha (54), Fava Tonka (40), Bálsamo de Tolu (24), Bálsamo do Peru (18), Almíscar (13)
@@ -21,7 +21,7 @@ Milan fashion house with a fragrance line of Italian florals, woods and musks, f
 *Fontes: fragrantica, scento*
 
 ## Musk
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2004 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Verbena (60), Bergamota (34), Toranja (23)
 **Notas de coração:** Sândalo (64), Madeira de Guaiaco (37), Cedro (20), White Rose (5), Lírio-do-Vale
 **Notas de fundo:** Almíscar (100), Sândalo (64)
@@ -33,7 +33,7 @@ Milan fashion house with a fragrance line of Italian florals, woods and musks, f
 *Fontes: fragrantica, scento*
 
 ## Udaipur
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Mathieu Nardin
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Mathieu Nardin
 **Notas de topo:** Magnólia (63), Pimenta Rosa (13), Bergamota
 **Notas de coração:** Jasmim Sambac (100), Gardénia (30), Lótus (10)
 **Notas de fundo:** Patchouli (54), Almíscar (27), Madeira de Caxemira (7)
@@ -41,11 +41,11 @@ Milan fashion house with a fragrance line of Italian florals, woods and musks, f
 **Desempenho (comunidade, 312 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1538/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Velvet Touch, Empire, JASMINA
+**Sugestão mais próxima / similares:** Velvet Touch, Empire, Princessa Midnight
 *Fontes: fragrantica, scento*
 
 ## Via Verri
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2010 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Bergamota (100), Jasmim (22), White Pepper (11)
 **Notas de coração:** Íris (67), Cardamomo (44), Rosa
 **Notas de fundo:** Almíscar (67), Óleo de Cypriol (Nagarmotha) (33), Âmbar
@@ -53,11 +53,11 @@ Milan fashion house with a fragrance line of Italian florals, woods and musks, f
 **Desempenho (comunidade, 98 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8776/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Nomad, Athalia, Escentric 02
+**Sugestão mais próxima / similares:** Nomad, Escentric 02, Athalia
 *Fontes: fragrantica, scento*
 
 ## Vicolo Fiori
-**Concentração:** eau-de-toilette · **Família:** Aquático (derivada dos acordes)
+**Ano:** 1996 · **Concentração:** eau-de-toilette · **Família:** Aquático (derivada dos acordes)
 **Notas de topo:** Bellflower (46), Tangerina (33)
 **Notas de coração:** Lótus (100), Nenúfar (84), Ciclame (69), Melão (28), Ylang-Ylang (22), Rose Hip (21), White Peach (12)
 **Notas de fundo:** Almíscar (86), Íris (20), Sândalo (9), Baunilha (4), Âmbar

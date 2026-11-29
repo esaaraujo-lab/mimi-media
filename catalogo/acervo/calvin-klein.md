@@ -15,12 +15,12 @@
 **Desempenho (comunidade, 6062 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7552/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Beau Acute, Missing Person, Turathi Red
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Sugestão mais próxima / similares:** Missing Person, Beau Acute, Turathi Red
+**Perfil oposto:** Oros Pure Blooming Maguey, Evoke Red Edition Him
 *Fontes: fragrantica, scento*
 
 ## CK Be
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** René Morgenthaler
+**Ano:** 1996 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** René Morgenthaler
 **Notas de topo:** Lavanda (100), Notas Verdes (66), Bergamota (36), Hortelã (25), Zimbro (17), Tangerina (6)
 **Notas de coração:** Green Grass (38), Jasmim (10), Pêssego (9), Frésia (3), Magnólia (2), Orquídea
 **Notas de fundo:** Almíscar (84), Sândalo (40), Cedro (18), Baunilha (2), Âmbar (2), Opoponax
@@ -29,7 +29,7 @@
 **Avaliação da comunidade:** 3.8231/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** CK One, Eternity for Men, Blue Jeans
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Perfil oposto:** Evoke Red Edition Him, Ambassador for Men
 *Fontes: fragrantica, scento*
 
 ## CK Eternity for Men
@@ -63,7 +63,7 @@
 *Fontes: fragrantica*
 
 ## Defy
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Loc Dong, Pascal Gaurin
+**Ano:** 2021 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Anne Flipo, Loc Dong, Pascal Gaurin
 **Notas de topo:** Bergamota (100), Lavanda (84)
 **Notas de coração:** Vetiver (36)
 **Notas de fundo:** Âmbar
@@ -99,7 +99,7 @@
 *Fontes: fragrantica, scento*
 
 ## Eternity Moment
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Harry Fremont, Jacques Cavallier Belletrud
+**Ano:** 2004 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Harry Fremont, Jacques Cavallier Belletrud
 **Notas de topo:** Lichia (40), Framboesa (17), Melão (13), Guava (13)
 **Notas de coração:** Chinese Pink Peony (100), Jasmim (61), Nenúfar (52), Passion Flower (13)
 **Notas de fundo:** Almíscar (26), Brazilian Rosewood (4), Madeira de Caxemira (3), Sândalo
@@ -107,8 +107,8 @@
 **Desempenho (comunidade, 2963 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7644/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Versace Pour Femme, Village of New York, Delina La Rosée
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Versace Pour Femme, Village of New York, Taraf White
+**Perfil oposto:** Tag Him Uomo Rosso, Evoke Red Edition Him
 *Fontes: fragrantica, scento*
 
 ## Eternity for Men
@@ -121,11 +121,11 @@
 **Avaliação da comunidade:** 3.7651/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Al Fares, Hugo, Beautiful
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Evoke Red Edition Him, Odyssey Toffee Coffee
 *Fontes: fragrantica, scento*
 
 ## Euphoria
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Dominique Ropion, Loc Dong
+**Ano:** 2005 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Carlos Benaïm, Dominique Ropion, Loc Dong
 **Notas de topo:** Pomegranate (100), Persimmon (5), Green Accord (3)
 **Notas de coração:** Black Orchid (95), Lótus (34), Champaca
 **Notas de fundo:** Mahogany (78), Âmbar (60), Black Violet (39), Chantilly (1)
@@ -133,8 +133,8 @@
 **Desempenho (comunidade, 23807 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8288/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Bubbly Gal, Euzonea, Emporia
-**Perfil oposto:** C Woody Leather, Nuit Étoilée
+**Sugestão mais próxima / similares:** Bubbly Gal, Euzonea, Daala Al Banat Anaqa
+**Perfil oposto:** Vert Fougère, Azure
 **Na loja MAISON de MiMi:** código #097 · R$ 89 · sob encomenda
 *Fontes: fragrantica, scento*
 
@@ -159,7 +159,7 @@
 **Desempenho (comunidade, 573 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6579/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Very Good Girl, Murano Noir, Musc Noir Rose for Her
+**Sugestão mais próxima / similares:** Very Good Girl, Murano Noir, Meliora
 *Fontes: fragrantica, scento*
 
 ## Obsession
@@ -175,7 +175,7 @@
 *Fontes: fragrantica, scento*
 
 ## Truth
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas, Jacques Cavallier Belletrud, Thierry Wasser
+**Ano:** 2000 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Alberto Morillas, Jacques Cavallier Belletrud, Thierry Wasser
 **Notas de topo:** Bamboo (100), Clover (94), Bergamota (36), Vetiver (34), Limão (28), Patchouli (14)
 **Notas de coração:** Lírio (57), Peónia (33), Sândalo (25), Mimosa (23), Silkwood Blossom (13), Amora
 **Notas de fundo:** Almíscar (24), Baunilha (11), Âmbar (6)
@@ -183,5 +183,5 @@
 **Desempenho (comunidade, 4409 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9841/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Beautiful, Eternity for Men, CK One
+**Sugestão mais próxima / similares:** Beautiful, CK One, Eternity for Men
 *Fontes: fragrantica, scento*

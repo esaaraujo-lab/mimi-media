@@ -18,5 +18,5 @@ Historic Parisian fashion house, long known for light, elegant fragrances such a
 **Avaliação da comunidade:** 3.9051/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Ô de Lancôme, Eau de Campagne, Eau Sauvage
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Evoke Red Edition Him, Odyssey Toffee Coffee
 *Fontes: fragrantica, scento*

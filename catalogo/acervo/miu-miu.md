@@ -12,6 +12,6 @@ Miu Miu is a designer fragrance house from Italy.
 **Notas de topo:** Manga
 **Notas de coração:** Osmanthus
 **Notas de fundo:** Coco
-**Sugestão mais próxima / similares:** A, My Way Ylang, Niswah
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** A, My Way Ylang, Signature Pearl
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*

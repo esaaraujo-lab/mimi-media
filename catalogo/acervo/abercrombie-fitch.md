@@ -12,6 +12,6 @@ American clothing brand whose fragrances, led by Fierce, have a bold, youthful s
 **Notas de topo:** Limão, Fir Balsam, Cardamomo, Petitgrain, Laranja
 **Notas de coração:** Jasmim, Lírio-do-Vale, Alecrim, Rosa
 **Notas de fundo:** Rosewood, Musgo de Carvalho, Almíscar, Vetiver
-**Sugestão mais próxima / similares:** Venetian Man, Fraiche Intense, Colonia Essenza
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Venetian Man, Colonia Essenza, Eau Sauvage
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*

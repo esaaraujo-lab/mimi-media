@@ -26,8 +26,8 @@ Diptyque é casa francesa de nicho fundada em 1961 por três artistas (Desmond K
 **Desempenho (comunidade, 741 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.8826/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Royal Amber, Amber 07, Cocktail Intense
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Kings & Queens Excellence, Vanille Absolu :, Amber 07
+**Perfil oposto:** Absolute Chill, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Eau Plurielle
@@ -53,8 +53,8 @@ Diptyque é casa francesa de nicho fundada em 1961 por três artistas (Desmond K
 **Desempenho (comunidade, 1221 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9934/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Polo Blue, Chrome, Shades Men
-**Perfil oposto:** Tabac, Amber Oud Gold Edition
+**Sugestão mais próxima / similares:** Chrome, Polo Blue, Shades Men
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica, scento*
 
 ## Eau de Minthe
@@ -103,18 +103,18 @@ Diptyque é casa francesa de nicho fundada em 1961 por três artistas (Desmond K
 **Avaliação da comunidade:** 3.4631/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Wood Sage & Sea Salt, Crab Apple Blossom, L'Eau d'Issey Pure
-**Perfil oposto:** Nuit Royale, Tribute
+**Perfil oposto:** Jade, Hyrax
 *Fontes: fragrantica*
 
 ## Ilio
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2021 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes)
 **Notas:** prickly pear (100), Íris (71), Jasmim (12), Bergamota
 **Acordes:** íris (100), atalcado (66), floral branco (62), frutado (59), cítrico (55), violeta (50), terroso (40), floral (31)
 **Desempenho (comunidade, 1887 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1235/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Escentric 02, La vie est belle Iris Absolu, Musc Noir Perfume Enhancer
-**Perfil oposto:** 9 PM Elixir, Lunamaris
+**Sugestão mais próxima / similares:** Escentric 02, Musc Noir Perfume Enhancer, La vie est belle Iris Absolu
+**Perfil oposto:** Tag Him Uomo Rosso, Evoke Red Edition Him
 *Fontes: fragrantica, scento*
 
 ## L'Eau Papier
@@ -137,11 +137,11 @@ Diptyque é casa francesa de nicho fundada em 1961 por três artistas (Desmond K
 **Avaliação da comunidade:** 3.9893/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Neroli Portofino, Fleur d'Oranger 27, Buongiorno Al Bacio
-**Perfil oposto:** Mayar, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## L'Eau des Hesperides
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Pescheux
+**Ano:** 2008 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Olivier Pescheux
 **Notas de topo:** Laranja Amarga (100), Grass (64), Petitgrain (58), Tangerina (54), Alecrim (43), Limão (36), Caraway (19), Pimenta (6)
 **Notas de coração:** Hortelã (81), Notas Florais (3)
 **Notas de fundo:** Sempre-Viva (45), Almíscar (1), Cedro
@@ -156,14 +156,14 @@ Diptyque é casa francesa de nicho fundada em 1961 por três artistas (Desmond K
 **Ano:** 1983 · **Género:** Unissex · **Família:** Verde Floral Rosa Groselha · **Faixa de preço de referência:** R$ 700-1.100
 
 ## Lunamaris
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Fabrice Pellegrin
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Fabrice Pellegrin
 **Notas:** Pimenta Rosa (100), Incenso (olívano) (37), Ládano
 **Acordes:** âmbar (100), especiado suave (59), almiscarado (42), especiado fresco (29), doce (25), amadeirado (24), balsâmico (18), especiado quente (17)
 **Desempenho (comunidade, 412 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8374/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Rose 31, Much Ado About the Duke, Epic Woman
-**Perfil oposto:** Jour d'Hermès, Lipstick Rose
+**Perfil oposto:** Jour d'Hermès, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Olene
@@ -176,7 +176,7 @@ Diptyque é casa francesa de nicho fundada em 1961 por três artistas (Desmond K
 **Avaliação da comunidade:** 4.0566/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Full, J'adore Parfum d'eau, Hummingbird
-**Perfil oposto:** Memoir Woman, Elixir
+**Perfil oposto:** Alia, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## Orpheon
@@ -188,7 +188,7 @@ Diptyque é casa francesa de nicho fundada em 1961 por três artistas (Desmond K
 **Desempenho (comunidade, 862 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1299/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Un Jardin sur le Nil, Mint Tonic, Chrome
+**Sugestão mais próxima / similares:** Un Jardin sur le Nil, Mint Tonic, Aariz
 *Fontes: fragrantica, scento*
 
 ## Oyedo
@@ -208,7 +208,7 @@ Diptyque é casa francesa de nicho fundada em 1961 por três artistas (Desmond K
 **Notas de topo:** Figo, Figo
 **Notas de coração:** Coco, Green leaves
 **Notas de fundo:** Madeira de Cedro, Woody notes, Figo
-**Sugestão mais próxima / similares:** Francique 63.55, Juicy Melange, Le Beau Paradise Garden
+**Sugestão mais próxima / similares:** Francique 63.55, Le Beau Paradise Garden, Juicy Melange
 *Fontes: scento*
 
 ## Tam Dao EDP
@@ -224,7 +224,7 @@ Diptyque é casa francesa de nicho fundada em 1961 por três artistas (Desmond K
 **Desempenho (comunidade, 2337 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1699/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Baie 19, Oud Zuhal, Monte Leone Voyager
+**Sugestão mais próxima / similares:** Baie 19, Oud Zuhal, Wayfarer Infusion
 *Fontes: fragrantica*
 
 ## Verveine
@@ -235,7 +235,7 @@ Diptyque é casa francesa de nicho fundada em 1961 por três artistas (Desmond K
 **Notas de topo:** Bergamota, Tangerina
 **Notas de coração:** Gerânio, Ylang-Ylang, Rosa, Noz-Moscada, Cravo-da-Índia
 **Notas de fundo:** Vetiver, Almíscar, Madeira de Cedro
-**Sugestão mais próxima / similares:** Reckless, Détour Noir, Maghateer
+**Sugestão mais próxima / similares:** Reckless, Artistic Perfumery PM-01, Maghateer
 *Fontes: scento*
 
 ## Volutes
@@ -243,6 +243,6 @@ Diptyque é casa francesa de nicho fundada em 1961 por três artistas (Desmond K
 **Notas de topo:** Íris, Tabaco, Mel, Dried Fruits
 **Notas de coração:** Pimenta Rosa, Pimenta, Açafrão, Hay, Sempre-Viva
 **Notas de fundo:** Opoponax, Mirra, Estoraque, Benjoim
-**Sugestão mais próxima / similares:** Acqua di Nabeel Absolute, Ceaser Giovanni Lorenzi, Ocean
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Acqua di Nabeel Absolute, Ceaser Giovanni Lorenzi, Jubilation XXV
+**Perfil oposto:** Cotton Candy Musk, Absolute Chill
 *Fontes: scento*

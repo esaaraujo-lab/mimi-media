@@ -8,7 +8,7 @@
 A Paris perfume house whose range spans woody, amber and floral compositions, each with a refined but slightly daring character.
 
 ## Ambre Premier
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Michelle Saramitot
+**Ano:** 2011 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Michelle Saramitot
 **Notas de topo:** Especiarias (46), Cítricos (7)
 **Notas de coração:** Rosa
 **Notas de fundo:** Âmbar (100), Baunilha (49), Patchouli (44)
@@ -16,11 +16,11 @@ A Paris perfume house whose range spans woody, amber and floral compositions, ea
 **Desempenho (comunidade, 636 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.9717/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Essence No. 3 Ambre, Le Parfum Royal, Psychédélique
+**Sugestão mais próxima / similares:** Essence No. 3 Ambre, Le Parfum Royal, Oud Noir Intense Parfum
 *Fontes: fragrantica, scento*
 
 ## Incident Diplomatique
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Vanina Muracciole
+**Ano:** 2017 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Vanina Muracciole
 **Notas de topo:** Tangerina
 **Notas de coração:** Vetiver do Haiti (100), Java vetiver oil (100), Noz-Moscada (49)
 **Notas de fundo:** Patchouli (89), Sândalo (10)
@@ -32,7 +32,7 @@ A Paris perfume house whose range spans woody, amber and floral compositions, ea
 *Fontes: fragrantica, scento*
 
 ## Private Label
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Cécile Zarokian
+**Ano:** 2011 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Cécile Zarokian
 **Notas de topo:** Papyrus (77)
 **Notas de coração:** Patchouli (100), Vetiver (14)
 **Notas de fundo:** Bétula (8), Ládano (4), Madeira de Cedro (3), Sândalo
@@ -44,7 +44,7 @@ A Paris perfume house whose range spans woody, amber and floral compositions, ea
 *Fontes: fragrantica, scento*
 
 ## Psychédélique
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jacques Flori
+**Ano:** 2011 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Jacques Flori
 **Notas de topo:** Cítricos
 **Notas de coração:** Patchouli (100), Âmbar (51), French labdanum (26), Gerânio (8), Rosa (2)
 **Notas de fundo:** Baunilha (39), Almíscar (14)
@@ -53,11 +53,11 @@ A Paris perfume house whose range spans woody, amber and floral compositions, ea
 **Avaliação da comunidade:** 4.1571/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Pardon, Ambre Premier, Touch Maroon
-**Perfil oposto:** Nuit Étoilée, Oros the Inventor Black
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Rouge Assassin
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Amelie Bourgeois
+**Ano:** 2012 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Amelie Bourgeois
 **Notas de topo:** Rosa (28), Elemi (23), Bergamota
 **Notas de coração:** Íris (100), Ambrette (68), Rice (36)
 **Notas de fundo:** Almíscar Branco (35), Cedro (19), Sândalo (19), Benjoim (11), Fava Tonka (3), Baunilha (2)
@@ -65,5 +65,5 @@ A Paris perfume house whose range spans woody, amber and floral compositions, ea
 **Desempenho (comunidade, 471 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7643/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Athalia, Irisss, Supremacy Gold
+**Sugestão mais próxima / similares:** Irisss, Supremacy Gold, Athalia
 *Fontes: fragrantica, scento*

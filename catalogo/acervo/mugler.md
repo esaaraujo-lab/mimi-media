@@ -16,7 +16,7 @@
 **Avaliação da comunidade:** 4.0205/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Angel, Star Men, Shaghaf Vanilla Toffee
-**Perfil oposto:** Soryani Pour Homme, Kick
+**Perfil oposto:** Infinite Pour Homme, Solo Pour Homme Blue
 *Fontes: fragrantica*
 
 ## Alien
@@ -32,7 +32,7 @@
 *Fontes: fragrantica, scento*
 
 ## Alien Extraintense
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Dominique Ropion
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Dominique Ropion
 **Notas de topo:** Petitgrain (10)
 **Notas de coração:** Jasmim (100), Tuberosa (99)
 **Notas de fundo:** Cashmeran (36), Baunilha (34), Madeira de Âmbar
@@ -40,7 +40,7 @@
 **Desempenho (comunidade, 986 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8499/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Alien, The Only One Intense, Katarina Light Blue
+**Sugestão mais próxima / similares:** Alien, The Only One Intense, Magma Love
 *Fontes: fragrantica, scento*
 
 ## Alien Goddess
@@ -101,7 +101,7 @@
 **Avaliação da comunidade:** 3.6051/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Valentino Donna Born in Roma Intense, Valentino Donna Born in Roma, Cap Camarat
-**Perfil oposto:** C Woody Leather, Nuit Étoilée
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Angel Fantasm
@@ -114,7 +114,7 @@
 **Avaliação da comunidade:** 4.0723/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Angel, Angel Stellar, Le Beau Le Parfum
-**Perfil oposto:** Nuit Étoilée, Musc Ravageur
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Angel Muse
@@ -159,7 +159,7 @@
 **Notas de topo:** Tiger Liana
 **Notas de coração:** Gardénia, Canela
 **Notas de fundo:** Almíscar, Baunilha
-**Sugestão mais próxima / similares:** Lé Prestige Royal, Hibiscus Magic Artisan Perfumery, Niswah
+**Sugestão mais próxima / similares:** Hibiscus Magic Artisan Perfumery, Lé Prestige Royal, Niswah
 *Fontes: scento*
 
 ## Mugler Angel Elixir

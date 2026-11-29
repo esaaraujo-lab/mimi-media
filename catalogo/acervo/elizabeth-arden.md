@@ -8,7 +8,7 @@
 American beauty house with a long perfume catalogue, from Green Tea and 5th Avenue to Red Door.
 
 ## White Tea
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Caroline Sabas, Guillaume Flavigny, Rodrigo Flores-Roux
+**Ano:** 2017 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Caroline Sabas, Guillaume Flavigny, Rodrigo Flores-Roux
 **Notas de topo:** Notas Marinhas (55), Fern (26), Sálvia Esclareia (23), Tangerina (19)
 **Notas de coração:** White Tea (100), White Iris (46), Mate (28)
 **Notas de fundo:** Exotic Woods (23), Ambrette (21), Fava Tonka, Âmbar

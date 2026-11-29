@@ -40,7 +40,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Confident, Faris, Rihanna
+**Sugestão mais próxima / similares:** Confident, Faris, Como Moiselle
 *Fontes: fragrantica*
 
 ## ANEESA
@@ -52,8 +52,8 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 1 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Guidance 46, Roses D'emotion, Pomegranate Noir
-**Perfil oposto:** SABAH AL WARD GARDEN OF EDEN, Eternity
+**Sugestão mais próxima / similares:** Guidance 46, Pomegranate Noir, Roses D'emotion
+**Perfil oposto:** Silver Style 6, Eternity
 *Fontes: fragrantica*
 
 ## ARD AL ZAAFARAN AABINUS
@@ -84,7 +84,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.2857/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Instant Crush, Arabians Tonka, Oud for Greatness
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Ahubbak Love In Paris
@@ -96,8 +96,8 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 25 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.96/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** AMEERAT AL ARAB PRIVE ROSE, Date Night, Oxana Súgar
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Sugestão mais próxima / similares:** AMEERAT AL ARAB PRIVE ROSE, Date Night, BINT HOORAN ROSE PASSION
+**Perfil oposto:** Oud Luxuria, Fresh
 *Fontes: fragrantica*
 
 ## Ajmal Ehsas Bloom
@@ -109,8 +109,8 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 2 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Idôle, Silver Style 9, The Proposal Date Night
-**Perfil oposto:** My Glamour, Adventurous
+**Sugestão mais próxima / similares:** Idôle, Silver Style 9, Shaghaf Pour Femme
+**Perfil oposto:** Folklory Al Ward Green, Ragheeb
 *Fontes: fragrantica*
 
 ## Al Dirgham
@@ -159,7 +159,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.2014/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** L'Intrude, SABAH AL WARD, Madawi
-**Perfil oposto:** Fresh As Citrus, TONIC MALT
+**Perfil oposto:** Fresh, Peppers Body Oud
 *Fontes: fragrantica*
 
 ## Al Qubah
@@ -212,7 +212,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 3.8073/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Crystal Noir, Versencia Noir, Jubilant Noir
-**Perfil oposto:** Amber Sogara, Ambergris
+**Perfil oposto:** Anhaar Valley, Amber Sogara
 *Fontes: fragrantica*
 
 ## Ana Abiyedh Premium Water Perfume
@@ -236,7 +236,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 26 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7692/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** L'Interdit Rouge, Ricci Ricci, Black
+**Sugestão mais próxima / similares:** L'Interdit Rouge, Ricci Ricci, Intima Red
 *Fontes: fragrantica*
 
 ## Aqmar
@@ -263,7 +263,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Proud of You Oud, Night Hawk, Club De Nuit Urban Man Elixir
+**Sugestão mais próxima / similares:** Proud of You Oud, Night Hawk, Amber Zest
 *Fontes: fragrantica*
 
 ## Attar Sharqia
@@ -276,7 +276,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Khashabi, Fakhar Al Oud, Sublime Oudh
-**Perfil oposto:** Khateer Eau De Parfum, Ambergris
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## BAB AL HAMRA
@@ -301,7 +301,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## BINT HOORAN ROSE PASSION
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cassis (76), Green Mandarin (24)
 **Notas de coração:** Morango (100), Gardénia (28)
 **Notas de fundo:** Almíscar (60), Baunilha (56), Syrup (48), Âmbar (4), Sândalo
@@ -323,7 +323,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.1818/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Ciel de Gum, Irisss, Ishraq
-**Perfil oposto:** Fresh As Citrus, Leather and Oud
+**Perfil oposto:** ODYSSEY BA HA MAS, Oud Luxuria
 *Fontes: fragrantica*
 
 ## Bareq Mirage
@@ -376,8 +376,8 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.2/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Interlude Man, Pure Desert Oud, VIP Black
-**Perfil oposto:** So Candid, Neroli Portofino
+**Sugestão mais próxima / similares:** Interlude Man, VIP Black, Pure Desert Oud
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Caramel Oud
@@ -389,8 +389,8 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 78 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1795/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Alien Hypersense, Empire, Niswah
-**Perfil oposto:** Khumar Parfum, Ustad
+**Sugestão mais próxima / similares:** Alien Hypersense, Lamar, Empire
+**Perfil oposto:** Fresh, Peppers Body Oud
 *Fontes: fragrantica*
 
 ## Cotton Candy Musk
@@ -403,7 +403,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 3.6154/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Pure Musk, Ameer Al Oud VIP White Oud, Solo Pour Homme Blue
-**Perfil oposto:** Mayar, Shaghaf Oud Elixir
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Daar Al Haneen
@@ -414,7 +414,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.4167/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** After 9 Gold, My Way, Badr
-**Perfil oposto:** Cinderella, Royale Blue
+**Perfil oposto:** Yashita, Chifon Madame
 *Fontes: fragrantica*
 
 ## Daar Al Shabaab Royal
@@ -467,7 +467,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 3.7857/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** MYSLF Eau de Parfum, Dar Al Hae New, Al Fares
-**Perfil oposto:** Amber Oud Gold Edition, Kolada
+**Perfil oposto:** Date Caramel, Veteran Oud
 *Fontes: fragrantica*
 
 ## Dirham Cloud
@@ -516,14 +516,14 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.1344/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Good Girl, Bint Hooran, La Vie Est Belle
-**Perfil oposto:** Adventurous, Aqua
+**Perfil oposto:** Aqua, Adventurous
 *Fontes: fragrantica*
 
 ## EFTINAAN
 **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Eternal Blossom
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lavanda, Tangerina, Pera
 **Notas de coração:** Ylang-Ylang, Jasmim, Laranja
 **Notas de fundo:** Sândalo, Baunilha, Musgo
@@ -544,7 +544,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 3.9044/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Haltane, Ganymede, Attar Sharqia
-**Perfil oposto:** So Candid, Amber Sogara
+**Perfil oposto:** ODYSSEY BA HA MAS, PACIFIC ALOHA
 *Fontes: fragrantica*
 
 ## Fakhar Al Oud The White Oud
@@ -556,8 +556,8 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Fakhar Al Oud, Aqua Sapphire, Green Sapphire
-**Perfil oposto:** So Candid, Inflorescence
+**Sugestão mais próxima / similares:** Fakhar Al Oud, Green Sapphire, Aqua Sapphire
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Fikree wa Roohi
@@ -569,11 +569,11 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 3 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Innocence, Narciso, L'Air du Temps
+**Sugestão mais próxima / similares:** Innocence, L'Air du Temps, Narciso
 *Fontes: fragrantica*
 
 ## Forever Gold
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pistachio (100), Avelã (63), Cassis (63)
 **Notas de coração:** Peónia (100), Lírio-do-Vale (50), Framboesa (38), Jasmim
 **Notas de fundo:** Fava Tonka (100), Baunilha (75)
@@ -612,7 +612,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 *Fontes: fragrantica*
 
 ## HAYAATI MEN
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Maçã (100), Bergamota (56)
 **Notas de coração:** Canela (44), Notas Amadeiradas (44)
 **Notas de fundo:** Almíscar (11), Baunilha
@@ -668,14 +668,14 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6875/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Aroosat Al Emarat, Solid Oud, SHK II
+**Sugestão mais próxima / similares:** Solid Oud, Aroosat Al Emarat, SHK II
 *Fontes: fragrantica*
 
 ## Hayati Women
 **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Heibah
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Tangerina (50), Limão (46), Bergamota (38), Ylang-Ylang (21)
 **Notas de coração:** Tuberosa (75), Rosa Búlgara (63), Jasmim (46), Neroli (46)
 **Notas de fundo:** Almíscar (100), Caramelo (50), Fava Tonka (50), Madeira de Caxemira (46), Sândalo (46), Patchouli (17), Cedro (17), Âmbar (17), Canela (4), Praliné
@@ -683,7 +683,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 104 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9615/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Million Gold For Her, Jasmin Cardamom, Diva Glamorous Girl
+**Sugestão mais próxima / similares:** Million Gold For Her, Jasmin Cardamom, B.A.D Femme
 *Fontes: fragrantica*
 
 ## Hoor Al Khaleej
@@ -693,8 +693,8 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8636/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Zahra, Hafa, Black Orchid Reserve
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Zahra, Black Orchid Reserve, Hafa
+**Perfil oposto:** Absolute Chill, Basil & Neroli
 *Fontes: fragrantica*
 
 ## I AM QUEEN ANA AL MALIKAH
@@ -770,7 +770,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Género:** Unissex · **Família:** Oriental Especiado · **Inspiração:** Lattafa Khamrah (~70%) · **Faixa de preço de referência:** R$70-130
 
 ## LIWAN
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Abacaxi (100), Pimenta Rosa (53), Bergamota (32), Toranja (5)
 **Notas de coração:** Alecrim (32), Osmanthus (21), Caramelo (16), Ylang-Ylang (11)
 **Notas de fundo:** Couro (42), Âmbar (26), Almíscar (11), Patchouli (5), Vetiver
@@ -794,7 +794,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 *Fontes: fragrantica*
 
 ## MAHA
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cassis, Amêndoa, Pêssego
 **Notas de coração:** Jasmim, Coco
 **Notas de fundo:** Fava Tonka, Âmbar, Almíscar
@@ -803,11 +803,11 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** Extradose Femme, Vanilla Haze Body Mist, Hypnotic Poison
-**Perfil oposto:** Butterfly 3, Cinderella
+**Perfil oposto:** Ruh Al Ward, Club De Nuit Woman Perfume Oil
 *Fontes: fragrantica*
 
 ## MANAAL
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lavanda (5), Bergamota
 **Notas de coração:** Pistachio (62), Amêndoa (62), Flores Brancas (22)
 **Notas de fundo:** Baunilha (100), Cacau (30), Sândalo (19)
@@ -816,7 +816,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.3825/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Goddess, Iquna Gold, ODYSSEY EAU DE MONTAGNE
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** Star Magnolia, Gharam
 *Fontes: fragrantica*
 
 ## MIAMI BLUE
@@ -832,7 +832,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 *Fontes: fragrantica*
 
 ## MILENA
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Flor de Laranjeira (86), Bergamota (36), Limão (36), Maçã Verde
 **Notas de coração:** Jasmim (100), Ylang-Ylang (79), Lavanda (29), Rosa
 **Notas de fundo:** Baunilha (36), Almíscar (14), Sândalo (7), Patchouli (7), Âmbar
@@ -865,7 +865,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.0606/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Megamare, Megara, Aqua Pura
-**Perfil oposto:** Tribute, Mocha Wood
+**Perfil oposto:** Expose Unisexe, Almas
 *Fontes: fragrantica*
 
 ## Marina Deep & Dark
@@ -878,7 +878,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.2903/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Ganymede, Minérale, Grandeur
-**Perfil oposto:** Fierte Luna, Fresh As Citrus
+**Perfil oposto:** ODYSSEY BA HA MAS, Lelas Chilly Chill
 *Fontes: fragrantica*
 
 ## Meethaq
@@ -890,7 +890,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 31 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9355/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Layton Eau de Parfum, Leyden, Libre Le Parfum
+**Sugestão mais próxima / similares:** Layton, Leyden, Libre Le Parfum
 *Fontes: fragrantica*
 
 ## Meethaq Extrait De Rouge
@@ -936,8 +936,8 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 99 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8485/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Imitation Man, Oud Noir Intense Parfum, Sonia
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Sugestão mais próxima / similares:** Imitation Man, Oud Noir Intense Parfum, White Absolu
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Mously
@@ -953,7 +953,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 3.884/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** 1 Million Lucky, Hayaati Royale, Saheb
-**Perfil oposto:** Oud Laki, Noora Onyx
+**Perfil oposto:** Coco Noir, Yashita
 *Fontes: fragrantica*
 
 ## Mousuf Azure
@@ -965,7 +965,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 50 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.18/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Versace Pour Homme, Kashkha 6, Man Black Edition
+**Sugestão mais próxima / similares:** Versace Pour Homme, Man Black Edition, Kashkha 6
 *Fontes: fragrantica*
 
 ## Mousuf Daisy
@@ -978,7 +978,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.55/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Just Lychee, Daisy Love, Mousuf
-**Perfil oposto:** Skin Couture Sport, Fresh As Citrus
+**Perfil oposto:** Morning Chess, Oud Luxuria
 *Fontes: fragrantica*
 
 ## Mousuf Ramadi
@@ -1006,7 +1006,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 *Fontes: fragrantica*
 
 ## NAIF
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Ameixa (100), Canela (67), Bergamota (33), Cardamomo (33)
 **Notas de coração:** Lavanda (100), Artemísia, Davana
 **Notas de fundo:** Fava Tonka (100), Patchouli (33), Ládano (33), Benjoim (33)
@@ -1030,7 +1030,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.1235/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Black Orchid, Oud Romancea, Vigour
-**Perfil oposto:** Amber Sogara, Craze Bleu
+**Perfil oposto:** Fresh, Royal Water
 *Fontes: fragrantica*
 
 ## Oud 24 Hours Majestic Gold
@@ -1058,7 +1058,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.087/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Attar Al Ghutra, Aroosat Al Emarat, Rose Wood
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Oud Ma'al Wardh
@@ -1074,7 +1074,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.5833/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Vanilla Extasy :, This is Her!
-**Perfil oposto:** Zamurrod, Shadow Ice
+**Perfil oposto:** Absolute Chill, Fresh
 *Fontes: fragrantica*
 
 ## Oud Muattaq
@@ -1092,7 +1092,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 97 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.866/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Brûlant Oud, Oud 24 Hours, Wood and Spices
+**Sugestão mais próxima / similares:** Brûlant Oud, Wood and Spices, Oud 24 Hours
 *Fontes: fragrantica*
 
 ## Oud Romancea Fakhama
@@ -1114,7 +1114,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 107 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.972/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Esraa, Khashab Al Oud, Jood
+**Sugestão mais próxima / similares:** Esraa, Khashab Al Oud, Santal Wood
 *Fontes: fragrantica*
 
 ## Oudi
@@ -1127,7 +1127,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 3.9576/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Shuhrah Pour Homme, Oud Maknoon, Oud Wood
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Pistachio Musk
@@ -1139,8 +1139,8 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 140 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7214/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Dar es Salaam CPO, Zukhruf Pink, Chapter 2
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Sugestão mais próxima / similares:** Dar es Salaam CPO, Chapter 2, Zukhruf Pink
+**Perfil oposto:** Ameer Al Arab, English Leather
 *Fontes: fragrantica*
 
 ## Pomegranate Musk
@@ -1153,14 +1153,14 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 3.6087/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Euphoria, Only Pink, Berries Body Oud
-**Perfil oposto:** Inflorescence, Khumar Parfum
+**Perfil oposto:** Rawaa, Nebras Al Ishq Noor
 *Fontes: fragrantica*
 
 ## Qadeem
 **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Maison Francis Kurkdjian Grand Soir (~70%) · **Faixa de preço de referência:** R$70-130
 
 ## RAFEEF
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Flor de Laranjeira (33), Lavanda
 **Notas de coração:** Rum
 **Notas de fundo:** Baunilha Bourbon (100), Vanilla Caviar (67)
@@ -1181,7 +1181,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Cuir Infrarouge, Ghaf, Zumar
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Rihanna
@@ -1206,14 +1206,14 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Sharaf Blend, Royal Blend, Royal Blend Nero
-**Perfil oposto:** Amber Sogara, Niche Royal Vert
+**Perfil oposto:** Hawas Dreams, Macaque
 *Fontes: fragrantica*
 
 ## Rouh
 **Género:** Unissex · **Família:** Oriental Musgado · **Inspiração:** Lattafa Rouh (~75%) · **Faixa de preço de referência:** R$70-130
 
 ## SAFEER AL WARD
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Jasmim (100), Rosa (83), Frutas Vermelhas (50)
 **Notas de coração:** Flor de Laranjeira (67), Peónia (67), Âmbar
 **Notas de fundo:** Baunilha (50), Notas Amadeiradas (33), Almíscar Branco (33)
@@ -1237,11 +1237,11 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.4118/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Cotton Abyed, A, Fanoos
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Lelas Chilly Chill, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## SAHEBAT AL JAMAL
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Fruits (100), Cítricos (60), Notas Florais (20), Bergamota (20)
 **Notas de fundo:** Sândalo, Âmbar, Almíscar
 **Acordes:** frutado (100), cítrico (100), doce (52), floral (38), fresco (33), especiado fresco (30), amadeirado (20), atalcado (20)
@@ -1252,7 +1252,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 *Fontes: fragrantica*
 
 ## SAWSAN
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Coco, Pêssego
 **Notas de coração:** Ylang-Ylang, Tuberosa, Leite
 **Notas de fundo:** Dry Wood, Baunilha, Praliné, Almíscar
@@ -1261,7 +1261,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Alien Goddess, My Way Ylang, Pure Xs for Her
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Ameer Al Arab, English Leather
 *Fontes: fragrantica*
 
 ## SAYAAD AL QULOOB
@@ -1298,11 +1298,11 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.5152/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Sawaar Vanille Blanc, Vanilla Skin, Leo
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## SHAMS AL EMARAT PINK BLUSH
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Framboesa (26), Nectarine (11), Maçã
 **Notas de coração:** Marshmallow (100), Morango (72), Flor de Laranjeira (16), Coco (13)
 **Notas de fundo:** Açúcar (75), Chantilly (66), Baunilha (62)
@@ -1310,7 +1310,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 712 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5618/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** MARSHMALLOW BLUSH, Cloud Candy, Taraf Verde
+**Sugestão mais próxima / similares:** MARSHMALLOW BLUSH, Cloud Candy, Safa
 *Fontes: fragrantica*
 
 ## Saheb
@@ -1341,7 +1341,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## Satwa
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2018 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Baunilha (63), Caramelo
 **Notas de coração:** Almíscar Branco (75), Âmbar (13)
 **Notas de fundo:** Patchouli (100), Sândalo (25)
@@ -1350,7 +1350,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.5417/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Ani, Spectre Ghost, Supremacy Not Only Intense
-**Perfil oposto:** Stay Young Forever, Ocean Deep
+**Perfil oposto:** Club De Nuit Intense Man Perfume Oil, Surf
 *Fontes: fragrantica*
 
 ## Shafaq
@@ -1393,7 +1393,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.1525/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Johra, Qubism, Wisal Dhahab
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Shams Al Madeen
@@ -1429,8 +1429,8 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.8/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Amore Caffè, Sensual Vanilla, Wonderlust
-**Perfil oposto:** Amber Sogara, Craze Bleu
+**Sugestão mais próxima / similares:** Amore Caffè, Sensual Vanilla, Bodacious
+**Perfil oposto:** Absolute Chill, Saaq Al Oud
 *Fontes: fragrantica*
 
 ## Sultan Gold
@@ -1464,7 +1464,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 4.2471/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Roses Vanille, Intense Cafe, Florence
-**Perfil oposto:** Musk Silk Supreme, Fresh As Citrus
+**Perfil oposto:** Eau Debonaire, Fresh
 *Fontes: fragrantica*
 
 ## Thara Al Oud
@@ -1488,7 +1488,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 297 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6599/5
 **Sensação e ocasiões (leitura editorial):** cremosidade tropical — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Le Beau, Nada Whimsical, Virgin Island Water
+**Sugestão mais próxima / similares:** Le Beau, Virgin Island Water, Nada Whimsical
 *Fontes: fragrantica*
 
 ## Wafa
@@ -1543,7 +1543,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Awatif Pour Femme, Madonna de Femme, Afshan
+**Sugestão mais próxima / similares:** Awatif Pour Femme, Madonna de Femme, My Breeze
 *Fontes: fragrantica*
 
 ## Zahoor Francee
@@ -1554,7 +1554,7 @@ Ard Al Zaafaran é uma das marcas árabes mais tradicionais, originalmente síri
 **Avaliação da comunidade:** 3.85/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Odyssey Pink Pop, AMEERAT AL ARAB PRIVE ROSE, Caramel Oud
-**Perfil oposto:** Oud Laki, Cinderella
+**Perfil oposto:** Coco Noir, Club De Nuit Woman Perfume Oil
 *Fontes: fragrantica*
 
 ## Zahra

@@ -9,7 +9,7 @@
 Milan fashion house with a fragrance line of Italian citrus, floral and woody scents, including a series named for the city's districts.
 
 ## Behind the Curtain Piazza alla Scala
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Amandine Clerc-Marie
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Amandine Clerc-Marie
 **Notas de topo:** Açafrão (41), Cravo-da-Índia (27), Bergamota
 **Notas de coração:** Couro (100), Ládano (48), Zimbro (18), Jasmim
 **Notas de fundo:** Patchouli (29), Cedro (27), Sândalo (25), Óleo de Cypriol (Nagarmotha) (21)
@@ -21,7 +21,7 @@ Milan fashion house with a fragrance line of Italian citrus, floral and woody sc
 *Fontes: fragrantica, scento*
 
 ## District of Nolo
-**Concentração:** eau-de-parfum · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Aurélien Guichard
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Aquático (derivada dos acordes) · **Perfumista:** Aurélien Guichard
 **Notas de topo:** Pera (62), Earthy Notes (61), Folha de Violeta (50), Italian Lemon (13)
 **Notas de coração:** Italian Orris Root (100), Pera (62), Rosa (27), Hedione (14)
 **Notas de fundo:** Almíscar (43), Ambroxan (24), Baunilha de Madagáscar
@@ -30,7 +30,7 @@ Milan fashion house with a fragrance line of Italian citrus, floral and woody sc
 **Avaliação da comunidade:** 3.7027/5
 **Sensação e ocasiões (leitura editorial):** profundidade terrosa e natural — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Love Mimosa, Spring Flower, Fruiteek
-**Perfil oposto:** 9 PM Elixir, Tag Him Uomo Rosso
+**Perfil oposto:** Tag Him Uomo Rosso, Evoke Red Edition Him
 *Fontes: fragrantica, scento*
 
 ## Donna
@@ -38,12 +38,12 @@ Milan fashion house with a fragrance line of Italian citrus, floral and woody sc
 **Notas de topo:** Yuzu, Madeira de Cedro, Water fruits and flowers
 **Notas de coração:** Flor de Laranjeira, Chá, Nenúfar
 **Notas de fundo:** Patchouli, Madeira de Cedro, Baunilha
-**Sugestão mais próxima / similares:** Mouda High End, Buongiorno Al Bacio, Shaghaf Nectar Blush
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Mouda High End, Shaghaf Nectar Blush, Buongiorno Al Bacio
+**Perfil oposto:** Oros Pure Blooming Maguey, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## I Vicoli Via Fiori Chiari
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Pierre-Constantin Guéros
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Pierre-Constantin Guéros
 **Notas de topo:** Anis Estrelado (42), Guatemalan Cardamom (41), Italian Lemon
 **Notas de coração:** Calêndula (100), Elemi (41), Pimenta Preta (19), Patchouli (17)
 **Notas de fundo:** Liquor (85), Baunilha de Madagáscar (46)
@@ -55,7 +55,7 @@ Milan fashion house with a fragrance line of Italian citrus, floral and woody sc
 *Fontes: fragrantica, scento*
 
 ## Limitless Shopping Via della Spiga
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Amelie Jacquin, Quentin Bisch
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Amelie Jacquin, Quentin Bisch
 **Notas de topo:** Maçã (100), Honeycomb (58), Bergamota (14)
 **Notas de coração:** Mel (75), Jasmim (24), Mahonial (8), Rosa
 **Notas de fundo:** Fava Tonka (37), Heliotrópio (36), Almíscar (21), Hawthorn (17)
@@ -63,22 +63,22 @@ Milan fashion house with a fragrance line of Italian citrus, floral and woody sc
 **Desempenho (comunidade, 2235 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1338/5
 **Sensação e ocasiões (leitura editorial):** doçura dourada e quente — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Seine Amour Belvico, Hummingbird, Halley
+**Sugestão mais próxima / similares:** Seine Amour Belvico, Hummingbird, Lamsa
 *Fontes: fragrantica, scento*
 
 ## Musc Noir Perfume Enhancer
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Leslie Gauthier
+**Ano:** 2020 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Leslie Gauthier
 **Notas:** Almíscar (100), Íris (49), Cedro (23), Jasmim
 **Acordes:** almiscarado (100), atalcado (97), íris (63), amadeirado (56), violeta (32), floral branco (27), terroso (25), animalico (16)
 **Desempenho (comunidade, 454 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7291/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Not a Perfume, Escentric 02, Athalia
-**Perfil oposto:** 9 PM Elixir, Tag Him Uomo Rosso
+**Perfil oposto:** Tag Him Uomo Rosso, Evoke Red Edition Him
 *Fontes: fragrantica, scento*
 
 ## My Name
-**Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Aurélien Guichard
+**Ano:** 2013 · **Concentração:** eau-de-parfum · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Aurélien Guichard
 **Notas de topo:** Heliotrópio (75), White Violet (66)
 **Notas de coração:** Lilás (100), Almíscar (53), Arum Lily (25)
 **Notas de fundo:** Baunilha (61), Âmbar
@@ -90,7 +90,7 @@ Milan fashion house with a fragrance line of Italian citrus, floral and woody sc
 *Fontes: fragrantica, scento*
 
 ## Primo
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Violaine Collas
+**Ano:** 2024 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Violaine Collas
 **Notas de topo:** Maple syrup (100), Lava (53), Mineral notes (42), Toranja
 **Notas de coração:** Fava Tonka (73), Pimento (68), Bourbon Geranium (18)
 **Notas de fundo:** Sândalo (49), Patchouli (32), Madeira de Cedro (17)
@@ -102,7 +102,7 @@ Milan fashion house with a fragrance line of Italian citrus, floral and woody sc
 *Fontes: fragrantica, scento*
 
 ## Riflesso
-**Concentração:** eau-de-toilette · **Família:** Couro (derivada dos acordes) · **Perfumista:** Véronique Nyberg
+**Ano:** 2017 · **Concentração:** eau-de-toilette · **Família:** Couro (derivada dos acordes) · **Perfumista:** Véronique Nyberg
 **Notas de topo:** Maçã Verde (100), Pink Grapefruit (17), Bergamota (2)
 **Notas de coração:** Lavanda (58), Violet Leaves (30), Gerânio (23)
 **Notas de fundo:** Fava Tonka (99), Couro (78), Vetiver
@@ -119,11 +119,11 @@ Milan fashion house with a fragrance line of Italian citrus, floral and woody sc
 **Notas de coração:** Canela, Ylang-Ylang, Baunilha
 **Notas de fundo:** Sândalo, Patchouli
 **Sugestão mais próxima / similares:** Classique, Feminite Du Bois, Jasmin Rouge
-**Perfil oposto:** Invictus Platinum, Riflesso
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## The Italian Artists of Via Solferino
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Antoine Lie, Luca Maffei
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Antoine Lie, Luca Maffei
 **Notas de topo:** Mate (80), Yuzu (80), Mineral notes (58)
 **Notas de coração:** Peónia (100), Magnólia (68), Osmanthus (32), Gengibre
 **Notas de fundo:** Heliotrópio (45), Camurça (12), Patchouli (2)
@@ -131,11 +131,11 @@ Milan fashion house with a fragrance line of Italian citrus, floral and woody sc
 **Desempenho (comunidade, 269 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.2305/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Attractus, Ganymede, Delina
+**Sugestão mais próxima / similares:** Ganymede, Attractus, Hayaz Rose
 *Fontes: fragrantica, scento*
 
 ## The Street Artists of Isola
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2023 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Nenúfar (39), Ambrette (20), Ciclame (19)
 **Notas de coração:** Fennel (100), Íris (raiz) (23), Mugane (17)
 **Notas de fundo:** Lorenox (32), Almíscar (31), Âmbar
@@ -143,12 +143,12 @@ Milan fashion house with a fragrance line of Italian citrus, floral and woody sc
 **Desempenho (comunidade, 405 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.6346/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Walking in Porta Venezia, Ciel Pour Femme, Oriano
-**Perfil oposto:** 9 PM Elixir, Vendetta Uomo
+**Sugestão mais próxima / similares:** Walking in Porta Venezia, Ciel Pour Femme, Ode to Dullness
+**Perfil oposto:** Oros Pure Blooming Maguey, Tag Him Uomo Rosso
 *Fontes: fragrantica, scento*
 
 ## Trussardi Black Extreme
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2014 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Notas Marinhas (65), Italian Lemon (22)
 **Notas de coração:** Ameixa (100), Italian Iris (22)
 **Notas de fundo:** Couro (71), Notas Amadeiradas (34), Patchouli (13), Vetiver
@@ -160,7 +160,7 @@ Milan fashion house with a fragrance line of Italian citrus, floral and woody sc
 *Fontes: fragrantica, scento*
 
 ## Trussardi Elegantly Cool
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Margherita Carini
+**Ano:** 2026 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Margherita Carini
 **Notas de topo:** Neroli (32), Sesame (27), White Grapefruit
 **Notas de coração:** Mimosa (59), Ylang-Ylang (32), Jasmim (23)
 **Notas de fundo:** Almíscar Branco (100), Fava Tonka (95), Sândalo (86)
@@ -176,12 +176,12 @@ Milan fashion house with a fragrance line of Italian citrus, floral and woody sc
 **Notas de topo:** Bergamota, Pistachio, Neroli
 **Notas de coração:** Champaca, Jasmim
 **Notas de fundo:** Patchouli, Sândalo, Baunilha
-**Sugestão mais próxima / similares:** Let's Move Salsa, Must de Cartier, Le Parfum Royal
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Let's Move Salsa, Must de Cartier, Cheirosa 62
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Trussardi Uomo
-**Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Beatrice Piquet
+**Ano:** 1983 · **Concentração:** eau-de-toilette · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Beatrice Piquet
 **Notas de topo:** Aldeídos (40), Lavanda (40), Bergamota (26), Manjericão (15), Bagas de Zimbro (14), Caraway (9), Marjoram (8)
 **Notas de coração:** Mel (55), Cravo (35), Vetiver (25), Rosa (17), Cedro (17), Canela (4), Raiz de Íris
 **Notas de fundo:** Couro (100), Musgo de Carvalho (62), Patchouli (32), Almíscar (22), Ládano (11), Fava Tonka (2)
@@ -193,7 +193,7 @@ Milan fashion house with a fragrance line of Italian citrus, floral and woody sc
 *Fontes: fragrantica, scento*
 
 ## Walking in Porta Venezia
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Pierre-Constantin Guéros
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Pierre-Constantin Guéros
 **Notas de topo:** Anis Estrelado (100), Limão (40), Pimenta Preta (12), Belanis (3)
 **Notas de coração:** Wormwood (95), Artemísia (63), Violet Leaves (7), Gerânio
 **Notas de fundo:** Balsam Fir (79), Baunilha Bourbon (24), Cedro (13), Patchouli (8)
@@ -205,7 +205,7 @@ Milan fashion house with a fragrance line of Italian citrus, floral and woody sc
 *Fontes: fragrantica, scento*
 
 ## Walking on Via Fiori Oscuri
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Pierre-Constantin Guéros
+**Ano:** 2022 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Pierre-Constantin Guéros
 **Notas de topo:** Lilybelle® (49), Bergamota (32), Tangerina (14)
 **Notas de coração:** Mimosa absolute (100), Magnólia (41), Heliotrópio (21), Rosa
 **Notas de fundo:** Rice (29), Madagascar Vetiver (17), Baunilha Bourbon (9), Fava Tonka (6)

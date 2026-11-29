@@ -65,7 +65,7 @@
 **Avaliação da comunidade:** 4.0836/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Versense, Change de Canal Eau Fresh, Hawas Dreams
-**Perfil oposto:** Diamonte Heavenly Pour Femme, Opus Femme
+**Perfil oposto:** Anamaria Prodan, Maestro’s Symphony
 *Fontes: fragrantica*
 
 ## Chance Eau Tendre
@@ -77,7 +77,7 @@
 **Desempenho (comunidade, 20154 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1242/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Daisy, Change de Canal Eau D'Or, Burj Dubai Arina
+**Sugestão mais próxima / similares:** Daisy, Burj Dubai Arina, Change de Canal Eau D'Or
 *Fontes: fragrantica*
 
 ## Chanel Bleu de Chanel Eau de Parfum
@@ -98,7 +98,7 @@
 **Desempenho (comunidade, 33428 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1034/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Club de Nuit Woman, Como Moiselle, Hide And Seek
+**Sugestão mais próxima / similares:** Club de Nuit Woman, Como Moiselle, Madonna de Femme
 **Na loja MAISON de MiMi:** código #021 · R$ 80 · sob encomenda
 *Fontes: fragrantica*
 
@@ -135,5 +135,5 @@
 **Desempenho (comunidade, 7417 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2163/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Centaurus, Signatures No II, Aftermath
+**Sugestão mais próxima / similares:** Centaurus, Signatures No II, RAMAD
 *Fontes: fragrantica*

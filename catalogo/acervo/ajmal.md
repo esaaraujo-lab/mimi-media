@@ -31,8 +31,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.8333/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Timeless, Anoud Blend, Ostoorah
-**Perfil oposto:** Khateer Eau De Parfum, ATTAR AL WESAL
+**Sugestão mais próxima / similares:** Timeless, Ostoorah, Anoud Blend
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## 003 Private Collection
@@ -44,7 +44,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Bahjah, Wisal Dhahab, Lamar
+**Sugestão mais próxima / similares:** Bahjah, Lamar, Wisal Dhahab
 *Fontes: fragrantica*
 
 ## 004 Sublime Love
@@ -69,7 +69,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Ramsh Diva, Carlisle, Sharaf Blend
-**Perfil oposto:** Amber Sogara, Inflorescence
+**Perfil oposto:** Amber Sogara, Rawaa
 *Fontes: fragrantica*
 
 ## 006 Just Noir
@@ -94,7 +94,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.4262/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Pure Poison, Dorsaf, Velvet Oud
-**Perfil oposto:** Amber Sogara, Fresh As Citrus
+**Perfil oposto:** Absolute Chill, Sceptre Bronzite
 *Fontes: fragrantica*
 
 ## 008 Indigo
@@ -106,7 +106,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 11 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Noir de Noir, Oud Wahaaj, Taaj Al Raas Oudh Blend
+**Sugestão mais próxima / similares:** Noir de Noir, Taaj Al Raas Oudh Blend, Oud Noir Intense Parfum
 *Fontes: fragrantica*
 
 ## 009 Oudi
@@ -167,7 +167,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0667/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** Santal, Mukhallat Shams, Basmah
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## 014 Purple Wood
@@ -204,7 +204,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.043/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Wadeema, Teef, Escentric 02
-**Perfil oposto:** Khateer Eau De Parfum, NAJME
+**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
 *Fontes: fragrantica*
 
 ## Abia
@@ -220,14 +220,14 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 *Fontes: fragrantica*
 
 ## Abia Noir
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Patchouli (100), Camurça (22), Violeta (22), Cashmeran
 **Acordes:** patchouli (100), amadeirado (92), atalcado (65), especiado quente (50), violeta (46), almiscarado (45), terroso (40), couro (32)
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.5385/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Iris Patchouli, SILKY SAFFRON EAU DE PARFUM, Qafiya 3
-**Perfil oposto:** Eau de Soleil Blanc, L'Eau Kenzo
+**Sugestão mais próxima / similares:** Iris Patchouli, Qafiya 3, SILKY SAFFRON EAU DE PARFUM
+**Perfil oposto:** Inlé, Baiser Volé
 *Fontes: fragrantica, scento*
 
 ## Accord Boise
@@ -252,7 +252,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.7876/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Feminite Du Bois, Vega, Asayel
-**Perfil oposto:** Touch Oud, My Glamour
+**Perfil oposto:** Luzane, Sabaya
 *Fontes: fragrantica*
 
 ## Adventure Bay
@@ -264,7 +264,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Charismatic Pour Homme, Millésime Impérial, Explorer Ultra Blue
+**Sugestão mais próxima / similares:** Charismatic Pour Homme, Millésime Impérial, Crab Apple Blossom
 *Fontes: fragrantica*
 
 ## Afaaq
@@ -276,7 +276,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Hayawiya, Wisal Dhahab, Night Attitude
+**Sugestão mais próxima / similares:** Hayawiya, Night Attitude, Wisal Dhahab
 *Fontes: fragrantica*
 
 ## Ahbab
@@ -289,7 +289,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.7727/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Ahebbak, Al Wisam Day, Club de Nuit Sillage
-**Perfil oposto:** Miraj Exclusif, Hamsat Gharam
+**Perfil oposto:** Miraj Exclusif, Mezmar Women
 *Fontes: fragrantica*
 
 ## Ahebbak
@@ -301,7 +301,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 12 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0833/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Ahbab, Ghair 4, Neutron
+**Sugestão mais próxima / similares:** Ahbab, Neutron, Ghair 4
 *Fontes: fragrantica*
 
 ## Ajmal II
@@ -311,7 +311,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 31 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0968/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Aromatics Elixir, Oud Noir Intense Parfum, Hanaa
+**Sugestão mais próxima / similares:** Aromatics Elixir, Oud Noir Intense Parfum, Relentless
 *Fontes: fragrantica*
 
 ## Al Janaan
@@ -321,8 +321,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 31 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2903/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Musc Supreme, Musc Invisible, Elixir Suave
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Musc Supreme, Musc Invisible, Oud of Dubai
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Al Reda
@@ -343,7 +343,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.6794/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Mukhallat Shams, Dahn Oudh Al Shams
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Alf Lail o Lail
@@ -354,7 +354,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.9581/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Arooq Al Oud, Mukhallat Shams, Areej Al Shouk
-**Perfil oposto:** Touch Oud, Deserve Women
+**Perfil oposto:** Deserve Women, Touch Oud
 *Fontes: fragrantica*
 
 ## Alf Laila O Laila
@@ -362,8 +362,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Notas de topo:** Açafrão
 **Notas de coração:** Açafrão, Framboesa, Rosa, Cassis
 **Notas de fundo:** Âmbar, Oud, Almíscar
-**Sugestão mais próxima / similares:** High End Delicious Peach, Oros Oud, Niswah
-**Perfil oposto:** 212 VIP Black, Colonia Il Profumo
+**Sugestão mais próxima / similares:** Oros Oud, High End Delicious Peach, Niswah
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Alia
@@ -383,7 +383,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 18 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Marhaba Million, Club De Nuit Woman Perfume Oil, Shades Blue
+**Sugestão mais próxima / similares:** Marhaba Million, Club de Nuit Urban Man, Tag Him Man
 *Fontes: fragrantica*
 
 ## Amaya
@@ -395,7 +395,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.5238/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Silver Man, La Fede Lavish Rouge, X for Women
+**Sugestão mais próxima / similares:** Silver Man, X for Women, La Fede Lavish Rouge
 *Fontes: fragrantica*
 
 ## Amaze for Men
@@ -408,7 +408,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0215/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Aventus, Club de Nuit Intense Man, Baccarat Rouge 540
-**Perfil oposto:** 9PM, Y
+**Perfil oposto:** Ilham al Oud, 1 Million
 *Fontes: fragrantica*
 
 ## Amaze for Women
@@ -432,8 +432,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 67 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3284/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Amir Two, Dhaneloudh Al Nafees, Hanaa
-**Perfil oposto:** So Candid, Melted Sugar
+**Sugestão mais próxima / similares:** Amir Two, Dhaneloudh Al Nafees, Relentless
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Amber Leather
@@ -449,14 +449,14 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 *Fontes: fragrantica*
 
 ## Amber Musc
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Abdulla Ajmal
+**Ano:** 2015 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Abdulla Ajmal
 **Notas:** Almíscar (100), Rosa (24), Âmbar (4), Cedro
 **Acordes:** almiscarado (100), atalcado (65), rosa (55), âmbar (43), amadeirado (41), animalico (24), floral (17), doce (10)
 **Desempenho (comunidade, 215 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8837/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Cashmere Musk, Dame, Musk Pure Musk Blend
-**Perfil oposto:** Riflesso, C Woody Leather
+**Perfil oposto:** Riflesso, Vert Fougère
 *Fontes: fragrantica, scento*
 
 ## Amber Poivre
@@ -472,7 +472,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 *Fontes: fragrantica*
 
 ## Amber Santal
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2019 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Cipreste (62), Pimenta (43), Noz-Moscada (19)
 **Notas de coração:** Sândalo (100), Incenso (43)
 **Notas de fundo:** Sândalo (100), Âmbar (43), Cedro (19), Patchouli
@@ -484,7 +484,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 *Fontes: fragrantica, scento*
 
 ## Amber Wood
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2014 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Cardamomo (38), Maçã (13), Lavanda (11), White Pepper (9)
 **Notas de coração:** Cedro (29), Íris (raiz)
 **Notas de fundo:** Âmbar (100), Notas Amadeiradas (88), Patchouli (23)
@@ -504,7 +504,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 142 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2183/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Amber Wood, Haem, Muzarkash
+**Sugestão mais próxima / similares:** Amber Wood, Muzarkash, Haem
 *Fontes: fragrantica*
 
 ## Amber Zest
@@ -550,8 +550,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 578 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8858/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Voyage d'Hermès, Tribute Black, Wasm Al Oud
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Sugestão mais próxima / similares:** Voyage d'Hermès, Tribute Black, Incense Wood
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Amir One
@@ -576,7 +576,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.4785/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Mukhallat Shams, Amber, Santal
-**Perfil oposto:** So Candid, Melted Sugar
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Aqamaar
@@ -597,7 +597,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.3218/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Alf Lail o Lail, Daanat Al Duniya, Mizyaan
-**Perfil oposto:** Touch Oud, Deserve Women
+**Perfil oposto:** Deserve Women, Touch Oud
 *Fontes: fragrantica*
 
 ## Aretha
@@ -610,7 +610,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Idôle, Wisal Dhahab, Cotton Candy
-**Perfil oposto:** CLEOPATRA, Fierte
+**Perfil oposto:** CLEOPATRA, Artistic Perfumery GJ-02
 *Fontes: fragrantica*
 
 ## Aristocrat
@@ -694,7 +694,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Outcast Blue, Khaltat Al Shyookh, Bling Noir
+**Sugestão mais próxima / similares:** Outcast Blue, Khaltat Al Shyookh, Raboob
 *Fontes: fragrantica*
 
 ## Ascend
@@ -718,11 +718,11 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 35 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1714/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Magic of the Orient - Pure Agarwood Oil, Dehn el Ood Biladi, Cardamom Body Oud
+**Sugestão mais próxima / similares:** Magic of the Orient - Pure Agarwood Oil, Cardamom Body Oud, Dehn el Ood Biladi
 *Fontes: fragrantica*
 
 ## Aurum
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
+**Ano:** 2011 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Framboesa (100), Limão (7)
 **Notas de coração:** Notas Frutadas (94), Gardénia (65), Flor de Laranjeira (48), Jasmim (45), Notas Especiadas (7)
 **Notas de fundo:** Notas Atalcadas (45), Baunilha (40), Almíscar (26), Âmbar (21), Notas Amadeiradas
@@ -734,7 +734,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 *Fontes: fragrantica, scento*
 
 ## Aurum Elixir
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Bergamota (67), Cassis (33), Morango (33)
 **Notas de coração:** Jasmim (67), Caramelo (33), Cashmeran
 **Notas de fundo:** Patchouli (100), Baunilha (33)
@@ -767,7 +767,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.5723/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Instant Crush, Arabians Tonka, Crown Noir
-**Perfil oposto:** Moonstone Bleu, Russe Leather
+**Perfil oposto:** Cotton Candy Musk, Enigma Trois
 *Fontes: fragrantica*
 
 ## Avid
@@ -779,7 +779,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.375/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Sapphire, Emblem, Icy Roses
+**Sugestão mais próxima / similares:** Sapphire, Icy Roses, Emblem
 *Fontes: fragrantica*
 
 ## Awsaaf
@@ -790,7 +790,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Intense Cafe, Crystal, Nawty
-**Perfil oposto:** Chic Velvet Vert Secret, Artistic Perfumery PM-02
+**Perfil oposto:** Aqua, Deserve Women
 *Fontes: fragrantica*
 
 ## Baaqa
@@ -803,7 +803,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.5085/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Bushra, ASQ Intense for Men, Mukhallat Tharwaan
-**Perfil oposto:** Vogue Night, Fruit
+**Perfil oposto:** Vogue Night, Little Black Dress
 *Fontes: fragrantica*
 
 ## Bakhakh Mukhallat Mubakhar Mojadad
@@ -813,8 +813,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 2 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Watani, Younique, Rose Wood
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Rose Wood, Watani, Younique
+**Perfil oposto:** Léonie Intense, Cosmic Giardino
 *Fontes: fragrantica*
 
 ## Bakhoor Khas
@@ -836,7 +836,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Evoke Gold for Her, Signify, Si Passione
+**Sugestão mais próxima / similares:** Evoke Gold for Her, Signify, Rose de Nuit
 *Fontes: fragrantica*
 
 ## Believe For Her
@@ -846,7 +846,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 27 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.1481/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Meliora, Hayati, Hibiscus Magic Artisan Perfumery
+**Sugestão mais próxima / similares:** Meliora, Hibiscus Magic Artisan Perfumery, Hayati
 *Fontes: fragrantica*
 
 ## Believe For Him
@@ -856,7 +856,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0625/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para a noite
-**Sugestão mais próxima / similares:** Legend Spirit, Kalan, Club De Nuit Urban Man Elixir
+**Sugestão mais próxima / similares:** Legend Spirit, Dubai Nights Midnight, Kalan
 *Fontes: fragrantica*
 
 ## Believe Forever
@@ -866,7 +866,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 33 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Dahn Al Oud Hindi, Royal Amber Oud pour Homme, Lelas Furious
+**Sugestão mais próxima / similares:** Dahn Al Oud Hindi, Lelas Furious, Royal Amber Oud pour Homme
 *Fontes: fragrantica*
 
 ## Black Onyx
@@ -879,7 +879,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.9825/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Legesi Pour Homme, Titanium, Eternity for Men
-**Perfil oposto:** Elysian, Y
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Blanche Collection III
@@ -904,7 +904,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.4828/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Midnight Oud, Mukhallat Al Dewan, Potion
-**Perfil oposto:** Farah, Prohibit Intense
+**Perfil oposto:** Portrayal Woman, Star Magnolia
 *Fontes: fragrantica*
 
 ## Bling Noir
@@ -927,7 +927,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.9315/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Kaaf, Cerulean Blue, Mystery
-**Perfil oposto:** Honor, Accord Boise
+**Perfil oposto:** Ateeq, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Blu Dreams
@@ -952,7 +952,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.7073/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Royal Blend Sequoia, Dakar, Last Swim
-**Perfil oposto:** Fakhar Rose, Libre Intense
+**Perfil oposto:** Anamaria Prodan, Artistic Perfumery PM-01
 *Fontes: fragrantica*
 
 ## Blue Hawk
@@ -964,8 +964,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** CK Be, Zodiac Stratos, Beau Acute
-**Perfil oposto:** Immortal, Ilham al Oud
+**Sugestão mais próxima / similares:** Zodiac Stratos, CK Be, Bergamask
+**Perfil oposto:** Ilham al Oud, Hawas Venom
 *Fontes: fragrantica*
 
 ## Carbon
@@ -990,7 +990,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.1327/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Amber Musc, Shine Despite Everything, For Her Pure Musc
-**Perfil oposto:** Azure Velvet, Florabellio
+**Perfil oposto:** Fresh, iS Intense
 *Fontes: fragrantica*
 
 ## Cashmere Wood
@@ -1002,8 +1002,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 83 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4699/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Dior Homme Parfum, Amazonas Avalanche, Jade
-**Perfil oposto:** So Candid, Neroli Portofino
+**Sugestão mais próxima / similares:** Dior Homme Parfum, Jade, Eilish
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Cento
@@ -1015,7 +1015,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 24 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Gray, Ombré Leather, Vulcan Black Friday
+**Sugestão mais próxima / similares:** Gray, 011 Royal Fidji, Vulcan Black Friday
 *Fontes: fragrantica*
 
 ## Cerise
@@ -1045,8 +1045,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Notas de topo:** Cardamomo, Âmbar
 **Notas de coração:** Madeira de Caxemira, Sândalo, Almíscar, Fava Tonka
 **Notas de fundo:** Figo, Cypriol, Patchouli
-**Sugestão mais próxima / similares:** Chapter 1, Eragon, Khaltat Ayad
-**Perfil oposto:** Riflesso, The Italian Artists of Via Solferino
+**Sugestão mais próxima / similares:** Chapter 1, Eragon, Oud Wood
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: scento*
 
 ## Chapter 2
@@ -1058,8 +1058,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 57 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8772/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Rose Arabia White, Zukhruf Pink, ODYSSEY EAU DE MONTAGNE
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Sugestão mais próxima / similares:** Rose Arabia White, Zukhruf Pink, Cheirosa 62
+**Perfil oposto:** Ameer Al Arab, English Leather
 *Fontes: fragrantica*
 
 ## Chapter 3
@@ -1083,8 +1083,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 71 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3944/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Shaheen Black, Just for You Femme Woman, Arwa
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Shaheen Black, Just for You Femme Woman, Special Oud
+**Perfil oposto:** Ameer Al Arab, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Chapter 4 By Nathalie Lorson
@@ -1093,7 +1093,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Notas de coração:** Couro, Madeira de Cedro, Sândalo, Benjoim, Patchouli, Balsam of Peru, Cypriol
 **Notas de fundo:** Cereja, Caramelo, Davana
 **Sugestão mais próxima / similares:** Chapter 4, Reasons, Ramad Louban
-**Perfil oposto:** 212 VIP Black, Libre Vanille Couture
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: scento*
 
 ## Chapter 5
@@ -1125,8 +1125,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Notas de topo:** Framboesa, Lychee, Cereja, Açafrão
 **Notas de coração:** Frangipani, Incenso
 **Notas de fundo:** Akigalawood, Madeira de Caxemira, Couro
-**Sugestão mais próxima / similares:** Khumar Sequence, Niswah, Dulook
-**Perfil oposto:** 212 VIP Black, Le Beau Narcisse
+**Sugestão mais próxima / similares:** Khumar Sequence, Dulook, Niswah
+**Perfil oposto:** Morning Chess, 212 VIP Black
 *Fontes: scento*
 
 ## Chivalry
@@ -1139,7 +1139,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.8986/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Terre d'Hermès, Fattan, Toro Pour Homme
-**Perfil oposto:** 9PM, Elysian
+**Perfil oposto:** Ghazi Oud, Hawas Venom
 *Fontes: fragrantica*
 
 ## Cocoa Wood
@@ -1152,7 +1152,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.5294/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Shades Wood, Modest Pour Femme Deux, Al Bashiq Sama
-**Perfil oposto:** Musk Silk Supreme, Niche Royal Vert
+**Perfil oposto:** Wood Sage & Sea Salt, Khetaam
 *Fontes: fragrantica*
 
 ## Contempo
@@ -1176,7 +1176,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Lueur D’Espoir Ambre, Jean Lowe Noir, Sequence
-**Perfil oposto:** Niche Royal Vert, Essence No. 7 Neroli
+**Perfil oposto:** Hawas Dreams, Jannet El Naeem
 *Fontes: fragrantica*
 
 ## Crescent
@@ -1186,7 +1186,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.1/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Hayawiya, Yadis Black, Arabian Legend Men
+**Sugestão mais próxima / similares:** Hayawiya, Yadis Black, Titanium Woman
 *Fontes: fragrantica*
 
 ## Crimson Santal
@@ -1199,7 +1199,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.6842/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Polo, MYSLF Eau de Parfum, Luna Rossa Ocean
-**Perfil oposto:** Mayar, Shaghaf Oud Elixir
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Cuir
@@ -1212,7 +1212,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.7333/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Gucci Guilty Absolute, Mukhallat Shams, Musk & Leather
-**Perfil oposto:** Your Touch, Moonstone Bleu
+**Perfil oposto:** Lelas Chilly Chill, Royal Blend Bourbon
 *Fontes: fragrantica*
 
 ## Cuir Musc
@@ -1256,7 +1256,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0976/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Danat Al Duniya, Polo Sport, Unveil
-**Perfil oposto:** Touch Oud, Deserve Women
+**Perfil oposto:** Deserve Women, Touch Oud
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Al Nuwayra
@@ -1267,7 +1267,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.4828/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Dehn El Oud Сambodi, Dahn Al Oudh Arzan
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Amiri
@@ -1278,7 +1278,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Dahn Al Oudh Atheer, Saif Al Hind, Dahn Oudh Al Shams
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Arzan
@@ -1289,7 +1289,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.2667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Dahn Oudh Al Shams, Dahn Al Oudh Al Nuwayra
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Atheer
@@ -1299,8 +1299,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 34 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5294/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Saif Al Hind, Dahn Al Oudh Amiri, Khallab
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Saif Al Hind, Dahn Al Oudh Amiri, Patchouli Wood
+**Perfil oposto:** Léonie Intense, Cosmic Giardino
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Hikaaya
@@ -1310,8 +1310,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.625/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Saif Al Hind, Dahn Oudh Al Nayyir, Dahn Al Oudh Maymun
-**Perfil oposto:** Captcha 36, Amber Sogara
+**Sugestão mais próxima / similares:** Saif Al Hind, Dahn Al Oudh Maymun, Dahn Al Oudh Ruyah
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Jazaab
@@ -1322,7 +1322,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.4333/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Dahn Oudh Al Shams
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Limited Edition 2005
@@ -1332,7 +1332,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 3 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Limited Edition 2013
@@ -1342,7 +1342,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 5 votos):** fixação muito longa · projecção enorme
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Lujain
@@ -1352,7 +1352,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 27 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4444/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Majd
@@ -1362,7 +1362,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Maymun
@@ -1372,8 +1372,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Dahn Al Oudh Hikaaya, Dahn Oudh Al Nayyir, Dahn Al Oudh Ruyah
-**Perfil oposto:** Captcha 36, Amber Sogara
+**Sugestão mais próxima / similares:** Dahn Al Oudh Hikaaya, Dahn Al Oudh Ruyah, Dahn Oudh Al Nayyir
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Maysaam
@@ -1383,7 +1383,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Moattaq
@@ -1396,7 +1396,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.528/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Mukhallat Dahn Al Oudh Moattaq, Sheikh A, Dhanel Oudh Mukhallat
-**Perfil oposto:** C Woody Leather, Nuit Étoilée
+**Perfil oposto:** Vert Fougère, Azure
 *Fontes: fragrantica, scento*
 
 ## Dahn Al Oudh Nudra
@@ -1414,7 +1414,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.4615/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Dahn Oudh Al Shams, Mystical Indian Oud Pure
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Rabia Al Omr
@@ -1424,7 +1424,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 4 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Raysan
@@ -1434,8 +1434,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 15 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Khallab, Patchouli Wood, Dahn Al Oudh Moattaq
-**Perfil oposto:** So Candid, Captcha 36
+**Sugestão mais próxima / similares:** Patchouli Wood, Khallab, Dahn Al Oudh Moattaq
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Ruyah
@@ -1445,8 +1445,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 25 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Bakhoor Khas, Dahn Oudh Al Shams, Dahn Al Oudh Hikaaya
-**Perfil oposto:** Captcha 36, Amber Sogara
+**Sugestão mais próxima / similares:** Bakhoor Khas, Dahn Oudh Al Shams, Dahn Al Oudh Maymun
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Saif Al Arab
@@ -1456,7 +1456,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dahn Al Oudh Tharwaan
@@ -1466,7 +1466,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 9 votos):** fixação muito longa · projecção forte
 **Avaliação da comunidade:** 4.7778/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dahn Oudh Al Nayyir
@@ -1476,8 +1476,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 4 votos):** fixação muito longa · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Dahn Al Oudh Hikaaya, Dahn Al Oudh Maymun, Dahn Al Oudh Ruyah
-**Perfil oposto:** Captcha 36, Amber Sogara
+**Sugestão mais próxima / similares:** Dahn Al Oudh Maymun, Dahn Al Oudh Hikaaya, Dahn Al Oudh Ruyah
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Dahn Oudh Al Shams
@@ -1488,7 +1488,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.4754/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Al Shams Special Edition, Mukhallat Shams, Bakhoor Khas
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dahnal Oudh Alban
@@ -1499,7 +1499,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.3636/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Al Shams Special Edition
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Dame
@@ -1509,8 +1509,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Notas de fundo:** Notas Amadeiradas, Cedro, Âmbar, Almíscar
 **Acordes:** âmbar (100), rosa (50), almiscarado (50), atalcado (30), animalico (28), floral (15), especiado suave (10), doce (5)
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Musc Supreme, Qafiya Year Of Zayed, Faten White
-**Perfil oposto:** Noora Onyx, Royale Blue
+**Sugestão mais próxima / similares:** Musc Supreme, Qafiya Year Of Zayed, Amber Musc
+**Perfil oposto:** Asaateer, Yashita
 *Fontes: fragrantica*
 
 ## Danat Al Duniya
@@ -1522,8 +1522,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 19 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.2105/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Daanat Al Duniya, Nawty, Nancy
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Sugestão mais próxima / similares:** Daanat Al Duniya, Nawty, Chichi Crazy Girl
+**Perfil oposto:** Oud Luxuria, Fresh
 *Fontes: fragrantica*
 
 ## Dawn
@@ -1536,7 +1536,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.1053/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Yellow Diamond, Elegance, NIGHT IN PARIS
-**Perfil oposto:** Fierte Luna, Somow Al Rasasi Lamaan Lavender Oud
+**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
 *Fontes: fragrantica*
 
 ## Distraction
@@ -1585,7 +1585,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.4706/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** For Her Pure Musc, Cashmere Musk, Live Couture
-**Perfil oposto:** Fierte Luna, Khateer Eau De Parfum
+**Perfil oposto:** ODYSSEY BA HA MAS, Tonquin Giza
 *Fontes: fragrantica*
 
 ## Elixir Suave
@@ -1608,7 +1608,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.7805/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** J'adore, Cinderella, Dahliya
-**Perfil oposto:** Amber Oud Gold Edition, Kolada
+**Perfil oposto:** Veteran Oud, Tonquin Giza
 *Fontes: fragrantica*
 
 ## Enigma For Her
@@ -1632,7 +1632,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 34 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4706/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Grey Vetiver, Quercia, EMIR NOIR
+**Sugestão mais próxima / similares:** Grey Vetiver, Quercia, Chrome
 *Fontes: fragrantica*
 
 ## Entice 2
@@ -1642,7 +1642,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 52 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.6346/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Roses Greedy, Entice Forever, Karima
+**Sugestão mais próxima / similares:** Roses Greedy, Entice Forever, Dare pour Femme
 **Perfil oposto:** Deserve Women, Femme Sport
 *Fontes: fragrantica*
 
@@ -1653,8 +1653,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 91 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.7253/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Entice 2, Wisal Dhahab, Silver Man
-**Perfil oposto:** Touch Oud, Artistic Perfumery GJ-02
+**Sugestão mais próxima / similares:** Entice 2, Silver Man, Wisal Dhahab
+**Perfil oposto:** Artistic Perfumery GJ-02, Touch Oud
 *Fontes: fragrantica*
 
 ## Entice Her
@@ -1667,7 +1667,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.8496/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Zariya, Ego Exotic, Heibah
-**Perfil oposto:** Fakhar Rose, Libre Intense
+**Perfil oposto:** Anamaria Prodan, Supremacy Tapis Rouge
 *Fontes: fragrantica*
 
 ## Entice Him
@@ -1679,7 +1679,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0588/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Alia, Ahubbak Maut, Abia
+**Sugestão mais próxima / similares:** Alia, Abia, Ahubbak Maut
 *Fontes: fragrantica*
 
 ## Estela
@@ -1738,7 +1738,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.25/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Evoke, Magnificent pour Femme
-**Perfil oposto:** Musk Silk Supreme, Lazuli
+**Perfil oposto:** Eau Debonaire, Venti Sublime
 *Fontes: fragrantica*
 
 ## Evoke Midnight Edition
@@ -1751,7 +1751,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0861/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** Sultani, Benzaldehyde Cherry, Distraction
-**Perfil oposto:** Classic Collection Numero Due, Black Onyx
+**Perfil oposto:** Chichi, An Equestrian Series Pierce
 *Fontes: fragrantica*
 
 ## Evoke Red Edition
@@ -1772,7 +1772,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Notas de coração:** Magnólia, Macadamia
 **Notas de fundo:** Sândalo, Almíscar, Baunilha, Fava Tonka, Benjoim
 **Sugestão mais próxima / similares:** Evoke Red Her, La Vie Est Belle Intensément, A
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Evoke Red Edition Him
@@ -1781,7 +1781,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Notas de coração:** Sálvia, Caramelo, Lavanda
 **Notas de fundo:** Benjoim, Ládano, Fava Tonka, Âmbar
 **Sugestão mais próxima / similares:** Evoke Red Edition, Evoke Red Him, Maghateer
-**Perfil oposto:** Blanc Kogane, Eternity for Men
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Evoke Red Her
@@ -1793,7 +1793,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Chronicles, This is Her!, Pure Xs for Her
+**Sugestão mais próxima / similares:** Chronicles, Pure Xs for Her, This is Her!
 **Perfil oposto:** Femme Sport, Rimin Modern
 *Fontes: fragrantica*
 
@@ -1807,7 +1807,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0833/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Sindbad, Glow, Evoke Red Edition
-**Perfil oposto:** Emir Frenetic Homme Intense, Black Onyx
+**Perfil oposto:** Dark Door Intense, Al Wisam Evening
 *Fontes: fragrantica*
 
 ## Evoke Silver Edition
@@ -1837,8 +1837,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Notas de fundo:** Notas Amadeiradas, Notas Florais
 **Acordes:** amadeirado (100), frutado (100), floral (100), doce (50), ácido (5)
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Danat Al Duniya, Nawty, Awsaaf
-**Perfil oposto:** Skin Couture Sport, 9pm Elixir
+**Sugestão mais próxima / similares:** Danat Al Duniya, Nawty, Crystal
+**Perfil oposto:** His Highness Victory, Of Course
 *Fontes: fragrantica*
 
 ## Expedition
@@ -1850,7 +1850,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 44 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5909/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Boss Bottled, Layton Eau de Parfum, Riflesso
+**Sugestão mais próxima / similares:** Boss Bottled, Layton, Riflesso
 *Fontes: fragrantica*
 
 ## Facets of Her
@@ -1861,7 +1861,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Love Tuberose, Twin Paradise, Kalemat Musk
-**Perfil oposto:** Adventurous, Gharam
+**Perfil oposto:** Gharam, Ragheeb
 *Fontes: fragrantica*
 
 ## Facets of Him
@@ -1873,7 +1873,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Lamar Caviar, Lamar, 9 PM Night Out
+**Sugestão mais próxima / similares:** Lamar, Lamar Caviar, 9 PM Night Out
 *Fontes: fragrantica*
 
 ## Faihaa
@@ -1886,7 +1886,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Tanaasuq, Mukhallat Tharwaan, Maraam
-**Perfil oposto:** Cedrus Blanc, Fierte Luna
+**Perfil oposto:** Fierte Luna, Paradis Exotique
 *Fontes: fragrantica*
 
 ## Fantabulous
@@ -1910,7 +1910,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 5 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.2/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Cosmic Pepper, L'Incontournable Blue 2 for Men, Musk
+**Sugestão mais próxima / similares:** Cosmic Pepper, Musk, Note Di Colonia Ii
 *Fontes: fragrantica*
 
 ## Fasety for Women
@@ -1922,8 +1922,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 4 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Black Orchid, Exotic Rose, Mukhalat Al Tamayoz
-**Perfil oposto:** Aqua, Girl of Now Lovely
+**Sugestão mais próxima / similares:** Black Orchid, Lelas Noir, Exotic Rose
+**Perfil oposto:** Aqua, Pinnace
 *Fontes: fragrantica*
 
 ## Feather Bliss
@@ -1947,7 +1947,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Aqua Allegoria Florabloom, Fleur Enigmatique, Berlinetta
-**Perfil oposto:** Touch Oud, Adventurous
+**Perfil oposto:** Luzane, Adventurous
 *Fontes: fragrantica*
 
 ## Fleur Enigmatique
@@ -1960,7 +1960,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.76/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Love in Black, Cruel Gardénia, Rose Arabia White
-**Perfil oposto:** Fresh As Citrus, Yumna
+**Perfil oposto:** Oud Luxuria, Fresh
 *Fontes: fragrantica*
 
 ## Fleur de Rêve
@@ -1973,7 +1973,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.5714/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Baccarat Rouge 540, Aurum Summer, Pink Shimmer Secret
-**Perfil oposto:** Nuit Royale, Tribute
+**Perfil oposto:** Expose Unisexe, Patchouli
 *Fontes: fragrantica*
 
 ## Free Spirit
@@ -1995,8 +1995,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5714/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Misk Al Oudh, Qafiya Year Of Zayed, Elixir Suave
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Misk Al Oudh, Guapo, Al Hajjar Al'Aswad
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Ghair 2
@@ -2008,7 +2008,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.75/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Private Label, Genius Vesper, Kun Mukthalifan Men
+**Sugestão mais próxima / similares:** Private Label, Genius Vesper, Muhja
 *Fontes: fragrantica*
 
 ## Ghair 3
@@ -2020,8 +2020,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 13 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3077/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Nawty, Nancy, Danat Al Duniya
-**Perfil oposto:** Touch Oud, Deserve Women
+**Sugestão mais próxima / similares:** Nawty, Danat Al Duniya, Chichi Crazy Girl
+**Perfil oposto:** Star Magnolia, Deserve Women
 *Fontes: fragrantica*
 
 ## Ghair 4
@@ -2033,7 +2033,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** L'Incontournable Blue 2 for Men, Sport Italia, Neutron
+**Sugestão mais próxima / similares:** Sport Italia, Ahebbak, Blue Ocean Body Oud
 *Fontes: fragrantica*
 
 ## Ghair 5
@@ -2045,7 +2045,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Ghala, Starwalker, Aqua Allegoria Bergamote Calabria
+**Sugestão mais próxima / similares:** Aqua Allegoria Bergamote Calabria, Ghala, Starwalker
 *Fontes: fragrantica*
 
 ## Ghala
@@ -2079,7 +2079,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.4167/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Aqamaar, Proud of You, Jacques Yves Imaginari
+**Sugestão mais próxima / similares:** Aqamaar, Eragon, Shake Ambra
 *Fontes: fragrantica*
 
 ## Golden Hawk Oriental
@@ -2103,7 +2103,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 139 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1079/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** The Eternal Club Eau Premier, Kalan, Spicy Woody
+**Sugestão mais próxima / similares:** The Eternal Club Eau Premier, Kalan, Violet Bouquet
 *Fontes: fragrantica*
 
 ## Haalih
@@ -2138,7 +2138,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.2759/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Black Orchid Reserve, Orchid Noir, Fudge
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: fragrantica*
 
 ## Hanaa
@@ -2151,7 +2151,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.5556/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** King Fahad Blend, Oud Noir Intense Parfum, Oud Al Layl
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Hannah Banana
@@ -2163,7 +2163,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 21 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.9048/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Red Velvet, Al Hobb Hayat, Le Parfum Resort Collection
+**Sugestão mais próxima / similares:** Al Hobb Hayat, Red Velvet, Le Parfum Resort Collection
 *Fontes: fragrantica*
 
 ## Hatkora Wood
@@ -2188,7 +2188,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.3248/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Nawaal, The Library Collection Opus I, Mosaic Topaz Malaky
-**Perfil oposto:** Butterfly 3, Luzane
+**Perfil oposto:** Ruh Al Ward, FATIMA PINK
 *Fontes: fragrantica*
 
 ## Hayaam
@@ -2201,7 +2201,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.4706/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Kashaf, Arabella, Entice Forever
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Perfil oposto:** Fresh, Lynked Freedom
 *Fontes: fragrantica*
 
 ## Hayawiya
@@ -2226,7 +2226,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0494/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Halfeti, Amber Santal, Woody
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Ignite
@@ -2238,7 +2238,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 23 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9565/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Boss Nuit Pour Femme, Fleur Enigmatique, Accord Violet
+**Sugestão mais próxima / similares:** Boss Nuit Pour Femme, Accord Violet, Feather Bloom
 *Fontes: fragrantica*
 
 ## Illusion
@@ -2275,7 +2275,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.2517/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Interlude Man, Royal Oud, Warm Patchouli
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Influence
@@ -2287,7 +2287,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Joop Homme, Futura La Homme, Camaro Homme Intense
+**Sugestão mais próxima / similares:** Joop Homme, Futura La Homme, Zahir Gold
 *Fontes: fragrantica*
 
 ## Jaathbia Collection Dhen Al Oud
@@ -2297,7 +2297,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 1 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Jaathbia Collection Mukhallat
@@ -2308,7 +2308,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Asrar, Attar Bashair, Tohfa
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Jaathbia Collection White Musk
@@ -2318,8 +2318,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** White Musk, Musk Tahira, Mukhallat Al Fakhama
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Danhal Oud Khalifa, Eau Plurielle, Lovely
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## Jade
@@ -2331,8 +2331,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 63 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8571/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Aristocrat Coral, Million Gold For Her, Infinity For Women
-**Perfil oposto:** Oud Laki, Cinderella
+**Sugestão mais próxima / similares:** Aristocrat Coral, Infinity For Women, Million Gold For Her
+**Perfil oposto:** Coco Noir, Club De Nuit Woman Perfume Oil
 *Fontes: fragrantica*
 
 ## Jewel Of Kariba
@@ -2344,7 +2344,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Strawbea, Aurum, Odyssey Pink Pop
-**Perfil oposto:** Moonstone Bleu, Ocean Blue
+**Perfil oposto:** Patchouli, Signature Brown
 *Fontes: fragrantica*
 
 ## Jewel Of Kimberly
@@ -2355,7 +2355,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Acordes:** amadeirado (100), frutado (92), rosa (80), floral (68), musgoso (32), aromático (29), doce (24), terroso (22)
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Blueberry Musk, Magnificent pour Femme, Supremacy Silver
+**Sugestão mais próxima / similares:** Blueberry Musk, Supremacy Silver, Pyramid
 *Fontes: fragrantica*
 
 ## Jewel of Bogota
@@ -2368,7 +2368,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Afshan, Her Majesty, White Misk
-**Perfil oposto:** Fresh As Citrus, PRIVATE KEY TO MY SOUL
+**Perfil oposto:** Wicked Noir, Fresh
 *Fontes: fragrantica*
 
 ## Kashaf
@@ -2381,7 +2381,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.2105/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Khaltat Al Khasa, Sonnet, Naseej Al Ward
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Kawaakeb
@@ -2391,8 +2391,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 1 votos):** projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Alf Lail o Lail, Areej Al Shouk, Daanat Al Duniya
-**Perfil oposto:** Lazuli, Pacific Blue
+**Sugestão mais próxima / similares:** Areej Al Shouk, Alf Lail o Lail, Daanat Al Duniya
+**Perfil oposto:** Lelas Chilly Chill, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Kayaani
@@ -2405,7 +2405,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.3/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Oud Simple, Raaea, Mukhallat Dahn Al Oudh Al Muattaq Silver Jubilee
-**Perfil oposto:** Bloom Spectrum, Green Tea
+**Perfil oposto:** Fresh, Green Tea
 *Fontes: fragrantica*
 
 ## Khallab
@@ -2428,7 +2428,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Torfa, Passionfroudh, Annone
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Gold II, Aseel
 *Fontes: fragrantica*
 
 ## Khawatir
@@ -2440,12 +2440,12 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8182/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Najla, Teyf, As Sawira
-**Perfil oposto:** Farah, Origami
+**Sugestão mais próxima / similares:** Teyf, Najla, As Sawira
+**Perfil oposto:** Aqua, La Nuit Pour Femme
 *Fontes: fragrantica*
 
 ## Kuro
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Pimenta (100), Lavanda (81), Âmbar Cinzento (76), Bergamota (63), Patchouli (21), Vetiver (3), Gerânio
 **Acordes:** especiado fresco (100), aromático (62), lavanda (44), âmbar (42), cítrico (38), especiado quente (37), amadeirado (32), animalico (25)
 **Desempenho (comunidade, 441 votos):** fixação moderada · projecção moderada
@@ -2475,7 +2475,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Shadow for Her, Fatima Velvet Love, Crab Apple Blossom
+**Sugestão mais próxima / similares:** Shadow for Her, Crab Apple Blossom, Fatima Velvet Love
 *Fontes: fragrantica*
 
 ## Lahadhaat
@@ -2487,7 +2487,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 15 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Sajwaa, Musc Nurasana, Outlands
+**Sugestão mais próxima / similares:** Sajwaa, Musc Nurasana, Dominer
 *Fontes: fragrantica*
 
 ## Little Prince
@@ -2499,8 +2499,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Pacific Isles, Narciso Poudree, Narciso
-**Perfil oposto:** 9PM, Honor
+**Sugestão mais próxima / similares:** Narciso Poudree, Pacific Isles, Sabooha
+**Perfil oposto:** Le Gemme Tygar, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Long Island Sunset
@@ -2512,8 +2512,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 16 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Millésime Impérial, Daring Blue For Life, Daring Blue For Life Pour Homme
-**Perfil oposto:** Mayar, Amber Oud Gold Edition
+**Sugestão mais próxima / similares:** Millésime Impérial, Daring Blue For Life Pour Homme, Daring Blue For Life
+**Perfil oposto:** Amazonas Solstice, Date Caramel
 *Fontes: fragrantica*
 
 ## Luminescence for Her
@@ -2545,7 +2545,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 28 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9643/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Safanad, Twin Paradise, Pure Poison
+**Sugestão mais próxima / similares:** Safanad, Twin Paradise, Pure Passion
 *Fontes: fragrantica*
 
 ## Lure for Him
@@ -2569,7 +2569,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 47 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9787/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Rihanna, Le Femme, Aristocrat Pink
+**Sugestão mais próxima / similares:** Rihanna, Aristocrat Pink, Le Femme
 *Fontes: fragrantica*
 
 ## Magnolia Dreams
@@ -2582,7 +2582,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Delphinus, La Vie Est Belle Intensément, Poppy Pulse
-**Perfil oposto:** Mystique, Elara
+**Perfil oposto:** Essence de Rouge, Mystique
 *Fontes: fragrantica*
 
 ## Majestica
@@ -2595,7 +2595,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.8395/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Supremacy Pink, 004 Sublime Love, Violet Musc
-**Perfil oposto:** Amber Oud Gold Edition, NAIF
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Maraam
@@ -2605,8 +2605,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 80 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0875/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Layali CPO, Faihaa, Torfa
-**Perfil oposto:** Club De Nuit Lionheart Woman, Butterfly 3
+**Sugestão mais próxima / similares:** Faihaa, Layali CPO, Torfa
+**Perfil oposto:** Ruh Al Ward, Barq
 *Fontes: fragrantica*
 
 ## Marah
@@ -2618,7 +2618,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Secret Man, Secret Man Concentrated Perfume Oil, Erolfa
+**Sugestão mais próxima / similares:** Secret Man, Secret Man Concentrated Perfume Oil, Intro Joyness Oud
 *Fontes: fragrantica*
 
 ## Mawsouf
@@ -2629,7 +2629,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.3158/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Dahn Al Oudh Moattaq, Mukhallat Da’aim, Dhanal Oudh Ruwah
-**Perfil oposto:** Khateer Eau De Parfum, Victory
+**Perfil oposto:** ODYSSEY BA HA MAS, Granada
 *Fontes: fragrantica*
 
 ## Mazaaj
@@ -2664,8 +2664,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Guapo, Agarwood Body Musk, Bakhoor
-**Perfil oposto:** Inflorescence, Your Touch
+**Sugestão mais próxima / similares:** Guapo, Al Hajjar Al'Aswad, Mukhallat
+**Perfil oposto:** Lelas Chilly Chill, Eternal Meadows
 *Fontes: fragrantica*
 
 ## Mizyaan
@@ -2676,7 +2676,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.9192/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Epic Woman, Sacrifice for Her, Odah Al Abiad
-**Perfil oposto:** Khateer Eau De Parfum, ATTAR AL WESAL
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Mosha'a
@@ -2700,8 +2700,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 26 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.1538/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Mukhallat Shams, Dahn Al Oud Hindi, Oudesire
-**Perfil oposto:** Amber Sogara, Craze Bleu
+**Sugestão mais próxima / similares:** Mukhallat Shams, Oudesire, Dahn Al Oud Hindi
+**Perfil oposto:** Fresh, Rider Blue
 *Fontes: fragrantica*
 
 ## Muhja
@@ -2711,8 +2711,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 30 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0333/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Al Fouz, Irth, Ghair 2
-**Perfil oposto:** My Glamour, Vogue Night
+**Sugestão mais próxima / similares:** Al Fouz, Ghair 2, Irth
+**Perfil oposto:** Luzane, Sabaya
 *Fontes: fragrantica*
 
 ## Mukhallat Amiri
@@ -2722,7 +2722,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Mukhallat Dahn Al Oudh Al Muattaq Silver Jubilee
@@ -2735,7 +2735,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.6/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Primavera; Para a noite
 **Sugestão mais próxima / similares:** Mukhallat Dahn Al Oudh Moattaq, Ostoorah, Tribute Black
-**Perfil oposto:** Khateer Eau De Parfum, ATTAR AL WESAL
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Mukhallat Dahn Al Oudh Moattaq
@@ -2748,7 +2748,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.5849/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Dahn Al Oudh Moattaq, Mukhallat Dahn Al Oudh Al Muattaq Silver Jubilee, Khallab
-**Perfil oposto:** Neroli Portofino, Pacific Blue
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Mukhallat Da’aim
@@ -2759,7 +2759,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.7/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Al Hanouf, Malik Al Atoor, Oud Pure Oud Galazaid
-**Perfil oposto:** Captcha 36, Khateer Eau De Parfum
+**Perfil oposto:** ODYSSEY BA HA MAS, Khumar Pistache
 *Fontes: fragrantica*
 
 ## Mukhallat Shams
@@ -2770,7 +2770,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.2166/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Al Shams Special Edition, Dahn Oudh Al Shams, Alf Lail o Lail
-**Perfil oposto:** Khateer Eau De Parfum, ATTAR AL WESAL
+**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Mukhallat Tharwaan
@@ -2782,8 +2782,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 49 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3061/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Khaltat Al Khasa, Tohfa, Jaathbia Collection Mukhallat
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Sugestão mais próxima / similares:** Tohfa, Khaltat Al Khasa, Jaathbia Collection Mukhallat
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Musc
@@ -2807,7 +2807,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 10 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Hypnotic Passion, Mellow Melody, Secret Musk
+**Sugestão mais próxima / similares:** Secret Musk, Hypnotic Passion, Mellow Melody
 *Fontes: fragrantica*
 
 ## Musc Supreme
@@ -2817,8 +2817,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 21 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Al Janaan, Amber, Qafiya Year Of Zayed
-**Perfil oposto:** Ustad, Ameer Al Arab
+**Sugestão mais próxima / similares:** Al Janaan, Amber, Tribute Black
+**Perfil oposto:** Ameer Al Arab, Fresh
 *Fontes: fragrantica*
 
 ## Musk Silk
@@ -2828,7 +2828,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 159 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.5094/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Eternal Musk, Musk Silk Supreme, The One
+**Sugestão mais próxima / similares:** Eternal Musk, Musk Silk Supreme, Noa
 *Fontes: fragrantica*
 
 ## Musk Silk Supreme
@@ -2853,7 +2853,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0196/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Delina Exclusif, Club de Nuit White Imperiale, Roses Greedy
-**Perfil oposto:** Moonstone Bleu, Fresh As Citrus
+**Perfil oposto:** Patchouli, Lelas Chilly Chill
 *Fontes: fragrantica*
 
 ## My Wonder
@@ -2875,7 +2875,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 129 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8217/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Blu, Tag Him Man, Club de Nuit Urban Man
+**Sugestão mais próxima / similares:** Blu, Club de Nuit Urban Man, Tag Him Man
 *Fontes: fragrantica*
 
 ## Mystic Verve pour Femme
@@ -2886,7 +2886,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Acordes:** floral branco (100), doce (46), atalcado (46), amadeirado (36), baunilha (36), tuberosa (36), almiscarado (36), frutado (36)
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** AZM, Wind Flowers, Vanilla 01
+**Sugestão mais próxima / similares:** AZM, Wind Flowers, Mmmm...
 **Perfil oposto:** Ragheeb, Luzane
 *Fontes: fragrantica*
 
@@ -2899,7 +2899,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Asheem, Bavaria Pour Homme, Rumz Al Rasasi 9459 Pour Lui
+**Sugestão mais próxima / similares:** Bavaria Pour Homme, Asheem, Rumz Al Rasasi 9459 Pour Lui
 *Fontes: fragrantica*
 
 ## Najla
@@ -2910,7 +2910,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Teyf, Manal, Baroque Rouge 540
-**Perfil oposto:** Touch Oud, My Glamour
+**Perfil oposto:** Catwalk, Vogue Night
 *Fontes: fragrantica*
 
 ## Nawty
@@ -2921,8 +2921,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Acordes:** amadeirado (100), almiscarado (100), frutado (100), floral (100), doce (60), atalcado (50), animalico (15), ácido (5)
 **Desempenho (comunidade, 0 votos):** projecção enorme
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Nancy, Danat Al Duniya, Chichi Crazy Girl
-**Perfil oposto:** Touch Oud, Deserve Women
+**Sugestão mais próxima / similares:** Danat Al Duniya, Chichi Crazy Girl, Nancy
+**Perfil oposto:** Deserve Women, Artistic Perfumery GJ-02
 *Fontes: fragrantica*
 
 ## Near
@@ -2933,7 +2933,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.7778/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Vanilla Extasy :, Sacrifice for Her, Edition One
-**Perfil oposto:** Cinderella, Noora Onyx
+**Perfil oposto:** Gharam, Venetian Girl Edition Rogue
 *Fontes: fragrantica*
 
 ## Neea
@@ -2945,18 +2945,18 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 20 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Chloé Eau de Parfum, Bright Crystal, Taraf White
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Sugestão mais próxima / similares:** Chloé Eau de Parfum, Bright Crystal, Hawwa Pink
+**Perfil oposto:** Miraj Exclusif, Asaateer
 *Fontes: fragrantica*
 
 ## Neutron
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2011 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Cítricos (100), Almíscar (58), Notas Florais (47), Especiarias (28), Notas Amadeiradas (19), Notas Frutadas
 **Acordes:** cítrico (100), almiscarado (70), floral (63), fresco (50), amadeirado (42), atalcado (35), especiado quente (34), frutado (29)
 **Desempenho (comunidade, 170 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.5941/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** CK One, Ghair 4, Night Attitude
+**Sugestão mais próxima / similares:** CK One, Ahebbak, Ghair 4
 *Fontes: fragrantica, scento*
 
 ## Night Hawk
@@ -2968,7 +2968,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Private Key To My Dreams, Proud of You Oud, Magnificent Blue
+**Sugestão mais próxima / similares:** Private Key To My Dreams, Proud of You Oud, Amber Zest
 *Fontes: fragrantica*
 
 ## Oak Wood
@@ -2993,7 +2993,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.7258/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Honour Woman, Wild Spirit, Chic
-**Perfil oposto:** CLEOPATRA, Jubilation 25 Woman
+**Perfil oposto:** Shalki Yellow, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## Oath for Him
@@ -3006,7 +3006,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.8889/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Millésime Impérial, Wanted by Night, Imperia
-**Perfil oposto:** 9PM, Y
+**Perfil oposto:** Ilham al Oud, 1 Million
 *Fontes: fragrantica*
 
 ## Orchidee Celeste
@@ -3017,7 +3017,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.6351/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Idôle Now, Chapter 3, Idole Nectar
-**Perfil oposto:** Artistic Perfumery PM-02, Oud Laki
+**Perfil oposto:** Asaateer, Mera Gold
 *Fontes: fragrantica*
 
 ## Ostoorah
@@ -3030,7 +3030,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0734/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Oud Satin Mood, Amber Wood, Shaghaf
-**Perfil oposto:** Khateer Eau De Parfum, ATTAR AL WESAL
+**Perfil oposto:** ODYSSEY BA HA MAS, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## Oud Allure
@@ -3043,7 +3043,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Veneno, Fate Woman, Al Fakher
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** Cosmic Giardino, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Oud Forest
@@ -3055,8 +3055,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 5 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Haalih, Hypnotic Amber, Epic Oud
-**Perfil oposto:** So Candid, Inflorescence
+**Sugestão mais próxima / similares:** Haalih, Hypnotic Amber, Irth
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Oud Makhallat
@@ -3067,7 +3067,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.5238/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oud Imperium, Faqat Lil Rijal, Al Ghar
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Oud Mist
@@ -3075,8 +3075,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Notas de topo:** Cardamomo, Pimenta
 **Notas de coração:** Osmanthus, Couro
 **Notas de fundo:** Cypriol, Âmbar, Madeira de Caxemira, Oud
-**Sugestão mais próxima / similares:** Acqua di Nabeel Absolute, Summer Oud, Venti Silky Princess
-**Perfil oposto:** Colonia Il Profumo, Paragon
+**Sugestão mais próxima / similares:** Summer Oud, Acqua di Nabeel Absolute, Venti Silky Princess
+**Perfil oposto:** Buongiorno, Riviera Sunrise
 *Fontes: scento*
 
 ## Oud Nirvana
@@ -3089,7 +3089,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.8333/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Al Bashiq, Rien, Heritage Man
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Oud of Dubai
@@ -3101,8 +3101,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Mukhallat Dahn Al Oudh Al Muattaq Silver Jubilee, Faihaa, Acqua di Nabeel Absolute
-**Perfil oposto:** Moonstone Bleu, Russe Leather
+**Sugestão mais próxima / similares:** Mukhallat Dahn Al Oudh Al Muattaq Silver Jubilee, Shaghaf, Shiyaaka White
+**Perfil oposto:** Macaque, Fresh
 *Fontes: fragrantica*
 
 ## Oud on the Rocks
@@ -3114,7 +3114,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.75/5
 **Sensação e ocasiões (leitura editorial):** intensidade torrada e adulta — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Mawj Cognac Blaze, Encens Suave, Fondue Velvet Dip
+**Sugestão mais próxima / similares:** Mawj Cognac Blaze, Fondue Velvet Dip, Encens Suave
 *Fontes: fragrantica*
 
 ## Oudesire
@@ -3126,7 +3126,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 70 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7714/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite; Presença para festa e encontro
-**Sugestão mais próxima / similares:** Moshriqa, Amber, Santal
+**Sugestão mais próxima / similares:** Moshriqa, Amber, Club de Nuit Sillage
 **Perfil oposto:** Fierte Luna, NAJME
 *Fontes: fragrantica*
 
@@ -3139,7 +3139,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 14 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.4286/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Gold Man, Elixir Suave, INTENSE Roses Musk :
+**Sugestão mais próxima / similares:** Gold Man, Elixir Suave, Supreme Musk
 *Fontes: fragrantica*
 
 ## Paineira Wood
@@ -3152,7 +3152,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.1667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Tuxedo, Evoke, Ahla Awqat
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Patchouli
@@ -3164,7 +3164,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 104 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3077/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Wonderwood, Vetiver, Oud Wood
+**Sugestão mais próxima / similares:** Wonderwood, Oud Wood, Vetiver
 *Fontes: fragrantica*
 
 ## Patchouli Wood
@@ -3177,7 +3177,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.784/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Ursa, Cuir Patchouli, Oud Isphahan
-**Perfil oposto:** So Candid, Captcha 36
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Pearlescent Black
@@ -3187,8 +3187,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.0833/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Voyage d'Hermès, Blessed Baraka, Alf Lail o Lail
-**Perfil oposto:** Fresh As Citrus, Amber & Lavender
+**Sugestão mais próxima / similares:** Voyage d'Hermès, Blessed Baraka, Areej Al Shouk
+**Perfil oposto:** Oud Luxuria, Fresh
 *Fontes: fragrantica*
 
 ## Pink Princess
@@ -3220,8 +3220,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 182 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9451/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Violet Musc, Elixir Suave, Jade
-**Perfil oposto:** Oud Laki, Cinderella
+**Sugestão mais próxima / similares:** Violet Musc, Oud of Dubai, Mazaaj
+**Perfil oposto:** Star Magnolia, White Jasmine & Mint
 *Fontes: fragrantica*
 
 ## Prose
@@ -3233,7 +3233,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 42 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.881/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Cerise, Vicolo Fiori, Ashwaq Noir
+**Sugestão mais próxima / similares:** Cerise, Vicolo Fiori, Oud Amber Noir
 *Fontes: fragrantica*
 
 ## Pure Power
@@ -3270,7 +3270,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0959/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Le Baiser du Dragon, Insherah Silver, 012 Wild Musk
-**Perfil oposto:** Fierte Luna, Somow Al Rasasi Lamaan Lavender Oud
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Qafiya 2
@@ -3282,7 +3282,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 197 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1777/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Derby Club House Ascot, Gharami, Khateer
+**Sugestão mais próxima / similares:** Derby Club House Ascot, Gharami, Evoke
 *Fontes: fragrantica*
 
 ## Qafiya 3
@@ -3293,7 +3293,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Incense, Raaea, Rare Carbon
-**Perfil oposto:** Neroli Portofino, Lazuli
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Qafiya 4
@@ -3304,7 +3304,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.7391/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Nudiflorum, Ombré Leather, Incense
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Qafiya Sport
@@ -3317,7 +3317,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.9474/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Fahrenheit Parfum, Maghateer, Mastermind Noir
-**Perfil oposto:** Ocean Deep, Lion
+**Perfil oposto:** Solo Pour Homme Blue, Boss Bottled Unlimited
 *Fontes: fragrantica*
 
 ## Qafiya Year Of Zayed
@@ -3329,8 +3329,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção enorme
 **Avaliação da comunidade:** 4.5714/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Musc Supreme, Kayaani, Zahir Cobalt
-**Perfil oposto:** Moonstone Bleu, Russe Leather
+**Sugestão mais próxima / similares:** Musc Supreme, Kayaani, Amber
+**Perfil oposto:** Cotton Candy Musk, Fresh
 *Fontes: fragrantica*
 
 ## Qasida
@@ -3342,7 +3342,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 1 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Erba Pura, La Rosee, Crown of Emirates
+**Sugestão mais próxima / similares:** Erba Pura, Crown of Emirates, La Rosee
 *Fontes: fragrantica*
 
 ## Qasida Dahabia
@@ -3355,7 +3355,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.2308/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Noir de Noir, Shaghaf Oud Elixir, Chivalry
-**Perfil oposto:** Moonstone Bleu, Ocean Blue
+**Perfil oposto:** Patchouli, Signature Brown
 *Fontes: fragrantica*
 
 ## Raaea
@@ -3367,8 +3367,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Oud Wood, Kayaani, Qafiya 3
-**Perfil oposto:** Khateer Eau De Parfum, ATTAR AL WESAL
+**Sugestão mais próxima / similares:** Oud Wood, Kayaani, Qafiya 4
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Ragheeb
@@ -3382,7 +3382,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 *Fontes: fragrantica*
 
 ## Raindrops
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2006 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas:** Notas Florais (100), Notas Amadeiradas (39), Notas Frutadas (37), Âmbar Cinzento
 **Acordes:** floral (100), amadeirado (74), frutado (73), âmbar (58), doce (37), animalico (35), balsâmico (17), salgado (6)
 **Desempenho (comunidade, 1574 votos):** fixação moderada · projecção moderada
@@ -3400,7 +3400,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Annone, Khaltat Ayad, Tysir
+**Sugestão mais próxima / similares:** Annone, Tysir, Khaltat Ayad
 *Fontes: fragrantica*
 
 ## Ravish
@@ -3440,8 +3440,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 19 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.1579/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Rose Wood, Ajmal II, Alhan
-**Perfil oposto:** So Candid, Melted Sugar
+**Sugestão mais próxima / similares:** Rose Wood, Ajmal II, Santal Blush
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Renata
@@ -3454,7 +3454,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.7917/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Aristocrat Coral, Highness V, Mosaic Topaz Malaky
-**Perfil oposto:** Oud Laki, Cinderella
+**Perfil oposto:** Coco Noir, Club De Nuit Woman Perfume Oil
 *Fontes: fragrantica*
 
 ## Renata II
@@ -3479,7 +3479,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.5541/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oud Nuclear, Gucci Guilty Absolute, Tonka
-**Perfil oposto:** Khateer Eau De Parfum, Anwan
+**Perfil oposto:** Léonie Intense, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Rihlah
@@ -3503,8 +3503,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 33 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6364/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Chloé Eau de Parfum, Musk Rose, Twinkle
-**Perfil oposto:** Miraj Exclusif, CLEOPATRA
+**Sugestão mais próxima / similares:** Chloé Eau de Parfum, Musk Rose, Aurum Summer
+**Perfil oposto:** Miraj Exclusif, Mezmar Women
 *Fontes: fragrantica*
 
 ## Rose Wood
@@ -3517,7 +3517,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.194/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Wisal, Rihan Al Aoud, Relentless
-**Perfil oposto:** So Candid, Melted Sugar
+**Perfil oposto:** ODYSSEY BA HA MAS, Royal Oak II
 *Fontes: fragrantica*
 
 ## Rouh Al Khaleej
@@ -3533,7 +3533,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 *Fontes: fragrantica*
 
 ## Sacred Love
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2010 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Notas Florais (73), Cítricos (41)
 **Notas de coração:** Nenúfar (100), Pêssego (82), Jasmim (27), Âmbar Cinzento (23), Vetiver (14), Sândalo
 **Acordes:** floral (100), amadeirado (54), fresco (49), cítrico (41), floral branco (37), âmbar (36), frutado (35), aquático (33)
@@ -3562,7 +3562,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 71 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9577/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Greenley, Note Di Colonia Ii, Wulong Cha
+**Sugestão mais próxima / similares:** Greenley, Wulong Cha, Note Di Colonia Ii
 *Fontes: fragrantica*
 
 ## Saffron
@@ -3575,7 +3575,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.3118/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Oud 74, Dhan Al Oudh Safwa, Arabians Tonka
-**Perfil oposto:** Pacific Blue, Niche Royal Vert
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Saif Al Hind
@@ -3586,7 +3586,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.5682/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Dahn Al Oudh Atheer, Dahn Al Oudh Hikaaya, Dahn Al Oudh Amiri
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Anhaar Valley, Amber Sogara
 *Fontes: fragrantica*
 
 ## Sajwaa
@@ -3598,7 +3598,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Lahadhaat, Believe Forever, Outlands
+**Sugestão mais próxima / similares:** Lahadhaat, Believe Forever, Terra
 *Fontes: fragrantica*
 
 ## Santal
@@ -3611,7 +3611,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.3548/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Tonka, Sultan Al Oud, Amir Two
-**Perfil oposto:** So Candid, Inflorescence
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Santal Wood
@@ -3635,7 +3635,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** L'Uomo, Iconic, L'Eau Kenzo
+**Sugestão mais próxima / similares:** L'Uomo, L'Eau Kenzo, Iconic
 *Fontes: fragrantica*
 
 ## Senora
@@ -3647,7 +3647,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 217 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9124/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Turathi Brown Homme, Tuxedo, Suits
+**Sugestão mais próxima / similares:** Turathi Brown Homme, Suits, Tuxedo
 *Fontes: fragrantica*
 
 ## Shadow Amor
@@ -3692,7 +3692,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.8857/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Sauvage, K by Dolce&Gabbana, Rawaa
-**Perfil oposto:** Mayar, Amber Oud Gold Edition
+**Perfil oposto:** Bahiya Ruby, Date Caramel
 *Fontes: fragrantica*
 
 ## Shadow Noir
@@ -3705,7 +3705,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.1/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Shadow for Her, Le Bois Noir, Chapter 1
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Fierte Luna
 *Fontes: fragrantica*
 
 ## Shadow for Her
@@ -3729,8 +3729,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 77 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7403/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Noir de Noir, Oudh al Mithali, Camel
-**Perfil oposto:** Moonstone Bleu, Russe Leather
+**Sugestão mais próxima / similares:** Noir de Noir, Oudh al Mithali, Oud Cafu
+**Perfil oposto:** Cotton Candy Musk, Fresh
 *Fontes: fragrantica*
 
 ## Shahla
@@ -3740,7 +3740,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 8 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.5/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Prestige Ruby, Devotion Intense, ., Rania
+**Sugestão mais próxima / similares:** Prestige Ruby, Acqua e Zucchero, Rania
 *Fontes: fragrantica*
 
 ## Shine
@@ -3777,7 +3777,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.4286/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Outono; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Spring Flower, Shadow Ice, Legesi Pour Homme
-**Perfil oposto:** Mayar, Tabac
+**Perfil oposto:** Veteran Oud, Ombré Leather
 *Fontes: fragrantica*
 
 ## Signify
@@ -3788,7 +3788,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.7813/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Aventus For Her, Cinéma, Muntasafail Lail
-**Perfil oposto:** Mon Gracieuse Parfum Intense, Touch Oud
+**Perfil oposto:** Adventurous, Mon Gracieuse Parfum Intense
 *Fontes: fragrantica*
 
 ## Silver Hawk
@@ -3800,7 +3800,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 6 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Buds Delicate Essence, Buongiorno Al Bacio, Mia Dolcezza Verde
+**Sugestão mais próxima / similares:** Buds Delicate Essence, Mia Dolcezza Verde, Buongiorno Al Bacio
 *Fontes: fragrantica*
 
 ## Silver Shade
@@ -3824,7 +3824,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 94 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.4574/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Eilish No. 2, Original Santal, Magnificent Blue
+**Sugestão mais próxima / similares:** Eilish No. 2, Magnificent Blue, Ventana Pour Homme
 *Fontes: fragrantica*
 
 ## Song of Oud
@@ -3861,7 +3861,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.1538/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Primavera; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** The Blazing Mr Sam, Halfeti, Oud for Greatness
-**Perfil oposto:** Saviour Intense, Moonstone Bleu
+**Perfil oposto:** Turath Malaki, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Stature
@@ -3872,7 +3872,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.4118/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Contempo, Miss Edge, Majestica
-**Perfil oposto:** Nuit Royale, Tribute
+**Perfil oposto:** Bahiya Ruby, Expose Unisexe
 *Fontes: fragrantica*
 
 ## Strings of Oud
@@ -3885,7 +3885,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.1818/5
 **Sensação e ocasiões (leitura editorial):** energia especiada e vibrante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Herod, Charuto Regal Reserve, Journey Man
-**Perfil oposto:** Amber Sogara, Niche Royal Vert
+**Perfil oposto:** Anhaar Valley, Amber Sogara
 *Fontes: fragrantica*
 
 ## Symphony Of Oud
@@ -3909,8 +3909,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Sharina, Wasm Al Oud, Xtreme
-**Perfil oposto:** Kick, Italia
+**Sugestão mais próxima / similares:** Sharina, Irth, Wasm Al Oud
+**Perfil oposto:** Kick, Zidan
 *Fontes: fragrantica*
 
 ## Taaj Al Raas Oudh Blend
@@ -3934,7 +3934,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Verão; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Casamorati 1888, Amber Poivre, Mukhallat Al Oudh
+**Sugestão mais próxima / similares:** Casamorati 1888, Mukhallat Al Oudh, Amber Poivre
 *Fontes: fragrantica*
 
 ## Tanaasuq
@@ -3947,7 +3947,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.1429/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Presença para festa e encontro
 **Sugestão mais próxima / similares:** Faihaa, Saffron, Moshriqa
-**Perfil oposto:** Butterfly 3, Imperial Tiara
+**Perfil oposto:** Butterfly 3, Safari
 *Fontes: fragrantica*
 
 ## Teenz
@@ -3957,7 +3957,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 19 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.7368/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Vicolo Fiori, Tropical Breeze, Oud Amber Noir
+**Sugestão mais próxima / similares:** Vicolo Fiori, Oud Amber Noir, Spring Flower
 *Fontes: fragrantica*
 
 ## Tempest
@@ -3968,7 +3968,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.16/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** High Street, Black Afgano, Al Oudh Al Mumaiz
-**Perfil oposto:** Pacific Blue, Just Peach
+**Perfil oposto:** Absolute Chill, Venti Sublime
 *Fontes: fragrantica*
 
 ## Teyf
@@ -3981,7 +3981,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Najla, Bling Noir, Khawatir
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Thai Wood
@@ -3994,7 +3994,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.4375/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Chaos, Historic Sahara, Arcanum
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Timeless
@@ -4006,7 +4006,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 13 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 2.8462/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** The Favourite, Blue, Live Couture
+**Sugestão mais próxima / similares:** Blue, The Favourite, Live Couture
 *Fontes: fragrantica*
 
 ## Titanium
@@ -4030,7 +4030,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 2 votos):** fixação fraca · projecção forte
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Aretha, Wisal Dhahab, La Fede Lavish Rouge
+**Sugestão mais próxima / similares:** Aretha, Wisal Dhahab, Musk Is Great
 *Fontes: fragrantica*
 
 ## Tonka
@@ -4042,7 +4042,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 122 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3033/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Santal, Rhythm of Oud, Red Tobacco
+**Sugestão mais próxima / similares:** Santal, Rhythm of Oud, The Blazing Mr Sam
 *Fontes: fragrantica*
 
 ## Unveil
@@ -4064,7 +4064,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 3 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Nukhbat Al Oud, Kajal Homme, Wisal Dhahab
+**Sugestão mais próxima / similares:** Amaze for Women, Nukhbat Al Oud, Kajal Homme
 *Fontes: fragrantica*
 
 ## Utopia II
@@ -4101,7 +4101,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Accord Violet, Aqua Allegoria Florabloom, Rodeo
-**Perfil oposto:** Miraj Exclusif, Libre Intense
+**Perfil oposto:** Anamaria Prodan, Miraj Exclusif
 *Fontes: fragrantica*
 
 ## Verde
@@ -4125,7 +4125,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.3846/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Raindrops, Mizyaan, Rouh Al Khaleej
+**Sugestão mais próxima / similares:** Raindrops, Rouh Al Khaleej, Mizyaan
 *Fontes: fragrantica*
 
 ## Vetiver
@@ -4159,8 +4159,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 5 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Aqua Universalis Forte, Ahbab, Nawaal
-**Perfil oposto:** 9PM, Y
+**Sugestão mais próxima / similares:** Ahbab, Aqua Universalis Forte, Nawaal
+**Perfil oposto:** La Nuit de L'Homme, 9PM
 *Fontes: fragrantica*
 
 ## Viola
@@ -4172,7 +4172,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 167 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.5629/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** La Vie Est Belle, Le Femme, Angel
+**Sugestão mais próxima / similares:** La Vie Est Belle, Le Femme, X for Women
 *Fontes: fragrantica*
 
 ## Violet Musc
@@ -4194,8 +4194,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** UHUD, VANILLA VOYAGE, Taskeen Caramel Cascade
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Sugestão mais próxima / similares:** UHUD, Taskeen Caramel Cascade, Cream Velvet
+**Perfil oposto:** Patchouli, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## Vision
@@ -4208,7 +4208,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.988/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Fahrenheit Parfum, Expedition, Abia
-**Perfil oposto:** 9PM, Honor
+**Perfil oposto:** Ilham al Oud, La Nuit de L'Homme
 *Fontes: fragrantica*
 
 ## Viva Viola
@@ -4218,8 +4218,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 76 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8158/5
 **Sensação e ocasiões (leitura editorial):** doçura quente e viciante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Anfas, Casablanca, ODYSSEY CANDEE
-**Perfil oposto:** FAIRY TALE, My Secret
+**Sugestão mais próxima / similares:** Anfas, ODYSSEY CANDEE, Casablanca
+**Perfil oposto:** Star Magnolia, Studio Fiesta
 *Fontes: fragrantica*
 
 ## Walah
@@ -4231,8 +4231,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 20 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Royal Musk, Beezer Gold Pour Femme, Qafiya 4
-**Perfil oposto:** Pacific Blue, Moonstone Bleu
+**Sugestão mais próxima / similares:** Royal Musk, Aurum, Qafiya 4
+**Perfil oposto:** Cotton Candy Musk, Fresh
 *Fontes: fragrantica*
 
 ## Wanderer
@@ -4254,8 +4254,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 7 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7143/5
 **Sensação e ocasiões (leitura editorial):** presença profunda e marcante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Rose Wood, Mukhallat Dahn Al Oudh Al Muattaq Silver Jubilee, Dehn el Ood Shurouq
-**Perfil oposto:** Captcha 36, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Rose Wood, Mukhallat Dahn Al Oudh Al Muattaq Silver Jubilee, Al Maqam
+**Perfil oposto:** ODYSSEY BA HA MAS, Khateer Eau De Parfum
 *Fontes: fragrantica*
 
 ## Watani Abyad
@@ -4266,7 +4266,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 3.8077/5
 **Sensação e ocasiões (leitura editorial):** maciez atalcada e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Golden Sand, Supremacy Gold, Iris and Berry
-**Perfil oposto:** So Candid, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Lelas Chilly Chill
 *Fontes: fragrantica*
 
 ## Watani Ahmar
@@ -4313,7 +4313,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 *Fontes: fragrantica*
 
 ## Wisal Dhahab
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2015 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Pera (36), Maçã (22), Pêssego (18), Toranja (9), Tangerina
 **Notas de coração:** Rosa (100), Orquídea (28), Jasmim (23), Gerânio (20)
 **Notas de fundo:** Sândalo (53), Almíscar (50), Cedro (25), Patchouli (20)
@@ -4334,7 +4334,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.3704/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Gardenia, Jean Lowe Noir, Gucci Guilty Absolute
-**Perfil oposto:** So Candid, Fleur d'Oranger 27
+**Perfil oposto:** Royal Oak II, Hawas Love
 *Fontes: fragrantica*
 
 ## Xtreme
@@ -4346,8 +4346,8 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 4 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.25/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Al Embratur Absolu, Amber Leather, Fursan Brown
-**Perfil oposto:** Kick, Italia
+**Sugestão mais próxima / similares:** Al Embratur Absolu, Amber Leather, Hatkora Wood
+**Perfil oposto:** Kick, Desire
 *Fontes: fragrantica*
 
 ## Yearn
@@ -4359,7 +4359,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 22 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 3.9091/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** J'adore, One Night in Arabia, Teenz
+**Sugestão mais próxima / similares:** J'adore, One Night in Arabia, Attimo
 *Fontes: fragrantica*
 
 ## Younique
@@ -4372,7 +4372,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Si, L'Interdit Rouge, Rose Wood
-**Perfil oposto:** Prohibit Intense, Drops
+**Perfil oposto:** Yashita, Hawwa Red
 *Fontes: fragrantica*
 
 ## Zahee
@@ -4395,7 +4395,7 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Avaliação da comunidade:** 4.0368/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Sauvage, Kuro, Sauvage Eau de Parfum
-**Perfil oposto:** Elysian, Y
+**Perfil oposto:** Taraf Black, Ilham al Oud
 *Fontes: fragrantica*
 
 ## Zeyna
@@ -4407,6 +4407,6 @@ Long-established perfumer from India with a strong Gulf following, mixing Wester
 **Desempenho (comunidade, 2 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Alf Lail o Lail, Areej Al Shouk, Neutron
-**Perfil oposto:** Rania, Farah
+**Sugestão mais próxima / similares:** Expedition, Neutron, Areej Al Shouk
+**Perfil oposto:** Andira, Aqua
 *Fontes: fragrantica*

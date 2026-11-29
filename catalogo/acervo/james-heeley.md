@@ -16,7 +16,7 @@ A niche house whose perfumes favour clean, translucent compositions such as sea 
 **Desempenho (comunidade, 1401 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.2056/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Note Di Colonia Iii, Elixir Intense, Royal Amber Oud pour Homme
+**Sugestão mais próxima / similares:** Note Di Colonia Iii, Lineage, Elixir Intense
 *Fontes: fragrantica, scento*
 
 ## Esprit du Tigre
@@ -28,11 +28,11 @@ A niche house whose perfumes favour clean, translucent compositions such as sea 
 **Desempenho (comunidade, 347 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.8329/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Cardinal, Tag Him Prestige, Club de Nuit Man
+**Sugestão mais próxima / similares:** Cardinal, Potion, Club de Nuit Man
 *Fontes: fragrantica, scento*
 
 ## Menthe Fraîche
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
+**Ano:** 2006 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes)
 **Notas de topo:** Hortelã (100), Bergamota (24)
 **Notas de coração:** Chá Verde (51), Frésia
 **Notas de fundo:** Cedro da Virgínia (3)
@@ -41,7 +41,7 @@ A niche house whose perfumes favour clean, translucent compositions such as sea 
 **Avaliação da comunidade:** 4.0127/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Aqua Allegoria Herba Fresca, Tulip, Hugo Iced
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Evoke Red Edition Him, Odyssey Toffee Coffee
 *Fontes: fragrantica, scento*
 
 ## Sel Marin
@@ -53,6 +53,6 @@ A niche house whose perfumes favour clean, translucent compositions such as sea 
 **Desempenho (comunidade, 1726 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.102/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Verão; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Zodiac Solmaris, Raqm, Downtown Thunder
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Zodiac Solmaris, Raqm, Raees
+**Perfil oposto:** Porpora, Evoke Red Edition Him
 *Fontes: fragrantica, scento*

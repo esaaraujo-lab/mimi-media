@@ -19,7 +19,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 28 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.5/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Modest Pour Homme Une, Blue Jeans, Versense
+**Sugestão mais próxima / similares:** Modest Pour Homme Une, Blue Jeans, Ghair 5
 *Fontes: fragrantica*
 
 ## Adorable
@@ -31,8 +31,8 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 7 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.7143/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Horoof, Warek, Saam
-**Perfil oposto:** Captcha 36, Khateer Eau De Parfum
+**Sugestão mais próxima / similares:** Horoof, Anfas Al Oud Noir, Saam
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Alonoud Eau De Parfum
@@ -45,7 +45,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Tuscan Leather, Special Oud, Rubellite
-**Perfil oposto:** Amber Sogara, Craze Bleu
+**Perfil oposto:** Fresh, Royal Water
 *Fontes: fragrantica*
 
 ## Amal
@@ -57,7 +57,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 2 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Le Male Elixir, Arabia Naser, Invictus Victory
+**Sugestão mais próxima / similares:** Le Male Elixir, Invictus Victory, Arabia Naser
 *Fontes: fragrantica*
 
 ## Asala
@@ -69,7 +69,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 17 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.9412/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Musk 74 Poudre, Caresse, Cristal & Gold Woman
+**Sugestão mais próxima / similares:** Caresse, Musk 74 Poudre, Cristal & Gold Woman
 *Fontes: fragrantica*
 
 ## Aseel
@@ -85,7 +85,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## BLOOM BLOOM
-**Género:** Feminino · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pêssego (90), Pera (70), Frésia (50)
 **Notas de coração:** Lírio-do-Vale (100), Rosa (90), Magnólia (60)
 **Notas de fundo:** Almíscar (30), Sândalo (10), Madeira de Cedro
@@ -93,11 +93,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 19 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 4.3158/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Chance Eau Tendre, Jardin de Paris, Passion Of New York
+**Sugestão mais próxima / similares:** Chance Eau Tendre, Passion Of New York, Jardin de Paris
 *Fontes: fragrantica*
 
 ## BONITA
-**Género:** Feminino · **Família:** Chipre Doce · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Chipre Doce · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lírio-do-Vale (100), Flor de Laranjeira (100), Pera (100)
 **Notas de coração:** Café (100), Jasmim
 **Notas de fundo:** Baunilha (100), Almíscar
@@ -117,8 +117,8 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 16 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.5625/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Virtue, Club de Nuit Intense, Ohoud
-**Perfil oposto:** Ya'E, Spirit Of Elegance
+**Sugestão mais próxima / similares:** Virtue, Ohoud, Attar Alwan
+**Perfil oposto:** Lelas Chilly Chill, Myriad
 *Fontes: fragrantica*
 
 ## Bayn Al Asrar
@@ -134,7 +134,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.71/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Karus Gold Absolu, Echelon Soleil, Harmony
-**Perfil oposto:** The True Bold, Oud Velvet Mood
+**Perfil oposto:** Oud Madness, Veteran Oud
 *Fontes: fragrantica*
 
 ## Black
@@ -146,11 +146,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 9 votos):** fixação moderada · projecção forte
 **Avaliação da comunidade:** 4.1111/5
 **Sensação e ocasiões (leitura editorial):** frescor herbáceo e limpo — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Tag Him Prestige, Challenge For Men, THRONE ECLIPSE
+**Sugestão mais próxima / similares:** Tag Him Prestige, Challenge For Men, RAMAD
 *Fontes: fragrantica*
 
 ## COFFEE BLEND
-**Género:** Unissex · **Família:** Gourmand · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Gourmand · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Café (100), Sweet Almond (45), Leite (45)
 **Notas de coração:** Alcaçuz (65), Âmbar (24), Flores Brancas
 **Notas de fundo:** Baunilha (64), Caramelo (64), Avelã (47), Almíscar (21)
@@ -159,7 +159,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.0573/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Amore Caffè, Caffe Latte, Tiramisu Coco
-**Perfil oposto:** Musk Silk Supreme, Amber Sogara
+**Perfil oposto:** Lelas Chilly Chill, Turath Malaki
 *Fontes: fragrantica*
 
 ## Casablanca
@@ -183,11 +183,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 3.9167/5
 **Sensação e ocasiões (leitura editorial):** frescor salgado de litoral — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Sedley, Legend Spirit, Ocean
-**Perfil oposto:** Shaghaf Oud Elixir, Asalat Al Ward
+**Perfil oposto:** RAA'D, 2000 - The Roots
 *Fontes: fragrantica*
 
 ## DUBAI LONDON
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pimenta Rosa (67), Cítricos (33), Lavanda
 **Notas de coração:** Íris (raiz) (33), Avelã, Damasco
 **Notas de fundo:** Cashmeran (100), Almíscar (100), Vetiver (67), Cedro (33)
@@ -199,7 +199,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## DUBAI MIAMI
-**Género:** Unissex · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Ameixa (100), Bergamota (60), Pera (20), Limão
 **Notas de coração:** Caramelo (60), Lírio-do-Vale (20), Rosa
 **Notas de fundo:** Baunilha (80), Almíscar Branco (40)
@@ -214,7 +214,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 
 ## DXB
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Afternoon Swim - Louis Vuitton (~85%) · **Faixa de preço de referência:** R$100-170
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Afternoon Swim - Louis Vuitton (~85%) · **Faixa de preço de referência:** R$100-170
 **Notas de topo:** Tangerina (36), Laranja (24), Bergamota
 **Notas de coração:** Gengibre (100), Toranja (8)
 **Notas de fundo:** Almíscar (76), Lírio-do-Vale (44)
@@ -223,7 +223,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.069/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Jean Lowe Azure, Pinnace Oryn, Adonis Icarus
-**Perfil oposto:** Tribute, Mocha Wood
+**Perfil oposto:** Expose Unisexe, Eternal Meadows
 *Fontes: fragrantica*
 
 ## DXB Jumeirah
@@ -260,7 +260,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.0213/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Ahubbak Love In Paris, Fame Parfum, Hawas Sapphire
-**Perfil oposto:** Amber Sogara, Craze Bleu
+**Perfil oposto:** Saaq Al Oud, Fresh
 *Fontes: fragrantica*
 
 ## Dear Jasmine
@@ -273,7 +273,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.0357/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Pure Poison, Wind Flowers, Chic
-**Perfil oposto:** CLEOPATRA, Jubilation 25 Woman
+**Perfil oposto:** Jubilation 25 Woman, CLEOPATRA
 *Fontes: fragrantica*
 
 ## Desire
@@ -309,11 +309,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 44 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.3409/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Outono; Para a noite
-**Sugestão mais próxima / similares:** Rose Prick, Masari (Women), Andalusi Blue
+**Sugestão mais próxima / similares:** Rose Prick, Masari (Women), De Costa Pour Femme
 *Fontes: fragrantica*
 
 ## FAIRY TALE
-**Género:** Feminino · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Feminino · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Notas Verdes (100), Notas Frutadas (64), Melancia (64)
 **Notas de coração:** Lírio-do-Vale (93), Aquatic notes (57), Notas Florais (57), Maçã (50)
 **Notas de fundo:** Almíscar (21), Musgo (14), Sândalo
@@ -322,11 +322,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 3.7755/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** 3 L'Emperesse, Cascade, Anhaar Valley
-**Perfil oposto:** Solace, Memoir Woman
+**Perfil oposto:** Alia, Anamaria Prodan
 *Fontes: fragrantica*
 
 ## FAIRYLAND
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Tangerina, Bergamota, Canela
 **Notas de coração:** Cypriol, Gerânio, Rosa
 **Notas de fundo:** Almíscar, Patchouli, Madeira de Cedro
@@ -334,11 +334,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 13 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7692/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Club De Nuit Woman Perfume Oil, Journey, Empressa
+**Sugestão mais próxima / similares:** Club De Nuit Woman Perfume Oil, Journey, Club de Nuit Woman
 *Fontes: fragrantica*
 
 ## FLAIR
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Notas Aquáticas (100), Pimenta Rosa (71), Incenso (57), Notas Verdes (43), Toranja (43)
 **Notas de coração:** Lavanda (57), Noz-Moscada (43), Gálbano (29), Café
 **Notas de fundo:** Cashmeran (43), Patchouli (29), Âmbar (14), Vetiver
@@ -362,7 +362,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## Faris Al Arab
-**Género:** Unissex · **Família:** Oriental Gourmand · **Inspiração:** Blonde Amber - Clive Christian (~85%) · **Faixa de preço de referência:** R$100-170
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Gourmand · **Inspiração:** Blonde Amber - Clive Christian (~85%) · **Faixa de preço de referência:** R$100-170
 **Notas de topo:** Cherry Liqueur (100), Oriental notes (89), Baunilha (51), Madeira de Caxemira (49)
 **Notas de coração:** Âmbar (84), Sugar Cane (65), Madeira de Cedro (19)
 **Notas de fundo:** Fava Tonka (43), Sândalo (41), Ládano (35), Almíscar
@@ -371,7 +371,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.3951/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Blonde Amber, Amber Empire, Onyx Gold
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Fresh Iris
@@ -384,11 +384,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Interlude Black Iris, Reflection Man, Search
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Absolute Chill
 *Fontes: fragrantica*
 
 ## GOLD NOIR
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Toranja (50)
 **Notas de coração:** Fumaça (100), Rosa (50), Madeira de Caxemira
 **Notas de fundo:** Notas Doces (67), Âmbar (50), Musgo (17), Vetiver, Almíscar
@@ -408,11 +408,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 22 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.2273/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
-**Sugestão mais próxima / similares:** Oud for Greatness, Oud Al Saqr Peregrine, Taaj Al Oud
+**Sugestão mais próxima / similares:** Oud for Greatness, Taaj Al Oud, Oud Al Saqr Peregrine
 *Fontes: fragrantica*
 
 ## HERITAGE
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Notas Florais (18), Cítricos
 **Notas de coração:** Coco (71), Notas Frutadas (12)
 **Notas de fundo:** Almíscar (100), Notas Doces (14)
@@ -421,7 +421,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 3.8224/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Oud Orange Intense, Luna Bella Amara, Safa
-**Perfil oposto:** Moonstone Bleu, Fresh As Citrus
+**Perfil oposto:** Patchouli, Lelas Chilly Chill
 *Fontes: fragrantica*
 
 ## HILM
@@ -445,7 +445,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 8 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Mia Dolcezza, Luxe Rouge, Nayel King
+**Sugestão mais próxima / similares:** Luxe Rouge, Mia Dolcezza, Nayel King
 *Fontes: fragrantica*
 
 ## Hamsat Ghazal
@@ -481,8 +481,8 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 6 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 2.6667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** AMEERAT AL ARAB PRIVE ROSE, Blessed Baraka, Sandous Blend
-**Perfil oposto:** My Glamour, Luzane
+**Sugestão mais próxima / similares:** AMEERAT AL ARAB PRIVE ROSE, Blessed Baraka, Noor Jazz
+**Perfil oposto:** Luzane, Sabaya
 *Fontes: fragrantica*
 
 ## Harmony
@@ -507,7 +507,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Inverno; Para a noite; Presença para festa e encontro; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Arabians Tonka, Turath, Arabian Oryx - Intense Oud Saffron
-**Perfil oposto:** Pacific Blue, Melted Spell
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Hunter
@@ -531,18 +531,18 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 702 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0057/5
 **Sensação e ocasiões (leitura editorial):** calor envolvente e sofisticado — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Outlands, Ramad Oriental, Acqua di Nabeel Absolute
+**Sugestão mais próxima / similares:** Outlands, Ramad Oriental, Al Bashiq
 *Fontes: fragrantica*
 
 ## INFINA
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas:** Almíscar (100), Incenso
 **Acordes:** almiscarado (100), atalcado (50), âmbar (23), defumado (20), animalico (15), balsâmico (12), especiado quente (10), doce (10)
 **Desempenho (comunidade, 10 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9/5
 **Sensação e ocasiões (leitura editorial):** sensualidade limpa de pele — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Megamare, A Chaos In The Ocean, Megara
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Cotton Candy Musk, Dirham
 *Fontes: fragrantica*
 
 ## Icon
@@ -567,7 +567,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 3.2917/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Outono; Para o dia
 **Sugestão mais próxima / similares:** Ganymede, Brilliant Silver, Celestial
-**Perfil oposto:** Amber Oud Gold Edition, NAIF
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## Italian Leather
@@ -583,7 +583,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## JOY
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pera (86), Frutas Vermelhas (43), Ameixa
 **Notas de coração:** Solar Notes (71), Tuberosa (57), Âmbar (57)
 **Notas de fundo:** Creamy Flowers (100), Madeira de Caxemira (57), Almíscar (57), Gourmand Accord
@@ -596,7 +596,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## KHAYYAL
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pink Grapefruit (100), Bergamota (100), Maçã (100), Pimenta Rosa (50)
 **Notas de coração:** Lavanda (100), Gengibre (100), Lírio-do-Vale
 **Notas de fundo:** Orcanox™ (50), Cashmeran
@@ -605,11 +605,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Sauvage, SUPREMACY COLLECTOR'S EDITION POUR HOMME, Vanguard
-**Perfil oposto:** Tribute, Oud Satin
+**Perfil oposto:** Kayaan Classic, Almas
 *Fontes: fragrantica*
 
 ## KISS MY LIPS
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Sicilian Mandarin, Incenso, Laranja
 **Notas de coração:** May Rose, Rosa, Jasmim
 **Notas de fundo:** Ambroxan, Âmbar, Almíscar
@@ -629,7 +629,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 25 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.32/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Verão; Para o dia
-**Sugestão mais próxima / similares:** Classic Moment For Men, Prime Esmerald, Ocean Deep
+**Sugestão mais próxima / similares:** Classic Moment For Men, Prime Esmerald, Ego Tigre
 *Fontes: fragrantica*
 
 ## Khayal Eau De Parfum
@@ -645,7 +645,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## LEO
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Couro (100), Lírio-do-Vale (17), Pimenta Preta (8)
 **Notas de coração:** Camurça (100), Patchouli (8), Estoraque (8)
 **Notas de fundo:** Baunilha (75), Âmbar Cinzento (33), Almíscar
@@ -654,11 +654,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 3.8/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Ombré Leather, Tobacco Vanille, Tuscan Leather
-**Perfil oposto:** Moonstone Bleu, Somow Al Rasasi Lamaan Lavender Oud
+**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## LIBRAE
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Aromatic Notes (86), Notas Especiadas (57), Cítricos (43)
 **Notas de coração:** Notas Atalcadas (43), Notas Florais (43), Notas Amadeiradas (29)
 **Notas de fundo:** Sândalo (100), Almíscar (29), Musgo
@@ -670,7 +670,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## LILY
-**Género:** Unissex · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lychee (100), Bergamota (29), Sweet Almond (14)
 **Notas de coração:** Violeta (86), Rosa (29)
 **Notas de fundo:** Almíscar (29), Âmbar (14), Baunilha
@@ -679,11 +679,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** CLUB DE NUIT MALEKA, Very Good Girl, Palatine
-**Perfil oposto:** Lelas Chilly Chill, Incense Ebony
+**Perfil oposto:** Expose Unisexe, Hyrax
 *Fontes: fragrantica*
 
 ## LOLITA
-**Género:** Unissex · **Família:** Floral Amadeirado · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Floral Amadeirado · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Ylang-Ylang (100), Frutas Vermelhas (55), Cassis (27), Cítricos (27)
 **Notas de coração:** Jasmim (55), Flor de Laranjeira (45), Tuberosa (45), Pêssego (27)
 **Notas de fundo:** Notas Amadeiradas (36), Baunilha (36), Âmbar (18), Almíscar (9), Patchouli
@@ -695,7 +695,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## LUMIERE
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Notas Verdes (100), Bergamota (70)
 **Notas de coração:** Melão (60), Abacaxi (40), Gourmand Accord
 **Notas de fundo:** Notas Amadeiradas (80), Almíscar Branco (60), Baunilha
@@ -707,7 +707,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## LUNA
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota (14), Gardénia (14), Laranja (14), Pêssego (14), Magnólia
 **Notas de coração:** Frésia (100), Flor de Laranjeira (14), Jasmim (14), Rosa (14)
 **Notas de fundo:** Sândalo (14), Patchouli (14), Baunilha (14), Vetiver (14), Almíscar (14)
@@ -716,7 +716,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.125/5
 **Sensação e ocasiões (leitura editorial):** delicadeza romântica e feminina — Melhor no Primavera; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Coco Mademoiselle, Club de Nuit Woman, Como Moiselle
-**Perfil oposto:** Solace, Junoon Leather Pour Femme
+**Perfil oposto:** Shalki Yellow, B.A.D Femme
 *Fontes: fragrantica*
 
 ## Larimar
@@ -741,11 +741,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.4545/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Sama, RAVINE ICE, Polo Blue
-**Perfil oposto:** Nuit Royale, Mayar
+**Perfil oposto:** Almas, Amazonas Solstice
 *Fontes: fragrantica*
 
 ## Legacy
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Blue Talisman - Ex Nihilo (~85%) · **Faixa de preço de referência:** R$100-170
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Blue Talisman - Ex Nihilo (~85%) · **Faixa de preço de referência:** R$100-170
 **Notas de topo:** Pera (100), Gengibre (44), Bergamota (19)
 **Notas de coração:** Flor de Laranjeira (51), Jasmim (44), Notas Amadeiradas (13)
 **Notas de fundo:** Almíscar (66), Âmbar (25), Baunilha
@@ -769,7 +769,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## MAGIC NIGHT
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Desempenho (comunidade, 8 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.875/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Inverno; Para a noite
@@ -777,7 +777,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## MASTERPIECE
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cravo-da-Índia (100), Maçã (50), Cardamomo
 **Notas de coração:** Lavanda (50), Canela (50), Gerânio
 **Notas de fundo:** Baunilha (75), Madeira de Cedro (50), Âmbar (25)
@@ -789,7 +789,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## MILKY WAY
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Leite (67), Caramelo (10), Ameixa (9)
 **Notas de coração:** Madeira de Caxemira (67), Íris (raiz) (43), Jasmim (11), Ylang-Ylang
 **Notas de fundo:** Sândalo (100), Baunilha (35), Fava Tonka (22)
@@ -798,7 +798,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 3.6925/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Inverno; Para o dia
 **Sugestão mais próxima / similares:** Lost in a Dream, Tempt Me Not, This is Her!
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Absolute Chill, Ameer Al Arab
 *Fontes: fragrantica*
 
 ## MOHRA
@@ -811,11 +811,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.0/5
 **Sensação e ocasiões (leitura editorial):** carácter forte e sofisticado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Cocoa Morado, Anar, Cuir Infrarouge
-**Perfil oposto:** Lazuli, Pacific Blue
+**Perfil oposto:** Lelas Chilly Chill, Cotton Candy Musk
 *Fontes: fragrantica*
 
 ## MUHARIB
-**Género:** Unissex · **Família:** Aromático Especiado · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Aromático Especiado · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lavanda (55), Limão (18), Bergamota (12)
 **Notas de coração:** Mel (100), Canela (37), Madeira de Caxemira (12)
 **Notas de fundo:** Tabaco (90), Fava Tonka (33), Jasmim
@@ -827,7 +827,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## Majesty
-**Género:** Unissex · **Família:** Floral Oriental · **Inspiração:** Tygar - Bvlgari (~85%) · **Faixa de preço de referência:** R$100-170
+**Ano:** 2025 · **Género:** Unissex · **Família:** Floral Oriental · **Inspiração:** Tygar - Bvlgari (~85%) · **Faixa de preço de referência:** R$100-170
 **Notas de topo:** Toranja (100), Gengibre (62), Bergamota (36)
 **Notas de coração:** Jasmim (51), Íris (raiz) (4), Rosa (4)
 **Notas de fundo:** Almíscar (42), Sândalo (16), Âmbar Cinzento (15), Vetiver (15), Fava Tonka (2), Patchouli
@@ -848,11 +848,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.2143/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Outono; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Peach Aurum, Bitter Peach, Taskeen
-**Perfil oposto:** Moonstone Bleu, Fresh As Citrus
+**Perfil oposto:** Lelas Chilly Chill, Wow Oud 53
 *Fontes: fragrantica*
 
 ## NIGHT IN PARIS
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Rosa (100), Lírio-do-Vale
 **Notas de coração:** Rosa (100), Lírio-do-Vale, Almíscar
 **Notas de fundo:** Musgo (100), Âmbar (100), Almíscar
@@ -860,8 +860,8 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 12 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 4.25/5
 **Sensação e ocasiões (leitura editorial):** romance clássico e atemporal — Melhor no Outono; Para o dia
-**Sugestão mais próxima / similares:** Dawn, Elegance, Rosé Bouquet
-**Perfil oposto:** Moonstone Bleu, Sunrise Killer Oud
+**Sugestão mais próxima / similares:** Dawn, Elegance, Aurum Winter
+**Perfil oposto:** Nicocello, ODYSSEY BA HA MAS
 *Fontes: fragrantica*
 
 ## Nada
@@ -889,7 +889,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## OH HONEY
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Maçã (58), Cassis (46), Cítricos (46), Especiarias (25)
 **Notas de coração:** Mel (100), Flores Brancas (46), Cedro (21)
 **Notas de fundo:** Orcanox™ (25), Sândalo (17), Baunilha
@@ -910,11 +910,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Inverno; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Spring Flower, SANTORINI EAU DE PARFUM, Minnie Mouse
-**Perfil oposto:** Bussma, Pure Violet Man
+**Perfil oposto:** Vie Sol, Ateeq
 *Fontes: fragrantica*
 
 ## PINK CRUSH
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Lichia (100), Framboesa (71)
 **Notas de coração:** Rosa (57)
 **Notas de fundo:** Patchouli (29), Benjoim (14), Notas Amadeiradas
@@ -946,7 +946,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 3 votos):** fixação fraca · projecção moderada
 **Avaliação da comunidade:** 3.6667/5
 **Sensação e ocasiões (leitura editorial):** Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Silver Elixir, Just for You Femme Woman, Warm Patchouli
+**Sugestão mais próxima / similares:** Silver Elixir, Just for You Femme Woman, Shaheen Black
 *Fontes: fragrantica*
 
 ## Plot Twist
@@ -959,11 +959,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 3.5714/5
 **Sensação e ocasiões (leitura editorial):** floral branco luminoso e elegante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Fursan White, MILKY WAY, Luna Bella Amara
-**Perfil oposto:** Cinderella, Noora Onyx
+**Perfil oposto:** Venetian Girl Edition Rogue, Club De Nuit Woman Perfume Oil
 *Fontes: fragrantica*
 
 ## QAMAR
-**Género:** Feminino · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Feminino · **Família:** Floral Frutado · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Maçã (67), Limão (50), Pera (33)
 **Notas de coração:** Gardénia (100), Jasmim
 **Notas de fundo:** Açúcar (100), Ambroxan (33), Baunilha (33)
@@ -975,7 +975,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## RED VELVET
-**Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2022 · **Género:** Feminino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Morango (89), Frutas Vermelhas (74), Laranja (53)
 **Notas de coração:** Violeta (63), Íris (raiz) (47), Jasmim
 **Notas de fundo:** Musgo de Carvalho (100), Almíscar (47), Baunilha (37)
@@ -987,7 +987,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## REGENT
-**Género:** Unissex · **Família:** Cítrico · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Cítrico · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Toranja (100), Gengibre (75), Bergamota (50), Tangerina (33)
 **Notas de coração:** Flor de Laranjeira (42), Íris (raiz) (33), Jasmim (25)
 **Notas de fundo:** Almíscar (46), Sândalo (21), Madeira de Cedro (21), Patchouli (8), Âmbar Cinzento (8), Fava Tonka
@@ -996,11 +996,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.6163/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Verão; Para o dia
 **Sugestão mais próxima / similares:** Hawas Highness, Majesty, Turathi Blue
-**Perfil oposto:** Mayar, Amber Oud Gold Edition
+**Perfil oposto:** Amazonas Solstice, Oud Madness
 *Fontes: fragrantica*
 
 ## REY
-**Género:** Unissex · **Família:** Fougère · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Fougère · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota (59), Toranja (19), Gerânio (3)
 **Notas de coração:** Aromatic Notes (100), Fava Tonka (6), Pimenta Preta
 **Notas de fundo:** Almíscar (41), Baunilha (34), Âmbar Cinzento (19)
@@ -1012,7 +1012,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## ROSE
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Notas Aquáticas (100), Damasco (100), Amora (80), Bergamota (80)
 **Notas de coração:** Lírio-do-Vale (80), Lótus (80), Rosa (60), Magnólia (40)
 **Notas de fundo:** Madeira de Cedro, Almíscar
@@ -1045,7 +1045,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.3538/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Emir When Soul Gets High, Virtus, Tabac
-**Perfil oposto:** Cedrus Blanc, Noble Cedar
+**Perfil oposto:** Cotton Candy Musk, Hawas Dreams
 *Fontes: fragrantica*
 
 ## Rose Musk
@@ -1057,7 +1057,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 11 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8182/5
 **Sensação e ocasiões (leitura editorial):** frescor natural de folhas — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Club de Nuit Woman Extreme Edition, Sunshy Records, Zenne
+**Sugestão mais próxima / similares:** Club de Nuit Woman Extreme Edition, Sunshy Records, Imperium Intense
 *Fontes: fragrantica*
 
 ## Rose Oud
@@ -1106,7 +1106,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.2222/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Outono; Para o dia; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Delina Exclusif, RUA Radiant Roses, ROSE
-**Perfil oposto:** Your Touch, Moonstone Bleu
+**Perfil oposto:** Patchouli, Lelas Chilly Chill
 *Fontes: fragrantica*
 
 ## Rubellite
@@ -1118,8 +1118,8 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 3 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 5.0/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para a noite
-**Sugestão mais próxima / similares:** Magic Mango Body Mist, Antar, Intense Cedrat Boise
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Sugestão mais próxima / similares:** Magic Mango Body Mist, Antar, Cedrat Boise
+**Perfil oposto:** Venti Sublime, Basil & Neroli
 *Fontes: fragrantica*
 
 ## Runway Girl
@@ -1144,7 +1144,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.6667/5
 **Sensação e ocasiões (leitura editorial):** mistério defumado — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Oud Isphahan, Just for You Femme Woman, Silver Elixir
-**Perfil oposto:** Skin Couture Sport, Soryani Pour Homme
+**Perfil oposto:** Craze Noir, Solo Pour Homme Blue
 *Fontes: fragrantica*
 
 ## Silver Elixir
@@ -1181,7 +1181,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.1164/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Eilish, Ophidian Sweet Surrender, DXB
-**Perfil oposto:** Maria, Artistic Perfumery PM-02
+**Perfil oposto:** Star Magnolia, Artistic Perfumery GIS-02
 *Fontes: fragrantica*
 
 ## Soudfa Eau De Parfum
@@ -1193,7 +1193,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 15 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 4.0667/5
 **Sensação e ocasiões (leitura editorial):** elegância seca e estruturada — Melhor no Primavera; Para o dia
-**Sugestão mais próxima / similares:** Calèche, L'Air du Temps, Beautiful
+**Sugestão mais próxima / similares:** CK One, Beautiful, L'Air du Temps
 *Fontes: fragrantica*
 
 ## Sunset In Capri
@@ -1206,7 +1206,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 3.65/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia
 **Sugestão mais próxima / similares:** Island Dreams, Zeleny, Lueur d'Espoir Memories of Summer
-**Perfil oposto:** Tribute, Marj
+**Perfil oposto:** Almas, Boulevard of New York
 *Fontes: fragrantica*
 
 ## THRONE
@@ -1218,11 +1218,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 9 votos):** fixação longa · projecção forte
 **Avaliação da comunidade:** 3.8889/5
 **Sensação e ocasiões (leitura editorial):** frescor luminoso e energizante — Melhor no Primavera; Para o dia; Longa duração para eventos longos
-**Sugestão mais próxima / similares:** Attar Al Ghutra, Tabarôme, Majesty
+**Sugestão mais próxima / similares:** Hawas Alpha For Him, Attar Al Ghutra, Brilliant Silver
 *Fontes: fragrantica*
 
 ## THRONE ECLIPSE
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Cardamomo (67), Maçã (33), Cravo-da-Índia
 **Notas de coração:** Lavanda (67), Canela (50), Gerânio
 **Notas de fundo:** Âmbar (100), Baunilha (67), Madeira de Cedro (17)
@@ -1234,7 +1234,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## TIMELESS
-**Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2024 · **Género:** Masculino · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Bergamota, Limão, Elemi
 **Notas de coração:** Alecrim (67), Cassis (33), Maçã Verde (33)
 **Notas de fundo:** Âmbar Cinzento (100), Patchouli (33)
@@ -1258,7 +1258,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 3.8947/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Babycat, Rifaaqat, Miraj Exclusif
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Fresh, Pacific Blue
 *Fontes: fragrantica*
 
 ## Treasure
@@ -1283,7 +1283,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.3333/5
 **Sensação e ocasiões (leitura editorial):** calor especiado e sedutor — Melhor no Inverno; Para a noite; Longa duração para eventos longos
 **Sugestão mais próxima / similares:** Arabians Tonka, Taraf Black, Babycat
-**Perfil oposto:** Pacific Blue, Cedrus Blanc
+**Perfil oposto:** Cotton Candy Musk, Enigma Trois
 *Fontes: fragrantica*
 
 ## Turath Malaki
@@ -1311,7 +1311,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## VANILLA ROUGE
-**Género:** Unissex · **Família:** Oriental · **Faixa de preço de referência:** R$70-250
+**Ano:** 2023 · **Género:** Unissex · **Família:** Oriental · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Açafrão (100), Frutas Vermelhas (69)
 **Notas de coração:** Baunilha (85), Fava Tonka (69), Chocolate (54), Rosa (38)
 **Notas de fundo:** Âmbar Cinzento (62), Almíscar (38), Musgo
@@ -1320,11 +1320,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.2188/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Arabians Tonka, Karus Secret Musk, Resala
-**Perfil oposto:** Amber Sogara, Pacific Blue
+**Perfil oposto:** Cotton Candy Musk, Daring Blue For Life
 *Fontes: fragrantica*
 
 ## VANILLA SEDUCTION
-**Género:** Feminino · **Família:** Gourmand · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Feminino · **Família:** Gourmand · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Ameixa (29), Jasmim (16), Lírio-do-Vale
 **Notas de coração:** Baunilha (100), Brown sugar (74), Caramelo (55)
 **Notas de fundo:** Fava Tonka (61), Âmbar (48), Patchouli (42), Almíscar (19)
@@ -1333,11 +1333,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.3492/5
 **Sensação e ocasiões (leitura editorial):** doçura envolvente — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Eshal Vanilla, Elysia Vanilla, Ramsh Diva
-**Perfil oposto:** Cinderella, Noora Onyx
+**Perfil oposto:** Mera Gold, Aseel
 *Fontes: fragrantica*
 
 ## VANILLA VOYAGE
-**Género:** Unissex · **Família:** Gourmand Doce · **Faixa de preço de referência:** R$70-250
+**Ano:** 2025 · **Género:** Unissex · **Família:** Gourmand Doce · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Caramelo (78), Butter (77)
 **Notas de coração:** Mel (32), Fava Tonka (30), Jasmim
 **Notas de fundo:** Baunilha (100), Âmbar (33), Almíscar (20)
@@ -1346,11 +1346,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.1421/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
 **Sugestão mais próxima / similares:** Bianco Latte, Cream Velvet, Taskeen Caramel Cascade
-**Perfil oposto:** Pacific Blue, Inflorescence
+**Perfil oposto:** Nicocello, Patchouli
 *Fontes: fragrantica*
 
 ## VEYRA
-**Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
+**Ano:** 2026 · **Género:** Unissex · **Família:** Perfume · **Faixa de preço de referência:** R$70-250
 **Notas de topo:** Pomegranate (83), Cassis (67), Bergamota (42), Tangerina
 **Notas de coração:** Caramelo (100), Lírio-do-Vale (50), Magnólia (50), Rosa Búlgara (25)
 **Notas de fundo:** Pêssego (75), Baunilha (50), Ambrette (25), Âmbar Cinzento (17)
@@ -1362,7 +1362,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## Vanguard
-**Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Absolu Aventus - Creed (~85%) · **Faixa de preço de referência:** R$100-170
+**Ano:** 2025 · **Género:** Masculino · **Família:** Oriental Amadeirado · **Inspiração:** Absolu Aventus - Creed (~85%) · **Faixa de preço de referência:** R$100-170
 **Notas de topo:** Abacaxi (100), Cassis (94), Toranja (79), Pimenta Rosa (63), Maçã (56), Bergamota (38)
 **Notas de coração:** Cardamomo (60), Lírio-do-Vale (29), Gengibre (21), Cravo
 **Notas de fundo:** Almíscar (52), Cashmere Musk (52), Madeira de Cedro (46), Couro (44), Musgo (44), Âmbar Cinzento (42)
@@ -1374,7 +1374,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## Vanilla Aura
-**Género:** Unissex · **Família:** Oriental Gourmand · **Inspiração:** Vanille Planifolia - Guerlain (~85%) · **Faixa de preço de referência:** R$100-170
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Gourmand · **Inspiração:** Vanille Planifolia - Guerlain (~85%) · **Faixa de preço de referência:** R$100-170
 **Notas de topo:** Lírio-do-Vale (28), Bergamota (8), Limão
 **Notas de coração:** Baunilha (100), Chocolate (25), Caramelo (19)
 **Notas de fundo:** Baunilha (100), Âmbar (76), Sândalo (57), Fava Tonka (50)
@@ -1382,11 +1382,11 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Desempenho (comunidade, 686 votos):** fixação longa · projecção moderada
 **Avaliação da comunidade:** 3.8921/5
 **Sensação e ocasiões (leitura editorial):** doçura cremosa e aconchegante — Melhor no Inverno; Para a noite
-**Sugestão mais próxima / similares:** Diva Glamorous Girl, B.A.D. Femme, B.A.D Femme
+**Sugestão mais próxima / similares:** B.A.D Femme, B.A.D. Femme, Diva Glamorous Girl
 *Fontes: fragrantica*
 
 ## Vision
-**Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Pacific Chill - Louis Vuitton (~70%) · **Faixa de preço de referência:** R$100-170
+**Ano:** 2025 · **Género:** Unissex · **Família:** Oriental Amadeirado · **Inspiração:** Pacific Chill - Louis Vuitton (~70%) · **Faixa de preço de referência:** R$100-170
 **Notas de topo:** Lima (100), Laranja (76), Limão (68), Cassis (44)
 **Notas de coração:** Manjericão (62), White Tea (47), Coentro (24)
 **Notas de fundo:** Almíscar (44), Âmbar Cinzento (35), Musgo
@@ -1398,7 +1398,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 *Fontes: fragrantica*
 
 ## Wadi
-**Género:** Unissex · **Família:** Frutado Aquático · **Inspiração:** Rasasi Hawas For Him (~80%) · **Faixa de preço de referência:** R$100-170
+**Ano:** 2025 · **Género:** Unissex · **Família:** Frutado Aquático · **Inspiração:** Rasasi Hawas For Him (~80%) · **Faixa de preço de referência:** R$100-170
 **Notas de topo:** Coco (100), Abacaxi (96)
 **Notas de coração:** Sálvia Esclareia (17), Lavanda
 **Notas de fundo:** Fava Tonka (65), Baunilha (43), Patchouli (9)
@@ -1430,7 +1430,7 @@ Maison Asrar é marca premium ligada à Lattafa. DXB (Afternoon Swim LV), Bayn A
 **Avaliação da comunidade:** 4.1754/5
 **Sensação e ocasiões (leitura editorial):** elegância fria e atalcada — Melhor no Outono; Para a noite
 **Sugestão mais próxima / similares:** Kayaan Classic, Dior Homme Parfum, Camaro Homme Intense
-**Perfil oposto:** Captcha 36, Neroli Portofino
+**Perfil oposto:** ODYSSEY BA HA MAS, Absolute Chill
 *Fontes: fragrantica*
 
 ## Zenobia

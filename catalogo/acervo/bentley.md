@@ -12,8 +12,8 @@ British luxury car maker whose fragrance line carries its name.
 **Notas de topo:** Folha de Violeta, Tangerina, Bergamota, Abacaxi, Limão
 **Notas de coração:** Sálvia Esclareia, Lavanda, Chá, Pimento
 **Notas de fundo:** Orcanox, Fava Tonka, Madeira de Caxemira
-**Sugestão mais próxima / similares:** Mouda High End, Odyssey Limoni Body Mist, Bucephalus No. IX
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Mouda High End, Bucephalus No. IX, Odyssey Limoni Body Mist
+**Perfil oposto:** Eilish, Blessed Baraka
 *Fontes: scento*
 
 ## For Men Intense
@@ -22,7 +22,7 @@ British luxury car maker whose fragrance line carries its name.
 **Notas de coração:** Couro, Ládano, Sálvia Esclareia
 **Notas de fundo:** Madeira de Cedro, Patchouli, Sândalo
 **Sugestão mais próxima / similares:** Irth, Gucci Intense Oud, Ethnic Oud
-**Perfil oposto:** 212 VIP Black, Libre Vanille Couture
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: scento*
 
 ## Silverlake
@@ -30,5 +30,5 @@ British luxury car maker whose fragrance line carries its name.
 **Notas de topo:** Hortelã, Limão
 **Notas de coração:** Folha de Violeta, Pimenta Rosa, Lavanda
 **Notas de fundo:** Almíscar, Madeira de Âmbar
-**Sugestão mais próxima / similares:** Mint and Wood, Intense For Men, Tag Him Man
+**Sugestão mais próxima / similares:** Intense For Men, Tag Him Man, Sauville pour Homme
 *Fontes: scento*

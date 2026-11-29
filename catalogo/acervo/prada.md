@@ -11,7 +11,7 @@
 **Notas de topo:** Mimosa, Bitter orange, Tangerina, Bergamota
 **Notas de coração:** Rosa, Patchouli, Patchouli
 **Notas de fundo:** Fava Tonka, Baunilha, Sândalo, Benjoim
-**Sugestão mais próxima / similares:** Miss Armaf Magnifiq, La Rosa, Angel
+**Sugestão mais próxima / similares:** Miss Armaf Magnifiq, Eragon, Angel
 *Fontes: scento*
 
 ## Candy
@@ -19,8 +19,8 @@
 **Notas de topo:** Almíscar
 **Notas de coração:** Benjoim
 **Notas de fundo:** Caramelo
-**Sugestão mais próxima / similares:** Prada Candy, SHAMS AL EMARAT KHUSUSI ICED PETAL, Venus de Milo
-**Perfil oposto:** Eternity for Men, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Prada Candy, SHAMS AL EMARAT KHUSUSI ICED PETAL, Nile Whispers
+**Perfil oposto:** Morning Chess, Wild Aoud
 *Fontes: scento*
 
 ## Candy Gloss
@@ -28,7 +28,7 @@
 **Notas de topo:** Cassis, Cereja
 **Notas de coração:** Flor de Laranjeira, Pêssego
 **Notas de fundo:** Heliotrópio, Almíscar, Benjoim
-**Sugestão mais próxima / similares:** Habanita, Cotton Malaki, Burgeon's Dew
+**Sugestão mais próxima / similares:** Habanita, Cotton Malaki, Poême
 *Fontes: scento*
 
 ## Candy Kiss
@@ -36,7 +36,7 @@
 **Notas de topo:** Almíscar
 **Notas de coração:** Almíscar, Flor de Laranjeira
 **Notas de fundo:** Almíscar, Baunilha
-**Perfil oposto:** Le Male Le Parfum, Jimmy Choo Man Blue
+**Perfil oposto:** Morning Chess, Explorer Extreme
 *Fontes: scento*
 
 ## Infusion de Fleur d'Oranger
@@ -51,7 +51,7 @@
 **Notas de topo:** Bergamota
 **Notas de coração:** Gengibre, Cardamomo
 **Notas de fundo:** Vetiver
-**Sugestão mais próxima / similares:** Absolu Aventus, Crystal Incense, Sunday Cologne
+**Sugestão mais próxima / similares:** Absolu Aventus, Crystal Incense, Raboob
 *Fontes: scento*
 
 ## L'Homme Prada
@@ -70,7 +70,7 @@
 **Notas de topo:** Frangipani
 **Notas de coração:** Ylang-Ylang
 **Notas de fundo:** Baunilha
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Les Infusions Iris
@@ -79,7 +79,7 @@
 **Notas de coração:** Madeira de Cedro, Vetiver, Gálbano
 **Notas de fundo:** Incenso, Benjoim
 **Sugestão mais próxima / similares:** His Confession, Irish Leather, Volakas
-**Perfil oposto:** Signature, 9 PM Elixir
+**Perfil oposto:** Oros Pure Blooming Maguey, Black Opium Intense
 *Fontes: scento*
 
 ## Les Infusions Mandarine
@@ -87,12 +87,12 @@
 **Notas de topo:** Bitter orange, Tangerina
 **Notas de coração:** Flor de Laranjeira, Neroli
 **Notas de fundo:** Opoponax
-**Sugestão mais próxima / similares:** Cologne du Maghreb, Libre, Pacific Blue
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Sugestão mais próxima / similares:** Cologne du Maghreb, Optimystic Paradox, Safari
+**Perfil oposto:** Myrrhe Mystère, Tag Him Uomo Rosso
 *Fontes: scento*
 
 ## Luna Rossa
-**Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Daniela Andrier
+**Ano:** 2012 · **Concentração:** eau-de-toilette · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Daniela Andrier
 **Notas de topo:** Lavanda (100), Laranja Amarga (48)
 **Notas de coração:** Hortelã (63), Sálvia Esclareia (11)
 **Notas de fundo:** Ambrette (4), Ambroxan
@@ -104,7 +104,7 @@
 *Fontes: fragrantica, scento*
 
 ## Luna Rossa Black
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Daniela Andrier
+**Ano:** 2018 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Daniela Andrier
 **Notas de topo:** Bergamota
 **Notas de coração:** Angelica (41), Patchouli (20)
 **Notas de fundo:** Cumarina (100), Âmbar (86), Almíscar (56)
@@ -120,7 +120,7 @@
 *Fontes: scento*
 
 ## Luna Rossa Ocean
-**Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Anne Flipo, Carlos Benaïm
+**Ano:** 2021 · **Concentração:** eau-de-parfum · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Anne Flipo, Carlos Benaïm
 **Notas de topo:** Bergamota (81), Pimenta Rosa (25), Artemísia (2)
 **Notas de coração:** Lavanda (100), Íris (70), Sálvia (33), Camurça (22), Açafrão
 **Notas de fundo:** Almíscar (60), Caramelo (19), Vetiver do Haiti (12), Patchouli (11)
@@ -132,7 +132,7 @@
 *Fontes: fragrantica, scento*
 
 ## Luna Rossa Sport
-**Concentração:** eau-de-toilette · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Daniela Andrier
+**Ano:** 2015 · **Concentração:** eau-de-toilette · **Família:** Gourmand (derivada dos acordes) · **Perfumista:** Daniela Andrier
 **Notas de topo:** Bagas de Zimbro (10), Gengibre
 **Notas de coração:** Lavanda (100)
 **Notas de fundo:** Baunilha (100), Fava Tonka (81)
@@ -148,8 +148,8 @@
 **Notas de topo:** Almíscar, Aldeídos
 **Notas de coração:** Woody notes, Mineral Accord
 **Notas de fundo:** Cumarina, Ambroxan
-**Sugestão mais próxima / similares:** Trophy, Luna Rossa Black
-**Perfil oposto:** Riflesso, Libre Eau de Toilette
+**Sugestão mais próxima / similares:** Trophy
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: scento*
 
 ## Olfactories Nue Au Soleil
@@ -165,11 +165,11 @@
 **Notas de topo:** Íris
 **Notas de coração:** Flor de Laranjeira
 **Notas de fundo:** Vetiver
-**Sugestão mais próxima / similares:** Romantina, Calèche, Sabooha
+**Sugestão mais próxima / similares:** Sabooha, Calèche, Romantina
 *Fontes: scento*
 
 ## Paradigme
-**Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Bruno Jovanovic, Marie Salamagne, Nicolas Bonneville
+**Ano:** 2025 · **Concentração:** eau-de-parfum · **Família:** Amadeirado (derivada dos acordes) · **Perfumista:** Bruno Jovanovic, Marie Salamagne, Nicolas Bonneville
 **Notas de topo:** Bergamota da Calábria (63), Almíscar (31)
 **Notas de coração:** Bourbon Geranium (100), Rose Geranium (100)
 **Notas de fundo:** Benjoim (67), Bálsamo do Peru (28), Madeira de Guaiaco
@@ -190,8 +190,8 @@
 **Notas de topo:** Bergamota, Neroli, Pera
 **Notas de coração:** Neroli, Jasmim, Musgo de Carvalho
 **Notas de fundo:** Âmbar, Baunilha, Almíscar
-**Sugestão mais próxima / similares:** Ego Tigre, Nomade Jasmin Naturel Intense, Kouros
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Nomade Jasmin Naturel Intense, Ego Tigre, Youth Dew
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Paradoxe Sweet Chemistry
@@ -206,7 +206,7 @@
 **Notas de topo:** Bergamota
 **Notas de coração:** Jasmim
 **Notas de fundo:** Almíscar
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Ormonde Woman, Fille en Aiguilles
 *Fontes: scento*
 
 ## Prada Candy
@@ -218,8 +218,8 @@
 **Desempenho (comunidade, 16763 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.7551/5
 **Sensação e ocasiões (leitura editorial):** doçura quente e viciante — Melhor no Outono; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** SHAMS AL EMARAT KHUSUSI ICED PETAL, Tempt Me Not, Sugar Me Crème Brulée
-**Perfil oposto:** Cinderella, Royale Blue
+**Sugestão mais próxima / similares:** SHAMS AL EMARAT KHUSUSI ICED PETAL, Tempt Me Not, Prodigy Noir
+**Perfil oposto:** White Jasmine & Mint, Venetian Girl Edition Rogue
 *Fontes: fragrantica*
 
 ## Prada Luna Rossa

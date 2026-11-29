@@ -18,5 +18,5 @@ Sol de Janeiro is a designer fragrance house from United States.
 **Avaliação da comunidade:** 4.1668/5
 **Sensação e ocasiões (leitura editorial):** doçura quente e viciante — Melhor no Verão; Para o dia; Discreto para o trabalho
 **Sugestão mais próxima / similares:** Minya, Caramello, Vanilla Haze
-**Perfil oposto:** Morning Chess, C Woody Leather
+**Perfil oposto:** Morning Chess, Vert Fougère
 *Fontes: fragrantica, scento*

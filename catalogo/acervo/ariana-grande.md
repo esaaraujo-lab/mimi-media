@@ -21,7 +21,7 @@ Pop singer Ariana Grande’s fragrance line, known for sweet, gourmand scents wi
 *Fontes: fragrantica, scento*
 
 ## Cloud
-**Família:** Cítrico (derivada dos acordes) · **Perfumista:** Clement Gavarry
+**Ano:** 2018 · **Família:** Cítrico (derivada dos acordes) · **Perfumista:** Clement Gavarry
 **Notas de topo:** Lavanda (24), Pera (14), Bergamota
 **Notas de coração:** Chantilly (100), Coco (56), Praliné (53), Vanilla Orchid (8)
 **Notas de fundo:** Almíscar (35), Notas Amadeiradas (14)
@@ -53,11 +53,11 @@ Pop singer Ariana Grande’s fragrance line, known for sweet, gourmand scents wi
 **Desempenho (comunidade, 3220 votos):** fixação moderada · projecção moderada
 **Avaliação da comunidade:** 3.9919/5
 **Sensação e ocasiões (leitura editorial):** alegria frutada e vibrante — Melhor no Primavera; Para o dia; Discreto para o trabalho
-**Sugestão mais próxima / similares:** Ari, Zenne, Hareem Al Sultan
+**Sugestão mais próxima / similares:** Ari, Hareem Al Sultan, Zenne
 *Fontes: fragrantica, scento*
 
 ## R.E.M.
-**Família:** Frutado (derivada dos acordes) · **Perfumista:** Alexis Grugeon
+**Ano:** 2020 · **Família:** Frutado (derivada dos acordes) · **Perfumista:** Alexis Grugeon
 **Notas de topo:** Zefir (77), Caramelo (59), Sal (52), Figo (24), Quince
 **Notas de coração:** Lavanda (100), Pear Blossom (3)
 **Notas de fundo:** Almíscar (30), Fava Tonka (10), Sândalo (6)
@@ -69,7 +69,7 @@ Pop singer Ariana Grande’s fragrance line, known for sweet, gourmand scents wi
 *Fontes: fragrantica, scento*
 
 ## Sweet Like Candy
-**Família:** Cítrico (derivada dos acordes)
+**Ano:** 2016 · **Família:** Cítrico (derivada dos acordes)
 **Notas de topo:** Amora (59), Pera (26), Bergamota (9)
 **Notas de coração:** Chantilly (100), Marshmallow (92), Cassis (24), Jasmim (1), Madressilva, Frangipani
 **Notas de fundo:** Baunilha (53), Madeira de Caxemira

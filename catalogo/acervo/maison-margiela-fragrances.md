@@ -13,8 +13,8 @@ Fashion house whose Replica line recreates remembered moments and places as scen
 **Notas de topo:** Pimenta Rosa, Cardamomo, Coentro
 **Notas de coração:** Carrot seed, Noz-Moscada, Maple
 **Notas de fundo:** Madeira de Cedro, Musgo de Carvalho, Ládano
-**Sugestão mais próxima / similares:** Maghateer, Acqua di Nabeel Absolute, Reasons
-**Perfil oposto:** Eternity for Men, CK Be
+**Sugestão mais próxima / similares:** Maghateer, Reasons, Volakas
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Beach Walk
@@ -22,7 +22,7 @@ Fashion house whose Replica line recreates remembered moments and places as scen
 **Notas de topo:** Bergamota, Pimenta Rosa, Limão
 **Notas de coração:** Transluzone, Ylang-Ylang, Coco
 **Notas de fundo:** Almíscar, Madeira de Cedro, Benjoim
-**Sugestão mais próxima / similares:** Replica Beach Walk, Aventus For Her, Ignite Fusion
+**Sugestão mais próxima / similares:** Replica Beach Walk, Ignite Fusion, Aventus For Her
 *Fontes: scento*
 
 ## By the Fireplace
@@ -31,7 +31,7 @@ Fashion house whose Replica line recreates remembered moments and places as scen
 **Notas de coração:** Madeira de Guaiaco, Chestnut
 **Notas de fundo:** Baunilha, Cashmeran
 **Sugestão mais próxima / similares:** Replica By the Fireplace, Cuban Wood, Niswah
-**Perfil oposto:** Riflesso, Jour d'Hermès
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: scento*
 
 ## Coffee Break
@@ -39,8 +39,8 @@ Fashion house whose Replica line recreates remembered moments and places as scen
 **Notas de topo:** Pimenta, Patchouli, Flor de Laranjeira
 **Notas de coração:** Lavanda, Café, Leite, Fava Tonka, Benjoim, Cypriol
 **Notas de fundo:** Baunilha, Madeira de Cedro, Vetiver
-**Sugestão mais próxima / similares:** Tool Box Silver, Star Men, Ramad Louban
-**Perfil oposto:** Eternity for Men, Sauvage Eau Forte
+**Sugestão mais próxima / similares:** Ramad Louban, A*Men, Tool Box Silver
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Jazz Club
@@ -48,8 +48,8 @@ Fashion house whose Replica line recreates remembered moments and places as scen
 **Notas de topo:** Pimenta Rosa, Neroli
 **Notas de coração:** Rum, Sálvia
 **Notas de fundo:** Tabaco, Baunilha
-**Sugestão mais próxima / similares:** Replica Jazz Club, New York, Niswah
-**Perfil oposto:** Sauvage Eau Forte, Oud for Greatness Neo
+**Sugestão mais próxima / similares:** Replica Jazz Club, Blonde Amber, Spiritueuse Double Vanille
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Replica Beach Walk
@@ -57,7 +57,7 @@ Fashion house whose Replica line recreates remembered moments and places as scen
 **Notas de topo:** Bergamota, Pimenta Rosa, Limão
 **Notas de coração:** Ylang-Ylang, Transluzone, Heliotrópio, Coco
 **Notas de fundo:** Madeira de Cedro, Almíscar, Benjoim
-**Sugestão mais próxima / similares:** Beach Walk, Aventus For Her, Ignite Fusion
+**Sugestão mais próxima / similares:** Beach Walk, Ignite Fusion, Aventus For Her
 *Fontes: scento*
 
 ## Replica Bubble Bath
@@ -65,7 +65,7 @@ Fashion house whose Replica line recreates remembered moments and places as scen
 **Notas de topo:** Soap bubbles, Pimenta Rosa, Bergamota
 **Notas de coração:** Lavanda, Rosa, Jasmim
 **Notas de fundo:** Patchouli, Coco, Almíscar
-**Sugestão mais próxima / similares:** Percival, Ocean, Dark Amber & Ginger Lily
+**Sugestão mais próxima / similares:** Luna, Replica Beach Walk, Divine
 *Fontes: scento*
 
 ## Replica By the Fireplace
@@ -74,7 +74,7 @@ Fashion house whose Replica line recreates remembered moments and places as scen
 **Notas de coração:** Chestnut, Madeira de Guaiaco, Cade
 **Notas de fundo:** Baunilha, Balsam of Peru, Cashmeran
 **Sugestão mais próxima / similares:** By the Fireplace, Cuban Wood, Niswah
-**Perfil oposto:** Riflesso, Jour d'Hermès
+**Perfil oposto:** Morning Chess, Inlé
 *Fontes: scento*
 
 ## Replica Coffee Break
@@ -82,7 +82,7 @@ Fashion house whose Replica line recreates remembered moments and places as scen
 **Notas de topo:** Café, Maçã, Limão
 **Notas de coração:** Lavanda, Hortelã, Flor de Laranjeira
 **Notas de fundo:** Milk mousse, Sândalo, Madeira de Cedro
-**Sugestão mais próxima / similares:** Masterpiece Safran Mandarin, Iconic Dubai III, Classic Moment For Men
+**Sugestão mais próxima / similares:** Iconic Dubai III, Masterpiece Safran Mandarin, Classic Moment For Men
 *Fontes: scento*
 
 ## Replica Jazz Club
@@ -107,7 +107,7 @@ Fashion house whose Replica line recreates remembered moments and places as scen
 **Notas de coração:** Rosa, Gerânio, Davana
 **Notas de fundo:** Patchouli, Vetiver, Musgo de Carvalho, Almíscar
 **Sugestão mais próxima / similares:** Replica When the Rain Stops, When the Rain Stops, Eau de Campagne
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Oros Pure Blooming Maguey, Myrrhe Mystère
 *Fontes: scento*
 
 ## Replica Sailing Day
@@ -115,8 +115,8 @@ Fashion house whose Replica line recreates remembered moments and places as scen
 **Notas de topo:** Aquatic Accord, Aldeídos, Zimbro
 **Notas de coração:** Coentro, Íris, Rosa
 **Notas de fundo:** Red seaweed, Âmbar Cinzento, Madeira de Âmbar
-**Sugestão mais próxima / similares:** Sailing Day, Irth, Masterpiece Safran Mandarin
-**Perfil oposto:** MYSLF Eau de Parfum, Eternity for Men
+**Sugestão mais próxima / similares:** Sailing Day, Irth, Iconic Dubai III
+**Perfil oposto:** Morning Chess, Buongiorno
 *Fontes: scento*
 
 ## Replica Springtime in a Park
@@ -132,7 +132,7 @@ Fashion house whose Replica line recreates remembered moments and places as scen
 **Notas de topo:** Lima, Petitgrain, Cardamomo
 **Notas de coração:** Coentro, Maté, Chá
 **Notas de fundo:** Madeira de Cedro, Ládano, Almíscar
-**Sugestão mais próxima / similares:** Autumn Vibes, Ormonde Woman, Gelsomino A Freddo Ambrosia
+**Sugestão mais próxima / similares:** Gelsomino A Freddo Ambrosia, Aqua Allegoria Bergamote Calabria, Ventana Marine
 *Fontes: scento*
 
 ## Replica When the Rain Stops
@@ -141,7 +141,7 @@ Fashion house whose Replica line recreates remembered moments and places as scen
 **Notas de coração:** Aquatic Accord, Rosa, Jasmim
 **Notas de fundo:** Pine Needle, Patchouli, Musgo de Carvalho
 **Sugestão mais próxima / similares:** When the Rain Stops, Replica On a Date, Eau Sauvage
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Oros Pure Blooming Maguey, Myrrhe Mystère
 *Fontes: scento*
 
 ## Sailing Day
@@ -158,5 +158,5 @@ Fashion house whose Replica line recreates remembered moments and places as scen
 **Notas de coração:** Aquatic Accord, Rosa, Jasmim
 **Notas de fundo:** Pine Needle, Patchouli, Musgo de Carvalho
 **Sugestão mais próxima / similares:** Replica When the Rain Stops, Replica On a Date, Eau Sauvage
-**Perfil oposto:** 9 PM Elixir, Odyssey Toffee Coffee
+**Perfil oposto:** Oros Pure Blooming Maguey, Myrrhe Mystère
 *Fontes: scento*
