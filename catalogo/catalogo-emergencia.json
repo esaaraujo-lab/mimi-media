@@ -1,0 +1,1745 @@
+{
+ "generated_at": "2026-12-05T17:20:53.515632+00:00",
+ "count": 105,
+ "products": [
+  {
+   "id": "bc-1793550743127",
+   "code": "",
+   "slug": "arabe-ameerat-al-arab-asdaaf-lattafa",
+   "name": "Ameerat Al Arab Asdaaf  Lattafa",
+   "price": 257.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1793550743127/photo-1795537328350.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1793550743127/photo-1795537328350.jpg"
+   ],
+   "category": "Perfumes Arabes",
+   "category_raw": "CAT1791321022263",
+   "in_stock": true
+  },
+  {
+   "id": "bc-royal-blend-nero",
+   "code": "",
+   "slug": "arabe-royal-blend-nero",
+   "name": "Royal Blend Nero",
+   "price": 380.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-royal-blend-nero/photo-1795913266277.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-royal-blend-nero/photo-1795913266277.jpg",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-royal-blend-nero/photo-1795914164503.jpg"
+   ],
+   "category": "Perfumes Arabes",
+   "category_raw": "CAT1791321022263",
+   "in_stock": true
+  },
+  {
+   "id": "bc-001",
+   "code": "#001",
+   "slug": "brand-collection-001-allure",
+   "name": "Allure",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-001/photo-1795013153398.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-001/photo-1795013153398.jpg",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-001/photo-1795891883897.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-002",
+   "code": "#002",
+   "slug": "brand-collection-002-burberry-london-floral",
+   "name": "Burberry London Floral",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-002.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-002.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-002/photo-1795891902110.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-003",
+   "code": "#003",
+   "slug": "brand-collection-003-olimpea-de-paco-rabanne",
+   "name": "Olimpéa de Paco Rabanne",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-003/photo-1795728944479.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-003/photo-1795728944479.jpg",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-003/photo-1795554921402.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-004",
+   "code": "#004",
+   "slug": "brand-collection-004-ch-men",
+   "name": "CH Men",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-004/photo-1795021547829.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-004/photo-1795021547829.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-005",
+   "code": "#005",
+   "slug": "brand-collection-005-gold-1-million",
+   "name": "Gold 1 Million",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-005/photo-1795013098926.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-005/photo-1795013098926.jpg",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-005/photo-1795891906436.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-006",
+   "code": "#006",
+   "slug": "brand-collection-006-delina",
+   "name": "Delina",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-006/photo-1795013177240.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-006/photo-1795013177240.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-007",
+   "code": "#007",
+   "slug": "brand-collection-007-i-love-j-adore",
+   "name": "I Love J'adore",
+   "price": 70.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-007/photo-1795535939890.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-007/photo-1795535939890.jpg",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-007/photo-1795739355829.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-008",
+   "code": "#008",
+   "slug": "brand-collection-008-212-vip-men",
+   "name": "212 VIP Men",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/pending/photo-1795188777221.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/pending/photo-1795188777221.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-009",
+   "code": "#009",
+   "slug": "brand-collection-009-212-vip",
+   "name": "212 VIP",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-009.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-009.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-009/photo-1795891910802.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-010",
+   "code": "#010",
+   "slug": "brand-collection-010-angel-de-mugler",
+   "name": "Angel de Mugler",
+   "price": 85.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-168.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-168.webp"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-011",
+   "code": "#011",
+   "slug": "brand-collection-011-angel-estrela",
+   "name": "Angel Estrela",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-011/photo-1795892685206.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-011/photo-1795892685206.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-012",
+   "code": "#012",
+   "slug": "brand-collection-012-la-vie-est-belle",
+   "name": "La Vie Est Belle",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-012.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-012.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-012/photo-1795891915206.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-013",
+   "code": "#013",
+   "slug": "brand-collection-013-borboleta",
+   "name": "Borboleta",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-013/photo-1795731845208.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-013/photo-1795731845208.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-017",
+   "code": "#017",
+   "slug": "brand-collection-017-brand-collection-017",
+   "name": "Brand Collection 017",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-017.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-017.webp"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-021",
+   "code": "#021",
+   "slug": "brand-collection-021-coco-mademoiselle",
+   "name": "Coco Mademoiselle",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-021/photo-1795013074324.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-021/photo-1795013074324.jpg",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-021/photo-1795891918825.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-022",
+   "code": "#022",
+   "slug": "brand-collection-022-nyc-scents-bolsinha-de-luxo",
+   "name": "Nyc Scents Bolsinha de Luxo",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-022.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-022.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-022/photo-1795891922553.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-023",
+   "code": "#023",
+   "slug": "brand-collection-023-brand-collection-023",
+   "name": "Brand Collection 023",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-023.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-023.webp"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-026",
+   "code": "#026",
+   "slug": "brand-collection-026-irresistible",
+   "name": "Irresistible",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-026.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-026.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-026/photo-1795891926447.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-027",
+   "code": "#027",
+   "slug": "brand-collection-027-hypnotic-poison-apple",
+   "name": "Hypnotic Poison Apple",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-027/photo-1795731855741.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-027/photo-1795731855741.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-031",
+   "code": "#031",
+   "slug": "brand-collection-031-chanel-chance-eau-tendre",
+   "name": "Chanel Chance Eau Tendre",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-031/photo-1795013205075.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-031/photo-1795013205075.jpg",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-031/photo-1795891930734.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-034",
+   "code": "#034",
+   "slug": "brand-collection-034-212-vip-rose",
+   "name": "212 VIP Rosé",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-034/photo-1795535902202.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-034/photo-1795535902202.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-060",
+   "code": "#060",
+   "slug": "brand-collection-060-narciso-pink",
+   "name": "Narciso Pink",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-060.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-060.webp"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-063",
+   "code": "#063",
+   "slug": "brand-collection-063-si",
+   "name": "Sí",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-063.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-063.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-063/photo-1795891934744.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-069",
+   "code": "#069",
+   "slug": "brand-collection-069-la-nuit-tresor",
+   "name": "La Nuit Trésor",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-069/photo-1795731865119.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-069/photo-1795731865119.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-070",
+   "code": "#070",
+   "slug": "brand-collection-070-bleu-de-chanel",
+   "name": "Bleu de Chanel",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-070.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-070.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-070/photo-1795891938136.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-076",
+   "code": "#076",
+   "slug": "brand-collection-076-la-vie-est-belle-intense",
+   "name": "La Vie Est Belle Intense",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-076.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-076.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-076/photo-1795891940630.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-085",
+   "code": "#085",
+   "slug": "brand-collection-085-pour-femme",
+   "name": "Pour Femme",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-085.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-085.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-085/photo-1795891943571.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-087",
+   "code": "#087",
+   "slug": "brand-collection-087-olympea",
+   "name": "Olympéa",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-087/photo-1795534438223.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-087/photo-1795534438223.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-093",
+   "code": "#093",
+   "slug": "brand-collection-093-light-blue-dolce-gabbana",
+   "name": "Light Blue - Dolce & Gabbana",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-093/photo-1795536024603.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-093/photo-1795536024603.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-097",
+   "code": "#097",
+   "slug": "brand-collection-097-euphoria",
+   "name": "Euphoria",
+   "price": 89.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-097/photo-1795013230735.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-097/photo-1795013230735.jpg",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-097/photo-1795891947269.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-099",
+   "code": "#099",
+   "slug": "brand-collection-099-euphoria-deep",
+   "name": "Euphoria Deep",
+   "price": 70.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-099.jpeg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-099.jpeg",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-099/photo-1795891950482.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-100",
+   "code": "#100",
+   "slug": "brand-collection-100-dior-sauvage",
+   "name": "Dior Sauvage",
+   "price": 70.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-100/photo-1795536871129.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-100/photo-1795536871129.jpg",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-100/photo-1795567636484.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-102",
+   "code": "#102",
+   "slug": "brand-collection-102-212-men",
+   "name": "212 Men",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-102.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-102.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-102/photo-1795891954638.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-105",
+   "code": "#105",
+   "slug": "brand-collection-105-lady-diamond-million",
+   "name": "Lady Diamond Million",
+   "price": 69.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-105.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-105.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-105/photo-1795891958316.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-116",
+   "code": "#116",
+   "slug": "brand-collection-116-invictus-victory-victorioso",
+   "name": "Invictus Victory Victorioso",
+   "price": 70.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-116.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-116.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-007/photo-1795739355829.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-124",
+   "code": "#124",
+   "slug": "brand-collection-124-sapatinho-good-girl-glitter",
+   "name": "Sapatinho Good Girl Glitter",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-124.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-124.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-124/photo-1795891961777.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-126",
+   "code": "#126",
+   "slug": "brand-collection-126-good-girl-stiletto",
+   "name": "Good Girl Stiletto",
+   "price": 85.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-126/photo-1795536896032.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-126/photo-1795536896032.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-132",
+   "code": "#132",
+   "slug": "brand-collection-132-fantasy-bloom",
+   "name": "Fantasy Bloom",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-132/photo-1795731876244.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-132/photo-1795731876244.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-136",
+   "code": "#136",
+   "slug": "brand-collection-136-scandal-honey",
+   "name": "Scandal Honey",
+   "price": 70.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-136/photo-1795536668442.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-136/photo-1795536668442.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-151",
+   "code": "#151",
+   "slug": "brand-collection-151-marly-delina",
+   "name": "Marly Delina",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-151.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-151.webp"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-153",
+   "code": "#153",
+   "slug": "brand-collection-153-le-male-couture",
+   "name": "Le Male Couture",
+   "price": 87.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-153.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-153.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-153/photo-1795891965265.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-154",
+   "code": "#154",
+   "slug": "brand-collection-154-212-vip-black",
+   "name": "212 VIP Black",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-154.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-154.jpg",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-154/photo-1795891968745.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-159",
+   "code": "#159",
+   "slug": "brand-collection-159-libre-intense",
+   "name": "Libre Intense",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-159/photo-1795731955317.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-159/photo-1795731955317.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-168",
+   "code": "#168",
+   "slug": "brand-collection-168-angel-star-estrela",
+   "name": "Angel Star - Estrela",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-168.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-168.jpg",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-168/photo-1795891972036.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-171",
+   "code": "#171",
+   "slug": "brand-collection-171-classique-femme",
+   "name": "Classique Femme",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-171/photo-1795537228214.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-171/photo-1795537228214.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-173",
+   "code": "#173",
+   "slug": "brand-collection-173-legere",
+   "name": "Légère",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-173.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-173.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-173/photo-1795891975595.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-174",
+   "code": "#174",
+   "slug": "brand-collection-174-polo-blue",
+   "name": "Polo Blue",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-174.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-174.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-174/photo-1795891979550.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-176",
+   "code": "#176",
+   "slug": "brand-collection-176-l-eau-d-issey",
+   "name": "L'Eau d'Issey",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-176.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-176.webp"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-177",
+   "code": "#177",
+   "slug": "brand-collection-177-chloe",
+   "name": "Chloé",
+   "price": 109.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-177.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-177.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-177/photo-1795891983337.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-181",
+   "code": "#181",
+   "slug": "brand-collection-181-bad-boy",
+   "name": "Bad Boy",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-181.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-181.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-181/photo-1795891987409.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-190",
+   "code": "#190",
+   "slug": "brand-collection-190-animale-for-men",
+   "name": "Animale for Men",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-190.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-190.webp"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-194",
+   "code": "#194",
+   "slug": "brand-collection-194-212-sexy",
+   "name": "212 Sexy",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-194.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-194.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-194/photo-1795891991225.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-216",
+   "code": "#216",
+   "slug": "brand-collection-216-flower-by-kenzo",
+   "name": "Flower by Kenzo",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-216/photo-1795728938084.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-216/photo-1795728938084.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-238",
+   "code": "#238",
+   "slug": "brand-collection-238-idole",
+   "name": "Idôle",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-238.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-238.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-238/photo-1795891994688.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-242",
+   "code": "#242",
+   "slug": "brand-collection-242-versace-eros-men",
+   "name": "Versace Eros Men",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-242.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-242.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-242/photo-1795891998510.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-246",
+   "code": "#246",
+   "slug": "brand-collection-246-burberry-her",
+   "name": "Burberry Her",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-246/photo-1795731971060.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-246/photo-1795731971060.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-247",
+   "code": "#247",
+   "slug": "brand-collection-247-baccarat",
+   "name": "Baccarat",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-247.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-247.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-247/photo-1795892002012.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-265",
+   "code": "#265",
+   "slug": "brand-collection-265-dylan-blue",
+   "name": "Dylan Blue",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-265.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-265.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-265/photo-1795892007165.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-269",
+   "code": "#269",
+   "slug": "brand-collection-269-chanel-chance-eau-fraiche",
+   "name": "Chanel Chance Eau Fraîche",
+   "price": 90.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-269.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-269.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-269/photo-1795892012241.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-283",
+   "code": "#283",
+   "slug": "brand-collection-283-angel-nova",
+   "name": "Angel Nova",
+   "price": 90.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-283.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-283.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-283/photo-1795892016006.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-294",
+   "code": "#294",
+   "slug": "brand-collection-294-l-interdit-rouge",
+   "name": "L'Interdit Rouge",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-294.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-294.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-294/photo-1795892019591.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-296",
+   "code": "#296",
+   "slug": "brand-collection-296-phantom",
+   "name": "Phantom",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-296.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-296.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-296/photo-1795892022525.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-297",
+   "code": "#297",
+   "slug": "brand-collection-297-very-good-girl",
+   "name": "Very Good Girl",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-297.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-297.jpg",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-297/photo-1795892025833.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-312",
+   "code": "#312",
+   "slug": "brand-collection-312-mon-guerlain-bloom",
+   "name": "Mon Guerlain Bloom",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-312/photo-1795728983463.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-312/photo-1795728983463.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-315",
+   "code": "#315",
+   "slug": "brand-collection-315-sauvage-elixir",
+   "name": "Sauvage Elixir",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-315.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-315.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-315/photo-1795892030434.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-321",
+   "code": "#321",
+   "slug": "brand-collection-321-gossip-man",
+   "name": "Gossip Man",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-321/photo-1795714002999.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-321/photo-1795714002999.jpg",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-321/photo-1795892033544.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-325",
+   "code": "#325",
+   "slug": "brand-collection-325-le-male-parfum",
+   "name": "Le Male Parfum",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-325.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-325.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-325/photo-1795892038269.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-329",
+   "code": "#329",
+   "slug": "brand-collection-329-fame-couture",
+   "name": "Fame Couture",
+   "price": 70.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-329.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-329.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-329/photo-1795892041982.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-331",
+   "code": "#331",
+   "slug": "brand-collection-331-bombshell",
+   "name": "Bombshell",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-331.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-331.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-331/photo-1795892044878.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-340",
+   "code": "#340",
+   "slug": "brand-collection-340-212-heroes-forever",
+   "name": "212 Heroes Forever",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-340/photo-1795731979319.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-340/photo-1795731979319.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-342",
+   "code": "#342",
+   "slug": "brand-collection-342-coco-noir-couture",
+   "name": "Coco Noir Couture",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-342.jpeg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-342.jpeg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-347",
+   "code": "#347",
+   "slug": "brand-collection-347-skateboard-heroes",
+   "name": "Skateboard Heroes",
+   "price": 70.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-347/photo-1795731989563.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-347/photo-1795731989563.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-350",
+   "code": "#350",
+   "slug": "brand-collection-350-invictus-platinum",
+   "name": "Invictus Platinum",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-350.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-350.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-350/photo-1795892048617.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-357",
+   "code": "#357",
+   "slug": "brand-collection-357-good-girl-midnight",
+   "name": "Good Girl Midnight",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-357.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-357.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-357/photo-1795892051816.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-365",
+   "code": "#365",
+   "slug": "brand-collection-365-fame",
+   "name": "Fame",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-365.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-365.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-365/photo-1795892054545.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-367",
+   "code": "#367",
+   "slug": "brand-collection-367-baccarat-rouge-540-extrait",
+   "name": "Baccarat Rouge 540 Extrait",
+   "price": 90.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-367.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-367.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-367/photo-1795892058865.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-370",
+   "code": "#370",
+   "slug": "brand-collection-370-versace-dylan-purple",
+   "name": "Versace Dylan Purple",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-370.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-370.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-370/photo-1795892062220.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-376",
+   "code": "#376",
+   "slug": "brand-collection-376-le-beau",
+   "name": "Le Beau",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-376.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-376.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-376/photo-1795892066724.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-380",
+   "code": "#380",
+   "slug": "brand-collection-380-baccarat-rouge-540",
+   "name": "Baccarat Rouge 540",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-380.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-380.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-380/photo-1795892071068.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-384",
+   "code": "#384",
+   "slug": "brand-collection-384-blooming-bouquet",
+   "name": "Blooming Bouquet",
+   "price": 75.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-384/photo-1795732024335.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-384/photo-1795732024335.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-386",
+   "code": "#386",
+   "slug": "brand-collection-386-wanted-by-night",
+   "name": "Wanted by Night",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-386.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-386.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-386/photo-1795892074289.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-394",
+   "code": "#394",
+   "slug": "brand-collection-394-baby-tous-bear",
+   "name": "Baby Tous Bear",
+   "price": 70.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-394/photo-1795732036445.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-394/photo-1795732036445.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-395",
+   "code": "#395",
+   "slug": "brand-collection-395-moschino-toy-2-rosa",
+   "name": "Moschino Toy 2 Rosa",
+   "price": 70.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-395/photo-1795732063959.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-395/photo-1795732063959.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-402",
+   "code": "#402",
+   "slug": "brand-collection-402-xerjoff-lira-casamorati",
+   "name": "Xerjoff Lira Casamorati",
+   "price": 85.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-402/photo-1795728940161.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-402/photo-1795728940161.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-af-oud-glory",
+   "code": "#404",
+   "slug": "arabe-404-lattafa-badee-al-oud-for-glory",
+   "name": "Lattafa Badee  Al Oud for Glory",
+   "price": 270.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-af-oud-glory/photo-1795728993468.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-af-oud-glory/photo-1795728993468.jpg"
+   ],
+   "category": "Perfumes Arabes",
+   "category_raw": "CAT1791321022263",
+   "in_stock": true
+  },
+  {
+   "id": "bc-427",
+   "code": "#427",
+   "slug": "brand-collection-427-phantom-intense",
+   "name": "Phantom Intense",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-427.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-427.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-427/photo-1795892077457.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-440",
+   "code": "#440",
+   "slug": "brand-collection-440-phantom-elixir",
+   "name": "Phantom Elixir",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-440.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-440.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-440/photo-1795900553198.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-443",
+   "code": "#443",
+   "slug": "brand-collection-443-carolina-herrera-bad-man-elixir",
+   "name": "Carolina Herrera - Bad Man Elixir",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-443/photo-1795728973855.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-443/photo-1795728973855.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-445",
+   "code": "#445",
+   "slug": "brand-collection-445-paradoxe",
+   "name": "Paradoxe",
+   "price": 89.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-445.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-445.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-445/photo-1795892200528.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-468",
+   "code": "#468",
+   "slug": "brand-collection-468-delina-limited-editions",
+   "name": "Delina Limited Editions",
+   "price": 99.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-468.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-468.webp",
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-468/photo-1795892081597.jpg"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": false
+  },
+  {
+   "id": "bc-477",
+   "code": "#477",
+   "slug": "brand-collection-477-si-passione-red-musk-borboleta",
+   "name": "Sì Passione Red Musk Borboleta",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-477.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/bc-477.webp"
+   ],
+   "category": "Brand Collection 25ml",
+   "category_raw": "BRAND",
+   "in_stock": true
+  },
+  {
+   "id": "bc-1793547273879",
+   "code": "002",
+   "slug": "arabic-collection-002-arabic-collection-yara-rosa",
+   "name": "Arabic Collection - Yara Rosa",
+   "price": 85.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/arabic.yara.rosa.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/arabic.yara.rosa.webp"
+   ],
+   "category": "Miniaturas Arabic",
+   "category_raw": "CAT1793547329093",
+   "in_stock": true
+  },
+  {
+   "id": "bc-1793822269839",
+   "code": "250",
+   "slug": "arabe-250-chants-tenderina",
+   "name": "Chants Tenderina",
+   "price": 250.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1793822269839/photo-1795555672981.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1793822269839/photo-1795555672981.jpg"
+   ],
+   "category": "Perfumes Arabes",
+   "category_raw": "CAT1791321022263",
+   "in_stock": true
+  },
+  {
+   "id": "bc-1793823176528",
+   "code": "257",
+   "slug": "arabe-257-bareeq-al-dhahab",
+   "name": "Bareeq Al Dhahab",
+   "price": 257.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1793823176528/photo-1795727430340.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1793823176528/photo-1795727430340.jpg"
+   ],
+   "category": "Perfumes Arabes",
+   "category_raw": "CAT1791321022263",
+   "in_stock": true
+  },
+  {
+   "id": "bc-1793820635493",
+   "code": "260",
+   "slug": "arabe-260-lattafa-qaed-al-fursan",
+   "name": "Lattafa Qaed Al Fursan",
+   "price": 260.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1793820635493/photo-1795537196501.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1793820635493/photo-1795537196501.jpg"
+   ],
+   "category": "Perfumes Arabes",
+   "category_raw": "CAT1791321022263",
+   "in_stock": true
+  },
+  {
+   "id": "bc-1793822558279",
+   "code": "267",
+   "slug": "arabe-267-oud-mistery-intense",
+   "name": "Oud Mistery Intense",
+   "price": 267.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1793822558279/photo-1795732073290.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1793822558279/photo-1795732073290.jpg"
+   ],
+   "category": "Perfumes Arabes",
+   "category_raw": "CAT1791321022263",
+   "in_stock": true
+  },
+  {
+   "id": "bc-1793821245933",
+   "code": "375",
+   "slug": "arabe-375-lattafa-asad-bourbon",
+   "name": "Lattafa Asad Bourbon",
+   "price": 375.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1793821245933/photo-1795555657944.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1793821245933/photo-1795555657944.jpg"
+   ],
+   "category": "Perfumes Arabes",
+   "category_raw": "CAT1791321022263",
+   "in_stock": true
+  },
+  {
+   "id": "bc-1793821974798",
+   "code": "375",
+   "slug": "arabe-375-al-noble-ameer-lattafa-preto",
+   "name": "Al Noble Ameer - Lattafa-  Preto",
+   "price": 375.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1793821974798/photo-1795558133995.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1793821974798/photo-1795558133995.jpg"
+   ],
+   "category": "Perfumes Arabes",
+   "category_raw": "CAT1791321022263",
+   "in_stock": true
+  },
+  {
+   "id": "bc-1794351256565",
+   "code": "375",
+   "slug": "arabe-375-lattafa-khamrah-dukhan-eau-de-parfum",
+   "name": "Lattafa Khamrah Dukhan Eau De Parfum",
+   "price": 375.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1794351256565/photo-1795727840482.jpg",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/products/bc-1794351256565/photo-1795727840482.jpg"
+   ],
+   "category": "Perfumes Arabes",
+   "category_raw": "CAT1791321022263",
+   "in_stock": true
+  },
+  {
+   "id": "af-01",
+   "code": "AF-01",
+   "slug": "afeer-01-afeer-atheeri-abelhinha",
+   "name": "Afeer Atheeri Abelhinha",
+   "price": 79.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/af-atheeri-abelhinha.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/af-atheeri-abelhinha.webp"
+   ],
+   "category": "Miniaturas Árabes Afeer",
+   "category_raw": "AFEER",
+   "in_stock": false
+  },
+  {
+   "id": "af-02",
+   "code": "AF-02",
+   "slug": "afeer-02-afeer-asad-sultan",
+   "name": "Afeer Asad Sultan",
+   "price": 79.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/af-assad-elixir.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/af-assad-elixir.webp"
+   ],
+   "category": "Miniaturas Árabes Afeer",
+   "category_raw": "AFEER",
+   "in_stock": false
+  },
+  {
+   "id": "af-04",
+   "code": "AF-04 ",
+   "slug": "arabic-collection-04-arabic-miniatura-9pm",
+   "name": "Arabic Miniatura  9PM ",
+   "price": 80.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/9.da.noite.webp",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/9.da.noite.webp"
+   ],
+   "category": "Miniaturas Arabic",
+   "category_raw": "CAT1793547329093",
+   "in_stock": false
+  },
+  {
+   "id": "af-07",
+   "code": "AF-07",
+   "slug": "afeer-07-afeer-fakhar-rose",
+   "name": "Afeer Fakhar Rose",
+   "price": 79.0,
+   "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/af-07.png",
+   "images": [
+    "https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/upload_images/af-07.png"
+   ],
+   "category": "Miniaturas Árabes Afeer",
+   "category_raw": "AFEER",
+   "in_stock": false
+  }
+ ],
+ "brands": [
+  {
+   "slug": "afeer",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "afnan",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "al-wataniah",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "animale",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "armaf",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "asdaaf",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "azzaro",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "britney-spears",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "burberry",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "calvin-klein",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "carolina-herrera",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "chanel",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "chloe",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "delina-parfums-de-marly",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "dior",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "dolce-gabbana",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "giorgio-armani",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "givenchy",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "guerlain",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "issey-miyake",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "jean-paul-gaultier",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "kenzo",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "lancome",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "lattafa",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "maison-alhambra",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "maison-francis-kurkdjian",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "mfk",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "moschino",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "mugler",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "nyc-scents",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "orientica",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "paco-rabanne",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "parfums-de-marly",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "pink",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "prada",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "ralph-lauren",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "tous",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "versace",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "victoria-s-secret",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "xerjoff-casamorati",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "xerjoff-casamorati-erba-pura",
+   "imageUrl": null,
+   "isActive": true
+  },
+  {
+   "slug": "yves-saint-laurent",
+   "imageUrl": null,
+   "isActive": true
+  }
+ ]
+}
