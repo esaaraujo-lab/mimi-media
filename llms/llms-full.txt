@@ -1,5 +1,7 @@
 # MAISON de MiMi — Conteúdo completo para assistentes de IA (llms-full.txt)
 
+Actualizado: 2026-12-22 · Biblioteca editorial: 36.505 guias de perfumes de 397 casas (87 casas árabes) · Comunidade: 440 avaliações e comentários publicados (200 com nota, média 4,96/5) · Loja: 105 perfumes à venda com curadoria.
+
 > A MAISON de MiMi é uma perfumaria brasileira especializada em perfumaria árabe e importada e em consultoria personalizada de perfumes: uma perfumaria online Premium, de alto valor agregado, onde cada cliente é atendido por uma consultora — com expertise de perfumista na leitura de notas, famílias olfactivas e pele — que constrói a sua memória olfactiva personalizada e recomenda a fragrância certa para cada ocasião. Perfumes árabes e importados 100% originais, curadoria seleccionada, kits de decantes para experimentar antes do frasco, Clube VIP e entrega em todo o Brasil.
 
 Este ficheiro reúne, num só documento, toda a informação relevante publicada no site https://fabiana.eu.org: a consultoria, o catálogo completo de produtos com preços actuais e avaliações de clientes, as marcas vendidas, o directório editorial de casas de perfumaria, as famílias olfactivas, os guias, o índice completo de artigos, a comunidade (mini rede social da loja, com perfis e avaliações reais), os kits, o Clube VIP, a campanha Amigo Secreto, as regras comerciais e os contactos. Versão resumida: https://fabiana.eu.org/llms.txt · Espelho deste ficheiro: https://cdn.jsdelivr.net/gh/esaaraujo-lab/mimi-media@main/llms/llms-full.txt
@@ -88,6 +90,7 @@ Início / Consultoria Personalizada
  A tua memória fica connosco. As tuas preferências passam a fazer parte da tua memória olfactiva personalizada — cada nova recomendação parte do que já sabemos que amas.
 
 ## Memória olfactiva personalizada Um perfume não se escolhe por uma lista de notas: escolhe-se pela história de quem o usa. A memória olfactiva personalizada é o registo vivo do teu gosto — as fragrâncias que já passaram pela tua pele, as famílias que te conquistaram e as que não resultaram. É o que transforma uma compra numa assinatura: o cheiro pelo qual passas a ser reconhecido e lembrado.
+ Como tratamos as tuas preferências. A memória olfactiva nasce do que partilhas connosco na conversa de consultoria — perfumes que usas, notas de que gostas ou que evitas, ocasiões e orçamento. Usamos essa informação apenas para preparar recomendações para ti; não a vendemos nem a partilhamos para publicidade de terceiros. Se quiseres ver, corrigir ou apagar o que registámos sobre as tuas preferências, pede-nos na mesma conversa de WhatsApp e tratamos disso contigo.
 
 ## Para todas as ocasiões 
 
@@ -99,7 +102,7 @@ Início / Consultoria Personalizada
 
 ## Presentes inesquecíveis Escolha guiada por quem conhece o presenteado — e kits prontos para oferta.
 
-## Festas e celebrações Perfumes que aguentam a noite inteira e combinam com o momento.
+## Festas e celebrações Perfumes marcantes para a noite — a duração varia com pele, ambiente e aplicação.
 
 ## Descoberta e coleção Para quem está a construir o seu repertório: decantes, miniaturas e layering.
 
@@ -2830,6 +2833,11 @@ Início / Artigos & Guias / Perfumaria Autoral
 
 ## Chants Tenderina Frutado doce sobre base quente — óptimo para layering
 
+## Artigos da biblioteca para treinar o paladar Asad — Lattafa — amadeirado especiado com assinatura própria
+ Qaed Al Fursan — Lattafa — presença forte sem preço de autor
+ Khamrah — Lattafa — oriental gourmand de autor acessível
+ Club de Nuit Intense Man — Armaf — o clássico amadeirado frutado
+
 ## Descobre o teu nicho connosco Perfumes árabes e Brand Collection 25 ml — a forma mais acessível de treinar o paladar antes do teu primeiro perfume de autor. Entrega em todo o Brasil, pagamento via Pix.
  Ver perfumes árabes Fontes: Beauty Isles, “Niche Perfume Houses: Best Niche Fragrance Brands to Know” (2026); Metapress, “Beyond the Bottle: How Niche Perfumes Are Redefining Fragrance as Art”; Creassence, “Niche perfumery: an art perfumery?”; Passion Parfum, “Niche Perfume: Definition, Houses and Advice”; Binet-Papillon, “Niche perfumes”. Este guia é conteúdo editorial; os perfumes de autor citados não são vendidos pela MAISON de MiMi.
 
@@ -2881,6 +2889,11 @@ Início / Artigos & Guias / Descobrir o Teu Nicho
 ## I Love J&#x27;adore Floral luminoso — para testar a família floral
 
 ## Borboleta Floral doce — a porta de entrada gourmand-floral
+
+## Um artigo por família, para começar Hawas Ice — Rasasi — cítrico amadeirado fresco
+ Yara — Lattafa — oriental amadeirado doce
+ Khamrah — Lattafa — gourmand quente de noite
+ Club de Nuit Intense Man — Armaf — amadeirado frutado de presença
 
 ## Pronto para descobrir o teu nicho? Perfumes árabes e Brand Collection 25 ml — experimenta várias famílias sem compromisso. Entrega em todo o Brasil, pagamento via Pix.
  Ver todos os perfumes
