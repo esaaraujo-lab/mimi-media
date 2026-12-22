@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:52:09.915648+00:00",
+ "generated_at": "2026-12-22T15:54:15.167232+00:00",
  "count": 105,
  "products": [
   {
@@ -1767,11 +1767,6 @@
    "isActive": true
   },
   {
-   "slug": "mfk",
-   "imageUrl": null,
-   "isActive": true
-  },
-  {
    "slug": "moschino",
    "imageUrl": null,
    "isActive": true
@@ -1833,11 +1828,6 @@
   },
   {
    "slug": "xerjoff-casamorati",
-   "imageUrl": null,
-   "isActive": true
-  },
-  {
-   "slug": "xerjoff-casamorati-erba-pura",
    "imageUrl": null,
    "isActive": true
   },
